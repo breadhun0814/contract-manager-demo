@@ -1,0 +1,54 @@
+{
+  "synthetic": true,
+  "real_local_models": true,
+  "synthetic_ocr_metadata": true,
+  "purpose": "Repeated lifecycle/resource stability, not extraction or enterprise-contract accuracy.",
+  "requested_cycles": 2,
+  "max_seconds": 180,
+  "threads": 4,
+  "torch": "2.9.1+cpu",
+  "device": "cpu",
+  "model": "..\\..\\contract-manager\\runs\\models\\qwen",
+  "adapter": "evaluation\\adapter-qwen-ko-v3",
+  "embedding": "..\\..\\contract-manager\\runs\\models\\e5",
+  "query_abstentions": 0,
+  "completed_cycles": 2,
+  "source_commit": null,
+  "runtime_files_sha256": {
+    "api.py": "51bb9a5f56495aeb66d37a29dda68328b53d5b3f77aaa697f85fa5bf6796691f",
+    "ai_routes.py": "379b65a8d8a1a981ce2bfb92efda6886b2e86f668dc9a1d85bcc423912bbbd79",
+    "modeling.py": "0aa6975db27e674c7a4ebec1d19363ce923accd000177bc62f48ce34930b26b2",
+    "documents.py": "5a3ce161d02bd06b69ab1f88d0be71bf1a135c92870517c61390b3306b468332",
+    "ocr_reviews.py": "a562aefb3d2f03e25b500b90f48568826e7424c928901237816d51d568e62e67",
+    "store.py": "34a4f046e21042b3512af8b9a9a98d2fe1843bcbd1172e98dd13c2bb54f73fd1",
+    "manage.py": "d258d9d9fa005889364b6776296c778663cc605e3fcd8507cef8ccfa71e4573e"
+  },
+  "harness_sha256": "efe5c4ad7e1bdb16ea14b044bea955dd7a70050f7128c8316fdd01049209222e",
+  "resources_before_models": {
+    "rss_mib": 293.23,
+    "handles": 377
+  },
+  "records": [
+    {
+      "cycle": 1,
+      "cycle_seconds": 16.633,
+      "rss_mib": 2666.33,
+      "handles": 449
+    },
+    {
+      "cycle": 2,
+      "rss_mib": 2665.95,
+      "handles": 449
+    }
+  ],
+  "passed": true,
+  "elapsed_seconds": 28.557,
+  "stop_reason": "cycle_limit",
+  "temporary_stores_removed": true,
+  "resources_after_cleanup": {
+    "rss_mib": 2663.81,
+    "handles": 430
+  },
+  "sampled_peak_rss_mib": 2666.33,
+  "sampled_peak_handles": 449
+}

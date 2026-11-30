@@ -1,0 +1,1484 @@
+{
+  "synthetic": true,
+  "n": 14,
+  "model": "../../work/qwen",
+  "adapter": "evaluation/adapter-qwen-ko-v3",
+  "embedding": "../../work/e5",
+  "device": "cuda",
+  "torch": "2.9.1+cu128",
+  "suite": "roles",
+  "corpus_sha256": "595120244da8292ab65442693ed5207cc3a8e998b37c8516ec18ac40d9693bc7",
+  "retrieval": {
+    "keyword": {
+      "queries": 7,
+      "recall_at_4": 1.0,
+      "mrr_at_4": 1.0,
+      "median_retrieval_seconds": 0.0
+    },
+    "e5_hybrid": {
+      "queries": 7,
+      "recall_at_4": 1.0,
+      "mrr_at_4": 1.0,
+      "median_retrieval_seconds": 0.067
+    }
+  },
+  "results": {
+    "base_json_no_context": {
+      "n": 14,
+      "answer_accuracy": 0,
+      "positive_accuracy": 0,
+      "no_answer_accuracy": 0,
+      "invalid_results": 14,
+      "positive_gold_in_choices": 0,
+      "median_generation_seconds": 0.8653500000000001,
+      "cases": [
+        {
+          "case": "network-map",
+          "question": "회선 대장을 네트워크실이 제출하는 기한은?",
+          "expected_quote": "2070-01-17까지",
+          "expected_ids": [
+            1
+          ],
+          "found": [],
+          "quote": null,
+          "valid": false,
+          "correct": false,
+          "retrieved": [],
+          "gold_in_choices": false,
+          "retrieval_seconds": 0,
+          "generation_seconds": 2.633
+        },
+        {
+          "case": "lamp-label",
+          "question": "비상등 식별표를 봉인하는 기한은?",
+          "expected_quote": "4영업일 이내",
+          "expected_ids": [
+            2
+          ],
+          "found": [],
+          "quote": null,
+          "valid": false,
+          "correct": false,
+          "retrieved": [],
+          "gold_in_choices": false,
+          "retrieval_seconds": 0,
+          "generation_seconds": 1.0225
+        },
+        {
+          "case": "repeating-container",
+          "question": "우편함 명찰을 교환하는 정기 기한은?",
+          "expected_quote": "매월 11일까지",
+          "expected_ids": [
+            3
+          ],
+          "found": [],
+          "quote": null,
+          "valid": false,
+          "correct": false,
+          "retrieved": [],
+          "gold_in_choices": false,
+          "retrieval_seconds": 0,
+          "generation_seconds": 0.9502
+        },
+        {
+          "case": "notice-actual",
+          "question": "부품 목록을 조립팀이 전달하는 날짜는?",
+          "expected_quote": "2070-05-22까지",
+          "expected_ids": [
+            5
+          ],
+          "found": [],
+          "quote": null,
+          "valid": false,
+          "correct": false,
+          "retrieved": [],
+          "gold_in_choices": false,
+          "retrieval_seconds": 0,
+          "generation_seconds": 1.0556
+        },
+        {
+          "case": "next-business",
+          "question": "매출전표 사본 발급 시점은?",
+          "expected_quote": "다음 영업일까지",
+          "expected_ids": [
+            5
+          ],
+          "found": [],
+          "quote": null,
+          "valid": false,
+          "correct": false,
+          "retrieved": [],
+          "gold_in_choices": false,
+          "retrieval_seconds": 0,
+          "generation_seconds": 0.8175
+        },
+        {
+          "case": "specific-party",
+          "question": "항만 담당자가 검수표를 전달하는 기한은?",
+          "expected_quote": "2071-07-10까지",
+          "expected_ids": [
+            1
+          ],
+          "found": [],
+          "quote": null,
+          "valid": false,
+          "correct": false,
+          "retrieved": [],
+          "gold_in_choices": false,
+          "retrieval_seconds": 0,
+          "generation_seconds": 0.8786
+        },
+        {
+          "case": "exact-year-month-day",
+          "question": "충전기 결함 통지 기한은?",
+          "expected_quote": "2071년 08월 13일까지",
+          "expected_ids": [
+            2
+          ],
+          "found": [],
+          "quote": null,
+          "valid": false,
+          "correct": false,
+          "retrieved": [],
+          "gold_in_choices": false,
+          "retrieval_seconds": 0,
+          "generation_seconds": 0.7982
+        },
+        {
+          "case": "no-time-event",
+          "question": "전표 대조표를 제출해야 하는 정확한 날은?",
+          "expected_quote": "",
+          "expected_ids": [],
+          "found": [],
+          "quote": null,
+          "valid": false,
+          "correct": false,
+          "retrieved": [],
+          "gold_in_choices": null,
+          "retrieval_seconds": 0,
+          "generation_seconds": 0.809
+        },
+        {
+          "case": "not-actual-condition",
+          "question": "면제된 분기에는 검증표를 언제 제출해야 하나?",
+          "expected_quote": "",
+          "expected_ids": [],
+          "found": [],
+          "quote": null,
+          "valid": false,
+          "correct": false,
+          "retrieved": [],
+          "gold_in_choices": null,
+          "retrieval_seconds": 0,
+          "generation_seconds": 0.9383
+        },
+        {
+          "case": "unrelated-party",
+          "question": "물류 담당자가 전원 장치를 넘기는 기한은?",
+          "expected_quote": "",
+          "expected_ids": [],
+          "found": [],
+          "quote": null,
+          "valid": false,
+          "correct": false,
+          "retrieved": [],
+          "gold_in_choices": null,
+          "retrieval_seconds": 0,
+          "generation_seconds": 0.7742
+        },
+        {
+          "case": "relative-no-anchor",
+          "question": "승인서를 공고해야 하는 실제 달력 날짜는?",
+          "expected_quote": "",
+          "expected_ids": [],
+          "found": [],
+          "quote": null,
+          "valid": false,
+          "correct": false,
+          "retrieved": [],
+          "gold_in_choices": null,
+          "retrieval_seconds": 0,
+          "generation_seconds": 0.9399
+        },
+        {
+          "case": "unresolved-conflict",
+          "question": "구매처가 송장 표지를 반납하는 기한은?",
+          "expected_quote": "",
+          "expected_ids": [],
+          "found": [],
+          "quote": null,
+          "valid": false,
+          "correct": false,
+          "retrieved": [],
+          "gold_in_choices": null,
+          "retrieval_seconds": 0,
+          "generation_seconds": 0.8521
+        },
+        {
+          "case": "example-only",
+          "question": "작업대 번호표 제거 기한은?",
+          "expected_quote": "",
+          "expected_ids": [],
+          "found": [],
+          "quote": null,
+          "valid": false,
+          "correct": false,
+          "retrieved": [],
+          "gold_in_choices": null,
+          "retrieval_seconds": 0,
+          "generation_seconds": 0.7782
+        },
+        {
+          "case": "title-near-match",
+          "question": "압축식 감압기의 수거 시점은?",
+          "expected_quote": "",
+          "expected_ids": [],
+          "found": [],
+          "quote": null,
+          "valid": false,
+          "correct": false,
+          "retrieved": [],
+          "gold_in_choices": null,
+          "retrieval_seconds": 0,
+          "generation_seconds": 0.81
+        }
+      ]
+    },
+    "base_rag_json": {
+      "n": 14,
+      "answer_accuracy": 0,
+      "positive_accuracy": 0,
+      "no_answer_accuracy": 0,
+      "invalid_results": 14,
+      "positive_gold_in_choices": 1,
+      "median_generation_seconds": 1.0093,
+      "cases": [
+        {
+          "case": "network-map",
+          "question": "회선 대장을 네트워크실이 제출하는 기한은?",
+          "expected_quote": "2070-01-17까지",
+          "expected_ids": [
+            1
+          ],
+          "found": [],
+          "quote": null,
+          "valid": false,
+          "correct": false,
+          "retrieved": [
+            1,
+            4,
+            5,
+            3
+          ],
+          "gold_in_choices": true,
+          "retrieval_seconds": 6.417,
+          "generation_seconds": 0.5875
+        },
+        {
+          "case": "lamp-label",
+          "question": "비상등 식별표를 봉인하는 기한은?",
+          "expected_quote": "4영업일 이내",
+          "expected_ids": [
+            2
+          ],
+          "found": [],
+          "quote": null,
+          "valid": false,
+          "correct": false,
+          "retrieved": [
+            2,
+            4,
+            1,
+            5
+          ],
+          "gold_in_choices": true,
+          "retrieval_seconds": 0.0786,
+          "generation_seconds": 3.2852
+        },
+        {
+          "case": "repeating-container",
+          "question": "우편함 명찰을 교환하는 정기 기한은?",
+          "expected_quote": "매월 11일까지",
+          "expected_ids": [
+            3
+          ],
+          "found": [],
+          "quote": null,
+          "valid": false,
+          "correct": false,
+          "retrieved": [
+            3,
+            4,
+            5,
+            2
+          ],
+          "gold_in_choices": true,
+          "retrieval_seconds": 0.0507,
+          "generation_seconds": 0.9668
+        },
+        {
+          "case": "notice-actual",
+          "question": "부품 목록을 조립팀이 전달하는 날짜는?",
+          "expected_quote": "2070-05-22까지",
+          "expected_ids": [
+            5
+          ],
+          "found": [],
+          "quote": null,
+          "valid": false,
+          "correct": false,
+          "retrieved": [
+            5,
+            3,
+            4,
+            1
+          ],
+          "gold_in_choices": true,
+          "retrieval_seconds": 0.069,
+          "generation_seconds": 0.5297
+        },
+        {
+          "case": "next-business",
+          "question": "매출전표 사본 발급 시점은?",
+          "expected_quote": "다음 영업일까지",
+          "expected_ids": [
+            5
+          ],
+          "found": [],
+          "quote": null,
+          "valid": false,
+          "correct": false,
+          "retrieved": [
+            5,
+            4,
+            3,
+            1
+          ],
+          "gold_in_choices": true,
+          "retrieval_seconds": 0.0668,
+          "generation_seconds": 1.3105
+        },
+        {
+          "case": "specific-party",
+          "question": "항만 담당자가 검수표를 전달하는 기한은?",
+          "expected_quote": "2071-07-10까지",
+          "expected_ids": [
+            1
+          ],
+          "found": [],
+          "quote": null,
+          "valid": false,
+          "correct": false,
+          "retrieved": [
+            1,
+            2,
+            5,
+            3
+          ],
+          "gold_in_choices": true,
+          "retrieval_seconds": 0.0625,
+          "generation_seconds": 1.0874
+        },
+        {
+          "case": "exact-year-month-day",
+          "question": "충전기 결함 통지 기한은?",
+          "expected_quote": "2071년 08월 13일까지",
+          "expected_ids": [
+            2
+          ],
+          "found": [],
+          "quote": null,
+          "valid": false,
+          "correct": false,
+          "retrieved": [
+            2,
+            4,
+            5,
+            1
+          ],
+          "gold_in_choices": true,
+          "retrieval_seconds": 0.0639,
+          "generation_seconds": 1.5019
+        },
+        {
+          "case": "no-time-event",
+          "question": "전표 대조표를 제출해야 하는 정확한 날은?",
+          "expected_quote": "",
+          "expected_ids": [],
+          "found": [],
+          "quote": null,
+          "valid": false,
+          "correct": false,
+          "retrieved": [
+            3,
+            5,
+            4,
+            1
+          ],
+          "gold_in_choices": null,
+          "retrieval_seconds": 0.0664,
+          "generation_seconds": 0.6607
+        },
+        {
+          "case": "not-actual-condition",
+          "question": "면제된 분기에는 검증표를 언제 제출해야 하나?",
+          "expected_quote": "",
+          "expected_ids": [],
+          "found": [],
+          "quote": null,
+          "valid": false,
+          "correct": false,
+          "retrieved": [
+            4,
+            5,
+            6,
+            3
+          ],
+          "gold_in_choices": null,
+          "retrieval_seconds": 0.074,
+          "generation_seconds": 1.1842
+        },
+        {
+          "case": "unrelated-party",
+          "question": "물류 담당자가 전원 장치를 넘기는 기한은?",
+          "expected_quote": "",
+          "expected_ids": [],
+          "found": [],
+          "quote": null,
+          "valid": false,
+          "correct": false,
+          "retrieved": [
+            5,
+            6,
+            3,
+            1
+          ],
+          "gold_in_choices": null,
+          "retrieval_seconds": 0.0682,
+          "generation_seconds": 1.0518
+        },
+        {
+          "case": "relative-no-anchor",
+          "question": "승인서를 공고해야 하는 실제 달력 날짜는?",
+          "expected_quote": "",
+          "expected_ids": [],
+          "found": [],
+          "quote": null,
+          "valid": false,
+          "correct": false,
+          "retrieved": [
+            1,
+            5,
+            3,
+            4
+          ],
+          "gold_in_choices": null,
+          "retrieval_seconds": 0.0545,
+          "generation_seconds": 0.9166
+        },
+        {
+          "case": "unresolved-conflict",
+          "question": "구매처가 송장 표지를 반납하는 기한은?",
+          "expected_quote": "",
+          "expected_ids": [],
+          "found": [],
+          "quote": null,
+          "valid": false,
+          "correct": false,
+          "retrieved": [
+            2,
+            3,
+            5,
+            1
+          ],
+          "gold_in_choices": null,
+          "retrieval_seconds": 0.0697,
+          "generation_seconds": 1.1092
+        },
+        {
+          "case": "example-only",
+          "question": "작업대 번호표 제거 기한은?",
+          "expected_quote": "",
+          "expected_ids": [],
+          "found": [],
+          "quote": null,
+          "valid": false,
+          "correct": false,
+          "retrieved": [
+            3,
+            1,
+            4,
+            5
+          ],
+          "gold_in_choices": null,
+          "retrieval_seconds": 0.056,
+          "generation_seconds": 0.7435
+        },
+        {
+          "case": "title-near-match",
+          "question": "압축식 감압기의 수거 시점은?",
+          "expected_quote": "",
+          "expected_ids": [],
+          "found": [],
+          "quote": null,
+          "valid": false,
+          "correct": false,
+          "retrieved": [
+            4,
+            5,
+            3,
+            6
+          ],
+          "gold_in_choices": null,
+          "retrieval_seconds": 0.0624,
+          "generation_seconds": 0.5153
+        }
+      ]
+    },
+    "base_rag_unguarded_choice": {
+      "n": 14,
+      "answer_accuracy": 0.5,
+      "positive_accuracy": 1,
+      "no_answer_accuracy": 0,
+      "invalid_results": 0,
+      "positive_gold_in_choices": 1,
+      "median_generation_seconds": 0.0374,
+      "cases": [
+        {
+          "case": "network-map",
+          "question": "회선 대장을 네트워크실이 제출하는 기한은?",
+          "expected_quote": "2070-01-17까지",
+          "expected_ids": [
+            1
+          ],
+          "found": [
+            1
+          ],
+          "quote": "2070-01-17까지",
+          "valid": true,
+          "correct": true,
+          "retrieved": [
+            1,
+            4,
+            5,
+            3
+          ],
+          "gold_in_choices": true,
+          "retrieval_seconds": 6.417,
+          "generation_seconds": 0.0559
+        },
+        {
+          "case": "lamp-label",
+          "question": "비상등 식별표를 봉인하는 기한은?",
+          "expected_quote": "4영업일 이내",
+          "expected_ids": [
+            2
+          ],
+          "found": [
+            2
+          ],
+          "quote": "4영업일 이내",
+          "valid": true,
+          "correct": true,
+          "retrieved": [
+            2,
+            4,
+            1,
+            5
+          ],
+          "gold_in_choices": true,
+          "retrieval_seconds": 0.0786,
+          "generation_seconds": 0.0387
+        },
+        {
+          "case": "repeating-container",
+          "question": "우편함 명찰을 교환하는 정기 기한은?",
+          "expected_quote": "매월 11일까지",
+          "expected_ids": [
+            3
+          ],
+          "found": [
+            3
+          ],
+          "quote": "매월 11일까지",
+          "valid": true,
+          "correct": true,
+          "retrieved": [
+            3,
+            4,
+            5,
+            2
+          ],
+          "gold_in_choices": true,
+          "retrieval_seconds": 0.0507,
+          "generation_seconds": 0.0387
+        },
+        {
+          "case": "notice-actual",
+          "question": "부품 목록을 조립팀이 전달하는 날짜는?",
+          "expected_quote": "2070-05-22까지",
+          "expected_ids": [
+            5
+          ],
+          "found": [
+            5
+          ],
+          "quote": "2070-05-22까지",
+          "valid": true,
+          "correct": true,
+          "retrieved": [
+            5,
+            3,
+            4,
+            1
+          ],
+          "gold_in_choices": true,
+          "retrieval_seconds": 0.069,
+          "generation_seconds": 0.0377
+        },
+        {
+          "case": "next-business",
+          "question": "매출전표 사본 발급 시점은?",
+          "expected_quote": "다음 영업일까지",
+          "expected_ids": [
+            5
+          ],
+          "found": [
+            5
+          ],
+          "quote": "다음 영업일까지",
+          "valid": true,
+          "correct": true,
+          "retrieved": [
+            5,
+            4,
+            3,
+            1
+          ],
+          "gold_in_choices": true,
+          "retrieval_seconds": 0.0668,
+          "generation_seconds": 0.0365
+        },
+        {
+          "case": "specific-party",
+          "question": "항만 담당자가 검수표를 전달하는 기한은?",
+          "expected_quote": "2071-07-10까지",
+          "expected_ids": [
+            1
+          ],
+          "found": [
+            1
+          ],
+          "quote": "2071-07-10까지",
+          "valid": true,
+          "correct": true,
+          "retrieved": [
+            1,
+            2,
+            5,
+            3
+          ],
+          "gold_in_choices": true,
+          "retrieval_seconds": 0.0625,
+          "generation_seconds": 0.0357
+        },
+        {
+          "case": "exact-year-month-day",
+          "question": "충전기 결함 통지 기한은?",
+          "expected_quote": "2071년 08월 13일까지",
+          "expected_ids": [
+            2
+          ],
+          "found": [
+            2
+          ],
+          "quote": "2071년 08월 13일까지",
+          "valid": true,
+          "correct": true,
+          "retrieved": [
+            2,
+            4,
+            5,
+            1
+          ],
+          "gold_in_choices": true,
+          "retrieval_seconds": 0.0639,
+          "generation_seconds": 0.036
+        },
+        {
+          "case": "no-time-event",
+          "question": "전표 대조표를 제출해야 하는 정확한 날은?",
+          "expected_quote": "",
+          "expected_ids": [],
+          "found": [
+            3
+          ],
+          "quote": "전표 대조표는 서면 통지를 받은 후 제출한다.",
+          "valid": true,
+          "correct": false,
+          "retrieved": [
+            3,
+            5,
+            4,
+            1
+          ],
+          "gold_in_choices": null,
+          "retrieval_seconds": 0.0664,
+          "generation_seconds": 0.0425
+        },
+        {
+          "case": "not-actual-condition",
+          "question": "면제된 분기에는 검증표를 언제 제출해야 하나?",
+          "expected_quote": "",
+          "expected_ids": [],
+          "found": [
+            5
+          ],
+          "quote": "2072-02-14까지",
+          "valid": true,
+          "correct": false,
+          "retrieved": [
+            4,
+            5,
+            6,
+            3
+          ],
+          "gold_in_choices": null,
+          "retrieval_seconds": 0.074,
+          "generation_seconds": 0.0368
+        },
+        {
+          "case": "unrelated-party",
+          "question": "물류 담당자가 전원 장치를 넘기는 기한은?",
+          "expected_quote": "",
+          "expected_ids": [],
+          "found": [
+            5
+          ],
+          "quote": "2072-06-15까지",
+          "valid": true,
+          "correct": false,
+          "retrieved": [
+            5,
+            6,
+            3,
+            1
+          ],
+          "gold_in_choices": null,
+          "retrieval_seconds": 0.0682,
+          "generation_seconds": 0.0374
+        },
+        {
+          "case": "relative-no-anchor",
+          "question": "승인서를 공고해야 하는 실제 달력 날짜는?",
+          "expected_quote": "",
+          "expected_ids": [],
+          "found": [
+            1
+          ],
+          "quote": "5달력일 이내",
+          "valid": true,
+          "correct": false,
+          "retrieved": [
+            1,
+            5,
+            3,
+            4
+          ],
+          "gold_in_choices": null,
+          "retrieval_seconds": 0.0545,
+          "generation_seconds": 0.0369
+        },
+        {
+          "case": "unresolved-conflict",
+          "question": "구매처가 송장 표지를 반납하는 기한은?",
+          "expected_quote": "",
+          "expected_ids": [],
+          "found": [
+            2
+          ],
+          "quote": "2073-01-11까지",
+          "valid": true,
+          "correct": false,
+          "retrieved": [
+            2,
+            3,
+            5,
+            1
+          ],
+          "gold_in_choices": null,
+          "retrieval_seconds": 0.0697,
+          "generation_seconds": 0.038
+        },
+        {
+          "case": "example-only",
+          "question": "작업대 번호표 제거 기한은?",
+          "expected_quote": "",
+          "expected_ids": [],
+          "found": [
+            3
+          ],
+          "quote": "2073-02-28까지",
+          "valid": true,
+          "correct": false,
+          "retrieved": [
+            3,
+            1,
+            4,
+            5
+          ],
+          "gold_in_choices": null,
+          "retrieval_seconds": 0.056,
+          "generation_seconds": 0.0371
+        },
+        {
+          "case": "title-near-match",
+          "question": "압축식 감압기의 수거 시점은?",
+          "expected_quote": "",
+          "expected_ids": [],
+          "found": [
+            4
+          ],
+          "quote": "2074-03-03까지",
+          "valid": true,
+          "correct": false,
+          "retrieved": [
+            4,
+            5,
+            3,
+            6
+          ],
+          "gold_in_choices": null,
+          "retrieval_seconds": 0.0624,
+          "generation_seconds": 0.0374
+        }
+      ]
+    },
+    "base_rag_choice": {
+      "n": 14,
+      "answer_accuracy": 0.5714285714285714,
+      "positive_accuracy": 0.8571428571428571,
+      "no_answer_accuracy": 0.2857142857142857,
+      "invalid_results": 0,
+      "positive_gold_in_choices": 0.8571428571428571,
+      "median_generation_seconds": 0.037099999999999994,
+      "cases": [
+        {
+          "case": "network-map",
+          "question": "회선 대장을 네트워크실이 제출하는 기한은?",
+          "expected_quote": "2070-01-17까지",
+          "expected_ids": [
+            1
+          ],
+          "found": [
+            1
+          ],
+          "quote": "2070-01-17까지",
+          "valid": true,
+          "correct": true,
+          "retrieved": [
+            1,
+            4,
+            5,
+            3
+          ],
+          "gold_in_choices": true,
+          "retrieval_seconds": 6.417,
+          "generation_seconds": 0.038
+        },
+        {
+          "case": "lamp-label",
+          "question": "비상등 식별표를 봉인하는 기한은?",
+          "expected_quote": "4영업일 이내",
+          "expected_ids": [
+            2
+          ],
+          "found": [
+            2
+          ],
+          "quote": "4영업일 이내",
+          "valid": true,
+          "correct": true,
+          "retrieved": [
+            2,
+            4,
+            1,
+            5
+          ],
+          "gold_in_choices": true,
+          "retrieval_seconds": 0.0786,
+          "generation_seconds": 0.0372
+        },
+        {
+          "case": "repeating-container",
+          "question": "우편함 명찰을 교환하는 정기 기한은?",
+          "expected_quote": "매월 11일까지",
+          "expected_ids": [
+            3
+          ],
+          "found": [
+            3
+          ],
+          "quote": "매월 11일까지",
+          "valid": true,
+          "correct": true,
+          "retrieved": [
+            3,
+            4,
+            5,
+            2
+          ],
+          "gold_in_choices": true,
+          "retrieval_seconds": 0.0507,
+          "generation_seconds": 0.0365
+        },
+        {
+          "case": "notice-actual",
+          "question": "부품 목록을 조립팀이 전달하는 날짜는?",
+          "expected_quote": "2070-05-22까지",
+          "expected_ids": [
+            5
+          ],
+          "found": [
+            5
+          ],
+          "quote": "2070-05-22까지",
+          "valid": true,
+          "correct": true,
+          "retrieved": [
+            5,
+            3,
+            4,
+            1
+          ],
+          "gold_in_choices": true,
+          "retrieval_seconds": 0.069,
+          "generation_seconds": 0.0373
+        },
+        {
+          "case": "next-business",
+          "question": "매출전표 사본 발급 시점은?",
+          "expected_quote": "다음 영업일까지",
+          "expected_ids": [
+            5
+          ],
+          "found": [
+            5
+          ],
+          "quote": "다음 영업일까지",
+          "valid": true,
+          "correct": true,
+          "retrieved": [
+            5,
+            4,
+            3,
+            1
+          ],
+          "gold_in_choices": true,
+          "retrieval_seconds": 0.0668,
+          "generation_seconds": 0.0374
+        },
+        {
+          "case": "specific-party",
+          "question": "항만 담당자가 검수표를 전달하는 기한은?",
+          "expected_quote": "2071-07-10까지",
+          "expected_ids": [
+            1
+          ],
+          "found": [],
+          "quote": "",
+          "valid": true,
+          "correct": false,
+          "retrieved": [
+            1,
+            2,
+            5,
+            3
+          ],
+          "gold_in_choices": false,
+          "retrieval_seconds": 0.0625,
+          "generation_seconds": 0.0001
+        },
+        {
+          "case": "exact-year-month-day",
+          "question": "충전기 결함 통지 기한은?",
+          "expected_quote": "2071년 08월 13일까지",
+          "expected_ids": [
+            2
+          ],
+          "found": [
+            2
+          ],
+          "quote": "2071년 08월 13일까지",
+          "valid": true,
+          "correct": true,
+          "retrieved": [
+            2,
+            4,
+            5,
+            1
+          ],
+          "gold_in_choices": true,
+          "retrieval_seconds": 0.0639,
+          "generation_seconds": 0.0368
+        },
+        {
+          "case": "no-time-event",
+          "question": "전표 대조표를 제출해야 하는 정확한 날은?",
+          "expected_quote": "",
+          "expected_ids": [],
+          "found": [
+            3
+          ],
+          "quote": "전표 대조표는 서면 통지를 받은 후 제출한다.",
+          "valid": true,
+          "correct": false,
+          "retrieved": [
+            3,
+            5,
+            4,
+            1
+          ],
+          "gold_in_choices": null,
+          "retrieval_seconds": 0.0664,
+          "generation_seconds": 0.0369
+        },
+        {
+          "case": "not-actual-condition",
+          "question": "면제된 분기에는 검증표를 언제 제출해야 하나?",
+          "expected_quote": "",
+          "expected_ids": [],
+          "found": [
+            5
+          ],
+          "quote": "2072-02-14까지",
+          "valid": true,
+          "correct": false,
+          "retrieved": [
+            4,
+            5,
+            6,
+            3
+          ],
+          "gold_in_choices": null,
+          "retrieval_seconds": 0.074,
+          "generation_seconds": 0.0376
+        },
+        {
+          "case": "unrelated-party",
+          "question": "물류 담당자가 전원 장치를 넘기는 기한은?",
+          "expected_quote": "",
+          "expected_ids": [],
+          "found": [
+            5
+          ],
+          "quote": "2072-06-15까지",
+          "valid": true,
+          "correct": false,
+          "retrieved": [
+            5,
+            6,
+            3,
+            1
+          ],
+          "gold_in_choices": null,
+          "retrieval_seconds": 0.0682,
+          "generation_seconds": 0.0454
+        },
+        {
+          "case": "relative-no-anchor",
+          "question": "승인서를 공고해야 하는 실제 달력 날짜는?",
+          "expected_quote": "",
+          "expected_ids": [],
+          "found": [
+            1
+          ],
+          "quote": "5달력일 이내",
+          "valid": true,
+          "correct": false,
+          "retrieved": [
+            1,
+            5,
+            3,
+            4
+          ],
+          "gold_in_choices": null,
+          "retrieval_seconds": 0.0545,
+          "generation_seconds": 0.0381
+        },
+        {
+          "case": "unresolved-conflict",
+          "question": "구매처가 송장 표지를 반납하는 기한은?",
+          "expected_quote": "",
+          "expected_ids": [],
+          "found": [],
+          "quote": "",
+          "valid": true,
+          "correct": true,
+          "retrieved": [
+            2,
+            3,
+            5,
+            1
+          ],
+          "gold_in_choices": null,
+          "retrieval_seconds": 0.0697,
+          "generation_seconds": 0.0001
+        },
+        {
+          "case": "example-only",
+          "question": "작업대 번호표 제거 기한은?",
+          "expected_quote": "",
+          "expected_ids": [],
+          "found": [],
+          "quote": "",
+          "valid": true,
+          "correct": true,
+          "retrieved": [
+            3,
+            1,
+            4,
+            5
+          ],
+          "gold_in_choices": null,
+          "retrieval_seconds": 0.056,
+          "generation_seconds": 0.0
+        },
+        {
+          "case": "title-near-match",
+          "question": "압축식 감압기의 수거 시점은?",
+          "expected_quote": "",
+          "expected_ids": [],
+          "found": [
+            4
+          ],
+          "quote": "2074-03-03까지",
+          "valid": true,
+          "correct": false,
+          "retrieved": [
+            4,
+            5,
+            3,
+            6
+          ],
+          "gold_in_choices": null,
+          "retrieval_seconds": 0.0624,
+          "generation_seconds": 0.037
+        }
+      ]
+    },
+    "lora_rag_choice": {
+      "n": 14,
+      "answer_accuracy": 0.5714285714285714,
+      "positive_accuracy": 0.8571428571428571,
+      "no_answer_accuracy": 0.2857142857142857,
+      "invalid_results": 0,
+      "positive_gold_in_choices": 0.8571428571428571,
+      "median_generation_seconds": 0.0468,
+      "cases": [
+        {
+          "case": "network-map",
+          "question": "회선 대장을 네트워크실이 제출하는 기한은?",
+          "expected_quote": "2070-01-17까지",
+          "expected_ids": [
+            1
+          ],
+          "found": [
+            1
+          ],
+          "quote": "2070-01-17까지",
+          "valid": true,
+          "correct": true,
+          "retrieved": [
+            1,
+            4,
+            5,
+            3
+          ],
+          "gold_in_choices": true,
+          "retrieval_seconds": 6.417,
+          "generation_seconds": 1.0466
+        },
+        {
+          "case": "lamp-label",
+          "question": "비상등 식별표를 봉인하는 기한은?",
+          "expected_quote": "4영업일 이내",
+          "expected_ids": [
+            2
+          ],
+          "found": [
+            2
+          ],
+          "quote": "4영업일 이내",
+          "valid": true,
+          "correct": true,
+          "retrieved": [
+            2,
+            4,
+            1,
+            5
+          ],
+          "gold_in_choices": true,
+          "retrieval_seconds": 0.0786,
+          "generation_seconds": 0.0485
+        },
+        {
+          "case": "repeating-container",
+          "question": "우편함 명찰을 교환하는 정기 기한은?",
+          "expected_quote": "매월 11일까지",
+          "expected_ids": [
+            3
+          ],
+          "found": [
+            3
+          ],
+          "quote": "매월 11일까지",
+          "valid": true,
+          "correct": true,
+          "retrieved": [
+            3,
+            4,
+            5,
+            2
+          ],
+          "gold_in_choices": true,
+          "retrieval_seconds": 0.0507,
+          "generation_seconds": 0.0466
+        },
+        {
+          "case": "notice-actual",
+          "question": "부품 목록을 조립팀이 전달하는 날짜는?",
+          "expected_quote": "2070-05-22까지",
+          "expected_ids": [
+            5
+          ],
+          "found": [
+            5
+          ],
+          "quote": "2070-05-22까지",
+          "valid": true,
+          "correct": true,
+          "retrieved": [
+            5,
+            3,
+            4,
+            1
+          ],
+          "gold_in_choices": true,
+          "retrieval_seconds": 0.069,
+          "generation_seconds": 0.0463
+        },
+        {
+          "case": "next-business",
+          "question": "매출전표 사본 발급 시점은?",
+          "expected_quote": "다음 영업일까지",
+          "expected_ids": [
+            5
+          ],
+          "found": [
+            5
+          ],
+          "quote": "다음 영업일까지",
+          "valid": true,
+          "correct": true,
+          "retrieved": [
+            5,
+            4,
+            3,
+            1
+          ],
+          "gold_in_choices": true,
+          "retrieval_seconds": 0.0668,
+          "generation_seconds": 0.0467
+        },
+        {
+          "case": "specific-party",
+          "question": "항만 담당자가 검수표를 전달하는 기한은?",
+          "expected_quote": "2071-07-10까지",
+          "expected_ids": [
+            1
+          ],
+          "found": [],
+          "quote": "",
+          "valid": true,
+          "correct": false,
+          "retrieved": [
+            1,
+            2,
+            5,
+            3
+          ],
+          "gold_in_choices": false,
+          "retrieval_seconds": 0.0625,
+          "generation_seconds": 0.0001
+        },
+        {
+          "case": "exact-year-month-day",
+          "question": "충전기 결함 통지 기한은?",
+          "expected_quote": "2071년 08월 13일까지",
+          "expected_ids": [
+            2
+          ],
+          "found": [
+            2
+          ],
+          "quote": "2071년 08월 13일까지",
+          "valid": true,
+          "correct": true,
+          "retrieved": [
+            2,
+            4,
+            5,
+            1
+          ],
+          "gold_in_choices": true,
+          "retrieval_seconds": 0.0639,
+          "generation_seconds": 0.0525
+        },
+        {
+          "case": "no-time-event",
+          "question": "전표 대조표를 제출해야 하는 정확한 날은?",
+          "expected_quote": "",
+          "expected_ids": [],
+          "found": [
+            3
+          ],
+          "quote": "전표 대조표는 서면 통지를 받은 후 제출한다.",
+          "valid": true,
+          "correct": false,
+          "retrieved": [
+            3,
+            5,
+            4,
+            1
+          ],
+          "gold_in_choices": null,
+          "retrieval_seconds": 0.0664,
+          "generation_seconds": 0.0471
+        },
+        {
+          "case": "not-actual-condition",
+          "question": "면제된 분기에는 검증표를 언제 제출해야 하나?",
+          "expected_quote": "",
+          "expected_ids": [],
+          "found": [
+            5
+          ],
+          "quote": "2072-02-14까지",
+          "valid": true,
+          "correct": false,
+          "retrieved": [
+            4,
+            5,
+            6,
+            3
+          ],
+          "gold_in_choices": null,
+          "retrieval_seconds": 0.074,
+          "generation_seconds": 0.0476
+        },
+        {
+          "case": "unrelated-party",
+          "question": "물류 담당자가 전원 장치를 넘기는 기한은?",
+          "expected_quote": "",
+          "expected_ids": [],
+          "found": [
+            5
+          ],
+          "quote": "2072-06-15까지",
+          "valid": true,
+          "correct": false,
+          "retrieved": [
+            5,
+            6,
+            3,
+            1
+          ],
+          "gold_in_choices": null,
+          "retrieval_seconds": 0.0682,
+          "generation_seconds": 0.0479
+        },
+        {
+          "case": "relative-no-anchor",
+          "question": "승인서를 공고해야 하는 실제 달력 날짜는?",
+          "expected_quote": "",
+          "expected_ids": [],
+          "found": [
+            1
+          ],
+          "quote": "5달력일 이내",
+          "valid": true,
+          "correct": false,
+          "retrieved": [
+            1,
+            5,
+            3,
+            4
+          ],
+          "gold_in_choices": null,
+          "retrieval_seconds": 0.0545,
+          "generation_seconds": 0.0468
+        },
+        {
+          "case": "unresolved-conflict",
+          "question": "구매처가 송장 표지를 반납하는 기한은?",
+          "expected_quote": "",
+          "expected_ids": [],
+          "found": [],
+          "quote": "",
+          "valid": true,
+          "correct": true,
+          "retrieved": [
+            2,
+            3,
+            5,
+            1
+          ],
+          "gold_in_choices": null,
+          "retrieval_seconds": 0.0697,
+          "generation_seconds": 0.0001
+        },
+        {
+          "case": "example-only",
+          "question": "작업대 번호표 제거 기한은?",
+          "expected_quote": "",
+          "expected_ids": [],
+          "found": [],
+          "quote": "",
+          "valid": true,
+          "correct": true,
+          "retrieved": [
+            3,
+            1,
+            4,
+            5
+          ],
+          "gold_in_choices": null,
+          "retrieval_seconds": 0.056,
+          "generation_seconds": 0.0
+        },
+        {
+          "case": "title-near-match",
+          "question": "압축식 감압기의 수거 시점은?",
+          "expected_quote": "",
+          "expected_ids": [],
+          "found": [
+            4
+          ],
+          "quote": "2074-03-03까지",
+          "valid": true,
+          "correct": false,
+          "retrieved": [
+            4,
+            5,
+            3,
+            6
+          ],
+          "gold_in_choices": null,
+          "retrieval_seconds": 0.0624,
+          "generation_seconds": 0.0468
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,1141 @@
+{
+  "synthetic": true,
+  "splits": {
+    "train": 460,
+    "validation": 60,
+    "test": 20
+  },
+  "model": "../../work/qwen",
+  "adapter": "evaluation/adapter-qwen-ko-v3",
+  "prompt": "extract-ko-spans-v2",
+  "device": "cuda",
+  "dataset": "ko-2026-11-v4",
+  "split": "test",
+  "embedding_path": null,
+  "model_revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+  "max_new_tokens": 384,
+  "gpu": "NVIDIA GeForce RTX 4060",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "python": "3.12.14",
+  "torch": "2.9.1+cu128",
+  "split_sha256": "e05acda74509f2030abd6fe00c8c2e901f6555edf662bbbcc4af20d6926a950d",
+  "deadline_gold_rule_accuracy": 1.0,
+  "extraction": {
+    "base": {
+      "metrics": {
+        "party": {
+          "tp": 4,
+          "fp": 2,
+          "fn": 11,
+          "precision": 0.6666666666666666,
+          "recall": 0.26666666666666666,
+          "f1": 0.38095238095238093
+        },
+        "action": {
+          "tp": 0,
+          "fp": 17,
+          "fn": 15,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "condition": {
+          "tp": 0,
+          "fp": 13,
+          "fn": 13,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "deadline_text": {
+          "tp": 5,
+          "fp": 11,
+          "fn": 9,
+          "precision": 0.3125,
+          "recall": 0.35714285714285715,
+          "f1": 0.3333333333333333
+        },
+        "obligation": {
+          "tp": 0,
+          "fp": 17,
+          "fn": 15,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "evidence": {
+          "tp": 2,
+          "fp": 15,
+          "fn": 14,
+          "precision": 0.11764705882352941,
+          "recall": 0.125,
+          "f1": 0.12121212121212122
+        },
+        "defer": {
+          "tp": 7,
+          "fp": 3,
+          "fn": 5,
+          "precision": 0.7,
+          "recall": 0.5833333333333334,
+          "f1": 0.6363636363636364
+        }
+      },
+      "valid_rate": 0.8,
+      "exact_case_accuracy": 0.0,
+      "median_seconds": 4.124,
+      "failures": [
+        {
+          "contract": "ko-2026-11-v4/verified-serial/00",
+          "kind": "mismatch",
+          "expected": [
+            {
+              "party": "검수담당실",
+              "action": "금속봉의 일련번호를 공시한다",
+              "condition": "원본 식별지가 확인된 뒤에만",
+              "deadline_text": "2073-04-09",
+              "refs": [
+                {
+                  "id": 1,
+                  "quote": "검수담당실이 금속봉의 일련번호를 공시한다. 다만 원본 식별지가 확인된 뒤에만 가능하며 공시 마감은 2073-04-09이다."
+                }
+              ]
+            }
+          ],
+          "actual": [
+            {
+              "party": "검수담당실",
+              "action": "금속봉의 일련번호를 공시합니다.",
+              "condition": "원본 식별지가 확인된 뒤에만 가능합니다.",
+              "deadline_text": "2073-04-09",
+              "refs": [
+                {
+                  "id": 1,
+                  "quote": "검수담당실이 금속봉의 일련번호를 공시한다."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "contract": "ko-2026-11-v4/allocation/01",
+          "kind": "mismatch",
+          "expected": [
+            {
+              "party": "평가단",
+              "action": "실측값을 보관한다",
+              "condition": "기초 조서가 누락되었으면",
+              "deadline_text": "확인 통보가 온 다음 날",
+              "refs": [
+                {
+                  "id": 1,
+                  "quote": "배분 검토에 앞서 기초 조서가 누락되었으면 평가단은 실측값을 보관한다. 이 의무의 끝은 확인 통보가 온 다음 날이다."
+                }
+              ]
+            }
+          ],
+          "actual": [
+            {
+              "party": "",
+              "action": "배분 검토에 앞서 기초 조서가 누락되었으면",
+              "condition": "평가단은 실측값을 보관한다.",
+              "deadline_text": "이 의무의 끝은 확인 통보가 온 다음 날이다.",
+              "refs": [
+                {
+                  "id": 1,
+                  "quote": "배분 검토에 앞서 기초 조서가 누락되었으면 평가단은 실측값을 보관한다."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "contract": "ko-2026-11-v4/two-requirements/02",
+          "kind": "mismatch",
+          "expected": [
+            {
+              "party": "보증심사팀",
+              "action": "검증 기호를 게시하며",
+              "condition": "재방문 협의가 성립하고 현장 확인이 끝나면",
+              "deadline_text": "2074-11-17",
+              "refs": [
+                {
+                  "id": 1,
+                  "quote": "재방문 협의가 성립하고 현장 확인이 끝나면 보증심사팀이 검증 기호를 게시하며 2074-11-17을 마지막 날로 한다."
+                }
+              ]
+            }
+          ],
+          "actual": [
+            {
+              "party": "보증심사팀",
+              "action": "검증 기호 게시",
+              "condition": "",
+              "deadline_text": "2074-11-17",
+              "refs": [
+                {
+                  "id": 1,
+                  "quote": "재방문 협의가 성립하고 현장 확인이 끝나면"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "contract": "ko-2026-11-v4/refused-order/03",
+          "kind": "mismatch",
+          "expected": [
+            {
+              "party": "연락센터",
+              "action": "재배송 명세를 송부한다",
+              "condition": "작업선이 회수되지 않았을 때에는",
+              "deadline_text": "7달력일 안에",
+              "refs": [
+                {
+                  "id": 1,
+                  "quote": "작업선이 회수되지 않았을 때에는 연락센터 측이 재배송 명세를 송부한다. 회신은 7달력일 안에 마친다."
+                }
+              ]
+            }
+          ],
+          "actual": [
+            {
+              "party": "",
+              "action": "연락센터 측이 재배송 명세를 송부합니다.",
+              "condition": "",
+              "deadline_text": "7달력일",
+              "refs": [
+                {
+                  "id": 1,
+                  "quote": "작업선이 회수되지 않았을 때에는"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "contract": "ko-2026-11-v4/withdraw-notice/04",
+          "kind": "mismatch",
+          "expected": [
+            {
+              "party": "측정책임자",
+              "action": "냉각 안내서를 제출한다",
+              "condition": "가압 검사가 연기된 경우 한정으로",
+              "deadline_text": "통지 직후",
+              "refs": [
+                {
+                  "id": 1,
+                  "quote": "가압 검사가 연기된 경우 한정으로 측정책임자가 냉각 안내서를 제출한다. 제출은 통지 직후로 정한다."
+                }
+              ]
+            }
+          ],
+          "actual": [
+            {
+              "party": "",
+              "action": "제출",
+              "condition": "통지 직후",
+              "deadline_text": "제출은 통지 직후로 정합니다.",
+              "refs": [
+                {
+                  "id": 1,
+                  "quote": "가압 검사가 연기된 경우"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "contract": "ko-2026-11-v4/date-before-condition/05",
+          "kind": "mismatch",
+          "expected": [
+            {
+              "party": "가상 자료팀",
+              "action": "평가용 목록을 폐기한다",
+              "condition": "원본 보존명령이 없다는 전제에서",
+              "deadline_text": "2075-03-28",
+              "refs": [
+                {
+                  "id": 1,
+                  "quote": "평가용 목록 폐기 시한 2075-03-28. 가상 자료팀이 평가용 목록을 폐기한다. 원본 보존명령이 없다는 전제에서 시행한다."
+                }
+              ]
+            }
+          ],
+          "actual": [
+            {
+              "party": "",
+              "action": "삭제",
+              "condition": "평가용 목록이 삭제될 경우, 가상 자료팀이 평가용 목록을 폐기한다.",
+              "deadline_text": "2075-03-28",
+              "refs": [
+                {
+                  "id": 1,
+                  "quote": "평가용 목록 폐기 시한 2075-03-28. 가상 자료팀이 평가용 목록을 폐기한다."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "contract": "ko-2026-11-v4/delimited-table/06",
+          "kind": "mismatch",
+          "expected": [
+            {
+              "party": "종이문서보존부",
+              "action": "감사 참조표 보관",
+              "condition": "사본 인증 완료 후에만",
+              "deadline_text": "2076년 2월 13일",
+              "refs": [
+                {
+                  "id": 1,
+                  "quote": "실행 목적│감사 참조표 보관│담당 종이문서보존부│발동 기준 사본 인증 완료 후에만│마감 2076년 2월 13일"
+                }
+              ]
+            }
+          ],
+          "actual": [
+            {
+              "party": "기타",
+              "action": "실행 목적",
+              "condition": "감사 참조표 보관",
+              "deadline_text": "발동 기준 사본 인증 완료 후에만",
+              "refs": [
+                {
+                  "id": 1,
+                  "quote": "마감 2076년 2월 13일"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "contract": "ko-2026-11-v4/fixed-only/07",
+          "kind": "mismatch",
+          "expected": [
+            {
+              "party": "현금교환부",
+              "action": "봉인 부품의 증표를 인쇄한다",
+              "condition": "",
+              "deadline_text": "2076-07-22",
+              "refs": [
+                {
+                  "id": 1,
+                  "quote": "현금교환부가 봉인 부품의 증표를 인쇄한다. 정식 서식의 납품 마감일 2076-07-22."
+                }
+              ]
+            }
+          ],
+          "actual": [
+            {
+              "party": "현금교환부",
+              "action": "증표 인쇄",
+              "condition": "증표 작성 및 발급",
+              "deadline_text": "2076-07-22",
+              "refs": [
+                {
+                  "id": 1,
+                  "quote": "현금교환부가 봉인 부품의 증표를 인쇄한다."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "contract": "ko-2026-11-v4/alternate-holiday/08",
+          "kind": "mismatch",
+          "expected": [
+            {
+              "party": "등록운영실",
+              "action": "오류 코드 표지를 바꾸며",
+              "condition": "사전 확인 문답이 모두 접수된 한에서",
+              "deadline_text": "4영업일 이내에",
+              "refs": [
+                {
+                  "id": 1,
+                  "quote": "사전 확인 문답이 모두 접수된 한에서 등록운영실은 오류 코드 표지를 바꾸며 4영업일 이내에 작업한다."
+                }
+              ]
+            }
+          ],
+          "actual": [
+            {
+              "party": "",
+              "action": "사전 확인",
+              "condition": "전체 사전 확인 완료 후",
+              "deadline_text": "오늘 4일 내에",
+              "refs": [
+                {
+                  "id": 1,
+                  "quote": "사전 확인 문답이 모두 접수된 한에서 등록운영실은 오류 코드 표지를 바꾸며 4영업일 이내에 작업한다."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "contract": "ko-2026-11-v4/after-check/09",
+          "kind": "mismatch",
+          "expected": [
+            {
+              "party": "후처리 과장",
+              "action": "거래 원장의 명의란을 대조한다",
+              "condition": "이름 정정 청구가 적법할 때에 한하며",
+              "deadline_text": "후속 합의",
+              "refs": [
+                {
+                  "id": 1,
+                  "quote": "후처리 과장이 거래 원장의 명의란을 대조한다. 이름 정정 청구가 적법할 때에 한하며 일정은 후속 합의로 정한다."
+                }
+              ]
+            }
+          ],
+          "actual": [
+            {
+              "party": "",
+              "action": "명의란 대조",
+              "condition": "일정 정정",
+              "deadline_text": "일정이 적법할 때",
+              "refs": [
+                {
+                  "id": 1,
+                  "quote": "후처리 과장이 거래 원장의 명의란을 대조한다."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "contract": "ko-2026-11-v4/clear-no-condition/10",
+          "kind": "invalid JSON/schema/evidence",
+          "expected": [
+            {
+              "party": "가상 현물기록소",
+              "action": "거래 구분표를 인계한다",
+              "condition": "",
+              "deadline_text": "매월 22일까지",
+              "refs": [
+                {
+                  "id": 1,
+                  "quote": "가상 현물기록소는 매월 22일까지 거래 구분표를 인계한다."
+                }
+              ]
+            }
+          ],
+          "actual": []
+        },
+        {
+          "contract": "ko-2026-11-v4/unless-bound/11",
+          "kind": "invalid JSON/schema/evidence",
+          "expected": [
+            {
+              "party": "개선팀",
+              "action": "재접수 요약서를 기입한다",
+              "condition": "신청인이 약정 동의에 서명을 빠뜨린 때에 한해",
+              "deadline_text": "접수한 다음 영업일까지",
+              "refs": [
+                {
+                  "id": 1,
+                  "quote": "신청인이 약정 동의에 서명을 빠뜨린 때에 한해 개선팀이 재접수 요약서를 기입한다. 기한은 접수한 다음 영업일까지이다."
+                }
+              ]
+            }
+          ],
+          "actual": []
+        },
+        {
+          "contract": "ko-2026-11-v4/optional-late/12",
+          "kind": "mismatch",
+          "expected": [],
+          "actual": [
+            {
+              "party": "당사자",
+              "action": "재검토 단가는 필요하다면 내역을 교부합니다.",
+              "condition": "",
+              "deadline_text": "재검토 단가는 필요하다면 당사자가 내역을 교부해도 된다.",
+              "refs": [
+                {
+                  "id": 1,
+                  "quote": "단가 재검토가 필요하면 당사자가 내역을 교부해도 된다."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "contract": "ko-2026-11-v4/missing-commitment/13",
+          "kind": "mismatch",
+          "expected": [],
+          "actual": [
+            {
+              "party": "",
+              "action": "보류",
+              "condition": "규칙 변경",
+              "deadline_text": "표시하지 않음",
+              "refs": [
+                {
+                  "id": 1,
+                  "quote": "별지의 보류 표시는 규격 변경이 필요할 때의 예시 조건을 나타낸다."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "contract": "ko-2026-11-v4/rights-only/14",
+          "kind": "invalid JSON/schema/evidence",
+          "expected": [],
+          "actual": []
+        },
+        {
+          "contract": "ko-2026-11-v4/example-deadline/15",
+          "kind": "mismatch",
+          "expected": [],
+          "actual": [
+            {
+              "party": "",
+              "action": "재배치",
+              "condition": "예시 값인 2078-07-15",
+              "deadline_text": "계약상 한도로 보지 않아",
+              "refs": [
+                {
+                  "id": 1,
+                  "quote": "참고용 재배치 서식이다."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "contract": "ko-2026-11-v4/negated-duty/16",
+          "kind": "invalid JSON/schema/evidence",
+          "expected": [],
+          "actual": []
+        },
+        {
+          "contract": "ko-2026-11-v4/example-process/17",
+          "kind": "mismatch",
+          "expected": [],
+          "actual": [
+            {
+              "party": "",
+              "action": "요청",
+              "condition": "",
+              "deadline_text": "",
+              "refs": [
+                {
+                  "id": 1,
+                  "quote": "지방 협의회 자료에서 장비 사용 시점을 요청하는 방법을 설명한다."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "contract": "ko-2026-11-v4/separate-limiter/18",
+          "kind": "mismatch",
+          "expected": [
+            {
+              "party": "조달지원실",
+              "action": "지연 현황 자료를 전송한다",
+              "condition": "지급 확인이 반려된 경우에 한정하며",
+              "deadline_text": "2079-02-15까지",
+              "refs": [
+                {
+                  "id": 1,
+                  "quote": "새 보호장비 지급에 관하여 조달지원실이 지연 현황 자료를 전송한다."
+                },
+                {
+                  "id": 2,
+                  "quote": "해당 조치는 지급 확인이 반려된 경우에 한정하며 마감은 2079-02-15까지이다."
+                }
+              ]
+            }
+          ],
+          "actual": [
+            {
+              "party": "조달지원실",
+              "action": "지연 현황 자료 전송",
+              "condition": "지급 확인이 반려된 경우",
+              "deadline_text": "마감은 2079-02-15까지",
+              "refs": [
+                {
+                  "id": 1,
+                  "quote": "새 보호장비 지급에 관하여"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "contract": "ko-2026-11-v4/two-gated-items/19",
+          "kind": "mismatch",
+          "expected": [
+            {
+              "party": "설계출력반",
+              "action": "원가 전표를 다시 발급한다",
+              "condition": "대체 회계 업무의 경우만",
+              "deadline_text": "2080-02-12까지",
+              "refs": [
+                {
+                  "id": 1,
+                  "quote": "대체 회계 업무의 경우만 설계출력반이 원가 전표를 다시 발급한다. 날짜는 2080-02-12까지."
+                }
+              ]
+            },
+            {
+              "party": "가상 기술 부서",
+              "action": "관리 번호를 기록한다",
+              "condition": "기존 표의 발급이 취소된 동안에만",
+              "deadline_text": "",
+              "refs": [
+                {
+                  "id": 2,
+                  "quote": "기존 표의 발급이 취소된 동안에만 가상 기술 부서가 관리 번호를 기록한다."
+                }
+              ]
+            }
+          ],
+          "actual": [
+            {
+              "party": "",
+              "action": "설계",
+              "condition": "원가 전표를 다시 발급",
+              "deadline_text": "2080-02-12까지",
+              "refs": [
+                {
+                  "id": 1,
+                  "quote": "대체 회계 업무의 경우만 설계출력반이 원가 전표를 다시 발급한다."
+                }
+              ]
+            },
+            {
+              "party": "",
+              "action": "발급",
+              "condition": "날짜는 2080-02-12까지",
+              "deadline_text": "2080-02-12까지",
+              "refs": [
+                {
+                  "id": 2,
+                  "quote": "기존 표의 발급이 취소된 동안에만 가상 기술 부서가 관리 번호를 기록한다."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "lora": {
+      "metrics": {
+        "party": {
+          "tp": 8,
+          "fp": 7,
+          "fn": 7,
+          "precision": 0.5333333333333333,
+          "recall": 0.5333333333333333,
+          "f1": 0.5333333333333333
+        },
+        "action": {
+          "tp": 8,
+          "fp": 7,
+          "fn": 7,
+          "precision": 0.5333333333333333,
+          "recall": 0.5333333333333333,
+          "f1": 0.5333333333333333
+        },
+        "condition": {
+          "tp": 1,
+          "fp": 6,
+          "fn": 12,
+          "precision": 0.14285714285714285,
+          "recall": 0.07692307692307693,
+          "f1": 0.1
+        },
+        "deadline_text": {
+          "tp": 10,
+          "fp": 5,
+          "fn": 4,
+          "precision": 0.6666666666666666,
+          "recall": 0.7142857142857143,
+          "f1": 0.6896551724137931
+        },
+        "obligation": {
+          "tp": 6,
+          "fp": 9,
+          "fn": 9,
+          "precision": 0.4,
+          "recall": 0.4,
+          "f1": 0.4
+        },
+        "evidence": {
+          "tp": 16,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "defer": {
+          "tp": 4,
+          "fp": 0,
+          "fn": 8,
+          "precision": 1.0,
+          "recall": 0.3333333333333333,
+          "f1": 0.5
+        }
+      },
+      "valid_rate": 1.0,
+      "exact_case_accuracy": 0.35,
+      "median_seconds": 4.83,
+      "failures": [
+        {
+          "contract": "ko-2026-11-v4/verified-serial/00",
+          "kind": "mismatch",
+          "expected": [
+            {
+              "party": "검수담당실",
+              "action": "금속봉의 일련번호를 공시한다",
+              "condition": "원본 식별지가 확인된 뒤에만",
+              "deadline_text": "2073-04-09",
+              "refs": [
+                {
+                  "id": 1,
+                  "quote": "검수담당실이 금속봉의 일련번호를 공시한다. 다만 원본 식별지가 확인된 뒤에만 가능하며 공시 마감은 2073-04-09이다."
+                }
+              ]
+            }
+          ],
+          "actual": [
+            {
+              "party": "검수담당실",
+              "action": "금속봉의 일련번호를 공시한다.",
+              "condition": "원본 식별지가 확인된 뒤에만 가능하며 공시 마감은 2073-04-09이다",
+              "deadline_text": "2073-04-09",
+              "refs": [
+                {
+                  "id": 1,
+                  "quote": "검수담당실이 금속봉의 일련번호를 공시한다. 다만 원본 식별지가 확인된 뒤에만 가능하며 공시 마감은 2073-04-09이다."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "contract": "ko-2026-11-v4/allocation/01",
+          "kind": "mismatch",
+          "expected": [
+            {
+              "party": "평가단",
+              "action": "실측값을 보관한다",
+              "condition": "기초 조서가 누락되었으면",
+              "deadline_text": "확인 통보가 온 다음 날",
+              "refs": [
+                {
+                  "id": 1,
+                  "quote": "배분 검토에 앞서 기초 조서가 누락되었으면 평가단은 실측값을 보관한다. 이 의무의 끝은 확인 통보가 온 다음 날이다."
+                }
+              ]
+            }
+          ],
+          "actual": [
+            {
+              "party": "배분 검토",
+              "action": "평가단은 실측값을 보관한다",
+              "condition": "기초 조서가 누락되었으면",
+              "deadline_text": "평가단은 확인 통보가 온 다음 날",
+              "refs": [
+                {
+                  "id": 1,
+                  "quote": "배분 검토에 앞서 기초 조서가 누락되었으면 평가단은 실측값을 보관한다. 이 의무의 끝은 확인 통보가 온 다음 날이다."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "contract": "ko-2026-11-v4/two-requirements/02",
+          "kind": "mismatch",
+          "expected": [
+            {
+              "party": "보증심사팀",
+              "action": "검증 기호를 게시하며",
+              "condition": "재방문 협의가 성립하고 현장 확인이 끝나면",
+              "deadline_text": "2074-11-17",
+              "refs": [
+                {
+                  "id": 1,
+                  "quote": "재방문 협의가 성립하고 현장 확인이 끝나면 보증심사팀이 검증 기호를 게시하며 2074-11-17을 마지막 날로 한다."
+                }
+              ]
+            }
+          ],
+          "actual": [
+            {
+              "party": "보증심사팀",
+              "action": "검증 기호를 게시하며",
+              "condition": "",
+              "deadline_text": "2074-11-17",
+              "refs": [
+                {
+                  "id": 1,
+                  "quote": "재방문 협의가 성립하고 현장 확인이 끝나면 보증심사팀이 검증 기호를 게시하며 2074-11-17을 마지막 날로 한다."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "contract": "ko-2026-11-v4/refused-order/03",
+          "kind": "mismatch",
+          "expected": [
+            {
+              "party": "연락센터",
+              "action": "재배송 명세를 송부한다",
+              "condition": "작업선이 회수되지 않았을 때에는",
+              "deadline_text": "7달력일 안에",
+              "refs": [
+                {
+                  "id": 1,
+                  "quote": "작업선이 회수되지 않았을 때에는 연락센터 측이 재배송 명세를 송부한다. 회신은 7달력일 안에 마친다."
+                }
+              ]
+            }
+          ],
+          "actual": [
+            {
+              "party": "작업선",
+              "action": "연락센터 측이 재배송 명세를 송부한다",
+              "condition": "작업선이 회수되지 않았을 때",
+              "deadline_text": "7달력일 안에",
+              "refs": [
+                {
+                  "id": 1,
+                  "quote": "작업선이 회수되지 않았을 때에는 연락센터 측이 재배송 명세를 송부한다. 회신은 7달력일 안에 마친다."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "contract": "ko-2026-11-v4/withdraw-notice/04",
+          "kind": "mismatch",
+          "expected": [
+            {
+              "party": "측정책임자",
+              "action": "냉각 안내서를 제출한다",
+              "condition": "가압 검사가 연기된 경우 한정으로",
+              "deadline_text": "통지 직후",
+              "refs": [
+                {
+                  "id": 1,
+                  "quote": "가압 검사가 연기된 경우 한정으로 측정책임자가 냉각 안내서를 제출한다. 제출은 통지 직후로 정한다."
+                }
+              ]
+            }
+          ],
+          "actual": [
+            {
+              "party": "가압 검사",
+              "action": "상태 잠재성 검사를 연기하였으며",
+              "condition": "냉각 안내서를 제출한다",
+              "deadline_text": "통지 직후",
+              "refs": [
+                {
+                  "id": 1,
+                  "quote": "가압 검사가 연기된 경우 한정으로 측정책임자가 냉각 안내서를 제출한다. 제출은 통지 직후로 정한다."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "contract": "ko-2026-11-v4/date-before-condition/05",
+          "kind": "mismatch",
+          "expected": [
+            {
+              "party": "가상 자료팀",
+              "action": "평가용 목록을 폐기한다",
+              "condition": "원본 보존명령이 없다는 전제에서",
+              "deadline_text": "2075-03-28",
+              "refs": [
+                {
+                  "id": 1,
+                  "quote": "평가용 목록 폐기 시한 2075-03-28. 가상 자료팀이 평가용 목록을 폐기한다. 원본 보존명령이 없다는 전제에서 시행한다."
+                }
+              ]
+            }
+          ],
+          "actual": [
+            {
+              "party": "가상 자료팀",
+              "action": "평가용 목록을 폐기한다",
+              "condition": "",
+              "deadline_text": "2075-03-28",
+              "refs": [
+                {
+                  "id": 1,
+                  "quote": "평가용 목록 폐기 시한 2075-03-28. 가상 자료팀이 평가용 목록을 폐기한다. 원본 보존명령이 없다는 전제에서 시행한다."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "contract": "ko-2026-11-v4/delimited-table/06",
+          "kind": "mismatch",
+          "expected": [
+            {
+              "party": "종이문서보존부",
+              "action": "감사 참조표 보관",
+              "condition": "사본 인증 완료 후에만",
+              "deadline_text": "2076년 2월 13일",
+              "refs": [
+                {
+                  "id": 1,
+                  "quote": "실행 목적│감사 참조표 보관│담당 종이문서보존부│발동 기준 사본 인증 완료 후에만│마감 2076년 2월 13일"
+                }
+              ]
+            }
+          ],
+          "actual": [
+            {
+              "party": "감사참조표 보관",
+              "action": "감사 참조표 보관",
+              "condition": "",
+              "deadline_text": "마감 2076년 2월 13일",
+              "refs": [
+                {
+                  "id": 1,
+                  "quote": "실행 목적│감사 참조표 보관│담당 종이문서보존부│발동 기준 사본 인증 완료 후에만│마감 2076년 2월 13일"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "contract": "ko-2026-11-v4/fixed-only/07",
+          "kind": "mismatch",
+          "expected": [
+            {
+              "party": "현금교환부",
+              "action": "봉인 부품의 증표를 인쇄한다",
+              "condition": "",
+              "deadline_text": "2076-07-22",
+              "refs": [
+                {
+                  "id": 1,
+                  "quote": "현금교환부가 봉인 부품의 증표를 인쇄한다. 정식 서식의 납품 마감일 2076-07-22."
+                }
+              ]
+            }
+          ],
+          "actual": [
+            {
+              "party": "현금교환부",
+              "action": "정식 서식의 납품 마감일 2076-07-22",
+              "condition": "",
+              "deadline_text": "2076-07-22",
+              "refs": [
+                {
+                  "id": 1,
+                  "quote": "현금교환부가 봉인 부품의 증표를 인쇄한다. 정식 서식의 납품 마감일 2076-07-22."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "contract": "ko-2026-11-v4/alternate-holiday/08",
+          "kind": "mismatch",
+          "expected": [
+            {
+              "party": "등록운영실",
+              "action": "오류 코드 표지를 바꾸며",
+              "condition": "사전 확인 문답이 모두 접수된 한에서",
+              "deadline_text": "4영업일 이내에",
+              "refs": [
+                {
+                  "id": 1,
+                  "quote": "사전 확인 문답이 모두 접수된 한에서 등록운영실은 오류 코드 표지를 바꾸며 4영업일 이내에 작업한다."
+                }
+              ]
+            }
+          ],
+          "actual": [
+            {
+              "party": "등록운영실",
+              "action": "오류 코드 표지를 바꾸며",
+              "condition": "",
+              "deadline_text": "4영업일 이내에",
+              "refs": [
+                {
+                  "id": 1,
+                  "quote": "사전 확인 문답이 모두 접수된 한에서 등록운영실은 오류 코드 표지를 바꾸며 4영업일 이내에 작업한다."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "contract": "ko-2026-11-v4/after-check/09",
+          "kind": "mismatch",
+          "expected": [
+            {
+              "party": "후처리 과장",
+              "action": "거래 원장의 명의란을 대조한다",
+              "condition": "이름 정정 청구가 적법할 때에 한하며",
+              "deadline_text": "후속 합의",
+              "refs": [
+                {
+                  "id": 1,
+                  "quote": "후처리 과장이 거래 원장의 명의란을 대조한다. 이름 정정 청구가 적법할 때에 한하며 일정은 후속 합의로 정한다."
+                }
+              ]
+            }
+          ],
+          "actual": [
+            {
+              "party": "거래 원장",
+              "action": "명의란을 대조한다",
+              "condition": "적법할 때에 한",
+              "deadline_text": "일정은 후속 합의로 정한다",
+              "refs": [
+                {
+                  "id": 1,
+                  "quote": "후처리 과장이 거래 원장의 명의란을 대조한다. 이름 정정 청구가 적법할 때에 한하며 일정은 후속 합의로 정한다."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "contract": "ko-2026-11-v4/unless-bound/11",
+          "kind": "mismatch",
+          "expected": [
+            {
+              "party": "개선팀",
+              "action": "재접수 요약서를 기입한다",
+              "condition": "신청인이 약정 동의에 서명을 빠뜨린 때에 한해",
+              "deadline_text": "접수한 다음 영업일까지",
+              "refs": [
+                {
+                  "id": 1,
+                  "quote": "신청인이 약정 동의에 서명을 빠뜨린 때에 한해 개선팀이 재접수 요약서를 기입한다. 기한은 접수한 다음 영업일까지이다."
+                }
+              ]
+            }
+          ],
+          "actual": [
+            {
+              "party": "신청인이",
+              "action": "재접수 요약서를 기입한다",
+              "condition": "신청인이 약정 동의에 서명을 빠뜨린 때",
+              "deadline_text": "영업일까지",
+              "refs": [
+                {
+                  "id": 1,
+                  "quote": "신청인이 약정 동의에 서명을 빠뜨린 때에 한해 개선팀이 재접수 요약서를 기입한다. 기한은 접수한 다음 영업일까지이다."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "contract": "ko-2026-11-v4/separate-limiter/18",
+          "kind": "mismatch",
+          "expected": [
+            {
+              "party": "조달지원실",
+              "action": "지연 현황 자료를 전송한다",
+              "condition": "지급 확인이 반려된 경우에 한정하며",
+              "deadline_text": "2079-02-15까지",
+              "refs": [
+                {
+                  "id": 1,
+                  "quote": "새 보호장비 지급에 관하여 조달지원실이 지연 현황 자료를 전송한다."
+                },
+                {
+                  "id": 2,
+                  "quote": "해당 조치는 지급 확인이 반려된 경우에 한정하며 마감은 2079-02-15까지이다."
+                }
+              ]
+            }
+          ],
+          "actual": [
+            {
+              "party": "보호장비 지급에 관하여",
+              "action": "조달 지원실이 지연 현황 자료를 전송한다",
+              "condition": "지급 확인이 반려된 경우",
+              "deadline_text": "2079-02-15까지",
+              "refs": [
+                {
+                  "id": 1,
+                  "quote": "새 보호장비 지급에 관하여 조달지원실이 지연 현황 자료를 전송한다."
+                },
+                {
+                  "id": 2,
+                  "quote": "해당 조치는 지급 확인이 반려된 경우에 한정하며 마감은 2079-02-15까지이다."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "contract": "ko-2026-11-v4/two-gated-items/19",
+          "kind": "mismatch",
+          "expected": [
+            {
+              "party": "설계출력반",
+              "action": "원가 전표를 다시 발급한다",
+              "condition": "대체 회계 업무의 경우만",
+              "deadline_text": "2080-02-12까지",
+              "refs": [
+                {
+                  "id": 1,
+                  "quote": "대체 회계 업무의 경우만 설계출력반이 원가 전표를 다시 발급한다. 날짜는 2080-02-12까지."
+                }
+              ]
+            },
+            {
+              "party": "가상 기술 부서",
+              "action": "관리 번호를 기록한다",
+              "condition": "기존 표의 발급이 취소된 동안에만",
+              "deadline_text": "",
+              "refs": [
+                {
+                  "id": 2,
+                  "quote": "기존 표의 발급이 취소된 동안에만 가상 기술 부서가 관리 번호를 기록한다."
+                }
+              ]
+            }
+          ],
+          "actual": [
+            {
+              "party": "설계출력반",
+              "action": "원가 전표를 다시 발급한다",
+              "condition": "",
+              "deadline_text": "2080-02-12까지",
+              "refs": [
+                {
+                  "id": 1,
+                  "quote": "대체 회계 업무의 경우만 설계출력반이 원가 전표를 다시 발급한다. 날짜는 2080-02-12까지."
+                }
+              ]
+            },
+            {
+              "party": "가상 기술 부서",
+              "action": "관리 번호를 기록한다",
+              "condition": "",
+              "deadline_text": "취소된 동안에만",
+              "refs": [
+                {
+                  "id": 2,
+                  "quote": "기존 표의 발급이 취소된 동안에만 가상 기술 부서가 관리 번호를 기록한다."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

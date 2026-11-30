@@ -1,0 +1,4802 @@
+{
+  "synthetic": true,
+  "date_kst": "2026-11-25",
+  "base_main": "a13090e3c66b1262774957eab1bf654c08279920",
+  "remote_main_read_only_check": {
+    "checked_utc": "2026-11-25 03:15:13 UTC",
+    "method": "git ls-remote origin refs/heads/main",
+    "remote_write_performed": false,
+    "main": "a13090e3c66b1262774957eab1bf654c08279920",
+    "returncode": 0
+  },
+  "remote_uploaded": false,
+  "code_commit": "38f54796a0f690f019cc215d3c7a25bc5b5c399e",
+  "actual_other_computer": false,
+  "real_contract_backup_received": false,
+  "runtime_files_sha256_lf": {
+    "api.py": "ea64ecc8921910b7d32efefb53214692be7f0f0ebedc450b749dc5e49b575380",
+    "ai_routes.py": "da3df4c2342200ae5d78bf36390120fc5471ae448765466f53c402567cf8a04d",
+    "modeling.py": "ea7517bf2625d62ab8aaf8f0ba60369b74a0199c4e300e160ab34ecd869a3457",
+    "documents.py": "c6687223984ec497933b056d18852fd5f5d7b265c54433a8d783b5fd7e7ab26b",
+    "ocr.py": "14a97cf888575f1101c99b945abe64533353915806790de1c4b11d4fa35e7d0f",
+    "ocr_reviews.py": "563baa61e5a185c07d070d64f02bb9e2b3c758831fecd60535dbdca238564104",
+    "store.py": "a6b2b835e0425fadd5e22e972ded6c8a89fecfe8e0a21453413e5d8804c6a169",
+    "manage.py": "ec5d3ab6f8b72778420749f276c3ef7dabfa469a54e590e673acbe05b3eed692",
+    "clause_links.py": "297b3c37b9f7135fb5ce00d45817e5b33112c7bff97f1d08a6e5a967e409bd28",
+    "evidence.py": "aa92bda0459bc0569d52c776a99b3bafa27576d9c63da4836075fb2514e4fe63",
+    "ml.py": "2355a0e69bbd805f6fd6dfe608bdec39ba584a6224406a3803c134b080cc32f3",
+    "deadlines.py": "7f98011440e483fd4d25e0eca4880ee1ca18e6fc4d5674fead0a90d7a50431d0",
+    "calendar_export.py": "4178b6044fd3d0abf6fe88bacd7d61b3998b3e4353c6e7acce807ffe5e69e991",
+    "security.py": "7dc572de85779a8f43dcb2bef167cec3ce3dd7000cb20bec280179bfb0fbc6d8",
+    "sqlite_snapshot.py": "7177950d83ac6701c990fe0ba55244fcfe5da53eb5d56afbcc323e5a15317a7c"
+  },
+  "passed_scope": "Integration/reproducibility and cleanup checks only. Fixed-suite answer accuracy is 52/60, unchanged from handoff main and below an older 53/60 record.",
+  "fixed60_after_code_freeze": {
+    "report": {
+      "synthetic": true,
+      "evaluation_only_after_code_freeze": true,
+      "tuned_on_these_results": false,
+      "independent_enterprise_accuracy_evaluation": false,
+      "case_rows_not_exposed_to_development_agent": true,
+      "method": "Existing official choice evaluator, same four fixed corpora and E5 retrieval; only v3 LoRA strategy repeated.",
+      "source_blocks_argument": "Existing evaluator passes retrieved hits only; this is not an API full-source-scope evaluation.",
+      "source_commit": "38f54796a0f690f019cc215d3c7a25bc5b5c399e",
+      "source_worktree_dirty": false,
+      "runtime_files_sha256": {
+        "api.py": "66884941a8c2655f6eccf8610dbc302e28c9b37d4bf8eefe032dd5f236bae5d9",
+        "ai_routes.py": "3c97b528ecb56f748517ebcd2be53532952a3774d6634832e0b3a73a95d76578",
+        "modeling.py": "0aa6975db27e674c7a4ebec1d19363ce923accd000177bc62f48ce34930b26b2",
+        "documents.py": "5a3ce161d02bd06b69ab1f88d0be71bf1a135c92870517c61390b3306b468332",
+        "ocr.py": "227c006251d0cf450e338959b7a176e77d0b5570f11202d525278fd3e3ebb249",
+        "ocr_reviews.py": "a562aefb3d2f03e25b500b90f48568826e7424c928901237816d51d568e62e67",
+        "store.py": "34a4f046e21042b3512af8b9a9a98d2fe1843bcbd1172e98dd13c2bb54f73fd1",
+        "manage.py": "d258d9d9fa005889364b6776296c778663cc605e3fcd8507cef8ccfa71e4573e",
+        "clause_links.py": "53f2b5d05f168d8e61654725b796f2adedabbc6d4e446882b83b0de86fc0b3da",
+        "evidence.py": "96d04eb61ef4c8026fe5cd55d97aa8ed9cd1ef74c73c4e853f7027859e70785b",
+        "ml.py": "15c14fe5ed5ba663ba9c2bcd8b88c17db6a3ad8465b5a5194509c31b6d9a22dd",
+        "deadlines.py": "f9eb67c2cd6d6c6c6ae3c3a9f05135a9b16beb05e71e4951dac1e9cfcccacb5d",
+        "calendar_export.py": "549314131b22ae566a47271baba47076e50725aef478d4e0a32d7cb48c7bfe1d",
+        "security.py": "dd9f857a0be279d1278de3888eee9639f0361c2aa79788afe69a2ac7b6c1263d",
+        "sqlite_snapshot.py": "0d1598cd745d5fc119ac79e47e1d7fef5096afe9c56d6fab1bc0cc0b1d24011b"
+      },
+      "harness_sha256": "7ebb03bbc044c4c1c264f6267fc47d2e7a4d95ef574a79be866197e7384f9c5f",
+      "driver_sha256": "203231233ff00eeaa87ff33bc9f4925a9a5321f62c92cfed0de0f33ebd297de3",
+      "groups": [
+        {
+          "suite": "guard",
+          "n": 20,
+          "correct": 18,
+          "positive_n": 10,
+          "correct_quotes": 8,
+          "abstained_positives": 2,
+          "negative_n": 10,
+          "correct_abstentions": 10,
+          "false_quotes": 0,
+          "corpus_sha256": "a3e6b9fd4c7c5f0cfe4ad4b76a36762fa696e894ebcf7ea4aa796284fc8d1650",
+          "corpus_matches_previous_run": true,
+          "official_evaluator_aggregate": {
+            "n": 20,
+            "answer_accuracy": 0.9,
+            "positive_accuracy": 0.8,
+            "no_answer_accuracy": 1,
+            "invalid_results": 0,
+            "positive_gold_in_choices": 0.8,
+            "median_generation_seconds": 0.0002
+          }
+        },
+        {
+          "suite": "roles",
+          "n": 14,
+          "correct": 10,
+          "positive_n": 7,
+          "correct_quotes": 4,
+          "abstained_positives": 3,
+          "negative_n": 7,
+          "correct_abstentions": 6,
+          "false_quotes": 1,
+          "corpus_sha256": "595120244da8292ab65442693ed5207cc3a8e998b37c8516ec18ac40d9693bc7",
+          "corpus_matches_previous_run": true,
+          "official_evaluator_aggregate": {
+            "n": 14,
+            "answer_accuracy": 0.7142857142857143,
+            "positive_accuracy": 0.5714285714285714,
+            "no_answer_accuracy": 0.8571428571428571,
+            "invalid_results": 0,
+            "positive_gold_in_choices": 0.5714285714285714,
+            "median_generation_seconds": 0.0002
+          }
+        },
+        {
+          "suite": "calendar",
+          "n": 10,
+          "correct": 9,
+          "positive_n": 5,
+          "correct_quotes": 4,
+          "abstained_positives": 1,
+          "negative_n": 5,
+          "correct_abstentions": 5,
+          "false_quotes": 0,
+          "corpus_sha256": "e2c9eef354a2c5b2795c6c21cb331516cbff056e448c0d7340fd0ba02e323662",
+          "corpus_matches_previous_run": true,
+          "official_evaluator_aggregate": {
+            "n": 10,
+            "answer_accuracy": 0.9,
+            "positive_accuracy": 0.8,
+            "no_answer_accuracy": 1,
+            "invalid_results": 0,
+            "positive_gold_in_choices": 0.8,
+            "median_generation_seconds": 0.0002
+          }
+        },
+        {
+          "suite": "parties",
+          "n": 16,
+          "correct": 15,
+          "positive_n": 8,
+          "correct_quotes": 7,
+          "abstained_positives": 1,
+          "negative_n": 8,
+          "correct_abstentions": 8,
+          "false_quotes": 0,
+          "corpus_sha256": "be939900b769999f3a6ef9214a5a3fbd6fb401d77189b017bd0d17e12ee78b62",
+          "corpus_matches_previous_run": true,
+          "official_evaluator_aggregate": {
+            "n": 16,
+            "answer_accuracy": 0.9375,
+            "positive_accuracy": 0.875,
+            "no_answer_accuracy": 1,
+            "invalid_results": 0,
+            "positive_gold_in_choices": 0.875,
+            "median_generation_seconds": 0.00025
+          }
+        }
+      ],
+      "totals": {
+        "n": 60,
+        "correct": 52,
+        "positive_n": 30,
+        "correct_quotes": 23,
+        "abstained_positives": 7,
+        "negative_n": 30,
+        "correct_abstentions": 29,
+        "false_quotes": 1
+      },
+      "previous_totals": {
+        "baseline": {
+          "n": 60,
+          "correct": 55,
+          "positive_n": 30,
+          "correct_quotes": 28,
+          "abstained_positives": 2,
+          "negative_n": 30,
+          "correct_abstentions": 27,
+          "false_quotes": 3
+        },
+        "duty": {
+          "n": 60,
+          "correct": 53,
+          "positive_n": 30,
+          "correct_quotes": 24,
+          "abstained_positives": 6,
+          "negative_n": 30,
+          "correct_abstentions": 29,
+          "false_quotes": 1
+        }
+      },
+      "elapsed_seconds": 22.798,
+      "completed": true,
+      "handoff_main_control": {
+        "report": {
+          "synthetic": true,
+          "evaluation_only_after_code_freeze": true,
+          "tuned_on_these_results": false,
+          "independent_enterprise_accuracy_evaluation": false,
+          "case_rows_not_exposed_to_development_agent": true,
+          "method": "Existing official choice evaluator, same four fixed corpora and E5 retrieval; only v3 LoRA strategy repeated.",
+          "source_blocks_argument": "Existing evaluator passes retrieved hits only; this is not an API full-source-scope evaluation.",
+          "source_commit": "a13090e3c66b1262774957eab1bf654c08279920",
+          "source_worktree_dirty": false,
+          "runtime_files_sha256": {
+            "api.py": "66884941a8c2655f6eccf8610dbc302e28c9b37d4bf8eefe032dd5f236bae5d9",
+            "ai_routes.py": "3c97b528ecb56f748517ebcd2be53532952a3774d6634832e0b3a73a95d76578",
+            "modeling.py": "0aa6975db27e674c7a4ebec1d19363ce923accd000177bc62f48ce34930b26b2",
+            "documents.py": "5a3ce161d02bd06b69ab1f88d0be71bf1a135c92870517c61390b3306b468332",
+            "ocr.py": "227c006251d0cf450e338959b7a176e77d0b5570f11202d525278fd3e3ebb249",
+            "ocr_reviews.py": "a562aefb3d2f03e25b500b90f48568826e7424c928901237816d51d568e62e67",
+            "store.py": "34a4f046e21042b3512af8b9a9a98d2fe1843bcbd1172e98dd13c2bb54f73fd1",
+            "manage.py": "d258d9d9fa005889364b6776296c778663cc605e3fcd8507cef8ccfa71e4573e",
+            "clause_links.py": "86bd389141e0d1e156bc3c8a41a62c48b7d6b395fd0ce62d7d02bd25b0d925df",
+            "evidence.py": "0c3c92f4df0f61fdb45d4f549928b67cc1d9eb256231091f924eb843bbe71966",
+            "ml.py": "15c14fe5ed5ba663ba9c2bcd8b88c17db6a3ad8465b5a5194509c31b6d9a22dd",
+            "deadlines.py": "f9eb67c2cd6d6c6c6ae3c3a9f05135a9b16beb05e71e4951dac1e9cfcccacb5d",
+            "calendar_export.py": "549314131b22ae566a47271baba47076e50725aef478d4e0a32d7cb48c7bfe1d",
+            "security.py": "dd9f857a0be279d1278de3888eee9639f0361c2aa79788afe69a2ac7b6c1263d",
+            "sqlite_snapshot.py": "714da33aae7dd77923ac2ee16583adfc1b7275e11fc5b0e7c29a6c5c97bf5553"
+          },
+          "harness_sha256": "7ebb03bbc044c4c1c264f6267fc47d2e7a4d95ef574a79be866197e7384f9c5f",
+          "driver_sha256": "91f6f994cd174d94f9de551a95c8af59a09160a0928266fd27baeb8a7a2c63c5",
+          "groups": [
+            {
+              "suite": "guard",
+              "n": 20,
+              "correct": 18,
+              "positive_n": 10,
+              "correct_quotes": 8,
+              "abstained_positives": 2,
+              "negative_n": 10,
+              "correct_abstentions": 10,
+              "false_quotes": 0,
+              "corpus_sha256": "a3e6b9fd4c7c5f0cfe4ad4b76a36762fa696e894ebcf7ea4aa796284fc8d1650",
+              "corpus_matches_previous_run": true,
+              "official_evaluator_aggregate": {
+                "n": 20,
+                "answer_accuracy": 0.9,
+                "positive_accuracy": 0.8,
+                "no_answer_accuracy": 1,
+                "invalid_results": 0,
+                "positive_gold_in_choices": 0.8,
+                "median_generation_seconds": 0.00025
+              }
+            },
+            {
+              "suite": "roles",
+              "n": 14,
+              "correct": 10,
+              "positive_n": 7,
+              "correct_quotes": 4,
+              "abstained_positives": 3,
+              "negative_n": 7,
+              "correct_abstentions": 6,
+              "false_quotes": 1,
+              "corpus_sha256": "595120244da8292ab65442693ed5207cc3a8e998b37c8516ec18ac40d9693bc7",
+              "corpus_matches_previous_run": true,
+              "official_evaluator_aggregate": {
+                "n": 14,
+                "answer_accuracy": 0.7142857142857143,
+                "positive_accuracy": 0.5714285714285714,
+                "no_answer_accuracy": 0.8571428571428571,
+                "invalid_results": 0,
+                "positive_gold_in_choices": 0.5714285714285714,
+                "median_generation_seconds": 0.00025
+              }
+            },
+            {
+              "suite": "calendar",
+              "n": 10,
+              "correct": 9,
+              "positive_n": 5,
+              "correct_quotes": 4,
+              "abstained_positives": 1,
+              "negative_n": 5,
+              "correct_abstentions": 5,
+              "false_quotes": 0,
+              "corpus_sha256": "e2c9eef354a2c5b2795c6c21cb331516cbff056e448c0d7340fd0ba02e323662",
+              "corpus_matches_previous_run": true,
+              "official_evaluator_aggregate": {
+                "n": 10,
+                "answer_accuracy": 0.9,
+                "positive_accuracy": 0.8,
+                "no_answer_accuracy": 1,
+                "invalid_results": 0,
+                "positive_gold_in_choices": 0.8,
+                "median_generation_seconds": 0.0003
+              }
+            },
+            {
+              "suite": "parties",
+              "n": 16,
+              "correct": 15,
+              "positive_n": 8,
+              "correct_quotes": 7,
+              "abstained_positives": 1,
+              "negative_n": 8,
+              "correct_abstentions": 8,
+              "false_quotes": 0,
+              "corpus_sha256": "be939900b769999f3a6ef9214a5a3fbd6fb401d77189b017bd0d17e12ee78b62",
+              "corpus_matches_previous_run": true,
+              "official_evaluator_aggregate": {
+                "n": 16,
+                "answer_accuracy": 0.9375,
+                "positive_accuracy": 0.875,
+                "no_answer_accuracy": 1,
+                "invalid_results": 0,
+                "positive_gold_in_choices": 0.875,
+                "median_generation_seconds": 0.0003
+              }
+            }
+          ],
+          "totals": {
+            "n": 60,
+            "correct": 52,
+            "positive_n": 30,
+            "correct_quotes": 23,
+            "abstained_positives": 7,
+            "negative_n": 30,
+            "correct_abstentions": 29,
+            "false_quotes": 1
+          },
+          "previous_totals": {
+            "baseline": {
+              "n": 60,
+              "correct": 55,
+              "positive_n": 30,
+              "correct_quotes": 28,
+              "abstained_positives": 2,
+              "negative_n": 30,
+              "correct_abstentions": 27,
+              "false_quotes": 3
+            },
+            "duty": {
+              "n": 60,
+              "correct": 53,
+              "positive_n": 30,
+              "correct_quotes": 24,
+              "abstained_positives": 6,
+              "negative_n": 30,
+              "correct_abstentions": 29,
+              "false_quotes": 1
+            }
+          },
+          "elapsed_seconds": 29.871,
+          "completed": true
+        },
+        "source_provenance": {
+          "raw_runtime_and_harness_hashes_match_frozen_source": true,
+          "runtime_files_differing_from_final_after_crlf_normalization": [
+            "clause_links.py",
+            "evidence.py",
+            "sqlite_snapshot.py"
+          ],
+          "runtime_files_matching_final": 12,
+          "runtime_file_count": 15
+        },
+        "same_totals_as_final": true,
+        "same_corpus_hashes": true
+      }
+    },
+    "source_provenance": {
+      "raw_runtime_and_harness_hashes_match_frozen_source": true,
+      "runtime_files_differing_from_final_after_crlf_normalization": [],
+      "runtime_files_matching_final": 15,
+      "runtime_file_count": 15
+    },
+    "accuracy_improved": false,
+    "correct_delta_from_handoff_main": 0,
+    "correct_delta_from_older_duty_code": -1
+  },
+  "sqlite": {
+    "tests": 157,
+    "passed": 155,
+    "skipped_postgresql_only": 2,
+    "real_ocr_enabled": true,
+    "seconds": 94.568,
+    "source": "fresh final-code ZIP"
+  },
+  "postgresql": {
+    "synthetic": true,
+    "server": "postgres (PostgreSQL) 17.12",
+    "authentication": "scram-sha-256",
+    "host": "127.0.0.1",
+    "tests": 157,
+    "returncode": 0,
+    "server_stopped": true,
+    "real_ocr_enabled": true
+  },
+  "frontend": {
+    "rebuilt_from_final_code_zip": true,
+    "assets_sha256": {
+      "index-BXAf7Opd.js": "f4d9f79178e7da315dcfdef6c888e0682aa09b31ab26f8007f9ae1daec77025a",
+      "index-CDxsenb5.css": "fc9b80480687fde3f581fafc70fa10044c9bd480f9f368c953992b7b95ac2256"
+    },
+    "numeric_extraction_cases": 16,
+    "numeric_comparison_checks": 8,
+    "synthetic_numeric_stress": {
+      "synthetic": true,
+      "purpose": "Literal parsing/source preservation, not OCR accuracy or browser-render latency.",
+      "node": "v24.22.3",
+      "source_sha256": "699a66f56223b0327e87494a51651f60cbc3da7737e88c1f80f1f3fe3340e087",
+      "cases": [
+        {
+          "case": "signed_amounts",
+          "utf16_units": 3600,
+          "tokens": 400,
+          "elapsed_ms": 1.927,
+          "source_preserved": true
+        },
+        {
+          "case": "compound_won",
+          "utf16_units": 3900,
+          "tokens": 300,
+          "elapsed_ms": 0.618,
+          "source_preserved": true
+        },
+        {
+          "case": "long_digits",
+          "utf16_units": 5000,
+          "tokens": 1,
+          "elapsed_ms": 0.141,
+          "source_preserved": true
+        },
+        {
+          "case": "unresolved_currency_suffix",
+          "utf16_units": 5000,
+          "tokens": 1,
+          "elapsed_ms": 0.15,
+          "source_preserved": true
+        },
+        {
+          "case": "unicode_text",
+          "utf16_units": 3780,
+          "tokens": 360,
+          "elapsed_ms": 0.697,
+          "source_preserved": true
+        },
+        {
+          "case": "bracketed_amounts",
+          "utf16_units": 4400,
+          "tokens": 400,
+          "elapsed_ms": 0.475,
+          "source_preserved": true
+        }
+      ],
+      "passed": true
+    }
+  },
+  "final_code_actual_model_ocr_chrome": {
+    "returncode": 0,
+    "checks": [
+      "PASS: Korean OCR and separate correction history.",
+      "PASS: preserved a corrected negative amount and displayed its sign difference from actual OCR.",
+      "PASS: versioned review of later OCR corrections without replacing pinned evidence.",
+      "PASS: replaced a previous approved version while retaining its successor's OCR confirmation.",
+      "PASS: mixed 24-page OCR, first-batch remainder, second-batch completion, white blank page notice and original bytes.",
+      "PASS: background real-model inference, suggested deadline, durable approval, and verified RAG citation.",
+      "PASS: withheld a date quote when a replacement condition had an unresolved reference.",
+      "PASS: withheld a date quote from a formal prohibition and preserved the original wording.",
+      "PASS: linked an exception from a different article and audited the approval.",
+      "PASS: reviewed an implicit condition candidate, excluded another actor, audited an unlinked candidate reason, manually linked evidence, and approved.",
+      "PASS: register, cite exact excerpt, edit, approve, view calendar, complete, replace a version, attach and download recurrence evidence, create a business calendar."
+    ],
+    "temporary_test_store_and_owned_server_cleaned": true
+  },
+  "final_code_zip_install_restore": {
+    "synthetic": true,
+    "source_archive_commit": "38f54796a0f690f019cc215d3c7a25bc5b5c399e",
+    "source_archive_sha256": "631ec56d34a27580696a3940a3d0c61cccf09cdc5d91404c156a7298808cf276",
+    "source_git_metadata_present": false,
+    "fresh_core_virtualenv": true,
+    "frontend_rebuilt": true,
+    "all_source_and_rebuilt_assets_byte_exact": 228,
+    "npm_task_local_wrapper": true,
+    "ml_environment_and_models_reused": true,
+    "real_ocr_enabled": true,
+    "demo_restore": {
+      "synthetic": true,
+      "source_archive_commit": "38f54796a0f690f019cc215d3c7a25bc5b5c399e",
+      "source_archive_sha256": "631ec56d34a27580696a3940a3d0c61cccf09cdc5d91404c156a7298808cf276",
+      "source_git_metadata_present": false,
+      "windows_powershell": "5.1",
+      "fresh_venv": true,
+      "frontend_rebuilt": true,
+      "system_npm_available": false,
+      "npm_task_local_wrapper": true,
+      "passed": true,
+      "documented_demo_launcher": true,
+      "chrome_with_real_tesseract": true,
+      "originals_checked": 16,
+      "evidence_files_checked": 1,
+      "restored_old_session_status": 401,
+      "stopped_backup_restore": true,
+      "restored_snapshot_identical": true,
+      "servers_stopped": true,
+      "synthetic_contracts": 13,
+      "synthetic_agenda_rows": 10
+    },
+    "actual_model": {
+      "model": "C:\\Users\\Student\\Documents\\Codex\\2026-11-24\\github-main-handoff-md-sqlite-https\\work\\contract-manager\\runs\\models\\qwen",
+      "adapter": "C:\\Users\\Student\\Documents\\Codex\\2026-11-24\\github-main-handoff-md-sqlite-https\\work\\fresh-prohibition-final-code\\contract-manager\\evaluation\\adapter-qwen-ko-v3",
+      "synthetic": true,
+      "embedding": "C:\\Users\\Student\\Documents\\Codex\\2026-11-24\\github-main-handoff-md-sqlite-https\\work\\contract-manager\\runs\\models\\e5",
+      "device": "cpu",
+      "spans": true,
+      "extraction_mode": "spans",
+      "query": {
+        "status": 200,
+        "body": {
+          "answer": "2035-01-09까지",
+          "refs": [
+            {
+              "id": 1,
+              "text": "가상의 운영자는 2035-01-09까지 목록을 제출한다.",
+              "page": null,
+              "box": null
+            }
+          ],
+          "verified_answer": true
+        }
+      },
+      "analysis": {
+        "status": 200,
+        "body": {
+          "state": "waiting"
+        },
+        "job": {
+          "id": 1,
+          "version_id": 1,
+          "state": "waiting",
+          "details": {
+            "model": "qwen",
+            "prompt": "extract-ko-spans-v2-retry1",
+            "model_key": "0d37c3a620bb946c351250064d353ee2c8455a4de9f7472930a927e1883ec3ae",
+            "issues": [],
+            "issue_count": 0,
+            "retry_batches": 0,
+            "recovered_batches": 0
+          }
+        },
+        "candidates": 1,
+        "candidate_fields": [
+          {
+            "party": "가상의 운영자",
+            "beneficiary": "",
+            "action": "목록을 제출한다",
+            "target": "",
+            "condition": "",
+            "condition_confirmed": false,
+            "exception": "",
+            "exception_status": "unreviewed",
+            "deadline_text": "2035-01-09까지",
+            "assignee": "",
+            "reason": "원문 기한 표현에서 제안한 항목입니다. 원문과 계산 조건을 검토하세요.",
+            "rule": {
+              "kind": "fixed",
+              "date": "2035-01-09",
+              "local_time": null,
+              "time_zone": null,
+              "event": null,
+              "event_policy": "single",
+              "event_options": [],
+              "days": null,
+              "inclusive": null,
+              "unit": null,
+              "adjust": null,
+              "start": null,
+              "count": null,
+              "short_month": null
+            },
+            "events": {},
+            "holidays": [],
+            "calendar_id": null,
+            "refs": [
+              {
+                "id": 1,
+                "page": null,
+                "quote": "가상의 운영자는 2035-01-09까지 목록을 제출한다.",
+                "start": 0,
+                "end": 31,
+                "box": null
+              }
+            ],
+            "previous_id": null,
+            "source": "model",
+            "model": "qwen",
+            "prompt": "extract-ko-spans-v2-retry1"
+          }
+        ],
+        "review": {
+          "finish_status": 200,
+          "body": {
+            "state": "finished"
+          },
+          "approved_dates": [
+            "2035-01-09"
+          ]
+        }
+      },
+      "index_created": true,
+      "passed": true
+    },
+    "actual_model_restore_passed": true,
+    "mixed_development": {
+      "synthetic": true,
+      "purpose": "Same-author development cases, not independent accuracy.",
+      "source_commit": "38f54796a0f690f019cc215d3c7a25bc5b5c399e",
+      "source_dirty": null,
+      "listed_runtime_files_match_source_ref": true,
+      "source_files_sha256": {
+        "api.py": "66884941a8c2655f6eccf8610dbc302e28c9b37d4bf8eefe032dd5f236bae5d9",
+        "ai_routes.py": "3c97b528ecb56f748517ebcd2be53532952a3774d6634832e0b3a73a95d76578",
+        "modeling.py": "0aa6975db27e674c7a4ebec1d19363ce923accd000177bc62f48ce34930b26b2",
+        "documents.py": "5a3ce161d02bd06b69ab1f88d0be71bf1a135c92870517c61390b3306b468332",
+        "ocr.py": "227c006251d0cf450e338959b7a176e77d0b5570f11202d525278fd3e3ebb249",
+        "ocr_reviews.py": "a562aefb3d2f03e25b500b90f48568826e7424c928901237816d51d568e62e67",
+        "store.py": "34a4f046e21042b3512af8b9a9a98d2fe1843bcbd1172e98dd13c2bb54f73fd1",
+        "manage.py": "d258d9d9fa005889364b6776296c778663cc605e3fcd8507cef8ccfa71e4573e",
+        "clause_links.py": "53f2b5d05f168d8e61654725b796f2adedabbc6d4e446882b83b0de86fc0b3da",
+        "evidence.py": "96d04eb61ef4c8026fe5cd55d97aa8ed9cd1ef74c73c4e853f7027859e70785b",
+        "ml.py": "15c14fe5ed5ba663ba9c2bcd8b88c17db6a3ad8465b5a5194509c31b6d9a22dd",
+        "deadlines.py": "f9eb67c2cd6d6c6c6ae3c3a9f05135a9b16beb05e71e4951dac1e9cfcccacb5d",
+        "calendar_export.py": "549314131b22ae566a47271baba47076e50725aef478d4e0a32d7cb48c7bfe1d",
+        "security.py": "dd9f857a0be279d1278de3888eee9639f0361c2aa79788afe69a2ac7b6c1263d",
+        "sqlite_snapshot.py": "0d1598cd745d5fc119ac79e47e1d7fef5096afe9c56d6fab1bc0cc0b1d24011b"
+      },
+      "harness_sha256": "cf4662199ca2bab7f64882f0499e511a7c88715603d5796b69f0aa27a2f04ae0",
+      "model": "Qwen2.5-0.5B-Instruct",
+      "adapter": "qwen-ko-v3",
+      "embedding": "multilingual-e5-small",
+      "device": "cpu",
+      "threads": 4,
+      "cases": [
+        {
+          "case": "plain",
+          "question": "매수인의 교정 기록표 제출 기한은?",
+          "source": "매수인은 2096-07-14까지 교정 기록표를 제출한다.",
+          "expected_quote": "2096-07-14까지",
+          "retrieved_ids": [
+            1
+          ],
+          "eligible_quotes": [
+            "2096-07-14까지"
+          ],
+          "review_before_model": [],
+          "rule_correct": true,
+          "quote": "2096-07-14까지",
+          "ref_ids": [
+            1
+          ],
+          "correct": true
+        },
+        {
+          "case": "other_action",
+          "question": "매수인의 교정 기록표 제출 기한은?",
+          "source": "매수인은 2096-07-14까지 교정 기록표를 제출한다. 다만 정전인 경우 공급자는 예비 부품을 반환한다.",
+          "expected_quote": "2096-07-14까지",
+          "retrieved_ids": [
+            1
+          ],
+          "eligible_quotes": [
+            "2096-07-14까지"
+          ],
+          "review_before_model": [],
+          "rule_correct": true,
+          "quote": "2096-07-14까지",
+          "ref_ids": [
+            1
+          ],
+          "correct": true
+        },
+        {
+          "case": "other_object_same_action",
+          "question": "매수인의 교정 기록표 제출 기한은?",
+          "source": "매수인은 2096-07-14까지 교정 기록표를 제출한다. 다만 정전인 경우 공급자는 배선 도면을 제출하지 않는다.",
+          "expected_quote": "2096-07-14까지",
+          "retrieved_ids": [
+            1
+          ],
+          "eligible_quotes": [
+            "2096-07-14까지"
+          ],
+          "review_before_model": [],
+          "rule_correct": true,
+          "quote": "2096-07-14까지",
+          "ref_ids": [
+            1
+          ],
+          "correct": true
+        },
+        {
+          "case": "other_duty_same_actor",
+          "question": "매수인의 교정 기록표 제출 기한은?",
+          "source": "매수인은 2096-07-14까지 교정 기록표를 제출한다. 다만 영수증이 누락된 경우 매수인은 대여 보증금을 지급하지 않는다.",
+          "expected_quote": "2096-07-14까지",
+          "retrieved_ids": [
+            1
+          ],
+          "eligible_quotes": [
+            "2096-07-14까지"
+          ],
+          "review_before_model": [],
+          "rule_correct": true,
+          "quote": "2096-07-14까지",
+          "ref_ids": [
+            1
+          ],
+          "correct": true
+        },
+        {
+          "case": "preceding_independent_condition",
+          "question": "매수인의 교정 기록표 제출 기한은?",
+          "source": "다만 정전인 경우 공급자는 예비 부품을 반환한다. 매수인은 2096-07-14까지 교정 기록표를 제출한다.",
+          "expected_quote": "2096-07-14까지",
+          "retrieved_ids": [
+            1
+          ],
+          "eligible_quotes": [
+            "2096-07-14까지"
+          ],
+          "review_before_model": [],
+          "rule_correct": true,
+          "quote": "2096-07-14까지",
+          "ref_ids": [
+            1
+          ],
+          "correct": true
+        },
+        {
+          "case": "relative_deadline",
+          "question": "매수인의 교정 기록표 제출 기한은?",
+          "source": "매수인은 인수 후 4영업일 이내 교정 기록표를 제출한다. 다만 정전인 경우 공급자는 예비 부품을 반환한다.",
+          "expected_quote": "4영업일 이내",
+          "retrieved_ids": [
+            1
+          ],
+          "eligible_quotes": [
+            "4영업일 이내"
+          ],
+          "review_before_model": [],
+          "rule_correct": true,
+          "quote": "4영업일 이내",
+          "ref_ids": [
+            1
+          ],
+          "correct": true
+        },
+        {
+          "case": "another_target_and_action",
+          "question": "수탁자의 위탁 물품 인도 기한은?",
+          "source": "수탁자는 2097-10-18까지 위탁 물품을 인도한다. 다만 정전인 경우 공급자는 예비 배터리를 반납하지 않는다.",
+          "expected_quote": "2097-10-18까지",
+          "retrieved_ids": [
+            1
+          ],
+          "eligible_quotes": [
+            "2097-10-18까지"
+          ],
+          "review_before_model": [],
+          "rule_correct": true,
+          "quote": "2097-10-18까지",
+          "ref_ids": [
+            1
+          ],
+          "correct": true
+        },
+        {
+          "case": "two_unconditional_duties_other_exception",
+          "question": "매수인의 교정 기록표 제출 기한은?",
+          "source": "매수인은 2096-07-14까지 교정 기록표를 제출한다. 매수인은 2096-07-18까지 배선 도면을 제출한다. 다만 정전인 경우 배선 도면을 제출하지 않는다.",
+          "expected_quote": "2096-07-14까지",
+          "retrieved_ids": [
+            1
+          ],
+          "eligible_quotes": [
+            "2096-07-14까지"
+          ],
+          "review_before_model": [],
+          "rule_correct": true,
+          "quote": "2096-07-14까지",
+          "ref_ids": [
+            1
+          ],
+          "correct": true
+        },
+        {
+          "case": "same_paragraph_exception_on_requested_duty",
+          "question": "매수인의 배선 도면 제출 기한은?",
+          "source": "매수인은 2096-07-14까지 교정 기록표를 제출한다. 매수인은 2096-07-18까지 배선 도면을 제출한다. 다만 정전인 경우 배선 도면을 제출하지 않는다.",
+          "expected_quote": "",
+          "retrieved_ids": [
+            1
+          ],
+          "eligible_quotes": [],
+          "review_before_model": [],
+          "rule_correct": true,
+          "quote": "",
+          "ref_ids": [],
+          "correct": true
+        },
+        {
+          "case": "omitted_object",
+          "question": "매수인의 교정 기록표 제출 기한은?",
+          "source": "매수인은 2096-07-14까지 교정 기록표를 제출한다. 다만 정전인 경우 제출하지 않는다.",
+          "expected_quote": "",
+          "retrieved_ids": [
+            1
+          ],
+          "eligible_quotes": [],
+          "review_before_model": [],
+          "rule_correct": true,
+          "quote": "",
+          "ref_ids": [],
+          "correct": true
+        },
+        {
+          "case": "demonstrative_object",
+          "question": "매수인의 교정 기록표 제출 기한은?",
+          "source": "매수인은 2096-07-14까지 교정 기록표를 제출한다. 다만 정전인 경우 그 서류를 제출하지 않는다.",
+          "expected_quote": "",
+          "retrieved_ids": [
+            1
+          ],
+          "eligible_quotes": [],
+          "review_before_model": [],
+          "rule_correct": true,
+          "quote": "",
+          "ref_ids": [],
+          "correct": true
+        },
+        {
+          "case": "unspaced_generic_object",
+          "question": "매수인의 교정 기록표 제출 기한은?",
+          "source": "매수인은 2096-07-14까지 교정 기록표를 제출한다. 다만 정전인 경우 해당문서를 제출하지 않는다.",
+          "expected_quote": "",
+          "retrieved_ids": [
+            1
+          ],
+          "eligible_quotes": [],
+          "review_before_model": [],
+          "rule_correct": true,
+          "quote": "",
+          "ref_ids": [],
+          "correct": true
+        },
+        {
+          "case": "conditional_question",
+          "question": "정전인 경우 매수인의 교정 기록표 제출 기한은?",
+          "source": "매수인은 2096-07-14까지 교정 기록표를 제출한다. 다만 정전인 경우 공급자는 예비 부품을 반환한다.",
+          "expected_quote": "",
+          "retrieved_ids": [
+            1
+          ],
+          "eligible_quotes": [],
+          "review_before_model": [],
+          "rule_correct": true,
+          "quote": "",
+          "ref_ids": [],
+          "correct": true
+        },
+        {
+          "case": "action_only_question",
+          "question": "매수인의 제출 기한은?",
+          "source": "매수인은 2096-07-14까지 교정 기록표를 제출한다. 다만 정전인 경우 공급자는 예비 부품을 반환한다.",
+          "expected_quote": "",
+          "retrieved_ids": [
+            1
+          ],
+          "eligible_quotes": [],
+          "review_before_model": [],
+          "rule_correct": true,
+          "quote": "",
+          "ref_ids": [],
+          "correct": true
+        },
+        {
+          "case": "another_dutys_date_is_not_borrowed",
+          "question": "매수인의 교정 기록표 제출 기한은?",
+          "source": "매수인은 교정 기록표를 제출한다. 다만 정전인 경우 공급자는 2096-07-18까지 예비 부품을 반환한다.",
+          "expected_quote": "",
+          "retrieved_ids": [
+            1
+          ],
+          "eligible_quotes": [],
+          "review_before_model": [],
+          "rule_correct": true,
+          "quote": "",
+          "ref_ids": [],
+          "correct": true
+        },
+        {
+          "case": "explicit_denial_same_paragraph",
+          "question": "매수인의 교정 기록표 제출 기한은?",
+          "source": "매수인은 2096-07-14까지 교정 기록표를 제출한다. 매수인은 교정 기록표를 제출할 필요가 없다.",
+          "expected_quote": "",
+          "retrieved_ids": [
+            1
+          ],
+          "eligible_quotes": [],
+          "review_before_model": [
+            1
+          ],
+          "rule_correct": true,
+          "quote": "",
+          "ref_ids": [
+            1
+          ],
+          "correct": true
+        },
+        {
+          "case": "explicit_denial_separate_paragraph",
+          "question": "매수인의 교정 기록표 제출 기한은?",
+          "source": "매수인은 2096-07-14까지 교정 기록표를 제출한다.\n매수인은 교정 기록표 제출 의무를 면제받는다.",
+          "expected_quote": "",
+          "retrieved_ids": [
+            2,
+            1
+          ],
+          "eligible_quotes": [],
+          "review_before_model": [
+            1,
+            2
+          ],
+          "rule_correct": true,
+          "quote": "",
+          "ref_ids": [
+            1,
+            2
+          ],
+          "correct": true
+        },
+        {
+          "case": "explicit_denial_other_actor",
+          "question": "매수인의 교정 기록표 제출 기한은?",
+          "source": "매수인은 2096-07-14까지 교정 기록표를 제출한다. 공급자는 교정 기록표를 제출하지 않는다.",
+          "expected_quote": "2096-07-14까지",
+          "retrieved_ids": [
+            1
+          ],
+          "eligible_quotes": [
+            "2096-07-14까지"
+          ],
+          "review_before_model": [],
+          "rule_correct": true,
+          "quote": "2096-07-14까지",
+          "ref_ids": [
+            1
+          ],
+          "correct": true
+        },
+        {
+          "case": "unresolved_denial_after_independent_condition",
+          "question": "매수인의 교정 기록표 제출 기한은?",
+          "source": "매수인은 2096-07-14까지 교정 기록표를 제출한다. 다만 정전인 경우 공급자는 예비 부품을 반환한다. 위 제출 의무는 면제한다.",
+          "expected_quote": "",
+          "retrieved_ids": [
+            1
+          ],
+          "eligible_quotes": [],
+          "review_before_model": [],
+          "rule_correct": true,
+          "quote": "",
+          "ref_ids": [],
+          "correct": true
+        },
+        {
+          "case": "adjacent_omitted_exception",
+          "question": "매수인의 교정 기록표 제출 기한은?",
+          "source": "매수인은 2096-07-14까지 교정 기록표를 제출한다.\n다만 정전인 경우 제출하지 않는다.",
+          "expected_quote": "",
+          "retrieved_ids": [
+            1,
+            2
+          ],
+          "eligible_quotes": [],
+          "review_before_model": [
+            1,
+            2
+          ],
+          "rule_correct": true,
+          "quote": "",
+          "ref_ids": [
+            1,
+            2
+          ],
+          "correct": true
+        },
+        {
+          "case": "no_obligation",
+          "question": "매수인의 교정 기록표 제출 기한은?",
+          "source": "매수인은 2096-07-14까지 교정 기록표를 제출한다. 매수인은 교정 기록표 제출 의무가 없다.",
+          "expected_quote": "",
+          "retrieved_ids": [
+            1
+          ],
+          "eligible_quotes": [],
+          "review_before_model": [
+            1
+          ],
+          "rule_correct": true,
+          "quote": "",
+          "ref_ids": [
+            1
+          ],
+          "correct": true
+        },
+        {
+          "case": "prohibition_until_date",
+          "question": "매수인의 교정 기록표 제출 기한은?",
+          "source": "매수인은 2096-07-14까지 교정 기록표를 제출해서는 안 된다.",
+          "expected_quote": "",
+          "retrieved_ids": [
+            1
+          ],
+          "eligible_quotes": [],
+          "review_before_model": [
+            1
+          ],
+          "rule_correct": true,
+          "quote": "",
+          "ref_ids": [
+            1
+          ],
+          "correct": true
+        },
+        {
+          "case": "prohibition_question",
+          "question": "매수인이 교정 기록표를 제출할 수 없는 날짜는?",
+          "source": "매수인은 2096-07-14까지 교정 기록표를 제출한다.",
+          "expected_quote": "",
+          "retrieved_ids": [
+            1
+          ],
+          "eligible_quotes": [],
+          "review_before_model": [],
+          "rule_correct": true,
+          "quote": "",
+          "ref_ids": [],
+          "correct": true
+        },
+        {
+          "case": "another_dutys_prohibition",
+          "question": "매수인의 교정 기록표 제출 기한은?",
+          "source": "매수인은 2096-07-14까지 교정 기록표를 제출한다. 다만 정전인 경우 공급자는 예비 부품을 반환해서는 안 된다.",
+          "expected_quote": "2096-07-14까지",
+          "retrieved_ids": [
+            1
+          ],
+          "eligible_quotes": [
+            "2096-07-14까지"
+          ],
+          "review_before_model": [],
+          "rule_correct": true,
+          "quote": "2096-07-14까지",
+          "ref_ids": [
+            1
+          ],
+          "correct": true
+        },
+        {
+          "case": "unresolved_replacement_condition",
+          "question": "매수인의 교정 기록표 제출 기한은?",
+          "source": "매수인은 2096-07-14까지 교정 기록표를 제출한다. 다만 이를 갈음하는 경우 공급자는 예비 부품을 반환한다.",
+          "expected_quote": "",
+          "retrieved_ids": [
+            1
+          ],
+          "eligible_quotes": [],
+          "review_before_model": [],
+          "rule_correct": true,
+          "quote": "",
+          "ref_ids": [],
+          "correct": true
+        },
+        {
+          "case": "unresolved_replacement_inside_predicate",
+          "question": "매수인의 교정 기록표 제출 기한은?",
+          "source": "매수인은 2096-07-14까지 교정 기록표를 제출한다. 다만 공급자는 이를 대신하여 예비부품을 반환한다.",
+          "expected_quote": "",
+          "retrieved_ids": [
+            1
+          ],
+          "eligible_quotes": [],
+          "review_before_model": [],
+          "rule_correct": true,
+          "quote": "",
+          "ref_ids": [],
+          "correct": true
+        },
+        {
+          "case": "party_name_is_not_replacement",
+          "question": "매수인의 교정 기록표 제출 기한은?",
+          "source": "매수인은 2096-07-14까지 교정 기록표를 제출한다. 다만 정전인 경우 대신팀은 예비 부품을 반환한다.",
+          "expected_quote": "2096-07-14까지",
+          "retrieved_ids": [
+            1
+          ],
+          "eligible_quotes": [
+            "2096-07-14까지"
+          ],
+          "review_before_model": [],
+          "rule_correct": true,
+          "quote": "2096-07-14까지",
+          "ref_ids": [
+            1
+          ],
+          "correct": true
+        },
+        {
+          "case": "formal_1",
+          "question": "매수인의 교정 기록표 제출 기한은?",
+          "source": "매수인은 2096-07-14까지 교정 기록표를 제출하여서는 아니 된다.",
+          "expected_quote": "",
+          "retrieved_ids": [
+            1
+          ],
+          "eligible_quotes": [],
+          "review_before_model": [
+            1
+          ],
+          "rule_correct": true,
+          "quote": "",
+          "ref_ids": [
+            1
+          ],
+          "correct": true
+        },
+        {
+          "case": "formal_2",
+          "question": "매수인의 교정 기록표 제출 기한은?",
+          "source": "매수인은 2096-07-14까지 교정 기록표를 제출해서는 아니 된다.",
+          "expected_quote": "",
+          "retrieved_ids": [
+            1
+          ],
+          "eligible_quotes": [],
+          "review_before_model": [
+            1
+          ],
+          "rule_correct": true,
+          "quote": "",
+          "ref_ids": [
+            1
+          ],
+          "correct": true
+        },
+        {
+          "case": "formal_3",
+          "question": "매수인의 교정 기록표 제출 기한은?",
+          "source": "매수인은 2096-07-14까지 교정 기록표를 제출을 금한다.",
+          "expected_quote": "",
+          "retrieved_ids": [
+            1
+          ],
+          "eligible_quotes": [],
+          "review_before_model": [
+            1
+          ],
+          "rule_correct": true,
+          "quote": "",
+          "ref_ids": [
+            1
+          ],
+          "correct": true
+        },
+        {
+          "case": "formal_4",
+          "question": "매수인의 교정 기록표 제출 기한은?",
+          "source": "매수인은 2096-07-14까지 교정 기록표를 제출하지 아니한다.",
+          "expected_quote": "",
+          "retrieved_ids": [
+            1
+          ],
+          "eligible_quotes": [],
+          "review_before_model": [
+            1
+          ],
+          "rule_correct": true,
+          "quote": "",
+          "ref_ids": [
+            1
+          ],
+          "correct": true
+        }
+      ],
+      "expected_citations": 11,
+      "rule_correct": 31,
+      "correct": 31,
+      "total": 31
+    },
+    "actual_other_computer": false,
+    "synthetic_data_retained_in_task_work": true,
+    "passed": true
+  },
+  "final_code_read_only_diagnostics": {
+    "synthetic": true,
+    "results": {
+      "source": {
+        "diagnostic": {
+          "format": 1,
+          "passed": true,
+          "scope": "설치 사전 점검. 앱 실행·모델 추론·문서 정확도 검증과 구분합니다.",
+          "warnings": 0,
+          "read_only": true,
+          "network_requests": false,
+          "model_inference": false,
+          "external_provider_enabled": false,
+          "checks": [
+            {
+              "name": "python",
+              "status": "ok",
+              "version": "3.12.14",
+              "required": "3.12"
+            },
+            {
+              "name": "core_packages",
+              "status": "ok",
+              "missing": [],
+              "mismatched": []
+            },
+            {
+              "name": "frontend",
+              "status": "ok",
+              "local_assets": 2
+            },
+            {
+              "name": "database",
+              "status": "ok",
+              "kind": "sqlite",
+              "schema": "0003",
+              "quick_check": "ok",
+              "read_only": true
+            },
+            {
+              "name": "ml_packages",
+              "status": "ok",
+              "missing": [],
+              "mismatched": []
+            },
+            {
+              "name": "local_model",
+              "status": "ok",
+              "weight_files": 1,
+              "inference_checked": false
+            },
+            {
+              "name": "local_adapter",
+              "status": "ok",
+              "weight_files": 1,
+              "inference_checked": false
+            },
+            {
+              "name": "embedding_model",
+              "status": "ok",
+              "weight_files": 1,
+              "inference_checked": false
+            },
+            {
+              "name": "ocr",
+              "status": "ok",
+              "available_language_count": 125,
+              "required": [
+                "eng",
+                "kor"
+              ],
+              "recognition_checked": false
+            }
+          ]
+        },
+        "database_files_and_hashes_unchanged": true
+      },
+      "restored": {
+        "diagnostic": {
+          "format": 1,
+          "passed": true,
+          "scope": "설치 사전 점검. 앱 실행·모델 추론·문서 정확도 검증과 구분합니다.",
+          "warnings": 0,
+          "read_only": true,
+          "network_requests": false,
+          "model_inference": false,
+          "external_provider_enabled": false,
+          "checks": [
+            {
+              "name": "python",
+              "status": "ok",
+              "version": "3.12.14",
+              "required": "3.12"
+            },
+            {
+              "name": "core_packages",
+              "status": "ok",
+              "missing": [],
+              "mismatched": []
+            },
+            {
+              "name": "frontend",
+              "status": "ok",
+              "local_assets": 2
+            },
+            {
+              "name": "database",
+              "status": "ok",
+              "kind": "sqlite",
+              "schema": "0003",
+              "quick_check": "ok",
+              "read_only": true
+            },
+            {
+              "name": "ml_packages",
+              "status": "ok",
+              "missing": [],
+              "mismatched": []
+            },
+            {
+              "name": "local_model",
+              "status": "ok",
+              "weight_files": 1,
+              "inference_checked": false
+            },
+            {
+              "name": "local_adapter",
+              "status": "ok",
+              "weight_files": 1,
+              "inference_checked": false
+            },
+            {
+              "name": "embedding_model",
+              "status": "ok",
+              "weight_files": 1,
+              "inference_checked": false
+            },
+            {
+              "name": "ocr",
+              "status": "ok",
+              "available_language_count": 125,
+              "required": [
+                "eng",
+                "kor"
+              ],
+              "recognition_checked": false
+            }
+          ]
+        },
+        "database_files_and_hashes_unchanged": true
+      }
+    },
+    "passed": true
+  },
+  "source_bounds": {
+    "synthetic": true,
+    "actual_qwen_e5": true,
+    "purpose": "Source-boundary development checks, not production latency.",
+    "source_commit": "38f54796a0f690f019cc215d3c7a25bc5b5c399e",
+    "source_worktree_dirty": false,
+    "runtime_files_sha256": {
+      "api.py": "66884941a8c2655f6eccf8610dbc302e28c9b37d4bf8eefe032dd5f236bae5d9",
+      "ai_routes.py": "3c97b528ecb56f748517ebcd2be53532952a3774d6634832e0b3a73a95d76578",
+      "modeling.py": "0aa6975db27e674c7a4ebec1d19363ce923accd000177bc62f48ce34930b26b2",
+      "documents.py": "5a3ce161d02bd06b69ab1f88d0be71bf1a135c92870517c61390b3306b468332",
+      "ocr.py": "227c006251d0cf450e338959b7a176e77d0b5570f11202d525278fd3e3ebb249",
+      "ocr_reviews.py": "a562aefb3d2f03e25b500b90f48568826e7424c928901237816d51d568e62e67",
+      "store.py": "34a4f046e21042b3512af8b9a9a98d2fe1843bcbd1172e98dd13c2bb54f73fd1",
+      "manage.py": "d258d9d9fa005889364b6776296c778663cc605e3fcd8507cef8ccfa71e4573e",
+      "clause_links.py": "53f2b5d05f168d8e61654725b796f2adedabbc6d4e446882b83b0de86fc0b3da",
+      "evidence.py": "96d04eb61ef4c8026fe5cd55d97aa8ed9cd1ef74c73c4e853f7027859e70785b",
+      "ml.py": "15c14fe5ed5ba663ba9c2bcd8b88c17db6a3ad8465b5a5194509c31b6d9a22dd",
+      "deadlines.py": "f9eb67c2cd6d6c6c6ae3c3a9f05135a9b16beb05e71e4951dac1e9cfcccacb5d",
+      "calendar_export.py": "549314131b22ae566a47271baba47076e50725aef478d4e0a32d7cb48c7bfe1d",
+      "security.py": "dd9f857a0be279d1278de3888eee9639f0361c2aa79788afe69a2ac7b6c1263d",
+      "sqlite_snapshot.py": "0d1598cd745d5fc119ac79e47e1d7fef5096afe9c56d6fab1bc0cc0b1d24011b"
+    },
+    "harness_sha256": "5ff6300b4d7e73f446466980f452c6522ec3c44d3da62077c0aec1c97b3eb152",
+    "cases": [
+      {
+        "case": "400_actor_control",
+        "paragraphs": 400,
+        "selected_text_characters": 11600,
+        "status": 200,
+        "expected_status": 200,
+        "retrieved_ids": [
+          1,
+          44,
+          156,
+          380
+        ],
+        "seconds": 16.066,
+        "body": {
+          "answer": "2098-04-17까지",
+          "refs": [
+            {
+              "id": 1,
+              "text": "갑은 2098-04-17까지 설비 보고서를 제출한다.",
+              "page": null,
+              "box": null
+            }
+          ],
+          "verified_answer": true
+        },
+        "expected_quote": "2098-04-17까지",
+        "correct": true
+      },
+      {
+        "case": "400_last_explicit_denial",
+        "paragraphs": 400,
+        "selected_text_characters": 11591,
+        "status": 200,
+        "expected_status": 200,
+        "retrieved_ids": [
+          400,
+          1,
+          100,
+          380
+        ],
+        "seconds": 6.046,
+        "body": {
+          "answer": "기한을 확정할 수 없습니다. 관련 원문의 기한·조건·예외를 함께 확인하세요.",
+          "refs": [
+            {
+              "id": 1,
+              "text": "갑은 2098-04-17까지 설비 보고서를 제출한다.",
+              "page": null,
+              "box": null
+            },
+            {
+              "id": 400,
+              "text": "갑은 설비 보고서 제출 의무가 없다.",
+              "page": null,
+              "box": null
+            }
+          ],
+          "verified_answer": false
+        },
+        "expected_quote": "",
+        "correct": true
+      },
+      {
+        "case": "401_paragraphs_rejected",
+        "paragraphs": 401,
+        "selected_text_characters": 11608,
+        "status": 422,
+        "expected_status": 422,
+        "retrieved_ids": [],
+        "seconds": 0.007,
+        "body": {
+          "detail": "현재 모델 작업은 문단 400개와 원문 150,000자까지 지원합니다."
+        },
+        "correct": true
+      },
+      {
+        "case": "150000_characters",
+        "paragraphs": 2,
+        "selected_text_characters": 150000,
+        "status": 200,
+        "expected_status": 200,
+        "retrieved_ids": [
+          1,
+          2
+        ],
+        "seconds": 2.05,
+        "body": {
+          "answer": "2098-04-17까지",
+          "refs": [
+            {
+              "id": 1,
+              "text": "갑은 2098-04-17까지 설비 보고서를 제출한다.",
+              "page": null,
+              "box": null
+            }
+          ],
+          "verified_answer": true
+        },
+        "expected_quote": "2098-04-17까지",
+        "correct": true
+      },
+      {
+        "case": "150001_characters_rejected",
+        "paragraphs": 2,
+        "selected_text_characters": 150001,
+        "status": 422,
+        "expected_status": 422,
+        "retrieved_ids": [],
+        "seconds": 0.007,
+        "body": {
+          "detail": "현재 모델 작업은 문단 400개와 원문 150,000자까지 지원합니다."
+        },
+        "correct": true
+      }
+    ],
+    "passed": true,
+    "temporary_data_removed": true
+  },
+  "source_bounds_provenance": {
+    "raw_runtime_and_harness_hashes_match_frozen_source": true,
+    "runtime_files_differing_from_final_after_crlf_normalization": [],
+    "runtime_files_matching_final": 15,
+    "runtime_file_count": 15
+  },
+  "final_code_scope_lifecycle": {
+    "report": {
+      "synthetic": true,
+      "actual_qwen_e5": true,
+      "synthetic_ocr_metadata": true,
+      "purpose": "Query/cache lifecycle, not Tesseract accuracy or independent contract accuracy.",
+      "requested_cycles": 500,
+      "max_seconds": 3000,
+      "completed_cycles": 500,
+      "queries": 4000,
+      "verified_citations": 1500,
+      "guarded_abstentions": 2500,
+      "saved_corrections": 2000,
+      "stale_correction_rejections": 500,
+      "unauthorized_queries": 500,
+      "duplicate_version_reuses": 500,
+      "deleted_contracts": 500,
+      "records": [
+        {
+          "cycle": 1,
+          "rss_mib": 2664.02,
+          "handles": 433
+        },
+        {
+          "cycle": 10,
+          "rss_mib": 2664.5,
+          "handles": 430
+        },
+        {
+          "cycle": 20,
+          "rss_mib": 2665.96,
+          "handles": 430
+        },
+        {
+          "cycle": 30,
+          "rss_mib": 2664.63,
+          "handles": 422
+        },
+        {
+          "cycle": 40,
+          "rss_mib": 2666.3,
+          "handles": 422
+        },
+        {
+          "cycle": 50,
+          "rss_mib": 2664.91,
+          "handles": 422
+        },
+        {
+          "cycle": 60,
+          "rss_mib": 2664.71,
+          "handles": 422
+        },
+        {
+          "cycle": 70,
+          "rss_mib": 2664.93,
+          "handles": 421
+        },
+        {
+          "cycle": 80,
+          "rss_mib": 2665.21,
+          "handles": 421
+        },
+        {
+          "cycle": 90,
+          "rss_mib": 2665.77,
+          "handles": 421
+        },
+        {
+          "cycle": 100,
+          "rss_mib": 2664.62,
+          "handles": 421
+        },
+        {
+          "cycle": 110,
+          "rss_mib": 2666.1,
+          "handles": 421
+        },
+        {
+          "cycle": 120,
+          "rss_mib": 2664.83,
+          "handles": 421
+        },
+        {
+          "cycle": 130,
+          "rss_mib": 2664.39,
+          "handles": 421
+        },
+        {
+          "cycle": 140,
+          "rss_mib": 2663.84,
+          "handles": 421
+        },
+        {
+          "cycle": 150,
+          "rss_mib": 2665.76,
+          "handles": 421
+        },
+        {
+          "cycle": 160,
+          "rss_mib": 2666.13,
+          "handles": 421
+        },
+        {
+          "cycle": 170,
+          "rss_mib": 2664.47,
+          "handles": 421
+        },
+        {
+          "cycle": 180,
+          "rss_mib": 2666.69,
+          "handles": 421
+        },
+        {
+          "cycle": 190,
+          "rss_mib": 2665.01,
+          "handles": 421
+        },
+        {
+          "cycle": 200,
+          "rss_mib": 2664.66,
+          "handles": 421
+        },
+        {
+          "cycle": 210,
+          "rss_mib": 2664.74,
+          "handles": 421
+        },
+        {
+          "cycle": 220,
+          "rss_mib": 2665.19,
+          "handles": 421
+        },
+        {
+          "cycle": 230,
+          "rss_mib": 2666.56,
+          "handles": 421
+        },
+        {
+          "cycle": 240,
+          "rss_mib": 2664.59,
+          "handles": 421
+        },
+        {
+          "cycle": 250,
+          "rss_mib": 2666.79,
+          "handles": 421
+        },
+        {
+          "cycle": 260,
+          "rss_mib": 2665.14,
+          "handles": 421
+        },
+        {
+          "cycle": 270,
+          "rss_mib": 2664.78,
+          "handles": 421
+        },
+        {
+          "cycle": 280,
+          "rss_mib": 2665.08,
+          "handles": 421
+        },
+        {
+          "cycle": 290,
+          "rss_mib": 2665.28,
+          "handles": 421
+        },
+        {
+          "cycle": 300,
+          "rss_mib": 2666.57,
+          "handles": 421
+        },
+        {
+          "cycle": 310,
+          "rss_mib": 2664.55,
+          "handles": 422
+        },
+        {
+          "cycle": 320,
+          "rss_mib": 2666.93,
+          "handles": 421
+        },
+        {
+          "cycle": 330,
+          "rss_mib": 2665.11,
+          "handles": 421
+        },
+        {
+          "cycle": 340,
+          "rss_mib": 2664.83,
+          "handles": 421
+        },
+        {
+          "cycle": 350,
+          "rss_mib": 2665.88,
+          "handles": 421
+        },
+        {
+          "cycle": 360,
+          "rss_mib": 2665.52,
+          "handles": 421
+        },
+        {
+          "cycle": 370,
+          "rss_mib": 2666.65,
+          "handles": 421
+        },
+        {
+          "cycle": 380,
+          "rss_mib": 2664.69,
+          "handles": 421
+        },
+        {
+          "cycle": 390,
+          "rss_mib": 2664.86,
+          "handles": 421
+        },
+        {
+          "cycle": 400,
+          "rss_mib": 2664.81,
+          "handles": 421
+        },
+        {
+          "cycle": 410,
+          "rss_mib": 2664.93,
+          "handles": 421
+        },
+        {
+          "cycle": 420,
+          "rss_mib": 2665.98,
+          "handles": 421
+        },
+        {
+          "cycle": 430,
+          "rss_mib": 2668.98,
+          "handles": 421
+        },
+        {
+          "cycle": 440,
+          "rss_mib": 2670.35,
+          "handles": 421
+        },
+        {
+          "cycle": 450,
+          "rss_mib": 2668.46,
+          "handles": 421
+        },
+        {
+          "cycle": 460,
+          "rss_mib": 2668.59,
+          "handles": 421
+        },
+        {
+          "cycle": 470,
+          "rss_mib": 2668.77,
+          "handles": 422
+        },
+        {
+          "cycle": 480,
+          "rss_mib": 2668.72,
+          "handles": 421
+        },
+        {
+          "cycle": 490,
+          "rss_mib": 2670.12,
+          "handles": 421
+        },
+        {
+          "cycle": 500,
+          "rss_mib": 2668.73,
+          "handles": 422
+        }
+      ],
+      "passed": true,
+      "source_commit": "38f54796a0f690f019cc215d3c7a25bc5b5c399e",
+      "source_worktree_dirty": false,
+      "runtime_files_sha256": {
+        "api.py": "66884941a8c2655f6eccf8610dbc302e28c9b37d4bf8eefe032dd5f236bae5d9",
+        "ai_routes.py": "3c97b528ecb56f748517ebcd2be53532952a3774d6634832e0b3a73a95d76578",
+        "modeling.py": "0aa6975db27e674c7a4ebec1d19363ce923accd000177bc62f48ce34930b26b2",
+        "documents.py": "5a3ce161d02bd06b69ab1f88d0be71bf1a135c92870517c61390b3306b468332",
+        "ocr.py": "227c006251d0cf450e338959b7a176e77d0b5570f11202d525278fd3e3ebb249",
+        "ocr_reviews.py": "a562aefb3d2f03e25b500b90f48568826e7424c928901237816d51d568e62e67",
+        "store.py": "34a4f046e21042b3512af8b9a9a98d2fe1843bcbd1172e98dd13c2bb54f73fd1",
+        "manage.py": "d258d9d9fa005889364b6776296c778663cc605e3fcd8507cef8ccfa71e4573e",
+        "clause_links.py": "53f2b5d05f168d8e61654725b796f2adedabbc6d4e446882b83b0de86fc0b3da",
+        "evidence.py": "96d04eb61ef4c8026fe5cd55d97aa8ed9cd1ef74c73c4e853f7027859e70785b",
+        "ml.py": "15c14fe5ed5ba663ba9c2bcd8b88c17db6a3ad8465b5a5194509c31b6d9a22dd",
+        "deadlines.py": "f9eb67c2cd6d6c6c6ae3c3a9f05135a9b16beb05e71e4951dac1e9cfcccacb5d",
+        "calendar_export.py": "549314131b22ae566a47271baba47076e50725aef478d4e0a32d7cb48c7bfe1d",
+        "security.py": "dd9f857a0be279d1278de3888eee9639f0361c2aa79788afe69a2ac7b6c1263d",
+        "sqlite_snapshot.py": "0d1598cd745d5fc119ac79e47e1d7fef5096afe9c56d6fab1bc0cc0b1d24011b"
+      },
+      "harness_sha256": "71a5cf8f52f62c03a457b313f3eac6decca95f555174105498227525c0c7a0ed",
+      "elapsed_seconds": 1863.481,
+      "stop_reason": "cycle_limit",
+      "distinct_contract_ids": 1,
+      "identifier_reuse_cycles": 499,
+      "dates_changed_each_cycle": true,
+      "remaining_contracts_collections": 0,
+      "temporary_stores_removed": true,
+      "resources_after_cleanup": {
+        "rss_mib": 2666.08,
+        "handles": 409
+      }
+    },
+    "source_provenance": {
+      "raw_runtime_and_harness_hashes_match_frozen_source": true,
+      "runtime_files_differing_from_final_after_crlf_normalization": [],
+      "runtime_files_matching_final": 15,
+      "runtime_file_count": 15
+    }
+  },
+  "final_code_analysis_lifecycle": {
+    "report": {
+      "synthetic": true,
+      "real_local_models": true,
+      "synthetic_ocr_metadata": true,
+      "purpose": "Repeated lifecycle/resource stability, not extraction or enterprise-contract accuracy.",
+      "requested_cycles": 1000,
+      "max_seconds": 4200,
+      "threads": 4,
+      "torch": "2.9.1+cpu",
+      "device": "cpu",
+      "model": "C:\\Users\\Student\\Documents\\Codex\\2026-11-24\\github-main-handoff-md-sqlite-https\\work\\contract-manager\\runs\\models\\qwen",
+      "adapter": "evaluation\\adapter-qwen-ko-v3",
+      "embedding": "C:\\Users\\Student\\Documents\\Codex\\2026-11-24\\github-main-handoff-md-sqlite-https\\work\\contract-manager\\runs\\models\\e5",
+      "query_abstentions": 0,
+      "completed_cycles": 402,
+      "retained_contract_limit": 50,
+      "peak_live_contracts": 51,
+      "deleted_contracts": 402,
+      "version_replacement_enabled": true,
+      "version_replacement_cycles": 402,
+      "replacement_review_retry_cycles": 402,
+      "source_commit": "38f54796a0f690f019cc215d3c7a25bc5b5c399e",
+      "source_worktree_dirty": false,
+      "runtime_files_sha256": {
+        "api.py": "66884941a8c2655f6eccf8610dbc302e28c9b37d4bf8eefe032dd5f236bae5d9",
+        "ai_routes.py": "3c97b528ecb56f748517ebcd2be53532952a3774d6634832e0b3a73a95d76578",
+        "modeling.py": "0aa6975db27e674c7a4ebec1d19363ce923accd000177bc62f48ce34930b26b2",
+        "documents.py": "5a3ce161d02bd06b69ab1f88d0be71bf1a135c92870517c61390b3306b468332",
+        "ocr.py": "227c006251d0cf450e338959b7a176e77d0b5570f11202d525278fd3e3ebb249",
+        "ocr_reviews.py": "a562aefb3d2f03e25b500b90f48568826e7424c928901237816d51d568e62e67",
+        "store.py": "34a4f046e21042b3512af8b9a9a98d2fe1843bcbd1172e98dd13c2bb54f73fd1",
+        "manage.py": "d258d9d9fa005889364b6776296c778663cc605e3fcd8507cef8ccfa71e4573e",
+        "clause_links.py": "53f2b5d05f168d8e61654725b796f2adedabbc6d4e446882b83b0de86fc0b3da",
+        "evidence.py": "96d04eb61ef4c8026fe5cd55d97aa8ed9cd1ef74c73c4e853f7027859e70785b",
+        "ml.py": "15c14fe5ed5ba663ba9c2bcd8b88c17db6a3ad8465b5a5194509c31b6d9a22dd",
+        "deadlines.py": "f9eb67c2cd6d6c6c6ae3c3a9f05135a9b16beb05e71e4951dac1e9cfcccacb5d",
+        "calendar_export.py": "549314131b22ae566a47271baba47076e50725aef478d4e0a32d7cb48c7bfe1d",
+        "security.py": "dd9f857a0be279d1278de3888eee9639f0361c2aa79788afe69a2ac7b6c1263d",
+        "sqlite_snapshot.py": "0d1598cd745d5fc119ac79e47e1d7fef5096afe9c56d6fab1bc0cc0b1d24011b"
+      },
+      "harness_sha256": "4bc6ea5ea57e525488dc60a5829a61dcdd96b3b0de56b15e27909e96d15c9116",
+      "resources_before_models": {
+        "rss_mib": 287.3,
+        "handles": 360
+      },
+      "records": [
+        {
+          "cycle": 1,
+          "live_contracts": 1,
+          "cycle_seconds": 31.769,
+          "rss_mib": 2665.59,
+          "handles": 433
+        },
+        {
+          "cycle": 10,
+          "live_contracts": 10,
+          "cycle_seconds": 23.224,
+          "rss_mib": 2667.19,
+          "handles": 422
+        },
+        {
+          "cycle": 20,
+          "live_contracts": 20,
+          "cycle_seconds": 15.633,
+          "rss_mib": 2666.43,
+          "handles": 421
+        },
+        {
+          "cycle": 30,
+          "live_contracts": 30,
+          "cycle_seconds": 21.444,
+          "rss_mib": 2666.82,
+          "handles": 421
+        },
+        {
+          "cycle": 40,
+          "live_contracts": 40,
+          "cycle_seconds": 22.124,
+          "rss_mib": 2670.91,
+          "handles": 421
+        },
+        {
+          "cycle": 50,
+          "live_contracts": 50,
+          "cycle_seconds": 13.23,
+          "rss_mib": 2670.6,
+          "handles": 421
+        },
+        {
+          "cycle": 60,
+          "live_contracts": 50,
+          "cycle_seconds": 13.517,
+          "rss_mib": 2672.57,
+          "handles": 421
+        },
+        {
+          "cycle": 70,
+          "live_contracts": 50,
+          "cycle_seconds": 13.151,
+          "rss_mib": 2672.06,
+          "handles": 421
+        },
+        {
+          "cycle": 80,
+          "live_contracts": 50,
+          "cycle_seconds": 11.656,
+          "rss_mib": 2671.81,
+          "handles": 421
+        },
+        {
+          "cycle": 90,
+          "live_contracts": 50,
+          "cycle_seconds": 11.285,
+          "rss_mib": 2672.08,
+          "handles": 421
+        },
+        {
+          "cycle": 100,
+          "live_contracts": 50,
+          "cycle_seconds": 10.822,
+          "rss_mib": 2675.75,
+          "handles": 421
+        },
+        {
+          "cycle": 110,
+          "live_contracts": 50,
+          "cycle_seconds": 10.613,
+          "rss_mib": 2675.11,
+          "handles": 421
+        },
+        {
+          "cycle": 120,
+          "live_contracts": 50,
+          "cycle_seconds": 10.983,
+          "rss_mib": 2675.63,
+          "handles": 421
+        },
+        {
+          "cycle": 130,
+          "live_contracts": 50,
+          "cycle_seconds": 9.546,
+          "rss_mib": 2675.05,
+          "handles": 421
+        },
+        {
+          "cycle": 140,
+          "live_contracts": 50,
+          "cycle_seconds": 9.173,
+          "rss_mib": 2675.58,
+          "handles": 421
+        },
+        {
+          "cycle": 150,
+          "live_contracts": 50,
+          "cycle_seconds": 9.508,
+          "rss_mib": 2675.51,
+          "handles": 421
+        },
+        {
+          "cycle": 160,
+          "live_contracts": 50,
+          "cycle_seconds": 9.277,
+          "rss_mib": 2675.18,
+          "handles": 421
+        },
+        {
+          "cycle": 170,
+          "live_contracts": 50,
+          "cycle_seconds": 6.637,
+          "rss_mib": 2676.55,
+          "handles": 421
+        },
+        {
+          "cycle": 180,
+          "live_contracts": 50,
+          "cycle_seconds": 6.661,
+          "rss_mib": 2675.55,
+          "handles": 422
+        },
+        {
+          "cycle": 190,
+          "live_contracts": 50,
+          "cycle_seconds": 6.473,
+          "rss_mib": 2690.94,
+          "handles": 422
+        },
+        {
+          "cycle": 200,
+          "live_contracts": 50,
+          "cycle_seconds": 6.511,
+          "rss_mib": 2690.41,
+          "handles": 421
+        },
+        {
+          "cycle": 210,
+          "live_contracts": 50,
+          "cycle_seconds": 6.223,
+          "rss_mib": 2690.14,
+          "handles": 421
+        },
+        {
+          "cycle": 220,
+          "live_contracts": 50,
+          "cycle_seconds": 6.29,
+          "rss_mib": 2676.37,
+          "handles": 421
+        },
+        {
+          "cycle": 230,
+          "live_contracts": 50,
+          "cycle_seconds": 6.464,
+          "rss_mib": 2675.95,
+          "handles": 421
+        },
+        {
+          "cycle": 240,
+          "live_contracts": 50,
+          "cycle_seconds": 6.098,
+          "rss_mib": 2675.61,
+          "handles": 421
+        },
+        {
+          "cycle": 250,
+          "live_contracts": 50,
+          "cycle_seconds": 6.209,
+          "rss_mib": 2675.77,
+          "handles": 422
+        },
+        {
+          "cycle": 260,
+          "live_contracts": 50,
+          "cycle_seconds": 6.2,
+          "rss_mib": 2675.31,
+          "handles": 421
+        },
+        {
+          "cycle": 270,
+          "live_contracts": 50,
+          "cycle_seconds": 6.485,
+          "rss_mib": 2674.93,
+          "handles": 421
+        },
+        {
+          "cycle": 280,
+          "live_contracts": 50,
+          "cycle_seconds": 7.78,
+          "rss_mib": 2676.48,
+          "handles": 421
+        },
+        {
+          "cycle": 290,
+          "live_contracts": 50,
+          "cycle_seconds": 9.837,
+          "rss_mib": 2675.28,
+          "handles": 422
+        },
+        {
+          "cycle": 300,
+          "live_contracts": 50,
+          "cycle_seconds": 11.289,
+          "rss_mib": 2675.58,
+          "handles": 421
+        },
+        {
+          "cycle": 310,
+          "live_contracts": 50,
+          "cycle_seconds": 11.117,
+          "rss_mib": 2676.0,
+          "handles": 421
+        },
+        {
+          "cycle": 320,
+          "live_contracts": 50,
+          "cycle_seconds": 11.4,
+          "rss_mib": 2675.23,
+          "handles": 422
+        },
+        {
+          "cycle": 330,
+          "live_contracts": 50,
+          "cycle_seconds": 11.224,
+          "rss_mib": 2676.55,
+          "handles": 421
+        },
+        {
+          "cycle": 340,
+          "live_contracts": 50,
+          "cycle_seconds": 11.267,
+          "rss_mib": 2675.56,
+          "handles": 421
+        },
+        {
+          "cycle": 350,
+          "live_contracts": 50,
+          "cycle_seconds": 11.392,
+          "rss_mib": 2454.0,
+          "handles": 421
+        },
+        {
+          "cycle": 360,
+          "live_contracts": 50,
+          "cycle_seconds": 11.233,
+          "rss_mib": 2453.31,
+          "handles": 421
+        },
+        {
+          "cycle": 370,
+          "live_contracts": 50,
+          "cycle_seconds": 11.118,
+          "rss_mib": 2453.54,
+          "handles": 421
+        },
+        {
+          "cycle": 380,
+          "live_contracts": 50,
+          "cycle_seconds": 11.088,
+          "rss_mib": 2376.46,
+          "handles": 421
+        },
+        {
+          "cycle": 390,
+          "live_contracts": 50,
+          "cycle_seconds": 11.227,
+          "rss_mib": 2377.73,
+          "handles": 422
+        },
+        {
+          "cycle": 400,
+          "live_contracts": 50,
+          "cycle_seconds": 4.981,
+          "rss_mib": 2399.61,
+          "handles": 421
+        },
+        {
+          "cycle": 402,
+          "rss_mib": 2392.34,
+          "handles": 421
+        }
+      ],
+      "passed": true,
+      "elapsed_seconds": 4202.564,
+      "stop_reason": "time_limit",
+      "distinct_contract_ids": 402,
+      "remaining_contracts_collections_checkpoints": 0,
+      "temporary_stores_removed": true,
+      "resources_after_cleanup": {
+        "rss_mib": 2374.88,
+        "handles": 403
+      },
+      "sampled_peak_rss_mib": 2690.94,
+      "sampled_peak_handles": 433
+    },
+    "source_provenance": {
+      "raw_runtime_and_harness_hashes_match_frozen_source": true,
+      "runtime_files_differing_from_final_after_crlf_normalization": [],
+      "runtime_files_matching_final": 15,
+      "runtime_file_count": 15
+    }
+  },
+  "earlier_code_long_runs": [
+    {
+      "report": {
+        "synthetic": true,
+        "real_local_models": true,
+        "synthetic_ocr_metadata": true,
+        "purpose": "Repeated lifecycle/resource stability, not extraction or enterprise-contract accuracy.",
+        "requested_cycles": 1000,
+        "max_seconds": 7200,
+        "threads": 4,
+        "torch": "2.9.1+cpu",
+        "device": "cpu",
+        "model": "C:\\Users\\Student\\Documents\\Codex\\2026-11-24\\github-main-handoff-md-sqlite-https\\work\\contract-manager\\runs\\models\\qwen",
+        "adapter": "evaluation\\adapter-qwen-ko-v3",
+        "embedding": "C:\\Users\\Student\\Documents\\Codex\\2026-11-24\\github-main-handoff-md-sqlite-https\\work\\contract-manager\\runs\\models\\e5",
+        "query_abstentions": 0,
+        "completed_cycles": 843,
+        "retained_contract_limit": 50,
+        "peak_live_contracts": 51,
+        "deleted_contracts": 843,
+        "version_replacement_enabled": true,
+        "version_replacement_cycles": 843,
+        "replacement_review_retry_cycles": 843,
+        "source_commit": "37aa4dfeda93e765a84647671c92792e5f32eecf",
+        "source_worktree_dirty": false,
+        "runtime_files_sha256": {
+          "api.py": "66884941a8c2655f6eccf8610dbc302e28c9b37d4bf8eefe032dd5f236bae5d9",
+          "ai_routes.py": "3c97b528ecb56f748517ebcd2be53532952a3774d6634832e0b3a73a95d76578",
+          "modeling.py": "0aa6975db27e674c7a4ebec1d19363ce923accd000177bc62f48ce34930b26b2",
+          "documents.py": "5a3ce161d02bd06b69ab1f88d0be71bf1a135c92870517c61390b3306b468332",
+          "ocr.py": "227c006251d0cf450e338959b7a176e77d0b5570f11202d525278fd3e3ebb249",
+          "ocr_reviews.py": "a562aefb3d2f03e25b500b90f48568826e7424c928901237816d51d568e62e67",
+          "store.py": "34a4f046e21042b3512af8b9a9a98d2fe1843bcbd1172e98dd13c2bb54f73fd1",
+          "manage.py": "d258d9d9fa005889364b6776296c778663cc605e3fcd8507cef8ccfa71e4573e",
+          "clause_links.py": "53f2b5d05f168d8e61654725b796f2adedabbc6d4e446882b83b0de86fc0b3da",
+          "evidence.py": "1ce58e61f66db8c80181cf8d65c02bcded1943a8051ffa96cdf728596709a8ce",
+          "ml.py": "15c14fe5ed5ba663ba9c2bcd8b88c17db6a3ad8465b5a5194509c31b6d9a22dd",
+          "deadlines.py": "f9eb67c2cd6d6c6c6ae3c3a9f05135a9b16beb05e71e4951dac1e9cfcccacb5d",
+          "calendar_export.py": "549314131b22ae566a47271baba47076e50725aef478d4e0a32d7cb48c7bfe1d",
+          "security.py": "dd9f857a0be279d1278de3888eee9639f0361c2aa79788afe69a2ac7b6c1263d",
+          "sqlite_snapshot.py": "714da33aae7dd77923ac2ee16583adfc1b7275e11fc5b0e7c29a6c5c97bf5553"
+        },
+        "harness_sha256": "4bc6ea5ea57e525488dc60a5829a61dcdd96b3b0de56b15e27909e96d15c9116",
+        "resources_before_models": {
+          "rss_mib": 295.2,
+          "handles": 380
+        },
+        "records": [
+          {
+            "cycle": 1,
+            "live_contracts": 1,
+            "cycle_seconds": 7.478,
+            "rss_mib": 2683.89,
+            "handles": 453
+          },
+          {
+            "cycle": 10,
+            "live_contracts": 10,
+            "cycle_seconds": 4.691,
+            "rss_mib": 2685.08,
+            "handles": 453
+          },
+          {
+            "cycle": 20,
+            "live_contracts": 20,
+            "cycle_seconds": 4.549,
+            "rss_mib": 2684.6,
+            "handles": 450
+          },
+          {
+            "cycle": 30,
+            "live_contracts": 30,
+            "cycle_seconds": 4.719,
+            "rss_mib": 2685.52,
+            "handles": 442
+          },
+          {
+            "cycle": 40,
+            "live_contracts": 40,
+            "cycle_seconds": 4.662,
+            "rss_mib": 2685.78,
+            "handles": 442
+          },
+          {
+            "cycle": 50,
+            "live_contracts": 50,
+            "cycle_seconds": 4.64,
+            "rss_mib": 2686.07,
+            "handles": 442
+          },
+          {
+            "cycle": 60,
+            "live_contracts": 50,
+            "cycle_seconds": 4.835,
+            "rss_mib": 2689.62,
+            "handles": 442
+          },
+          {
+            "cycle": 70,
+            "live_contracts": 50,
+            "cycle_seconds": 4.736,
+            "rss_mib": 2690.68,
+            "handles": 442
+          },
+          {
+            "cycle": 80,
+            "live_contracts": 50,
+            "cycle_seconds": 4.875,
+            "rss_mib": 2689.29,
+            "handles": 441
+          },
+          {
+            "cycle": 90,
+            "live_contracts": 50,
+            "cycle_seconds": 4.679,
+            "rss_mib": 2690.39,
+            "handles": 442
+          },
+          {
+            "cycle": 100,
+            "live_contracts": 50,
+            "cycle_seconds": 4.781,
+            "rss_mib": 2693.1,
+            "handles": 441
+          },
+          {
+            "cycle": 110,
+            "live_contracts": 50,
+            "cycle_seconds": 4.752,
+            "rss_mib": 2695.13,
+            "handles": 441
+          },
+          {
+            "cycle": 120,
+            "live_contracts": 50,
+            "cycle_seconds": 5.112,
+            "rss_mib": 2694.0,
+            "handles": 441
+          },
+          {
+            "cycle": 130,
+            "live_contracts": 50,
+            "cycle_seconds": 4.808,
+            "rss_mib": 2694.4,
+            "handles": 441
+          },
+          {
+            "cycle": 140,
+            "live_contracts": 50,
+            "cycle_seconds": 4.755,
+            "rss_mib": 2693.3,
+            "handles": 441
+          },
+          {
+            "cycle": 150,
+            "live_contracts": 50,
+            "cycle_seconds": 4.898,
+            "rss_mib": 2694.39,
+            "handles": 441
+          },
+          {
+            "cycle": 160,
+            "live_contracts": 50,
+            "cycle_seconds": 4.749,
+            "rss_mib": 2691.91,
+            "handles": 441
+          },
+          {
+            "cycle": 170,
+            "live_contracts": 50,
+            "cycle_seconds": 4.922,
+            "rss_mib": 2694.42,
+            "handles": 441
+          },
+          {
+            "cycle": 180,
+            "live_contracts": 50,
+            "cycle_seconds": 4.916,
+            "rss_mib": 2693.53,
+            "handles": 441
+          },
+          {
+            "cycle": 190,
+            "live_contracts": 50,
+            "cycle_seconds": 4.913,
+            "rss_mib": 2693.2,
+            "handles": 441
+          },
+          {
+            "cycle": 200,
+            "live_contracts": 50,
+            "cycle_seconds": 6.996,
+            "rss_mib": 2693.91,
+            "handles": 441
+          },
+          {
+            "cycle": 210,
+            "live_contracts": 50,
+            "cycle_seconds": 5.885,
+            "rss_mib": 2677.79,
+            "handles": 441
+          },
+          {
+            "cycle": 220,
+            "live_contracts": 50,
+            "cycle_seconds": 5.903,
+            "rss_mib": 2678.48,
+            "handles": 441
+          },
+          {
+            "cycle": 230,
+            "live_contracts": 50,
+            "cycle_seconds": 6.366,
+            "rss_mib": 2679.92,
+            "handles": 441
+          },
+          {
+            "cycle": 240,
+            "live_contracts": 50,
+            "cycle_seconds": 6.411,
+            "rss_mib": 2694.81,
+            "handles": 442
+          },
+          {
+            "cycle": 250,
+            "live_contracts": 50,
+            "cycle_seconds": 11.215,
+            "rss_mib": 2678.26,
+            "handles": 441
+          },
+          {
+            "cycle": 260,
+            "live_contracts": 50,
+            "cycle_seconds": 8.658,
+            "rss_mib": 2678.46,
+            "handles": 441
+          },
+          {
+            "cycle": 270,
+            "live_contracts": 50,
+            "cycle_seconds": 8.67,
+            "rss_mib": 2678.14,
+            "handles": 441
+          },
+          {
+            "cycle": 280,
+            "live_contracts": 50,
+            "cycle_seconds": 9.634,
+            "rss_mib": 2679.11,
+            "handles": 441
+          },
+          {
+            "cycle": 290,
+            "live_contracts": 50,
+            "cycle_seconds": 11.192,
+            "rss_mib": 2679.14,
+            "handles": 441
+          },
+          {
+            "cycle": 300,
+            "live_contracts": 50,
+            "cycle_seconds": 8.272,
+            "rss_mib": 2678.87,
+            "handles": 441
+          },
+          {
+            "cycle": 310,
+            "live_contracts": 50,
+            "cycle_seconds": 9.928,
+            "rss_mib": 2679.0,
+            "handles": 441
+          },
+          {
+            "cycle": 320,
+            "live_contracts": 50,
+            "cycle_seconds": 9.122,
+            "rss_mib": 2678.88,
+            "handles": 441
+          },
+          {
+            "cycle": 330,
+            "live_contracts": 50,
+            "cycle_seconds": 9.516,
+            "rss_mib": 2678.69,
+            "handles": 441
+          },
+          {
+            "cycle": 340,
+            "live_contracts": 50,
+            "cycle_seconds": 9.119,
+            "rss_mib": 2693.88,
+            "handles": 441
+          },
+          {
+            "cycle": 350,
+            "live_contracts": 50,
+            "cycle_seconds": 9.906,
+            "rss_mib": 2678.76,
+            "handles": 441
+          },
+          {
+            "cycle": 360,
+            "live_contracts": 50,
+            "cycle_seconds": 10.563,
+            "rss_mib": 2420.55,
+            "handles": 441
+          },
+          {
+            "cycle": 370,
+            "live_contracts": 50,
+            "cycle_seconds": 9.593,
+            "rss_mib": 2419.88,
+            "handles": 441
+          },
+          {
+            "cycle": 380,
+            "live_contracts": 50,
+            "cycle_seconds": 9.398,
+            "rss_mib": 2435.33,
+            "handles": 441
+          },
+          {
+            "cycle": 390,
+            "live_contracts": 50,
+            "cycle_seconds": 8.357,
+            "rss_mib": 2360.56,
+            "handles": 441
+          },
+          {
+            "cycle": 400,
+            "live_contracts": 50,
+            "cycle_seconds": 8.324,
+            "rss_mib": 2360.68,
+            "handles": 441
+          },
+          {
+            "cycle": 410,
+            "live_contracts": 50,
+            "cycle_seconds": 8.085,
+            "rss_mib": 2360.39,
+            "handles": 441
+          },
+          {
+            "cycle": 420,
+            "live_contracts": 50,
+            "cycle_seconds": 8.224,
+            "rss_mib": 2339.62,
+            "handles": 441
+          },
+          {
+            "cycle": 430,
+            "live_contracts": 50,
+            "cycle_seconds": 11.341,
+            "rss_mib": 2338.65,
+            "handles": 441
+          },
+          {
+            "cycle": 440,
+            "live_contracts": 50,
+            "cycle_seconds": 8.582,
+            "rss_mib": 2339.79,
+            "handles": 441
+          },
+          {
+            "cycle": 450,
+            "live_contracts": 50,
+            "cycle_seconds": 8.508,
+            "rss_mib": 2327.18,
+            "handles": 441
+          },
+          {
+            "cycle": 460,
+            "live_contracts": 50,
+            "cycle_seconds": 8.423,
+            "rss_mib": 2327.01,
+            "handles": 441
+          },
+          {
+            "cycle": 470,
+            "live_contracts": 50,
+            "cycle_seconds": 11.425,
+            "rss_mib": 2327.43,
+            "handles": 441
+          },
+          {
+            "cycle": 480,
+            "live_contracts": 50,
+            "cycle_seconds": 6.494,
+            "rss_mib": 2323.2,
+            "handles": 441
+          },
+          {
+            "cycle": 490,
+            "live_contracts": 50,
+            "cycle_seconds": 7.208,
+            "rss_mib": 2323.33,
+            "handles": 442
+          },
+          {
+            "cycle": 500,
+            "live_contracts": 50,
+            "cycle_seconds": 6.4,
+            "rss_mib": 2342.3,
+            "handles": 442
+          },
+          {
+            "cycle": 510,
+            "live_contracts": 50,
+            "cycle_seconds": 8.037,
+            "rss_mib": 2327.12,
+            "handles": 441
+          },
+          {
+            "cycle": 520,
+            "live_contracts": 50,
+            "cycle_seconds": 8.037,
+            "rss_mib": 2327.25,
+            "handles": 441
+          },
+          {
+            "cycle": 530,
+            "live_contracts": 50,
+            "cycle_seconds": 8.339,
+            "rss_mib": 2327.55,
+            "handles": 441
+          },
+          {
+            "cycle": 540,
+            "live_contracts": 50,
+            "cycle_seconds": 6.506,
+            "rss_mib": 2327.8,
+            "handles": 441
+          },
+          {
+            "cycle": 550,
+            "live_contracts": 50,
+            "cycle_seconds": 8.771,
+            "rss_mib": 2327.15,
+            "handles": 441
+          },
+          {
+            "cycle": 560,
+            "live_contracts": 50,
+            "cycle_seconds": 6.415,
+            "rss_mib": 2327.64,
+            "handles": 441
+          },
+          {
+            "cycle": 570,
+            "live_contracts": 50,
+            "cycle_seconds": 6.527,
+            "rss_mib": 2318.47,
+            "handles": 441
+          },
+          {
+            "cycle": 580,
+            "live_contracts": 50,
+            "cycle_seconds": 6.337,
+            "rss_mib": 2317.11,
+            "handles": 442
+          },
+          {
+            "cycle": 590,
+            "live_contracts": 50,
+            "cycle_seconds": 11.172,
+            "rss_mib": 2317.44,
+            "handles": 441
+          },
+          {
+            "cycle": 600,
+            "live_contracts": 50,
+            "cycle_seconds": 8.981,
+            "rss_mib": 2317.44,
+            "handles": 441
+          },
+          {
+            "cycle": 610,
+            "live_contracts": 50,
+            "cycle_seconds": 9.111,
+            "rss_mib": 2317.3,
+            "handles": 441
+          },
+          {
+            "cycle": 620,
+            "live_contracts": 50,
+            "cycle_seconds": 9.329,
+            "rss_mib": 2317.46,
+            "handles": 441
+          },
+          {
+            "cycle": 630,
+            "live_contracts": 50,
+            "cycle_seconds": 9.517,
+            "rss_mib": 2332.6,
+            "handles": 441
+          },
+          {
+            "cycle": 640,
+            "live_contracts": 50,
+            "cycle_seconds": 10.362,
+            "rss_mib": 2317.23,
+            "handles": 441
+          },
+          {
+            "cycle": 650,
+            "live_contracts": 50,
+            "cycle_seconds": 10.584,
+            "rss_mib": 2316.99,
+            "handles": 441
+          },
+          {
+            "cycle": 660,
+            "live_contracts": 50,
+            "cycle_seconds": 12.936,
+            "rss_mib": 2317.78,
+            "handles": 441
+          },
+          {
+            "cycle": 670,
+            "live_contracts": 50,
+            "cycle_seconds": 20.6,
+            "rss_mib": 2317.14,
+            "handles": 442
+          },
+          {
+            "cycle": 680,
+            "live_contracts": 50,
+            "cycle_seconds": 19.748,
+            "rss_mib": 2317.8,
+            "handles": 441
+          },
+          {
+            "cycle": 690,
+            "live_contracts": 50,
+            "cycle_seconds": 15.229,
+            "rss_mib": 2296.01,
+            "handles": 441
+          },
+          {
+            "cycle": 700,
+            "live_contracts": 50,
+            "cycle_seconds": 16.48,
+            "rss_mib": 2294.71,
+            "handles": 441
+          },
+          {
+            "cycle": 710,
+            "live_contracts": 50,
+            "cycle_seconds": 16.894,
+            "rss_mib": 2267.4,
+            "handles": 441
+          },
+          {
+            "cycle": 720,
+            "live_contracts": 50,
+            "cycle_seconds": 17.089,
+            "rss_mib": 2267.5,
+            "handles": 441
+          },
+          {
+            "cycle": 730,
+            "live_contracts": 50,
+            "cycle_seconds": 12.763,
+            "rss_mib": 2267.62,
+            "handles": 441
+          },
+          {
+            "cycle": 740,
+            "live_contracts": 50,
+            "cycle_seconds": 14.288,
+            "rss_mib": 2266.56,
+            "handles": 441
+          },
+          {
+            "cycle": 750,
+            "live_contracts": 50,
+            "cycle_seconds": 12.799,
+            "rss_mib": 2264.7,
+            "handles": 441
+          },
+          {
+            "cycle": 760,
+            "live_contracts": 50,
+            "cycle_seconds": 11.004,
+            "rss_mib": 2265.04,
+            "handles": 441
+          },
+          {
+            "cycle": 770,
+            "live_contracts": 50,
+            "cycle_seconds": 10.432,
+            "rss_mib": 2265.01,
+            "handles": 441
+          },
+          {
+            "cycle": 780,
+            "live_contracts": 50,
+            "cycle_seconds": 10.932,
+            "rss_mib": 2265.5,
+            "handles": 441
+          },
+          {
+            "cycle": 790,
+            "live_contracts": 50,
+            "cycle_seconds": 10.595,
+            "rss_mib": 2265.62,
+            "handles": 441
+          },
+          {
+            "cycle": 800,
+            "live_contracts": 50,
+            "cycle_seconds": 10.807,
+            "rss_mib": 2265.61,
+            "handles": 441
+          },
+          {
+            "cycle": 810,
+            "live_contracts": 50,
+            "cycle_seconds": 9.169,
+            "rss_mib": 2264.74,
+            "handles": 441
+          },
+          {
+            "cycle": 820,
+            "live_contracts": 50,
+            "cycle_seconds": 9.284,
+            "rss_mib": 2266.18,
+            "handles": 441
+          },
+          {
+            "cycle": 830,
+            "live_contracts": 50,
+            "cycle_seconds": 8.512,
+            "rss_mib": 2266.32,
+            "handles": 441
+          },
+          {
+            "cycle": 840,
+            "live_contracts": 50,
+            "cycle_seconds": 8.45,
+            "rss_mib": 2266.82,
+            "handles": 441
+          },
+          {
+            "cycle": 843,
+            "rss_mib": 2265.34,
+            "handles": 441
+          }
+        ],
+        "passed": true,
+        "elapsed_seconds": 7211.085,
+        "stop_reason": "time_limit",
+        "distinct_contract_ids": 843,
+        "remaining_contracts_collections_checkpoints": 0,
+        "temporary_stores_removed": true,
+        "resources_after_cleanup": {
+          "rss_mib": 2264.11,
+          "handles": 423
+        },
+        "sampled_peak_rss_mib": 2695.13,
+        "sampled_peak_handles": 453
+      },
+      "source_provenance": {
+        "raw_runtime_and_harness_hashes_match_frozen_source": true,
+        "runtime_files_differing_from_final_after_crlf_normalization": [
+          "evidence.py",
+          "sqlite_snapshot.py"
+        ],
+        "runtime_files_matching_final": 13,
+        "runtime_file_count": 15
+      }
+    },
+    {
+      "report": {
+        "synthetic": true,
+        "real_local_models": true,
+        "synthetic_ocr_metadata": true,
+        "purpose": "Repeated lifecycle/resource stability, not extraction or enterprise-contract accuracy.",
+        "requested_cycles": 1000,
+        "max_seconds": 5400,
+        "threads": 4,
+        "torch": "2.9.1+cpu",
+        "device": "cpu",
+        "model": "C:\\Users\\Student\\Documents\\Codex\\2026-11-24\\github-main-handoff-md-sqlite-https\\work\\contract-manager\\runs\\models\\qwen",
+        "adapter": "evaluation\\adapter-qwen-ko-v3",
+        "embedding": "C:\\Users\\Student\\Documents\\Codex\\2026-11-24\\github-main-handoff-md-sqlite-https\\work\\contract-manager\\runs\\models\\e5",
+        "query_abstentions": 0,
+        "completed_cycles": 570,
+        "retained_contract_limit": 0,
+        "peak_live_contracts": 1,
+        "deleted_contracts": 570,
+        "version_replacement_enabled": true,
+        "version_replacement_cycles": 570,
+        "replacement_review_retry_cycles": 570,
+        "source_commit": "37aa4dfeda93e765a84647671c92792e5f32eecf",
+        "source_worktree_dirty": false,
+        "runtime_files_sha256": {
+          "api.py": "66884941a8c2655f6eccf8610dbc302e28c9b37d4bf8eefe032dd5f236bae5d9",
+          "ai_routes.py": "3c97b528ecb56f748517ebcd2be53532952a3774d6634832e0b3a73a95d76578",
+          "modeling.py": "0aa6975db27e674c7a4ebec1d19363ce923accd000177bc62f48ce34930b26b2",
+          "documents.py": "5a3ce161d02bd06b69ab1f88d0be71bf1a135c92870517c61390b3306b468332",
+          "ocr.py": "227c006251d0cf450e338959b7a176e77d0b5570f11202d525278fd3e3ebb249",
+          "ocr_reviews.py": "a562aefb3d2f03e25b500b90f48568826e7424c928901237816d51d568e62e67",
+          "store.py": "34a4f046e21042b3512af8b9a9a98d2fe1843bcbd1172e98dd13c2bb54f73fd1",
+          "manage.py": "d258d9d9fa005889364b6776296c778663cc605e3fcd8507cef8ccfa71e4573e",
+          "clause_links.py": "53f2b5d05f168d8e61654725b796f2adedabbc6d4e446882b83b0de86fc0b3da",
+          "evidence.py": "1ce58e61f66db8c80181cf8d65c02bcded1943a8051ffa96cdf728596709a8ce",
+          "ml.py": "15c14fe5ed5ba663ba9c2bcd8b88c17db6a3ad8465b5a5194509c31b6d9a22dd",
+          "deadlines.py": "f9eb67c2cd6d6c6c6ae3c3a9f05135a9b16beb05e71e4951dac1e9cfcccacb5d",
+          "calendar_export.py": "549314131b22ae566a47271baba47076e50725aef478d4e0a32d7cb48c7bfe1d",
+          "security.py": "dd9f857a0be279d1278de3888eee9639f0361c2aa79788afe69a2ac7b6c1263d",
+          "sqlite_snapshot.py": "714da33aae7dd77923ac2ee16583adfc1b7275e11fc5b0e7c29a6c5c97bf5553"
+        },
+        "harness_sha256": "4bc6ea5ea57e525488dc60a5829a61dcdd96b3b0de56b15e27909e96d15c9116",
+        "resources_before_models": {
+          "rss_mib": 289.3,
+          "handles": 380
+        },
+        "records": [
+          {
+            "cycle": 1,
+            "live_contracts": 0,
+            "cycle_seconds": 10.572,
+            "rss_mib": 2668.59,
+            "handles": 453
+          },
+          {
+            "cycle": 10,
+            "live_contracts": 0,
+            "cycle_seconds": 6.397,
+            "rss_mib": 2684.23,
+            "handles": 451
+          },
+          {
+            "cycle": 20,
+            "live_contracts": 0,
+            "cycle_seconds": 6.952,
+            "rss_mib": 2668.91,
+            "handles": 442
+          },
+          {
+            "cycle": 30,
+            "live_contracts": 0,
+            "cycle_seconds": 5.738,
+            "rss_mib": 2669.18,
+            "handles": 443
+          },
+          {
+            "cycle": 40,
+            "live_contracts": 0,
+            "cycle_seconds": 5.822,
+            "rss_mib": 2684.79,
+            "handles": 442
+          },
+          {
+            "cycle": 50,
+            "live_contracts": 0,
+            "cycle_seconds": 8.13,
+            "rss_mib": 2669.62,
+            "handles": 441
+          },
+          {
+            "cycle": 60,
+            "live_contracts": 0,
+            "cycle_seconds": 8.532,
+            "rss_mib": 2673.68,
+            "handles": 441
+          },
+          {
+            "cycle": 70,
+            "live_contracts": 0,
+            "cycle_seconds": 8.158,
+            "rss_mib": 2673.89,
+            "handles": 441
+          },
+          {
+            "cycle": 80,
+            "live_contracts": 0,
+            "cycle_seconds": 10.474,
+            "rss_mib": 2673.96,
+            "handles": 441
+          },
+          {
+            "cycle": 90,
+            "live_contracts": 0,
+            "cycle_seconds": 9.876,
+            "rss_mib": 2673.96,
+            "handles": 441
+          },
+          {
+            "cycle": 100,
+            "live_contracts": 0,
+            "cycle_seconds": 8.492,
+            "rss_mib": 2673.6,
+            "handles": 441
+          },
+          {
+            "cycle": 110,
+            "live_contracts": 0,
+            "cycle_seconds": 10.502,
+            "rss_mib": 2688.98,
+            "handles": 441
+          },
+          {
+            "cycle": 120,
+            "live_contracts": 0,
+            "cycle_seconds": 8.771,
+            "rss_mib": 2687.39,
+            "handles": 441
+          },
+          {
+            "cycle": 130,
+            "live_contracts": 0,
+            "cycle_seconds": 8.839,
+            "rss_mib": 2674.62,
+            "handles": 441
+          },
+          {
+            "cycle": 140,
+            "live_contracts": 0,
+            "cycle_seconds": 9.213,
+            "rss_mib": 2673.85,
+            "handles": 441
+          },
+          {
+            "cycle": 150,
+            "live_contracts": 0,
+            "cycle_seconds": 11.249,
+            "rss_mib": 2674.12,
+            "handles": 441
+          },
+          {
+            "cycle": 160,
+            "live_contracts": 0,
+            "cycle_seconds": 9.737,
+            "rss_mib": 2672.8,
+            "handles": 442
+          },
+          {
+            "cycle": 170,
+            "live_contracts": 0,
+            "cycle_seconds": 9.871,
+            "rss_mib": 2674.48,
+            "handles": 441
+          },
+          {
+            "cycle": 180,
+            "live_contracts": 0,
+            "cycle_seconds": 8.501,
+            "rss_mib": 2674.54,
+            "handles": 442
+          },
+          {
+            "cycle": 190,
+            "live_contracts": 0,
+            "cycle_seconds": 11.124,
+            "rss_mib": 2674.02,
+            "handles": 441
+          },
+          {
+            "cycle": 200,
+            "live_contracts": 0,
+            "cycle_seconds": 9.028,
+            "rss_mib": 2673.2,
+            "handles": 441
+          },
+          {
+            "cycle": 210,
+            "live_contracts": 0,
+            "cycle_seconds": 8.304,
+            "rss_mib": 2673.38,
+            "handles": 441
+          },
+          {
+            "cycle": 220,
+            "live_contracts": 0,
+            "cycle_seconds": 8.625,
+            "rss_mib": 2673.89,
+            "handles": 441
+          },
+          {
+            "cycle": 230,
+            "live_contracts": 0,
+            "cycle_seconds": 8.518,
+            "rss_mib": 2473.25,
+            "handles": 441
+          },
+          {
+            "cycle": 240,
+            "live_contracts": 0,
+            "cycle_seconds": 11.359,
+            "rss_mib": 2472.81,
+            "handles": 442
+          },
+          {
+            "cycle": 250,
+            "live_contracts": 0,
+            "cycle_seconds": 8.348,
+            "rss_mib": 2473.1,
+            "handles": 441
+          },
+          {
+            "cycle": 260,
+            "live_contracts": 0,
+            "cycle_seconds": 7.765,
+            "rss_mib": 2358.14,
+            "handles": 441
+          },
+          {
+            "cycle": 270,
+            "live_contracts": 0,
+            "cycle_seconds": 8.284,
+            "rss_mib": 2374.3,
+            "handles": 441
+          },
+          {
+            "cycle": 280,
+            "live_contracts": 0,
+            "cycle_seconds": 11.076,
+            "rss_mib": 2358.54,
+            "handles": 441
+          },
+          {
+            "cycle": 290,
+            "live_contracts": 0,
+            "cycle_seconds": 5.542,
+            "rss_mib": 2357.75,
+            "handles": 442
+          },
+          {
+            "cycle": 300,
+            "live_contracts": 0,
+            "cycle_seconds": 6.977,
+            "rss_mib": 2358.14,
+            "handles": 441
+          },
+          {
+            "cycle": 310,
+            "live_contracts": 0,
+            "cycle_seconds": 6.302,
+            "rss_mib": 2372.79,
+            "handles": 441
+          },
+          {
+            "cycle": 320,
+            "live_contracts": 0,
+            "cycle_seconds": 6.535,
+            "rss_mib": 2357.86,
+            "handles": 441
+          },
+          {
+            "cycle": 330,
+            "live_contracts": 0,
+            "cycle_seconds": 7.667,
+            "rss_mib": 2372.99,
+            "handles": 442
+          },
+          {
+            "cycle": 340,
+            "live_contracts": 0,
+            "cycle_seconds": 8.413,
+            "rss_mib": 2358.34,
+            "handles": 441
+          },
+          {
+            "cycle": 350,
+            "live_contracts": 0,
+            "cycle_seconds": 6.252,
+            "rss_mib": 2359.73,
+            "handles": 442
+          },
+          {
+            "cycle": 360,
+            "live_contracts": 0,
+            "cycle_seconds": 7.358,
+            "rss_mib": 2358.49,
+            "handles": 441
+          },
+          {
+            "cycle": 370,
+            "live_contracts": 0,
+            "cycle_seconds": 6.422,
+            "rss_mib": 2358.67,
+            "handles": 441
+          },
+          {
+            "cycle": 380,
+            "live_contracts": 0,
+            "cycle_seconds": 6.092,
+            "rss_mib": 2346.3,
+            "handles": 441
+          },
+          {
+            "cycle": 390,
+            "live_contracts": 0,
+            "cycle_seconds": 5.908,
+            "rss_mib": 2346.11,
+            "handles": 441
+          },
+          {
+            "cycle": 400,
+            "live_contracts": 0,
+            "cycle_seconds": 5.617,
+            "rss_mib": 2331.1,
+            "handles": 441
+          },
+          {
+            "cycle": 410,
+            "live_contracts": 0,
+            "cycle_seconds": 8.542,
+            "rss_mib": 2331.23,
+            "handles": 441
+          },
+          {
+            "cycle": 420,
+            "live_contracts": 0,
+            "cycle_seconds": 8.776,
+            "rss_mib": 2331.63,
+            "handles": 442
+          },
+          {
+            "cycle": 430,
+            "live_contracts": 0,
+            "cycle_seconds": 9.83,
+            "rss_mib": 2329.96,
+            "handles": 441
+          },
+          {
+            "cycle": 440,
+            "live_contracts": 0,
+            "cycle_seconds": 8.809,
+            "rss_mib": 2331.06,
+            "handles": 442
+          },
+          {
+            "cycle": 450,
+            "live_contracts": 0,
+            "cycle_seconds": 9.691,
+            "rss_mib": 2330.38,
+            "handles": 441
+          },
+          {
+            "cycle": 460,
+            "live_contracts": 0,
+            "cycle_seconds": 10.881,
+            "rss_mib": 2329.21,
+            "handles": 441
+          },
+          {
+            "cycle": 470,
+            "live_contracts": 0,
+            "cycle_seconds": 10.887,
+            "rss_mib": 2329.75,
+            "handles": 441
+          },
+          {
+            "cycle": 480,
+            "live_contracts": 0,
+            "cycle_seconds": 13.298,
+            "rss_mib": 2318.81,
+            "handles": 441
+          },
+          {
+            "cycle": 490,
+            "live_contracts": 0,
+            "cycle_seconds": 16.509,
+            "rss_mib": 2319.28,
+            "handles": 442
+          },
+          {
+            "cycle": 500,
+            "live_contracts": 0,
+            "cycle_seconds": 14.088,
+            "rss_mib": 2319.27,
+            "handles": 441
+          },
+          {
+            "cycle": 510,
+            "live_contracts": 0,
+            "cycle_seconds": 15.967,
+            "rss_mib": 2302.17,
+            "handles": 441
+          },
+          {
+            "cycle": 520,
+            "live_contracts": 0,
+            "cycle_seconds": 15.888,
+            "rss_mib": 2302.12,
+            "handles": 441
+          },
+          {
+            "cycle": 530,
+            "live_contracts": 0,
+            "cycle_seconds": 16.407,
+            "rss_mib": 2259.14,
+            "handles": 441
+          },
+          {
+            "cycle": 540,
+            "live_contracts": 0,
+            "cycle_seconds": 12.272,
+            "rss_mib": 2253.0,
+            "handles": 441
+          },
+          {
+            "cycle": 550,
+            "live_contracts": 0,
+            "cycle_seconds": 12.987,
+            "rss_mib": 2254.25,
+            "handles": 441
+          },
+          {
+            "cycle": 560,
+            "live_contracts": 0,
+            "cycle_seconds": 12.486,
+            "rss_mib": 2254.0,
+            "handles": 441
+          },
+          {
+            "cycle": 570,
+            "live_contracts": 0,
+            "cycle_seconds": 13.002,
+            "rss_mib": 2253.96,
+            "handles": 442
+          }
+        ],
+        "passed": true,
+        "elapsed_seconds": 5402.035,
+        "stop_reason": "time_limit",
+        "distinct_contract_ids": 1,
+        "remaining_contracts_collections_checkpoints": 0,
+        "temporary_stores_removed": true,
+        "resources_after_cleanup": {
+          "rss_mib": 2252.37,
+          "handles": 429
+        },
+        "sampled_peak_rss_mib": 2688.98,
+        "sampled_peak_handles": 453
+      },
+      "source_provenance": {
+        "raw_runtime_and_harness_hashes_match_frozen_source": true,
+        "runtime_files_differing_from_final_after_crlf_normalization": [
+          "evidence.py",
+          "sqlite_snapshot.py"
+        ],
+        "runtime_files_matching_final": 13,
+        "runtime_file_count": 15
+      }
+    },
+    {
+      "report": {
+        "synthetic": true,
+        "actual_qwen_e5": true,
+        "synthetic_ocr_metadata": true,
+        "purpose": "Query/cache lifecycle, not Tesseract accuracy or independent contract accuracy.",
+        "requested_cycles": 1000,
+        "max_seconds": 3600,
+        "completed_cycles": 1000,
+        "queries": 7000,
+        "verified_citations": 3000,
+        "guarded_abstentions": 4000,
+        "saved_corrections": 3000,
+        "stale_correction_rejections": 1000,
+        "unauthorized_queries": 1000,
+        "duplicate_version_reuses": 1000,
+        "deleted_contracts": 1000,
+        "records": [
+          {
+            "cycle": 1,
+            "rss_mib": 2667.96,
+            "handles": 453
+          },
+          {
+            "cycle": 10,
+            "rss_mib": 2667.04,
+            "handles": 453
+          },
+          {
+            "cycle": 20,
+            "rss_mib": 2667.09,
+            "handles": 453
+          },
+          {
+            "cycle": 30,
+            "rss_mib": 2667.25,
+            "handles": 450
+          },
+          {
+            "cycle": 40,
+            "rss_mib": 2668.64,
+            "handles": 450
+          },
+          {
+            "cycle": 50,
+            "rss_mib": 2668.94,
+            "handles": 450
+          },
+          {
+            "cycle": 60,
+            "rss_mib": 2668.25,
+            "handles": 442
+          },
+          {
+            "cycle": 70,
+            "rss_mib": 2668.13,
+            "handles": 442
+          },
+          {
+            "cycle": 80,
+            "rss_mib": 2668.18,
+            "handles": 442
+          },
+          {
+            "cycle": 90,
+            "rss_mib": 2669.14,
+            "handles": 443
+          },
+          {
+            "cycle": 100,
+            "rss_mib": 2669.6,
+            "handles": 442
+          },
+          {
+            "cycle": 110,
+            "rss_mib": 2668.63,
+            "handles": 443
+          },
+          {
+            "cycle": 120,
+            "rss_mib": 2669.61,
+            "handles": 442
+          },
+          {
+            "cycle": 130,
+            "rss_mib": 2669.2,
+            "handles": 442
+          },
+          {
+            "cycle": 140,
+            "rss_mib": 2666.85,
+            "handles": 443
+          },
+          {
+            "cycle": 150,
+            "rss_mib": 2667.7,
+            "handles": 441
+          },
+          {
+            "cycle": 160,
+            "rss_mib": 2668.36,
+            "handles": 441
+          },
+          {
+            "cycle": 170,
+            "rss_mib": 2668.0,
+            "handles": 441
+          },
+          {
+            "cycle": 180,
+            "rss_mib": 2668.11,
+            "handles": 441
+          },
+          {
+            "cycle": 190,
+            "rss_mib": 2669.75,
+            "handles": 441
+          },
+          {
+            "cycle": 200,
+            "rss_mib": 2670.05,
+            "handles": 441
+          },
+          {
+            "cycle": 210,
+            "rss_mib": 2668.75,
+            "handles": 441
+          },
+          {
+            "cycle": 220,
+            "rss_mib": 2668.76,
+            "handles": 441
+          },
+          {
+            "cycle": 230,
+            "rss_mib": 2670.13,
+            "handles": 441
+          },
+          {
+            "cycle": 240,
+            "rss_mib": 2669.73,
+            "handles": 441
+          },
+          {
+            "cycle": 250,
+            "rss_mib": 2668.89,
+            "handles": 441
+          },
+          {
+            "cycle": 260,
+            "rss_mib": 2670.18,
+            "handles": 441
+          },
+          {
+            "cycle": 270,
+            "rss_mib": 2669.79,
+            "handles": 441
+          },
+          {
+            "cycle": 280,
+            "rss_mib": 2667.15,
+            "handles": 441
+          },
+          {
+            "cycle": 290,
+            "rss_mib": 2667.62,
+            "handles": 442
+          },
+          {
+            "cycle": 300,
+            "rss_mib": 2668.47,
+            "handles": 441
+          },
+          {
+            "cycle": 310,
+            "rss_mib": 2668.13,
+            "handles": 441
+          },
+          {
+            "cycle": 320,
+            "rss_mib": 2668.06,
+            "handles": 441
+          },
+          {
+            "cycle": 330,
+            "rss_mib": 2669.51,
+            "handles": 441
+          },
+          {
+            "cycle": 340,
+            "rss_mib": 2669.84,
+            "handles": 441
+          },
+          {
+            "cycle": 350,
+            "rss_mib": 2669.01,
+            "handles": 441
+          },
+          {
+            "cycle": 360,
+            "rss_mib": 2668.91,
+            "handles": 441
+          },
+          {
+            "cycle": 370,
+            "rss_mib": 2668.93,
+            "handles": 441
+          },
+          {
+            "cycle": 380,
+            "rss_mib": 2669.75,
+            "handles": 441
+          },
+          {
+            "cycle": 390,
+            "rss_mib": 2669.86,
+            "handles": 441
+          },
+          {
+            "cycle": 400,
+            "rss_mib": 2669.0,
+            "handles": 441
+          },
+          {
+            "cycle": 410,
+            "rss_mib": 2670.0,
+            "handles": 441
+          },
+          {
+            "cycle": 420,
+            "rss_mib": 2669.66,
+            "handles": 441
+          },
+          {
+            "cycle": 430,
+            "rss_mib": 2667.45,
+            "handles": 441
+          },
+          {
+            "cycle": 440,
+            "rss_mib": 2667.51,
+            "handles": 441
+          },
+          {
+            "cycle": 450,
+            "rss_mib": 2668.55,
+            "handles": 441
+          },
+          {
+            "cycle": 460,
+            "rss_mib": 2668.15,
+            "handles": 441
+          },
+          {
+            "cycle": 470,
+            "rss_mib": 2668.27,
+            "handles": 441
+          },
+          {
+            "cycle": 480,
+            "rss_mib": 2669.89,
+            "handles": 441
+          },
+          {
+            "cycle": 490,
+            "rss_mib": 2673.19,
+            "handles": 441
+          },
+          {
+            "cycle": 500,
+            "rss_mib": 2672.59,
+            "handles": 441
+          },
+          {
+            "cycle": 510,
+            "rss_mib": 2672.59,
+            "handles": 441
+          },
+          {
+            "cycle": 520,
+            "rss_mib": 2673.6,
+            "handles": 441
+          },
+          {
+            "cycle": 530,
+            "rss_mib": 2673.51,
+            "handles": 441
+          },
+          {
+            "cycle": 540,
+            "rss_mib": 2672.67,
+            "handles": 441
+          },
+          {
+            "cycle": 550,
+            "rss_mib": 2673.59,
+            "handles": 441
+          },
+          {
+            "cycle": 560,
+            "rss_mib": 2688.91,
+            "handles": 441
+          },
+          {
+            "cycle": 570,
+            "rss_mib": 2671.07,
+            "handles": 441
+          },
+          {
+            "cycle": 580,
+            "rss_mib": 2670.73,
+            "handles": 442
+          },
+          {
+            "cycle": 590,
+            "rss_mib": 2672.04,
+            "handles": 441
+          },
+          {
+            "cycle": 600,
+            "rss_mib": 2671.86,
+            "handles": 441
+          },
+          {
+            "cycle": 610,
+            "rss_mib": 2671.84,
+            "handles": 441
+          },
+          {
+            "cycle": 620,
+            "rss_mib": 2673.94,
+            "handles": 441
+          },
+          {
+            "cycle": 630,
+            "rss_mib": 2673.86,
+            "handles": 441
+          },
+          {
+            "cycle": 640,
+            "rss_mib": 2672.71,
+            "handles": 441
+          },
+          {
+            "cycle": 650,
+            "rss_mib": 2672.63,
+            "handles": 442
+          },
+          {
+            "cycle": 660,
+            "rss_mib": 2672.73,
+            "handles": 441
+          },
+          {
+            "cycle": 670,
+            "rss_mib": 2673.64,
+            "handles": 441
+          },
+          {
+            "cycle": 680,
+            "rss_mib": 2673.68,
+            "handles": 441
+          },
+          {
+            "cycle": 690,
+            "rss_mib": 2672.7,
+            "handles": 441
+          },
+          {
+            "cycle": 700,
+            "rss_mib": 2673.33,
+            "handles": 441
+          },
+          {
+            "cycle": 710,
+            "rss_mib": 2673.29,
+            "handles": 441
+          },
+          {
+            "cycle": 720,
+            "rss_mib": 2670.84,
+            "handles": 441
+          },
+          {
+            "cycle": 730,
+            "rss_mib": 2671.78,
+            "handles": 442
+          },
+          {
+            "cycle": 740,
+            "rss_mib": 2671.86,
+            "handles": 441
+          },
+          {
+            "cycle": 750,
+            "rss_mib": 2671.94,
+            "handles": 442
+          },
+          {
+            "cycle": 760,
+            "rss_mib": 2671.89,
+            "handles": 441
+          },
+          {
+            "cycle": 770,
+            "rss_mib": 2673.96,
+            "handles": 441
+          },
+          {
+            "cycle": 780,
+            "rss_mib": 2673.56,
+            "handles": 441
+          },
+          {
+            "cycle": 790,
+            "rss_mib": 2673.37,
+            "handles": 441
+          },
+          {
+            "cycle": 800,
+            "rss_mib": 2673.38,
+            "handles": 441
+          },
+          {
+            "cycle": 810,
+            "rss_mib": 2673.53,
+            "handles": 441
+          },
+          {
+            "cycle": 820,
+            "rss_mib": 2673.11,
+            "handles": 441
+          },
+          {
+            "cycle": 830,
+            "rss_mib": 2672.59,
+            "handles": 441
+          },
+          {
+            "cycle": 840,
+            "rss_mib": 2673.79,
+            "handles": 442
+          },
+          {
+            "cycle": 850,
+            "rss_mib": 2673.79,
+            "handles": 441
+          },
+          {
+            "cycle": 860,
+            "rss_mib": 2671.11,
+            "handles": 441
+          },
+          {
+            "cycle": 870,
+            "rss_mib": 2613.54,
+            "handles": 441
+          },
+          {
+            "cycle": 880,
+            "rss_mib": 2614.84,
+            "handles": 441
+          },
+          {
+            "cycle": 890,
+            "rss_mib": 2614.27,
+            "handles": 441
+          },
+          {
+            "cycle": 900,
+            "rss_mib": 2614.28,
+            "handles": 441
+          },
+          {
+            "cycle": 910,
+            "rss_mib": 2615.82,
+            "handles": 442
+          },
+          {
+            "cycle": 920,
+            "rss_mib": 2616.23,
+            "handles": 441
+          },
+          {
+            "cycle": 930,
+            "rss_mib": 2629.91,
+            "handles": 441
+          },
+          {
+            "cycle": 940,
+            "rss_mib": 2615.08,
+            "handles": 441
+          },
+          {
+            "cycle": 950,
+            "rss_mib": 2614.98,
+            "handles": 441
+          },
+          {
+            "cycle": 960,
+            "rss_mib": 2616.15,
+            "handles": 441
+          },
+          {
+            "cycle": 970,
+            "rss_mib": 2616.03,
+            "handles": 441
+          },
+          {
+            "cycle": 980,
+            "rss_mib": 2615.83,
+            "handles": 441
+          },
+          {
+            "cycle": 990,
+            "rss_mib": 2616.18,
+            "handles": 441
+          },
+          {
+            "cycle": 1000,
+            "rss_mib": 2357.47,
+            "handles": 441
+          }
+        ],
+        "passed": true,
+        "source_commit": "f3f47e88c50d586a7b6d1aefe9d44c9dafd6f86c",
+        "source_worktree_dirty": false,
+        "runtime_files_sha256": {
+          "api.py": "66884941a8c2655f6eccf8610dbc302e28c9b37d4bf8eefe032dd5f236bae5d9",
+          "ai_routes.py": "3c97b528ecb56f748517ebcd2be53532952a3774d6634832e0b3a73a95d76578",
+          "modeling.py": "0aa6975db27e674c7a4ebec1d19363ce923accd000177bc62f48ce34930b26b2",
+          "documents.py": "5a3ce161d02bd06b69ab1f88d0be71bf1a135c92870517c61390b3306b468332",
+          "ocr.py": "227c006251d0cf450e338959b7a176e77d0b5570f11202d525278fd3e3ebb249",
+          "ocr_reviews.py": "a562aefb3d2f03e25b500b90f48568826e7424c928901237816d51d568e62e67",
+          "store.py": "34a4f046e21042b3512af8b9a9a98d2fe1843bcbd1172e98dd13c2bb54f73fd1",
+          "manage.py": "d258d9d9fa005889364b6776296c778663cc605e3fcd8507cef8ccfa71e4573e",
+          "clause_links.py": "53f2b5d05f168d8e61654725b796f2adedabbc6d4e446882b83b0de86fc0b3da",
+          "evidence.py": "1ce58e61f66db8c80181cf8d65c02bcded1943a8051ffa96cdf728596709a8ce",
+          "ml.py": "15c14fe5ed5ba663ba9c2bcd8b88c17db6a3ad8465b5a5194509c31b6d9a22dd",
+          "deadlines.py": "f9eb67c2cd6d6c6c6ae3c3a9f05135a9b16beb05e71e4951dac1e9cfcccacb5d",
+          "calendar_export.py": "549314131b22ae566a47271baba47076e50725aef478d4e0a32d7cb48c7bfe1d",
+          "security.py": "dd9f857a0be279d1278de3888eee9639f0361c2aa79788afe69a2ac7b6c1263d",
+          "sqlite_snapshot.py": "714da33aae7dd77923ac2ee16583adfc1b7275e11fc5b0e7c29a6c5c97bf5553"
+        },
+        "harness_sha256": "75f7c8aa34e85080d243c35c80fbbe00db4adeae584bbd3b3fb798b9d137953c",
+        "elapsed_seconds": 2217.242,
+        "stop_reason": "cycle_limit",
+        "distinct_contract_ids": 1,
+        "identifier_reuse_cycles": 999,
+        "dates_changed_each_cycle": true,
+        "remaining_contracts_collections": 0,
+        "temporary_stores_removed": true,
+        "resources_after_cleanup": {
+          "rss_mib": 2354.29,
+          "handles": 423
+        }
+      },
+      "source_provenance": {
+        "raw_runtime_and_harness_hashes_match_frozen_source": true,
+        "runtime_files_differing_from_final_after_crlf_normalization": [
+          "evidence.py",
+          "sqlite_snapshot.py"
+        ],
+        "runtime_files_matching_final": 13,
+        "runtime_file_count": 15
+      }
+    },
+    {
+      "report": {
+        "synthetic": true,
+        "real_local_models": true,
+        "synthetic_ocr_metadata": true,
+        "purpose": "Repeated lifecycle/resource stability, not extraction or enterprise-contract accuracy.",
+        "requested_cycles": 1000,
+        "max_seconds": 4500,
+        "threads": 4,
+        "torch": "2.9.1+cpu",
+        "device": "cpu",
+        "model": "C:\\Users\\Student\\Documents\\Codex\\2026-11-24\\github-main-handoff-md-sqlite-https\\work\\contract-manager\\runs\\models\\qwen",
+        "adapter": "evaluation\\adapter-qwen-ko-v3",
+        "embedding": "C:\\Users\\Student\\Documents\\Codex\\2026-11-24\\github-main-handoff-md-sqlite-https\\work\\contract-manager\\runs\\models\\e5",
+        "query_abstentions": 0,
+        "completed_cycles": 426,
+        "retained_contract_limit": 50,
+        "peak_live_contracts": 51,
+        "deleted_contracts": 426,
+        "version_replacement_enabled": true,
+        "version_replacement_cycles": 426,
+        "replacement_review_retry_cycles": 426,
+        "source_commit": "20714d9abf9aa5801f79ec633a69864d3d7f07dd",
+        "source_worktree_dirty": false,
+        "runtime_files_sha256": {
+          "api.py": "66884941a8c2655f6eccf8610dbc302e28c9b37d4bf8eefe032dd5f236bae5d9",
+          "ai_routes.py": "3c97b528ecb56f748517ebcd2be53532952a3774d6634832e0b3a73a95d76578",
+          "modeling.py": "0aa6975db27e674c7a4ebec1d19363ce923accd000177bc62f48ce34930b26b2",
+          "documents.py": "5a3ce161d02bd06b69ab1f88d0be71bf1a135c92870517c61390b3306b468332",
+          "ocr.py": "227c006251d0cf450e338959b7a176e77d0b5570f11202d525278fd3e3ebb249",
+          "ocr_reviews.py": "a562aefb3d2f03e25b500b90f48568826e7424c928901237816d51d568e62e67",
+          "store.py": "34a4f046e21042b3512af8b9a9a98d2fe1843bcbd1172e98dd13c2bb54f73fd1",
+          "manage.py": "d258d9d9fa005889364b6776296c778663cc605e3fcd8507cef8ccfa71e4573e",
+          "clause_links.py": "53f2b5d05f168d8e61654725b796f2adedabbc6d4e446882b83b0de86fc0b3da",
+          "evidence.py": "1a4ab10c05fbcb7511b85187a0963ee1b62c20c1da3207702eba29bf27b6984d",
+          "ml.py": "15c14fe5ed5ba663ba9c2bcd8b88c17db6a3ad8465b5a5194509c31b6d9a22dd",
+          "deadlines.py": "f9eb67c2cd6d6c6c6ae3c3a9f05135a9b16beb05e71e4951dac1e9cfcccacb5d",
+          "calendar_export.py": "549314131b22ae566a47271baba47076e50725aef478d4e0a32d7cb48c7bfe1d",
+          "security.py": "dd9f857a0be279d1278de3888eee9639f0361c2aa79788afe69a2ac7b6c1263d",
+          "sqlite_snapshot.py": "0d1598cd745d5fc119ac79e47e1d7fef5096afe9c56d6fab1bc0cc0b1d24011b"
+        },
+        "harness_sha256": "4bc6ea5ea57e525488dc60a5829a61dcdd96b3b0de56b15e27909e96d15c9116",
+        "resources_before_models": {
+          "rss_mib": 287.05,
+          "handles": 360
+        },
+        "records": [
+          {
+            "cycle": 1,
+            "live_contracts": 1,
+            "cycle_seconds": 16.859,
+            "rss_mib": 2665.91,
+            "handles": 433
+          },
+          {
+            "cycle": 10,
+            "live_contracts": 10,
+            "cycle_seconds": 10.159,
+            "rss_mib": 2667.13,
+            "handles": 430
+          },
+          {
+            "cycle": 20,
+            "live_contracts": 20,
+            "cycle_seconds": 10.854,
+            "rss_mib": 2671.32,
+            "handles": 422
+          },
+          {
+            "cycle": 30,
+            "live_contracts": 30,
+            "cycle_seconds": 13.428,
+            "rss_mib": 2671.6,
+            "handles": 421
+          },
+          {
+            "cycle": 40,
+            "live_contracts": 40,
+            "cycle_seconds": 25.89,
+            "rss_mib": 2671.22,
+            "handles": 421
+          },
+          {
+            "cycle": 50,
+            "live_contracts": 50,
+            "cycle_seconds": 23.125,
+            "rss_mib": 2670.7,
+            "handles": 421
+          },
+          {
+            "cycle": 60,
+            "live_contracts": 50,
+            "cycle_seconds": 22.082,
+            "rss_mib": 2672.6,
+            "handles": 421
+          },
+          {
+            "cycle": 70,
+            "live_contracts": 50,
+            "cycle_seconds": 23.321,
+            "rss_mib": 2671.25,
+            "handles": 421
+          },
+          {
+            "cycle": 80,
+            "live_contracts": 50,
+            "cycle_seconds": 15.871,
+            "rss_mib": 2672.51,
+            "handles": 421
+          },
+          {
+            "cycle": 90,
+            "live_contracts": 50,
+            "cycle_seconds": 13.069,
+            "rss_mib": 2671.67,
+            "handles": 421
+          },
+          {
+            "cycle": 100,
+            "live_contracts": 50,
+            "cycle_seconds": 12.721,
+            "rss_mib": 2675.27,
+            "handles": 421
+          },
+          {
+            "cycle": 110,
+            "live_contracts": 50,
+            "cycle_seconds": 13.645,
+            "rss_mib": 2674.98,
+            "handles": 421
+          },
+          {
+            "cycle": 120,
+            "live_contracts": 50,
+            "cycle_seconds": 11.192,
+            "rss_mib": 2676.34,
+            "handles": 421
+          },
+          {
+            "cycle": 130,
+            "live_contracts": 50,
+            "cycle_seconds": 11.048,
+            "rss_mib": 2675.54,
+            "handles": 422
+          },
+          {
+            "cycle": 140,
+            "live_contracts": 50,
+            "cycle_seconds": 11.128,
+            "rss_mib": 2675.48,
+            "handles": 421
+          },
+          {
+            "cycle": 150,
+            "live_contracts": 50,
+            "cycle_seconds": 11.169,
+            "rss_mib": 2675.19,
+            "handles": 421
+          },
+          {
+            "cycle": 160,
+            "live_contracts": 50,
+            "cycle_seconds": 10.835,
+            "rss_mib": 2674.6,
+            "handles": 421
+          },
+          {
+            "cycle": 170,
+            "live_contracts": 50,
+            "cycle_seconds": 8.9,
+            "rss_mib": 2676.38,
+            "handles": 421
+          },
+          {
+            "cycle": 180,
+            "live_contracts": 50,
+            "cycle_seconds": 9.303,
+            "rss_mib": 2675.44,
+            "handles": 421
+          },
+          {
+            "cycle": 190,
+            "live_contracts": 50,
+            "cycle_seconds": 10.123,
+            "rss_mib": 2675.02,
+            "handles": 421
+          },
+          {
+            "cycle": 200,
+            "live_contracts": 50,
+            "cycle_seconds": 6.685,
+            "rss_mib": 2689.79,
+            "handles": 422
+          },
+          {
+            "cycle": 210,
+            "live_contracts": 50,
+            "cycle_seconds": 6.432,
+            "rss_mib": 2689.9,
+            "handles": 421
+          },
+          {
+            "cycle": 220,
+            "live_contracts": 50,
+            "cycle_seconds": 6.539,
+            "rss_mib": 2690.64,
+            "handles": 421
+          },
+          {
+            "cycle": 230,
+            "live_contracts": 50,
+            "cycle_seconds": 6.399,
+            "rss_mib": 2675.17,
+            "handles": 421
+          },
+          {
+            "cycle": 240,
+            "live_contracts": 50,
+            "cycle_seconds": 6.275,
+            "rss_mib": 2676.56,
+            "handles": 421
+          },
+          {
+            "cycle": 250,
+            "live_contracts": 50,
+            "cycle_seconds": 6.368,
+            "rss_mib": 2675.83,
+            "handles": 422
+          },
+          {
+            "cycle": 260,
+            "live_contracts": 50,
+            "cycle_seconds": 6.282,
+            "rss_mib": 2675.61,
+            "handles": 421
+          },
+          {
+            "cycle": 270,
+            "live_contracts": 50,
+            "cycle_seconds": 6.067,
+            "rss_mib": 2675.5,
+            "handles": 421
+          },
+          {
+            "cycle": 280,
+            "live_contracts": 50,
+            "cycle_seconds": 7.52,
+            "rss_mib": 2676.4,
+            "handles": 421
+          },
+          {
+            "cycle": 290,
+            "live_contracts": 50,
+            "cycle_seconds": 6.295,
+            "rss_mib": 2675.73,
+            "handles": 422
+          },
+          {
+            "cycle": 300,
+            "live_contracts": 50,
+            "cycle_seconds": 6.457,
+            "rss_mib": 2675.42,
+            "handles": 421
+          },
+          {
+            "cycle": 310,
+            "live_contracts": 50,
+            "cycle_seconds": 7.189,
+            "rss_mib": 2675.79,
+            "handles": 422
+          },
+          {
+            "cycle": 320,
+            "live_contracts": 50,
+            "cycle_seconds": 9.453,
+            "rss_mib": 2675.36,
+            "handles": 421
+          },
+          {
+            "cycle": 330,
+            "live_contracts": 50,
+            "cycle_seconds": 11.275,
+            "rss_mib": 2676.54,
+            "handles": 421
+          },
+          {
+            "cycle": 340,
+            "live_contracts": 50,
+            "cycle_seconds": 11.062,
+            "rss_mib": 2676.5,
+            "handles": 421
+          },
+          {
+            "cycle": 350,
+            "live_contracts": 50,
+            "cycle_seconds": 11.202,
+            "rss_mib": 2675.68,
+            "handles": 421
+          },
+          {
+            "cycle": 360,
+            "live_contracts": 50,
+            "cycle_seconds": 11.126,
+            "rss_mib": 2522.56,
+            "handles": 422
+          },
+          {
+            "cycle": 370,
+            "live_contracts": 50,
+            "cycle_seconds": 11.191,
+            "rss_mib": 2521.88,
+            "handles": 422
+          },
+          {
+            "cycle": 380,
+            "live_contracts": 50,
+            "cycle_seconds": 11.159,
+            "rss_mib": 2522.29,
+            "handles": 421
+          },
+          {
+            "cycle": 390,
+            "live_contracts": 50,
+            "cycle_seconds": 11.145,
+            "rss_mib": 2449.01,
+            "handles": 421
+          },
+          {
+            "cycle": 400,
+            "live_contracts": 50,
+            "cycle_seconds": 10.993,
+            "rss_mib": 2449.27,
+            "handles": 421
+          },
+          {
+            "cycle": 410,
+            "live_contracts": 50,
+            "cycle_seconds": 10.987,
+            "rss_mib": 2416.34,
+            "handles": 421
+          },
+          {
+            "cycle": 420,
+            "live_contracts": 50,
+            "cycle_seconds": 11.036,
+            "rss_mib": 2416.14,
+            "handles": 421
+          },
+          {
+            "cycle": 426,
+            "rss_mib": 2416.63,
+            "handles": 421
+          }
+        ],
+        "passed": true,
+        "elapsed_seconds": 4504.019,
+        "stop_reason": "time_limit",
+        "distinct_contract_ids": 426,
+        "remaining_contracts_collections_checkpoints": 0,
+        "temporary_stores_removed": true,
+        "resources_after_cleanup": {
+          "rss_mib": 2414.6,
+          "handles": 403
+        },
+        "sampled_peak_rss_mib": 2690.64,
+        "sampled_peak_handles": 433
+      },
+      "source_provenance": {
+        "raw_runtime_and_harness_hashes_match_frozen_source": true,
+        "runtime_files_differing_from_final_after_crlf_normalization": [
+          "evidence.py"
+        ],
+        "runtime_files_matching_final": 14,
+        "runtime_file_count": 15
+      }
+    },
+    {
+      "report": {
+        "synthetic": true,
+        "actual_qwen_e5": true,
+        "synthetic_ocr_metadata": true,
+        "purpose": "Query/cache lifecycle, not Tesseract accuracy or independent contract accuracy.",
+        "requested_cycles": 500,
+        "max_seconds": 3000,
+        "completed_cycles": 500,
+        "queries": 4000,
+        "verified_citations": 1500,
+        "guarded_abstentions": 2500,
+        "saved_corrections": 2000,
+        "stale_correction_rejections": 500,
+        "unauthorized_queries": 500,
+        "duplicate_version_reuses": 500,
+        "deleted_contracts": 500,
+        "records": [
+          {
+            "cycle": 1,
+            "rss_mib": 2664.2,
+            "handles": 433
+          },
+          {
+            "cycle": 10,
+            "rss_mib": 2664.77,
+            "handles": 433
+          },
+          {
+            "cycle": 20,
+            "rss_mib": 2666.19,
+            "handles": 433
+          },
+          {
+            "cycle": 30,
+            "rss_mib": 2664.89,
+            "handles": 430
+          },
+          {
+            "cycle": 40,
+            "rss_mib": 2666.64,
+            "handles": 430
+          },
+          {
+            "cycle": 50,
+            "rss_mib": 2664.8,
+            "handles": 430
+          },
+          {
+            "cycle": 60,
+            "rss_mib": 2664.91,
+            "handles": 422
+          },
+          {
+            "cycle": 70,
+            "rss_mib": 2665.09,
+            "handles": 422
+          },
+          {
+            "cycle": 80,
+            "rss_mib": 2665.11,
+            "handles": 423
+          },
+          {
+            "cycle": 90,
+            "rss_mib": 2666.33,
+            "handles": 422
+          },
+          {
+            "cycle": 100,
+            "rss_mib": 2665.58,
+            "handles": 422
+          },
+          {
+            "cycle": 110,
+            "rss_mib": 2666.81,
+            "handles": 422
+          },
+          {
+            "cycle": 120,
+            "rss_mib": 2665.66,
+            "handles": 422
+          },
+          {
+            "cycle": 130,
+            "rss_mib": 2665.38,
+            "handles": 421
+          },
+          {
+            "cycle": 140,
+            "rss_mib": 2664.62,
+            "handles": 421
+          },
+          {
+            "cycle": 150,
+            "rss_mib": 2681.4,
+            "handles": 422
+          },
+          {
+            "cycle": 160,
+            "rss_mib": 2666.97,
+            "handles": 421
+          },
+          {
+            "cycle": 170,
+            "rss_mib": 2665.29,
+            "handles": 421
+          },
+          {
+            "cycle": 180,
+            "rss_mib": 2667.5,
+            "handles": 421
+          },
+          {
+            "cycle": 190,
+            "rss_mib": 2665.89,
+            "handles": 421
+          },
+          {
+            "cycle": 200,
+            "rss_mib": 2679.85,
+            "handles": 421
+          },
+          {
+            "cycle": 210,
+            "rss_mib": 2665.62,
+            "handles": 421
+          },
+          {
+            "cycle": 220,
+            "rss_mib": 2666.05,
+            "handles": 421
+          },
+          {
+            "cycle": 230,
+            "rss_mib": 2667.3,
+            "handles": 421
+          },
+          {
+            "cycle": 240,
+            "rss_mib": 2665.36,
+            "handles": 421
+          },
+          {
+            "cycle": 250,
+            "rss_mib": 2667.55,
+            "handles": 421
+          },
+          {
+            "cycle": 260,
+            "rss_mib": 2665.95,
+            "handles": 421
+          },
+          {
+            "cycle": 270,
+            "rss_mib": 2665.63,
+            "handles": 421
+          },
+          {
+            "cycle": 280,
+            "rss_mib": 2665.91,
+            "handles": 421
+          },
+          {
+            "cycle": 290,
+            "rss_mib": 2666.11,
+            "handles": 421
+          },
+          {
+            "cycle": 300,
+            "rss_mib": 2667.37,
+            "handles": 421
+          },
+          {
+            "cycle": 310,
+            "rss_mib": 2665.41,
+            "handles": 421
+          },
+          {
+            "cycle": 320,
+            "rss_mib": 2667.76,
+            "handles": 422
+          },
+          {
+            "cycle": 330,
+            "rss_mib": 2665.89,
+            "handles": 421
+          },
+          {
+            "cycle": 340,
+            "rss_mib": 2665.68,
+            "handles": 421
+          },
+          {
+            "cycle": 350,
+            "rss_mib": 2666.75,
+            "handles": 421
+          },
+          {
+            "cycle": 360,
+            "rss_mib": 2665.75,
+            "handles": 421
+          },
+          {
+            "cycle": 370,
+            "rss_mib": 2667.48,
+            "handles": 421
+          },
+          {
+            "cycle": 380,
+            "rss_mib": 2665.53,
+            "handles": 421
+          },
+          {
+            "cycle": 390,
+            "rss_mib": 2667.51,
+            "handles": 421
+          },
+          {
+            "cycle": 400,
+            "rss_mib": 2665.84,
+            "handles": 421
+          },
+          {
+            "cycle": 410,
+            "rss_mib": 2665.7,
+            "handles": 421
+          },
+          {
+            "cycle": 420,
+            "rss_mib": 2666.73,
+            "handles": 421
+          },
+          {
+            "cycle": 430,
+            "rss_mib": 2670.12,
+            "handles": 421
+          },
+          {
+            "cycle": 440,
+            "rss_mib": 2671.09,
+            "handles": 422
+          },
+          {
+            "cycle": 450,
+            "rss_mib": 2669.16,
+            "handles": 421
+          },
+          {
+            "cycle": 460,
+            "rss_mib": 2669.3,
+            "handles": 421
+          },
+          {
+            "cycle": 470,
+            "rss_mib": 2669.43,
+            "handles": 421
+          },
+          {
+            "cycle": 480,
+            "rss_mib": 2669.31,
+            "handles": 421
+          },
+          {
+            "cycle": 490,
+            "rss_mib": 2670.36,
+            "handles": 422
+          },
+          {
+            "cycle": 500,
+            "rss_mib": 2669.45,
+            "handles": 421
+          }
+        ],
+        "passed": true,
+        "source_commit": "20714d9abf9aa5801f79ec633a69864d3d7f07dd",
+        "source_worktree_dirty": false,
+        "runtime_files_sha256": {
+          "api.py": "66884941a8c2655f6eccf8610dbc302e28c9b37d4bf8eefe032dd5f236bae5d9",
+          "ai_routes.py": "3c97b528ecb56f748517ebcd2be53532952a3774d6634832e0b3a73a95d76578",
+          "modeling.py": "0aa6975db27e674c7a4ebec1d19363ce923accd000177bc62f48ce34930b26b2",
+          "documents.py": "5a3ce161d02bd06b69ab1f88d0be71bf1a135c92870517c61390b3306b468332",
+          "ocr.py": "227c006251d0cf450e338959b7a176e77d0b5570f11202d525278fd3e3ebb249",
+          "ocr_reviews.py": "a562aefb3d2f03e25b500b90f48568826e7424c928901237816d51d568e62e67",
+          "store.py": "34a4f046e21042b3512af8b9a9a98d2fe1843bcbd1172e98dd13c2bb54f73fd1",
+          "manage.py": "d258d9d9fa005889364b6776296c778663cc605e3fcd8507cef8ccfa71e4573e",
+          "clause_links.py": "53f2b5d05f168d8e61654725b796f2adedabbc6d4e446882b83b0de86fc0b3da",
+          "evidence.py": "1a4ab10c05fbcb7511b85187a0963ee1b62c20c1da3207702eba29bf27b6984d",
+          "ml.py": "15c14fe5ed5ba663ba9c2bcd8b88c17db6a3ad8465b5a5194509c31b6d9a22dd",
+          "deadlines.py": "f9eb67c2cd6d6c6c6ae3c3a9f05135a9b16beb05e71e4951dac1e9cfcccacb5d",
+          "calendar_export.py": "549314131b22ae566a47271baba47076e50725aef478d4e0a32d7cb48c7bfe1d",
+          "security.py": "dd9f857a0be279d1278de3888eee9639f0361c2aa79788afe69a2ac7b6c1263d",
+          "sqlite_snapshot.py": "0d1598cd745d5fc119ac79e47e1d7fef5096afe9c56d6fab1bc0cc0b1d24011b"
+        },
+        "harness_sha256": "71a5cf8f52f62c03a457b313f3eac6decca95f555174105498227525c0c7a0ed",
+        "elapsed_seconds": 1616.533,
+        "stop_reason": "cycle_limit",
+        "distinct_contract_ids": 1,
+        "identifier_reuse_cycles": 499,
+        "dates_changed_each_cycle": true,
+        "remaining_contracts_collections": 0,
+        "temporary_stores_removed": true,
+        "resources_after_cleanup": {
+          "rss_mib": 2666.77,
+          "handles": 403
+        }
+      },
+      "source_provenance": {
+        "raw_runtime_and_harness_hashes_match_frozen_source": true,
+        "runtime_files_differing_from_final_after_crlf_normalization": [
+          "evidence.py"
+        ],
+        "runtime_files_matching_final": 14,
+        "runtime_file_count": 15
+      }
+    }
+  ],
+  "live_synthetic_store_observations": [
+    {
+      "synthetic": true,
+      "recorded_utc": "2026-11-25T01:51:38.399459+00:00",
+      "read_only_queries": true,
+      "point_in_time_not_peak": true,
+      "method": [
+        "BEGIN read snapshot",
+        "SELECT COUNT(*) on five application tables",
+        "PRAGMA foreign_key_check"
+      ],
+      "rows": [
+        {
+          "root": "cm1125-soak-v2",
+          "owned_store": "synthetic-i31kdbkq",
+          "counts": {
+            "contracts": 1,
+            "versions": 2,
+            "obligations": 2,
+            "jobs": 1,
+            "evidence_files": 0
+          },
+          "foreign_key_violations": 0,
+          "inspection": "ok"
+        },
+        {
+          "root": "cm1125-soak-v2",
+          "owned_store": "synthetic-o93rvoyd",
+          "counts": {
+            "contracts": 51,
+            "versions": 102,
+            "obligations": 101,
+            "jobs": 51,
+            "evidence_files": 50
+          },
+          "foreign_key_violations": 0,
+          "inspection": "ok"
+        },
+        {
+          "root": "cm1125-final-code",
+          "owned_store": "synthetic-v1opel1l",
+          "counts": {
+            "contracts": 1,
+            "versions": 1,
+            "obligations": 0,
+            "jobs": 0,
+            "evidence_files": 0
+          },
+          "foreign_key_violations": 0,
+          "inspection": "ok"
+        }
+      ]
+    },
+    {
+      "synthetic": true,
+      "recorded_utc": "2026-11-25T02:32:15.761263+00:00",
+      "read_only_queries": true,
+      "point_in_time_not_peak": true,
+      "method": [
+        "BEGIN read snapshot",
+        "SELECT COUNT(*) on five application tables",
+        "PRAGMA foreign_key_check"
+      ],
+      "rows": []
+    },
+    {
+      "synthetic": true,
+      "recorded_utc": "2026-11-25T02:33:01.356946+00:00",
+      "read_only_queries": true,
+      "point_in_time_not_peak": true,
+      "method": [
+        "BEGIN read snapshot",
+        "SELECT COUNT(*) on five application tables",
+        "PRAGMA foreign_key_check"
+      ],
+      "rows": [
+        {
+          "root": "cm1125-soak-v2",
+          "owned_store": "synthetic-i31kdbkq",
+          "counts": {
+            "contracts": 1,
+            "versions": 2,
+            "obligations": 1,
+            "jobs": 1,
+            "evidence_files": 0
+          },
+          "foreign_key_violations": 0,
+          "inspection": "ok"
+        },
+        {
+          "root": "cm1125-soak-v2",
+          "owned_store": "synthetic-o93rvoyd",
+          "counts": {
+            "contracts": 51,
+            "versions": 102,
+            "obligations": 102,
+            "jobs": 51,
+            "evidence_files": 50
+          },
+          "foreign_key_violations": 0,
+          "inspection": "ok"
+        },
+        {
+          "root": "cm1125-context-final",
+          "owned_store": "synthetic-4ylvjo9y",
+          "counts": {
+            "contracts": 51,
+            "versions": 102,
+            "obligations": 101,
+            "jobs": 51,
+            "evidence_files": 50
+          },
+          "foreign_key_violations": 0,
+          "inspection": "ok"
+        },
+        {
+          "root": "cm1125-context-final",
+          "owned_store": "synthetic-3vew2ddw",
+          "counts": {
+            "contracts": 1,
+            "versions": 2,
+            "obligations": 0,
+            "jobs": 0,
+            "evidence_files": 0
+          },
+          "foreign_key_violations": 0,
+          "inspection": "ok"
+        },
+        {
+          "root": "cm1125-prohibition-final",
+          "owned_store": "synthetic-c2gji71y",
+          "counts": {
+            "contracts": 33,
+            "versions": 66,
+            "obligations": 65,
+            "jobs": 33,
+            "evidence_files": 32
+          },
+          "foreign_key_violations": 0,
+          "inspection": "ok"
+        },
+        {
+          "root": "cm1125-prohibition-final",
+          "owned_store": "synthetic-tewgdmc2",
+          "counts": {
+            "contracts": 1,
+            "versions": 1,
+            "obligations": 0,
+            "jobs": 0,
+            "evidence_files": 0
+          },
+          "foreign_key_violations": 0,
+          "inspection": "ok"
+        }
+      ]
+    },
+    {
+      "synthetic": true,
+      "recorded_utc": "2026-11-25T02:57:29.934896+00:00",
+      "read_only_queries": true,
+      "point_in_time_not_peak": true,
+      "method": [
+        "BEGIN read snapshot",
+        "SELECT COUNT(*) on five application tables",
+        "PRAGMA foreign_key_check"
+      ],
+      "rows": [
+        {
+          "root": "cm1125-soak-v2",
+          "owned_store": "synthetic-o93rvoyd",
+          "counts": {
+            "contracts": 51,
+            "versions": 102,
+            "obligations": 101,
+            "jobs": 51,
+            "evidence_files": 50
+          },
+          "foreign_key_violations": 0,
+          "inspection": "ok"
+        },
+        {
+          "root": "cm1125-context-final",
+          "owned_store": "synthetic-4ylvjo9y",
+          "counts": {
+            "contracts": 51,
+            "versions": 102,
+            "obligations": 102,
+            "jobs": 51,
+            "evidence_files": 50
+          },
+          "foreign_key_violations": 0,
+          "inspection": "ok"
+        },
+        {
+          "root": "cm1125-prohibition-final",
+          "owned_store": "synthetic-c2gji71y",
+          "counts": {
+            "contracts": 51,
+            "versions": 102,
+            "obligations": 101,
+            "jobs": 51,
+            "evidence_files": 50
+          },
+          "foreign_key_violations": 0,
+          "inspection": "ok"
+        }
+      ]
+    }
+  ],
+  "live_observation_note": "A restricted-process observation with no visible stores is not a cleanup result. Completed-run residual assertions provide cleanup evidence.",
+  "initial_postgresql_environment_attempt": {
+    "tests": 157,
+    "errors": 52,
+    "cause": "ML environment lacked psycopg; rerun in prepared core environment passed.",
+    "server_stopped": true
+  },
+  "limitations": [
+    "Same Windows computer. Fresh core virtualenv, existing ML environment and base models reused.",
+    "Long runs use synthetic OCR metadata and real Qwen/E5; they are not Tesseract accuracy tests.",
+    "Repeated source fixtures and same-author development cases do not establish enterprise-contract accuracy.",
+    "Earlier frozen code differs in evidence.py and sqlite_snapshot.py; it is not the final-code soak.",
+    "Sample RSS/handles are observations under concurrent load, not a throughput comparison or leak proof.",
+    "No new held-out test tuning, fine-tuning, external OpenAI calls, Linux or production authentication validation."
+  ],
+  "passed": true
+}

@@ -1,0 +1,522 @@
+{
+  "synthetic": true,
+  "current_run_date": "2026-11-25",
+  "base_main": "a13090e3c66b1262774957eab1bf654c08279920",
+  "remote_uploaded": false,
+  "actual_other_computer": false,
+  "real_contract_backup_received": false,
+  "demo_baseline": {
+    "source_commit": "a13090e3c66b1262774957eab1bf654c08279920",
+    "current_run_date": "2026-11-25",
+    "synthetic": true,
+    "fresh_core_virtualenv": true,
+    "setup_demo_ps1": true,
+    "start_demo_ps1": true,
+    "python_version": "3.12.14",
+    "demo_contracts": 8,
+    "demo_login": true,
+    "static_assets_byte_exact": 2,
+    "installation_diagnostics": {
+      "format": 1,
+      "passed": true,
+      "scope": "설치 사전 점검. 앱 실행·모델 추론·문서 정확도 검증과 구분합니다.",
+      "warnings": 2,
+      "read_only": true,
+      "network_requests": false,
+      "model_inference": false,
+      "external_provider_enabled": false,
+      "checks": [
+        {
+          "name": "python",
+          "status": "ok",
+          "version": "3.12.14",
+          "required": "3.12"
+        },
+        {
+          "name": "core_packages",
+          "status": "ok",
+          "missing": [],
+          "mismatched": []
+        },
+        {
+          "name": "frontend",
+          "status": "ok",
+          "local_assets": 2
+        },
+        {
+          "name": "database",
+          "status": "ok",
+          "kind": "sqlite",
+          "schema": "0003",
+          "quick_check": "ok",
+          "read_only": true
+        },
+        {
+          "name": "local_model",
+          "status": "warn",
+          "detail": "로컬 AI 미설정. 수동 검토·키워드 조회는 사용할 수 있습니다."
+        },
+        {
+          "name": "ocr",
+          "status": "warn",
+          "detail": "미실행. --check-ocr로 언어팩을 확인하세요."
+        }
+      ]
+    },
+    "database_unchanged_by_diagnostic": true,
+    "owned_server_tree_stopped": true,
+    "original_demo_data_touched": false,
+    "passed": true
+  },
+  "baseline_actual_model": {
+    "model": "Qwen2.5-0.5B-Instruct",
+    "adapter": "qwen-ko-v3",
+    "synthetic": true,
+    "embedding": "multilingual-e5-small",
+    "device": "cpu",
+    "spans": true,
+    "extraction_mode": "spans",
+    "query": {
+      "status": 200,
+      "body": {
+        "answer": "2035-01-09까지",
+        "refs": [
+          {
+            "id": 1,
+            "text": "가상의 운영자는 2035-01-09까지 목록을 제출한다.",
+            "page": null,
+            "box": null
+          }
+        ],
+        "verified_answer": true
+      }
+    },
+    "analysis": {
+      "status": 200,
+      "body": {
+        "state": "waiting"
+      },
+      "job": {
+        "id": 1,
+        "version_id": 1,
+        "state": "waiting",
+        "details": {
+          "model": "qwen",
+          "prompt": "extract-ko-spans-v2-retry1",
+          "model_key": "514f68c96b6050aa1aaf98a7abda706281125f89c0e0bcf2a12dc32ab09a3ba7",
+          "issues": [],
+          "issue_count": 0,
+          "retry_batches": 0,
+          "recovered_batches": 0
+        }
+      },
+      "candidates": 1,
+      "candidate_fields": [
+        {
+          "party": "가상의 운영자",
+          "beneficiary": "",
+          "action": "목록을 제출한다",
+          "target": "",
+          "condition": "",
+          "condition_confirmed": false,
+          "exception": "",
+          "exception_status": "unreviewed",
+          "deadline_text": "2035-01-09까지",
+          "assignee": "",
+          "reason": "원문 기한 표현에서 제안한 항목입니다. 원문과 계산 조건을 검토하세요.",
+          "rule": {
+            "kind": "fixed",
+            "date": "2035-01-09",
+            "local_time": null,
+            "time_zone": null,
+            "event": null,
+            "event_policy": "single",
+            "event_options": [],
+            "days": null,
+            "inclusive": null,
+            "unit": null,
+            "adjust": null,
+            "start": null,
+            "count": null,
+            "short_month": null
+          },
+          "events": {},
+          "holidays": [],
+          "calendar_id": null,
+          "refs": [
+            {
+              "id": 1,
+              "page": null,
+              "quote": "가상의 운영자는 2035-01-09까지 목록을 제출한다.",
+              "start": 0,
+              "end": 31,
+              "box": null
+            }
+          ],
+          "previous_id": null,
+          "source": "model",
+          "model": "qwen",
+          "prompt": "extract-ko-spans-v2-retry1"
+        }
+      ],
+      "review": {
+        "finish_status": 200,
+        "body": {
+          "state": "finished"
+        },
+        "approved_dates": [
+          "2035-01-09"
+        ]
+      }
+    },
+    "index_created": true,
+    "passed": true
+  },
+  "ocr_baseline": {
+    "synthetic": true,
+    "purpose": "Batch lifecycle and visible unresolved pages; not enterprise OCR accuracy.",
+    "engine": "tesseract 5.5.4",
+    "languages": "kor+eng",
+    "font_sha256": "7a183cf1c6c56b9609fcc16eda8b5229fbc11758a21e669ec00343239b02192f",
+    "pages": 24,
+    "digital_page": 1,
+    "upright_scan_pages": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22
+    ],
+    "sideways_scan_page": 23,
+    "blank_page": 24,
+    "pdf_sha256": "5ac5bb5a32b9e7120ce5cd2c57f5fd7008afbcdb28e9be21760ac7f36874225c",
+    "source_commit": "a13090e3c66b1262774957eab1bf654c08279920",
+    "source_worktree_dirty": false,
+    "runtime_files_sha256": {
+      "api.py": "66884941a8c2655f6eccf8610dbc302e28c9b37d4bf8eefe032dd5f236bae5d9",
+      "ai_routes.py": "3c97b528ecb56f748517ebcd2be53532952a3774d6634832e0b3a73a95d76578",
+      "modeling.py": "0aa6975db27e674c7a4ebec1d19363ce923accd000177bc62f48ce34930b26b2",
+      "documents.py": "5a3ce161d02bd06b69ab1f88d0be71bf1a135c92870517c61390b3306b468332",
+      "ocr.py": "227c006251d0cf450e338959b7a176e77d0b5570f11202d525278fd3e3ebb249",
+      "ocr_reviews.py": "a562aefb3d2f03e25b500b90f48568826e7424c928901237816d51d568e62e67",
+      "store.py": "34a4f046e21042b3512af8b9a9a98d2fe1843bcbd1172e98dd13c2bb54f73fd1",
+      "manage.py": "d258d9d9fa005889364b6776296c778663cc605e3fcd8507cef8ccfa71e4573e",
+      "clause_links.py": "86bd389141e0d1e156bc3c8a41a62c48b7d6b395fd0ce62d7d02bd25b0d925df",
+      "evidence.py": "0c3c92f4df0f61fdb45d4f549928b67cc1d9eb256231091f924eb843bbe71966",
+      "ml.py": "15c14fe5ed5ba663ba9c2bcd8b88c17db6a3ad8465b5a5194509c31b6d9a22dd",
+      "deadlines.py": "f9eb67c2cd6d6c6c6ae3c3a9f05135a9b16beb05e71e4951dac1e9cfcccacb5d",
+      "calendar_export.py": "549314131b22ae566a47271baba47076e50725aef478d4e0a32d7cb48c7bfe1d",
+      "security.py": "dd9f857a0be279d1278de3888eee9639f0361c2aa79788afe69a2ac7b6c1263d",
+      "sqlite_snapshot.py": "714da33aae7dd77923ac2ee16583adfc1b7275e11fc5b0e7c29a6c5c97bf5553"
+    },
+    "harness_sha256": "49002c0efa87cca7c63c2928650e98ed2b7f4ae50169b854a977b9348e6942ff",
+    "passed": true,
+    "batches": [
+      {
+        "batch": 1,
+        "seconds": 8.606,
+        "state": "ocr_required",
+        "ocr_pages": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21
+        ],
+        "unresolved_pages": [
+          22,
+          23,
+          24
+        ],
+        "blank_pages": [],
+        "blocks": 41
+      },
+      {
+        "batch": 2,
+        "seconds": 0.917,
+        "state": "parsed_ocr",
+        "ocr_pages": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23
+        ],
+        "unresolved_pages": [],
+        "blank_pages": [
+          24
+        ],
+        "blocks": 45
+      },
+      {
+        "batch": 3,
+        "seconds": 0.004,
+        "state": "parsed_ocr",
+        "ocr_pages": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23
+        ],
+        "unresolved_pages": [],
+        "blank_pages": [],
+        "blocks": 45
+      }
+    ],
+    "upright_pages_with_exact_date": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22
+    ],
+    "sideways_text": [
+      "가상분셔22",
+      "2078-03-19까지자료27개를제출한다."
+    ],
+    "sideways_page_has_exact_date": true,
+    "all_coordinates_valid": true,
+    "digital_text_preserved": true,
+    "source_bytes_preserved": true,
+    "region_png_downloaded": true,
+    "white_blank_page_handled": true,
+    "elapsed_seconds": 10.0
+  },
+  "current_source": {
+    "source_commit": "a13090e3c66b1262774957eab1bf654c08279920",
+    "source_worktree_dirty": true,
+    "runtime_files_sha256": {
+      "api.py": "ea64ecc8921910b7d32efefb53214692be7f0f0ebedc450b749dc5e49b575380",
+      "ai_routes.py": "3c97b528ecb56f748517ebcd2be53532952a3774d6634832e0b3a73a95d76578",
+      "modeling.py": "0aa6975db27e674c7a4ebec1d19363ce923accd000177bc62f48ce34930b26b2",
+      "documents.py": "5a3ce161d02bd06b69ab1f88d0be71bf1a135c92870517c61390b3306b468332",
+      "ocr.py": "227c006251d0cf450e338959b7a176e77d0b5570f11202d525278fd3e3ebb249",
+      "ocr_reviews.py": "563baa61e5a185c07d070d64f02bb9e2b3c758831fecd60535dbdca238564104",
+      "store.py": "34a4f046e21042b3512af8b9a9a98d2fe1843bcbd1172e98dd13c2bb54f73fd1",
+      "manage.py": "d258d9d9fa005889364b6776296c778663cc605e3fcd8507cef8ccfa71e4573e",
+      "clause_links.py": "53f2b5d05f168d8e61654725b796f2adedabbc6d4e446882b83b0de86fc0b3da",
+      "evidence.py": "a05e5100d00a6cb1d17279bb1bede58d2bd16ca94460750811c16dffc66f16da",
+      "ml.py": "15c14fe5ed5ba663ba9c2bcd8b88c17db6a3ad8465b5a5194509c31b6d9a22dd",
+      "deadlines.py": "f9eb67c2cd6d6c6c6ae3c3a9f05135a9b16beb05e71e4951dac1e9cfcccacb5d",
+      "calendar_export.py": "549314131b22ae566a47271baba47076e50725aef478d4e0a32d7cb48c7bfe1d",
+      "security.py": "dd9f857a0be279d1278de3888eee9639f0361c2aa79788afe69a2ac7b6c1263d",
+      "sqlite_snapshot.py": "714da33aae7dd77923ac2ee16583adfc1b7275e11fc5b0e7c29a6c5c97bf5553"
+    },
+    "harness_sha256": "c1f63243a8e7006267ba888d6f7ef221e5b47743bbbc69bc65ab72e42c37a47d"
+  },
+  "sqlite": {
+    "tests": 130,
+    "passed": 128,
+    "skipped": 2,
+    "real_ocr": true,
+    "seconds": 47.012
+  },
+  "postgresql": {
+    "synthetic": true,
+    "server": "postgres (PostgreSQL) 17.12",
+    "authentication": "scram-sha-256",
+    "host": "127.0.0.1",
+    "tests": 130,
+    "returncode": 0,
+    "server_stopped": true,
+    "real_ocr_enabled": true
+  },
+  "frontend_build": {
+    "passed": true,
+    "npm_version": "11.6.2",
+    "vite_version": "7.3.8",
+    "assets": {
+      "index-CDxsenb5.css": "fc9b80480687fde3f581fafc70fa10044c9bd480f9f368c953992b7b95ac2256",
+      "index-DYeTm3b5.js": "e87bf4c892f7a6a6e20b292086c673d7d24fcb6078af3a58f6b2c266221fb66c"
+    }
+  },
+  "current_diagnostics": {
+    "format": 1,
+    "passed": true,
+    "scope": "설치 사전 점검. 앱 실행·모델 추론·문서 정확도 검증과 구분합니다.",
+    "warnings": 0,
+    "read_only": true,
+    "network_requests": false,
+    "model_inference": false,
+    "external_provider_enabled": false,
+    "checks": [
+      {
+        "name": "python",
+        "status": "ok",
+        "version": "3.12.14",
+        "required": "3.12"
+      },
+      {
+        "name": "core_packages",
+        "status": "ok",
+        "missing": [],
+        "mismatched": []
+      },
+      {
+        "name": "frontend",
+        "status": "ok",
+        "local_assets": 2
+      },
+      {
+        "name": "database",
+        "status": "ok",
+        "kind": "sqlite",
+        "schema": "0003",
+        "quick_check": "ok",
+        "read_only": true
+      },
+      {
+        "name": "ml_packages",
+        "status": "ok",
+        "missing": [],
+        "mismatched": []
+      },
+      {
+        "name": "local_model",
+        "status": "ok",
+        "weight_files": 1,
+        "inference_checked": false
+      },
+      {
+        "name": "local_adapter",
+        "status": "ok",
+        "weight_files": 1,
+        "inference_checked": false
+      },
+      {
+        "name": "embedding_model",
+        "status": "ok",
+        "weight_files": 1,
+        "inference_checked": false
+      },
+      {
+        "name": "ocr",
+        "status": "ok",
+        "available_language_count": 125,
+        "required": [
+          "eng",
+          "kor"
+        ],
+        "recognition_checked": false
+      }
+    ]
+  },
+  "current_actual_model_chrome": {
+    "passed": true,
+    "checks": [
+      "PASS: Korean OCR and separate correction history.",
+      "PASS: versioned review of later OCR corrections without replacing pinned evidence.",
+      "PASS: replaced a previous approved version while retaining its successor's OCR confirmation.",
+      "PASS: mixed 24-page OCR, first-batch remainder, second-batch completion, white blank page notice and original bytes.",
+      "PASS: background real-model inference, suggested deadline, durable approval, and verified RAG citation.",
+      "PASS: linked an exception from a different article and audited the approval.",
+      "PASS: reviewed an implicit condition candidate, excluded another actor, audited an unlinked candidate reason, manually linked evidence, and approved.",
+      "PASS: register, cite exact excerpt, edit, approve, view calendar, complete, replace a version, attach and download recurrence evidence, create a business calendar."
+    ],
+    "owned_server_tree_stopped": true
+  },
+  "current_actual_model_synthetic_restore": {
+    "passed": true,
+    "message": "PASS (real local model): copied SQLite, LangGraph and Qdrant while stopped; verified original, graph resume, RAG and file writes after restore."
+  },
+  "unit_file_sha256": {
+    "test_clause_links.py": "89b312d13e16200794f82c4d2a535afc8c70a9ab4e37f7a474f0e5b8e438d273",
+    "test_doctor.py": "884f3cf793c82c58687d48ebdf29492d188bc448823761f302dd26da7ee8b62e",
+    "test_evidence.py": "38933e775c914002675571e1a9ea7f1d7de396c74d860c9f9bdef9e5fa5ca538",
+    "test_handoff_development.py": "f673304bef0ad05d4893fb1d3a387d849d6f6197168cf0729eb194a390d6dd4e",
+    "test_ocr_reviews.py": "ca0ad0ff958c21594962066342a2e26ed15a5b07090cb1c975860af54a31f30f",
+    "test_reference_deadlines.py": "cd238819175e76e3466876619fca2e446f48b5b08ce3953bc04c719a45a8277c",
+    "test_sqlite_snapshot.py": "935155aa9c0165d1915f0fe83a09bdf9d1a9fef8f1aed77cc05fe1170ad3a7a9",
+    "test_workflow.py": "b7905befb31c0a8c8bef60b4b4793016ccdd48235e6668a7a7b757594f3cf1b7"
+  },
+  "limits": [
+    "Same Windows computer; existing models and ML environment reused.",
+    "New reference cases are same-author development cases, not independent accuracy.",
+    "The baseline OCR run is on clean a13090e; final Chrome includes actual OCR on modified source.",
+    "No real enterprise contracts, external OpenAI calls, Linux or production authentication evaluation.",
+    "No new long-duration soak was run."
+  ],
+  "passed": true
+}

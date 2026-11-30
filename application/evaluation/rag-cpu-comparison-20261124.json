@@ -1,0 +1,134 @@
+{
+  "synthetic": true,
+  "evaluation_only": true,
+  "tuned_on_these_results": false,
+  "note": "같은 CPU 환경의 회귀 비교. 단일 요청 운영 지연시간이나 기업 계약 정확도를 의미하지 않는다.",
+  "groups": [
+    {
+      "code": "539dc99f5c4aaff2941aa75c74dee260cc519199",
+      "suite": "guard",
+      "file": "rag-guard-baseline-cpu-regression.json",
+      "n": 20,
+      "correct": 18,
+      "positive_n": 10,
+      "correct_quotes": 9,
+      "abstained_positives": 1,
+      "negative_n": 10,
+      "correct_abstentions": 9,
+      "false_quotes": 1
+    },
+    {
+      "code": "539dc99f5c4aaff2941aa75c74dee260cc519199",
+      "suite": "roles",
+      "file": "rag-roles-baseline-cpu-regression.json",
+      "n": 14,
+      "correct": 12,
+      "positive_n": 7,
+      "correct_quotes": 7,
+      "abstained_positives": 0,
+      "negative_n": 7,
+      "correct_abstentions": 5,
+      "false_quotes": 2
+    },
+    {
+      "code": "539dc99f5c4aaff2941aa75c74dee260cc519199",
+      "suite": "calendar",
+      "file": "rag-calendar-baseline-cpu-regression.json",
+      "n": 10,
+      "correct": 10,
+      "positive_n": 5,
+      "correct_quotes": 5,
+      "abstained_positives": 0,
+      "negative_n": 5,
+      "correct_abstentions": 5,
+      "false_quotes": 0
+    },
+    {
+      "code": "539dc99f5c4aaff2941aa75c74dee260cc519199",
+      "suite": "parties",
+      "file": "rag-parties-baseline-cpu-regression.json",
+      "n": 16,
+      "correct": 15,
+      "positive_n": 8,
+      "correct_quotes": 7,
+      "abstained_positives": 1,
+      "negative_n": 8,
+      "correct_abstentions": 8,
+      "false_quotes": 0
+    },
+    {
+      "code": "e3156a677b53a06a086d0426ebaf9b6b7199dda8",
+      "suite": "guard",
+      "file": "rag-guard-duty-cpu-regression.json",
+      "n": 20,
+      "correct": 18,
+      "positive_n": 10,
+      "correct_quotes": 8,
+      "abstained_positives": 2,
+      "negative_n": 10,
+      "correct_abstentions": 10,
+      "false_quotes": 0
+    },
+    {
+      "code": "e3156a677b53a06a086d0426ebaf9b6b7199dda8",
+      "suite": "roles",
+      "file": "rag-roles-duty-cpu-regression.json",
+      "n": 14,
+      "correct": 12,
+      "positive_n": 7,
+      "correct_quotes": 6,
+      "abstained_positives": 1,
+      "negative_n": 7,
+      "correct_abstentions": 6,
+      "false_quotes": 1
+    },
+    {
+      "code": "e3156a677b53a06a086d0426ebaf9b6b7199dda8",
+      "suite": "calendar",
+      "file": "rag-calendar-duty-cpu-regression.json",
+      "n": 10,
+      "correct": 9,
+      "positive_n": 5,
+      "correct_quotes": 4,
+      "abstained_positives": 1,
+      "negative_n": 5,
+      "correct_abstentions": 5,
+      "false_quotes": 0
+    },
+    {
+      "code": "e3156a677b53a06a086d0426ebaf9b6b7199dda8",
+      "suite": "parties",
+      "file": "rag-parties-duty-cpu-regression.json",
+      "n": 16,
+      "correct": 14,
+      "positive_n": 8,
+      "correct_quotes": 6,
+      "abstained_positives": 2,
+      "negative_n": 8,
+      "correct_abstentions": 8,
+      "false_quotes": 0
+    }
+  ],
+  "totals": {
+    "baseline": {
+      "n": 60,
+      "correct": 55,
+      "positive_n": 30,
+      "correct_quotes": 28,
+      "abstained_positives": 2,
+      "negative_n": 30,
+      "correct_abstentions": 27,
+      "false_quotes": 3
+    },
+    "duty": {
+      "n": 60,
+      "correct": 53,
+      "positive_n": 30,
+      "correct_quotes": 24,
+      "abstained_positives": 6,
+      "negative_n": 30,
+      "correct_abstentions": 29,
+      "false_quotes": 1
+    }
+  }
+}

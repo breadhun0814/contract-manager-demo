@@ -1,0 +1,245 @@
+{
+  "date": "2026-11-26",
+  "timezone": "Asia/Seoul",
+  "synthetic": true,
+  "independent_enterprise_accuracy_evaluation": false,
+  "github_uploaded": false,
+  "published_main_at_start": "ce4b0d822fd4609531cb42ad644b263d7035479c",
+  "local_branch": "codex/answer-value-accuracy-20261126",
+  "app_commit": "36d507edab98a6d8af2ac3de12be2810aa48e703",
+  "api_harness_commit": "310db4123e0ecb1b735056963725d38090be098a",
+  "predeclared_corpus_commit": "c92e58a",
+  "runtime_files_sha256": {
+    "api.py": "ea64ecc8921910b7d32efefb53214692be7f0f0ebedc450b749dc5e49b575380",
+    "ai_routes.py": "3c97b528ecb56f748517ebcd2be53532952a3774d6634832e0b3a73a95d76578",
+    "modeling.py": "0aa6975db27e674c7a4ebec1d19363ce923accd000177bc62f48ce34930b26b2",
+    "documents.py": "5a3ce161d02bd06b69ab1f88d0be71bf1a135c92870517c61390b3306b468332",
+    "ocr.py": "227c006251d0cf450e338959b7a176e77d0b5570f11202d525278fd3e3ebb249",
+    "ocr_reviews.py": "563baa61e5a185c07d070d64f02bb9e2b3c758831fecd60535dbdca238564104",
+    "store.py": "34a4f046e21042b3512af8b9a9a98d2fe1843bcbd1172e98dd13c2bb54f73fd1",
+    "manage.py": "d258d9d9fa005889364b6776296c778663cc605e3fcd8507cef8ccfa71e4573e",
+    "clause_links.py": "53f2b5d05f168d8e61654725b796f2adedabbc6d4e446882b83b0de86fc0b3da",
+    "evidence.py": "5950ee17bff8cfc3049e20f4c9b6d993fcf0e9eccb9580b074940ccfc4ca84fc",
+    "ml.py": "15c14fe5ed5ba663ba9c2bcd8b88c17db6a3ad8465b5a5194509c31b6d9a22dd",
+    "deadlines.py": "f9eb67c2cd6d6c6c6ae3c3a9f05135a9b16beb05e71e4951dac1e9cfcccacb5d",
+    "calendar_export.py": "549314131b22ae566a47271baba47076e50725aef478d4e0a32d7cb48c7bfe1d",
+    "security.py": "dd9f857a0be279d1278de3888eee9639f0361c2aa79788afe69a2ac7b6c1263d",
+    "sqlite_snapshot.py": "0d1598cd745d5fc119ac79e47e1d7fef5096afe9c56d6fab1bc0cc0b1d24011b"
+  },
+  "runtime_files_sha256_lf": {
+    "api.py": "ea64ecc8921910b7d32efefb53214692be7f0f0ebedc450b749dc5e49b575380",
+    "ai_routes.py": "da3df4c2342200ae5d78bf36390120fc5471ae448765466f53c402567cf8a04d",
+    "modeling.py": "ea7517bf2625d62ab8aaf8f0ba60369b74a0199c4e300e160ab34ecd869a3457",
+    "documents.py": "c6687223984ec497933b056d18852fd5f5d7b265c54433a8d783b5fd7e7ab26b",
+    "ocr.py": "14a97cf888575f1101c99b945abe64533353915806790de1c4b11d4fa35e7d0f",
+    "ocr_reviews.py": "563baa61e5a185c07d070d64f02bb9e2b3c758831fecd60535dbdca238564104",
+    "store.py": "a6b2b835e0425fadd5e22e972ded6c8a89fecfe8e0a21453413e5d8804c6a169",
+    "manage.py": "ec5d3ab6f8b72778420749f276c3ef7dabfa469a54e590e673acbe05b3eed692",
+    "clause_links.py": "297b3c37b9f7135fb5ce00d45817e5b33112c7bff97f1d08a6e5a967e409bd28",
+    "evidence.py": "7adb5206591399f262ec311b360a2b8161183920ecd8e9c8a85298ea53c99480",
+    "ml.py": "2355a0e69bbd805f6fd6dfe608bdec39ba584a6224406a3803c134b080cc32f3",
+    "deadlines.py": "7f98011440e483fd4d25e0eca4880ee1ca18e6fc4d5674fead0a90d7a50431d0",
+    "calendar_export.py": "4178b6044fd3d0abf6fe88bacd7d61b3998b3e4353c6e7acce807ffe5e69e991",
+    "security.py": "7dc572de85779a8f43dcb2bef167cec3ce3dd7000cb20bec280179bfb0fbc6d8",
+    "sqlite_snapshot.py": "7177950d83ac6701c990fe0ba55244fcfe5da53eb5d56afbcc323e5a15317a7c"
+  },
+  "current_runtime_matches_frozen_app_after_lf_normalization": true,
+  "development": {
+    "before": {
+      "n": 32,
+      "correct": 16,
+      "positive_n": 16,
+      "correct_citations": 16,
+      "unnecessary_abstentions": 0,
+      "wrong_positive_citations": 0,
+      "negative_n": 16,
+      "false_citations": 16,
+      "missing_required_review": 0
+    },
+    "after": {
+      "n": 32,
+      "correct": 32,
+      "positive_n": 16,
+      "correct_citations": 16,
+      "unnecessary_abstentions": 0,
+      "wrong_positive_citations": 0,
+      "negative_n": 16,
+      "false_citations": 0,
+      "missing_required_review": 0
+    }
+  },
+  "confirmation": {
+    "before": {
+      "n": 32,
+      "correct": 16,
+      "positive_n": 16,
+      "correct_citations": 16,
+      "unnecessary_abstentions": 0,
+      "wrong_positive_citations": 0,
+      "negative_n": 16,
+      "false_citations": 16,
+      "missing_required_review": 0
+    },
+    "after": {
+      "n": 32,
+      "correct": 32,
+      "positive_n": 16,
+      "correct_citations": 16,
+      "unnecessary_abstentions": 0,
+      "wrong_positive_citations": 0,
+      "negative_n": 16,
+      "false_citations": 0,
+      "missing_required_review": 0
+    }
+  },
+  "same_corpus_and_harness_in_before_after": true,
+  "confirmation_used_only_after_app_freeze": true,
+  "fixed60": {
+    "totals": {
+      "n": 60,
+      "correct": 53,
+      "positive_n": 30,
+      "correct_quotes": 24,
+      "abstained_positives": 6,
+      "negative_n": 30,
+      "correct_abstentions": 29,
+      "false_quotes": 1
+    },
+    "paired_transitions": {
+      "positive:correct->correct": 24,
+      "positive:abstained->abstained": 6,
+      "negative:correct->correct": 29,
+      "negative:wrong_citation->wrong_citation": 1
+    },
+    "same_retrieved_contexts": true,
+    "individual_cases_not_printed_or_saved": true,
+    "reproducible_driver_matches": true
+  },
+  "checks": {
+    "build": {
+      "passed": true,
+      "vite": "7.3.8"
+    },
+    "sqlite": {
+      "discovered": 241,
+      "passed": 239,
+      "skipped": 2,
+      "skip_reason": "PostgreSQL-only tests",
+      "real_ocr_enabled": true
+    },
+    "postgresql": {
+      "synthetic": true,
+      "server": "postgres (PostgreSQL) 17.12",
+      "authentication": "scram-sha-256",
+      "host": "127.0.0.1",
+      "tests": 241,
+      "returncode": 0,
+      "server_stopped": true,
+      "real_ocr_enabled": true
+    },
+    "chrome": {
+      "passed_flows": 11,
+      "actual_local_qwen_e5_tesseract": true
+    },
+    "restore": {
+      "passed": true,
+      "actual_local_model": true,
+      "synthetic_data": true
+    },
+    "amount_api": {
+      "synthetic": true,
+      "actual_qwen_e5": true,
+      "synthetic_ocr_metadata": true,
+      "cycles": 5,
+      "completed_cycles": 5,
+      "queries": 45,
+      "verified_citations": 15,
+      "guarded_abstentions": 30,
+      "unauthorized_queries": 5,
+      "stale_corrections": 5,
+      "passed": true,
+      "source_commit": "310db4123e0ecb1b735056963725d38090be098a",
+      "source_worktree_dirty": false,
+      "runtime_files_sha256": {
+        "api.py": "ea64ecc8921910b7d32efefb53214692be7f0f0ebedc450b749dc5e49b575380",
+        "ai_routes.py": "3c97b528ecb56f748517ebcd2be53532952a3774d6634832e0b3a73a95d76578",
+        "modeling.py": "0aa6975db27e674c7a4ebec1d19363ce923accd000177bc62f48ce34930b26b2",
+        "documents.py": "5a3ce161d02bd06b69ab1f88d0be71bf1a135c92870517c61390b3306b468332",
+        "ocr.py": "227c006251d0cf450e338959b7a176e77d0b5570f11202d525278fd3e3ebb249",
+        "ocr_reviews.py": "563baa61e5a185c07d070d64f02bb9e2b3c758831fecd60535dbdca238564104",
+        "store.py": "34a4f046e21042b3512af8b9a9a98d2fe1843bcbd1172e98dd13c2bb54f73fd1",
+        "manage.py": "d258d9d9fa005889364b6776296c778663cc605e3fcd8507cef8ccfa71e4573e",
+        "clause_links.py": "53f2b5d05f168d8e61654725b796f2adedabbc6d4e446882b83b0de86fc0b3da",
+        "evidence.py": "5950ee17bff8cfc3049e20f4c9b6d993fcf0e9eccb9580b074940ccfc4ca84fc",
+        "ml.py": "15c14fe5ed5ba663ba9c2bcd8b88c17db6a3ad8465b5a5194509c31b6d9a22dd",
+        "deadlines.py": "f9eb67c2cd6d6c6c6ae3c3a9f05135a9b16beb05e71e4951dac1e9cfcccacb5d",
+        "calendar_export.py": "549314131b22ae566a47271baba47076e50725aef478d4e0a32d7cb48c7bfe1d",
+        "security.py": "dd9f857a0be279d1278de3888eee9639f0361c2aa79788afe69a2ac7b6c1263d",
+        "sqlite_snapshot.py": "0d1598cd745d5fc119ac79e47e1d7fef5096afe9c56d6fab1bc0cc0b1d24011b"
+      },
+      "harness_sha256": "dd22b22ba2639930849d434429d9ec402138701037fd4f39836378edd04a1457",
+      "remaining_contracts_collections": 0,
+      "temporary_stores_removed": true,
+      "elapsed_seconds": 10.501
+    }
+  },
+  "environment_recovery": {
+    "same_windows_machine": true,
+    "new_physical_pc": false,
+    "base_python_updated_after_app_bundle_change": true,
+    "environments": {
+      "core": {
+        "python": "Python 3.12.14",
+        "installed_distribution_metadata_count": 82,
+        "package_metadata_preserved": true
+      },
+      "ml": {
+        "python": "Python 3.12.14",
+        "installed_distribution_metadata_count": 95,
+        "package_metadata_preserved": true
+      }
+    },
+    "local_recovery_receipt_sha256": "d1e8577cb0534f07a8d81d6fd6f13b45d0f7310a0ca91a5e52b342699cff198d"
+  },
+  "observed_retries": [
+    "Old bundled Python path no longer existed; backed up environment launchers and upgraded base links without reinstalling packages.",
+    "Initial model evaluation lacked model-path variables in the new tool session; rerun with explicit paths.",
+    "First development rule run scored31/32; accepted the percent formula suffix before appfreeze. Final actual-model development and confirmation scored32/32.",
+    "One source-hash audit stopped on Git ownership protection in the restricted execution account; reran read-only under repository owner without changing global safe.directory."
+  ],
+  "not_validated": [
+    "real enterprise contracts",
+    "independent monetary-accuracy evaluation",
+    "independent OCR accuracy",
+    "new physical PC",
+    "new full ML installation",
+    "external OpenAI",
+    "Linux",
+    "SSO/TLS/production deployment"
+  ],
+  "limitations": [
+    "Fixed60 still has the same6 unnecessary abstentions and1 false citation.",
+    "Money patterns are bounded; aliases, payer/payee ownership, complex interleaved fees, arithmetic, totals and currency conversion remain unresolved.",
+    "Candidate quotes remain clipped to350 characters; unfamiliar equivalent prices or related conditions may cause conservative abstention.",
+    "Development32 and confirmation32 are same-author related templates, not independent evaluation."
+  ],
+  "artifacts_sha256": {
+    "amount-lifecycle.json": "b4b0e7911b749538341222041b828324f9993c7e86a073251aa8db9fcd3c499e",
+    "amount_fixed60_1126.py.executed.txt": "ad3f69253001236f7993e8a21add3fd8bb988036f582344b359c5d7e1db38a8f",
+    "baseline-confirmation.json": "2562229db563c94aae3ba4a547a98219884f8959fa43754134898a0b041e0c10",
+    "baseline-development.json": "3d9e3c338a9125a594e470d17d81d5ffd980f48dfd418f041c5739393ca9f663",
+    "browser.log": "1be8f429d32264a22166f4e55ecb8a1810d5047c820494b086e351e0a5563e06",
+    "build.log": "27a1a9dc8cae5d5963c15424e16febf89810857da8859cb68716e4aab1d1ace2",
+    "check_amount_integrations_1126.py.executed.txt": "0cae0867fa8c6270a55470992576ea837577583346bf313142ecd73d1396efd4",
+    "development-rules-first.json": "5ec83fac15ffae223107701561954dc0b5c91666ef6c93946a72b4832c887604",
+    "development-rules-third.json": "bbb78e42b92ae1edd9de108da68c122beef1835cad3db62a5f8a9b32b94b37ef",
+    "final-confirmation.json": "6b0763356f072e63349f737f181a4c3cc295631293382e7ec261c3dcb665875d",
+    "final-development.json": "859aa95b5decf4facce3723637e83852b96b55567af3441db59318061d7e67bd",
+    "fixed60-paired.json": "3dbbaebfba5411088a9f4c026b1e94a7aa69516d9c6a89b3abdde2baa243c683",
+    "fixed60-reproducible.json": "73150d8e1d4493ce295f7afe692a76bfbaba5cf0f96f42a146115adf910a5861",
+    "integrations.json": "de8f1a6eb3179d44acd8076268b526d0eed4c53f1e5e5ff00026cd0f1b16ce24",
+    "postgres.json": "cc909c7b7ad5025778ae1547eb9ebe193b1e2292dc4688f01366bc1f8a9469ba",
+    "restore.log": "7103c0a7f9dfbb9613b04ea9be04e3145da75c9e0818ad6b05d9d8d9671e3d02",
+    "sqlite.log": "991746da30700a59c9e43ae93307abe6e365cf2f7758b6678fd7a9a99c6fbe73"
+  }
+}

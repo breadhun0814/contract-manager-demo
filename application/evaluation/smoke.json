@@ -1,0 +1,588 @@
+{
+  "synthetic": true,
+  "splits": {
+    "train": 8,
+    "validation": 3,
+    "test": 5
+  },
+  "model": "../../work/model",
+  "adapter": "../../work/adapter",
+  "prompt": "extract-ko-v1",
+  "device": "cpu",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "python": "3.12.14",
+  "torch": "2.9.1+cpu",
+  "deadline_gold_rule_accuracy": 1.0,
+  "extraction": {
+    "base": {
+      "metrics": {
+        "party": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 3,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "action": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 4,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "condition": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 1,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "deadline_text": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 4,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "obligation": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 4,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "evidence": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 4,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "defer": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 2,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0
+        }
+      },
+      "median_seconds": 9.112,
+      "failures": [
+        {
+          "contract": "fiction-return",
+          "kind": "invalid JSON/schema/evidence",
+          "expected": [
+            {
+              "party": "임차인",
+              "action": "임차 장비 반납",
+              "condition": "",
+              "deadline_text": "2032-02-29",
+              "refs": [
+                {
+                  "id": 1,
+                  "quote": "임차 장비의 반납 기한은 2032-02-29이며 반납 책임자는 임차인이다."
+                }
+              ]
+            }
+          ],
+          "actual": []
+        },
+        {
+          "contract": "fiction-notification",
+          "kind": "invalid JSON/schema/evidence",
+          "expected": [
+            {
+              "party": "대행사",
+              "action": "수락 회신",
+              "condition": "승인 통지 도착",
+              "deadline_text": "7달력일 안",
+              "refs": [
+                {
+                  "id": 1,
+                  "quote": "승인 통지가 도착한 날을 제외하고 7달력일 안에 대행사가 수락 회신을 한다."
+                }
+              ]
+            }
+          ],
+          "actual": []
+        },
+        {
+          "contract": "fiction-classification",
+          "kind": "invalid JSON/schema/evidence",
+          "expected": [],
+          "actual": []
+        },
+        {
+          "contract": "fiction-archive",
+          "kind": "invalid JSON/schema/evidence",
+          "expected": [
+            {
+              "party": "보관 담당자",
+              "action": "목록 갱신",
+              "condition": "",
+              "deadline_text": "2032-01-31부터 매월",
+              "refs": [
+                {
+                  "id": 1,
+                  "quote": "보관 담당자는 2032-01-31부터 매월 같은 날 세 차례 목록을 갱신하며 해당 일이 없으면 월말로 한다."
+                }
+              ]
+            }
+          ],
+          "actual": []
+        },
+        {
+          "contract": "fiction-unclear",
+          "kind": "invalid JSON/schema/evidence",
+          "expected": [
+            {
+              "party": "",
+              "action": "첨부 명세서 제출",
+              "condition": "",
+              "deadline_text": "쌍방 협의",
+              "refs": [
+                {
+                  "id": 1,
+                  "quote": "첨부 명세서 제출 시기는 쌍방 협의로 정한다."
+                }
+              ]
+            }
+          ],
+          "actual": []
+        }
+      ]
+    },
+    "lora": {
+      "metrics": {
+        "party": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 3,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "action": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 4,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "condition": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 1,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "deadline_text": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 4,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "obligation": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 4,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "evidence": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 4,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "defer": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 2,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0
+        }
+      },
+      "median_seconds": 9.798,
+      "failures": [
+        {
+          "contract": "fiction-return",
+          "kind": "invalid JSON/schema/evidence",
+          "expected": [
+            {
+              "party": "임차인",
+              "action": "임차 장비 반납",
+              "condition": "",
+              "deadline_text": "2032-02-29",
+              "refs": [
+                {
+                  "id": 1,
+                  "quote": "임차 장비의 반납 기한은 2032-02-29이며 반납 책임자는 임차인이다."
+                }
+              ]
+            }
+          ],
+          "actual": []
+        },
+        {
+          "contract": "fiction-notification",
+          "kind": "invalid JSON/schema/evidence",
+          "expected": [
+            {
+              "party": "대행사",
+              "action": "수락 회신",
+              "condition": "승인 통지 도착",
+              "deadline_text": "7달력일 안",
+              "refs": [
+                {
+                  "id": 1,
+                  "quote": "승인 통지가 도착한 날을 제외하고 7달력일 안에 대행사가 수락 회신을 한다."
+                }
+              ]
+            }
+          ],
+          "actual": []
+        },
+        {
+          "contract": "fiction-classification",
+          "kind": "invalid JSON/schema/evidence",
+          "expected": [],
+          "actual": []
+        },
+        {
+          "contract": "fiction-archive",
+          "kind": "invalid JSON/schema/evidence",
+          "expected": [
+            {
+              "party": "보관 담당자",
+              "action": "목록 갱신",
+              "condition": "",
+              "deadline_text": "2032-01-31부터 매월",
+              "refs": [
+                {
+                  "id": 1,
+                  "quote": "보관 담당자는 2032-01-31부터 매월 같은 날 세 차례 목록을 갱신하며 해당 일이 없으면 월말로 한다."
+                }
+              ]
+            }
+          ],
+          "actual": []
+        },
+        {
+          "contract": "fiction-unclear",
+          "kind": "invalid JSON/schema/evidence",
+          "expected": [
+            {
+              "party": "",
+              "action": "첨부 명세서 제출",
+              "condition": "",
+              "deadline_text": "쌍방 협의",
+              "refs": [
+                {
+                  "id": 1,
+                  "quote": "첨부 명세서 제출 시기는 쌍방 협의로 정한다."
+                }
+              ]
+            }
+          ],
+          "actual": []
+        }
+      ]
+    }
+  },
+  "rag": {
+    "base_only": {
+      "n": 5,
+      "answer_accuracy": 0.0,
+      "citation_accuracy": 0.0,
+      "median_seconds": 8.011,
+      "cases": [
+        {
+          "contract": "fiction-return",
+          "valid": false,
+          "quote_correct": false,
+          "citations_correct": false,
+          "retrieved_ids": [],
+          "expected_ids": [
+            5
+          ],
+          "expected_quote": "2032-02-29",
+          "response_quote": null,
+          "response_citations": null,
+          "seconds": 8.155
+        },
+        {
+          "contract": "fiction-notification",
+          "valid": false,
+          "quote_correct": false,
+          "citations_correct": false,
+          "retrieved_ids": [],
+          "expected_ids": [
+            5
+          ],
+          "expected_quote": "7달력일 안",
+          "response_quote": null,
+          "response_citations": null,
+          "seconds": 8.024
+        },
+        {
+          "contract": "fiction-classification",
+          "valid": false,
+          "quote_correct": false,
+          "citations_correct": false,
+          "retrieved_ids": [],
+          "expected_ids": [],
+          "expected_quote": "",
+          "response_quote": null,
+          "response_citations": null,
+          "seconds": 1.381
+        },
+        {
+          "contract": "fiction-archive",
+          "valid": false,
+          "quote_correct": false,
+          "citations_correct": false,
+          "retrieved_ids": [],
+          "expected_ids": [
+            5
+          ],
+          "expected_quote": "2032-01-31부터 매월",
+          "response_quote": null,
+          "response_citations": null,
+          "seconds": 6.379
+        },
+        {
+          "contract": "fiction-unclear",
+          "valid": false,
+          "quote_correct": false,
+          "citations_correct": false,
+          "retrieved_ids": [],
+          "expected_ids": [
+            5
+          ],
+          "expected_quote": "쌍방 협의",
+          "response_quote": null,
+          "response_citations": null,
+          "seconds": 8.011
+        }
+      ]
+    },
+    "base_rag": {
+      "n": 5,
+      "answer_accuracy": 0.0,
+      "citation_accuracy": 0.0,
+      "median_seconds": 9.52,
+      "cases": [
+        {
+          "contract": "fiction-return",
+          "valid": false,
+          "quote_correct": false,
+          "citations_correct": false,
+          "retrieved_ids": [
+            5,
+            4,
+            1,
+            2
+          ],
+          "expected_ids": [
+            5
+          ],
+          "expected_quote": "2032-02-29",
+          "response_quote": null,
+          "response_citations": null,
+          "seconds": 9.83
+        },
+        {
+          "contract": "fiction-notification",
+          "valid": false,
+          "quote_correct": false,
+          "citations_correct": false,
+          "retrieved_ids": [
+            5,
+            1,
+            4,
+            3
+          ],
+          "expected_ids": [
+            5
+          ],
+          "expected_quote": "7달력일 안",
+          "response_quote": null,
+          "response_citations": null,
+          "seconds": 9.642
+        },
+        {
+          "contract": "fiction-classification",
+          "valid": false,
+          "quote_correct": false,
+          "citations_correct": false,
+          "retrieved_ids": [
+            2,
+            3,
+            4,
+            5
+          ],
+          "expected_ids": [],
+          "expected_quote": "",
+          "response_quote": null,
+          "response_citations": null,
+          "seconds": 9.436
+        },
+        {
+          "contract": "fiction-archive",
+          "valid": false,
+          "quote_correct": false,
+          "citations_correct": false,
+          "retrieved_ids": [
+            5,
+            1,
+            4,
+            2
+          ],
+          "expected_ids": [
+            5
+          ],
+          "expected_quote": "2032-01-31부터 매월",
+          "response_quote": null,
+          "response_citations": null,
+          "seconds": 9.506
+        },
+        {
+          "contract": "fiction-unclear",
+          "valid": false,
+          "quote_correct": false,
+          "citations_correct": false,
+          "retrieved_ids": [
+            5,
+            1,
+            2,
+            4
+          ],
+          "expected_ids": [
+            5
+          ],
+          "expected_quote": "쌍방 협의",
+          "response_quote": null,
+          "response_citations": null,
+          "seconds": 9.52
+        }
+      ]
+    },
+    "lora_rag": {
+      "n": 5,
+      "answer_accuracy": 0.0,
+      "citation_accuracy": 0.0,
+      "median_seconds": 10.446,
+      "cases": [
+        {
+          "contract": "fiction-return",
+          "valid": false,
+          "quote_correct": false,
+          "citations_correct": false,
+          "retrieved_ids": [
+            5,
+            4,
+            1,
+            2
+          ],
+          "expected_ids": [
+            5
+          ],
+          "expected_quote": "2032-02-29",
+          "response_quote": null,
+          "response_citations": null,
+          "seconds": 10.525
+        },
+        {
+          "contract": "fiction-notification",
+          "valid": false,
+          "quote_correct": false,
+          "citations_correct": false,
+          "retrieved_ids": [
+            5,
+            1,
+            4,
+            3
+          ],
+          "expected_ids": [
+            5
+          ],
+          "expected_quote": "7달력일 안",
+          "response_quote": null,
+          "response_citations": null,
+          "seconds": 10.36
+        },
+        {
+          "contract": "fiction-classification",
+          "valid": false,
+          "quote_correct": false,
+          "citations_correct": false,
+          "retrieved_ids": [
+            2,
+            3,
+            4,
+            5
+          ],
+          "expected_ids": [],
+          "expected_quote": "",
+          "response_quote": null,
+          "response_citations": null,
+          "seconds": 11.031
+        },
+        {
+          "contract": "fiction-archive",
+          "valid": false,
+          "quote_correct": false,
+          "citations_correct": false,
+          "retrieved_ids": [
+            5,
+            1,
+            4,
+            2
+          ],
+          "expected_ids": [
+            5
+          ],
+          "expected_quote": "2032-01-31부터 매월",
+          "response_quote": null,
+          "response_citations": null,
+          "seconds": 10.383
+        },
+        {
+          "contract": "fiction-unclear",
+          "valid": false,
+          "quote_correct": false,
+          "citations_correct": false,
+          "retrieved_ids": [
+            5,
+            1,
+            2,
+            4
+          ],
+          "expected_ids": [
+            5
+          ],
+          "expected_quote": "쌍방 협의",
+          "response_quote": null,
+          "response_citations": null,
+          "seconds": 10.446
+        }
+      ]
+    }
+  }
+}

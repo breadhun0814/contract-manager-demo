@@ -1,0 +1,3 @@
+C:\Users\Student\Documents\Codex\work\cm1124\Lib\site-packages\langgraph\checkpoint\base\__init__.py:17: LangChainPendingDeprecationWarning: The default value of `allowed_objects` will change in a future version. Pass an explicit value (e.g., allowed_objects='messages' or allowed_objects='core') to suppress this warning.
+  from langgraph.checkpoint.serde.jsonplus import JsonPlusSerializer
+{"suite": "confirmation", "metrics": {"n": 16, "correct": 12, "positive_n": 4, "correct_citations": 0, "unnecessary_abstentions": 4, "wrong_positive_citations": 0, "negative_n": 12, "false_citations": 0, "missing_required_review": 0}, "corpus_sha256": "dd03d0e55185051787229bd84320042a9b646ff748b6eec561107b74dfc0e594"}

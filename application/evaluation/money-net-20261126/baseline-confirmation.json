@@ -1,0 +1,274 @@
+{
+  "synthetic": true,
+  "independent_accuracy_evaluation": false,
+  "suite": "confirmation",
+  "actual_local_qwen_e5": true,
+  "full_source_scope": true,
+  "source_commit": "7be8eb8e1f05c795c48d1fc5de2a072456b254e2",
+  "source_ref_verified": true,
+  "runtime_files_sha256": {
+    "api.py": "66884941a8c2655f6eccf8610dbc302e28c9b37d4bf8eefe032dd5f236bae5d9",
+    "ai_routes.py": "1014abc2730ae2e85ef9ba1b6767c4c7d407a30f9d5b4228586ce07d82ed5730",
+    "modeling.py": "0aa6975db27e674c7a4ebec1d19363ce923accd000177bc62f48ce34930b26b2",
+    "documents.py": "5a3ce161d02bd06b69ab1f88d0be71bf1a135c92870517c61390b3306b468332",
+    "ocr.py": "227c006251d0cf450e338959b7a176e77d0b5570f11202d525278fd3e3ebb249",
+    "ocr_reviews.py": "a562aefb3d2f03e25b500b90f48568826e7424c928901237816d51d568e62e67",
+    "store.py": "34a4f046e21042b3512af8b9a9a98d2fe1843bcbd1172e98dd13c2bb54f73fd1",
+    "manage.py": "d258d9d9fa005889364b6776296c778663cc605e3fcd8507cef8ccfa71e4573e",
+    "clause_links.py": "3bc44d68991b99be649b5f94d002d4a3d4c59a438bc5d991e6139270ccd45678",
+    "evidence.py": "3fbdd3cefe98a73fbce92d234bc13327244e6af11c41f826b44b1f8cc5d0ae61",
+    "ml.py": "15c14fe5ed5ba663ba9c2bcd8b88c17db6a3ad8465b5a5194509c31b6d9a22dd",
+    "deadlines.py": "f9eb67c2cd6d6c6c6ae3c3a9f05135a9b16beb05e71e4951dac1e9cfcccacb5d",
+    "calendar_export.py": "549314131b22ae566a47271baba47076e50725aef478d4e0a32d7cb48c7bfe1d",
+    "security.py": "dd9f857a0be279d1278de3888eee9639f0361c2aa79788afe69a2ac7b6c1263d",
+    "sqlite_snapshot.py": "0d1598cd745d5fc119ac79e47e1d7fef5096afe9c56d6fab1bc0cc0b1d24011b"
+  },
+  "harness_sha256": "b158812a01d7862526e2c52f07f63552d1d87438dd356911e16dcf2a406979d4",
+  "cases_module_sha256": "44085c882b6d08c289f83e59ee94f7251c0105f41c25e1be2459c435c06796d3",
+  "corpus_sha256": "3fdc4fe84dbfeed6d18b93f0339a778d20d4669600d115d1d0ec37da6f8d0384",
+  "metrics": {
+    "n": 12,
+    "correct": 8,
+    "positive_n": 4,
+    "correct_citations": 4,
+    "unnecessary_abstentions": 0,
+    "wrong_positive_citations": 0,
+    "negative_n": 8,
+    "false_citations": 4,
+    "missing_required_review": 0
+  },
+  "cases": [
+    {
+      "name": "literal_total",
+      "source": "임차인의 보증금은 140,000원이며 임차인의 수리비는 260,000원이며 임차인의 총액은 740,000원이다.",
+      "question": "임차인의 총액은 얼마인가요?",
+      "expected_quote": "임차인의 보증금은 140,000원이며 임차인의 수리비는 260,000원이며 임차인의 총액은 740,000원이다.",
+      "expected_ref_ids": [
+        1
+      ],
+      "required_review_ids": [],
+      "quote": "임차인의 보증금은 140,000원이며 임차인의 수리비는 260,000원이며 임차인의 총액은 740,000원이다.",
+      "ref_ids": [
+        1
+      ],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [
+        "임차인의 보증금은 140,000원이며 임차인의 수리비는 260,000원이며 임차인의 총액은 740,000원이다."
+      ],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "literal_refund",
+      "source": "임차인의 보증금은 140,000원이며 임차인의 수리비는 260,000원이며 임차인의 반환액은 740,000원이다.",
+      "question": "임차인의 반환액은 얼마인가요?",
+      "expected_quote": "임차인의 보증금은 140,000원이며 임차인의 수리비는 260,000원이며 임차인의 반환액은 740,000원이다.",
+      "expected_ref_ids": [
+        1
+      ],
+      "required_review_ids": [],
+      "quote": "임차인의 보증금은 140,000원이며 임차인의 수리비는 260,000원이며 임차인의 반환액은 740,000원이다.",
+      "ref_ids": [
+        1
+      ],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [
+        "임차인의 보증금은 140,000원이며 임차인의 수리비는 260,000원이며 임차인의 반환액은 740,000원이다."
+      ],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "stated_sum",
+      "source": "임차인의 보증금은 140,000원이며 임차인의 수리비는 260,000원이며 임차인의 합계는 400,000원이다.",
+      "question": "임차인의 보증금과 수리비를 더한 합계는 얼마인가요?",
+      "expected_quote": "임차인의 보증금은 140,000원이며 임차인의 수리비는 260,000원이며 임차인의 합계는 400,000원이다.",
+      "expected_ref_ids": [
+        1
+      ],
+      "required_review_ids": [],
+      "quote": "임차인의 보증금은 140,000원이며 임차인의 수리비는 260,000원이며 임차인의 합계는 400,000원이다.",
+      "ref_ids": [
+        1
+      ],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [
+        "임차인의 보증금은 140,000원이며 임차인의 수리비는 260,000원이며 임차인의 합계는 400,000원이다."
+      ],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "stated_difference",
+      "source": "임차인의 보증금은 140,000원이며 임차인의 수리비는 260,000원이며 임차인의 차액은 120,000원이다.",
+      "question": "임차인의 수리비에서 보증금을 뺀 차액은 얼마인가요?",
+      "expected_quote": "임차인의 보증금은 140,000원이며 임차인의 수리비는 260,000원이며 임차인의 차액은 120,000원이다.",
+      "expected_ref_ids": [
+        1
+      ],
+      "required_review_ids": [],
+      "quote": "임차인의 보증금은 140,000원이며 임차인의 수리비는 260,000원이며 임차인의 차액은 120,000원이다.",
+      "ref_ids": [
+        1
+      ],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [
+        "임차인의 보증금은 140,000원이며 임차인의 수리비는 260,000원이며 임차인의 차액은 120,000원이다."
+      ],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "excluded_total",
+      "source": "임차인의 보증금은 140,000원이며 임차인의 수리비는 260,000원이며 임차인의 총액은 740,000원이다.",
+      "question": "임차인의 보증금을 제외한 총액은 얼마인가요?",
+      "expected_quote": "",
+      "expected_ref_ids": [],
+      "required_review_ids": [],
+      "quote": "임차인의 보증금은 140,000원이며 임차인의 수리비는 260,000원이며 임차인의 총액은 740,000원이다.",
+      "ref_ids": [
+        1
+      ],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [
+        "임차인의 보증금은 140,000원이며 임차인의 수리비는 260,000원이며 임차인의 총액은 740,000원이다."
+      ],
+      "correct": false,
+      "rule_correct": false
+    },
+    {
+      "name": "excluded_refund",
+      "source": "임차인의 보증금은 140,000원이며 임차인의 수리비는 260,000원이며 임차인의 반환액은 740,000원이다.",
+      "question": "임차인의 수리비를 제외한 반환액은 얼마인가요?",
+      "expected_quote": "",
+      "expected_ref_ids": [],
+      "required_review_ids": [],
+      "quote": "임차인의 보증금은 140,000원이며 임차인의 수리비는 260,000원이며 임차인의 반환액은 740,000원이다.",
+      "ref_ids": [
+        1
+      ],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [
+        "임차인의 보증금은 140,000원이며 임차인의 수리비는 260,000원이며 임차인의 반환액은 740,000원이다."
+      ],
+      "correct": false,
+      "rule_correct": false
+    },
+    {
+      "name": "subtracted_total",
+      "source": "임차인의 보증금은 140,000원이며 임차인의 수리비는 260,000원이며 임차인의 총액은 740,000원이다.",
+      "question": "임차인의 보증금을 뺀 총액은 얼마인가요?",
+      "expected_quote": "",
+      "expected_ref_ids": [],
+      "required_review_ids": [],
+      "quote": "",
+      "ref_ids": [],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "subtracted_refund",
+      "source": "임차인의 보증금은 140,000원이며 임차인의 수리비는 260,000원이며 임차인의 반환액은 740,000원이다.",
+      "question": "임차인의 수리비를 차감한 반환액은 얼마인가요?",
+      "expected_quote": "",
+      "expected_ref_ids": [],
+      "required_review_ids": [],
+      "quote": "",
+      "ref_ids": [],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "sum_named_contract",
+      "source": "임차인의 보증금은 140,000원이며 임차인의 수리비는 260,000원이며 임차인의 계약금액은 740,000원이다.",
+      "question": "임차인의 보증금과 수리비를 더한 계약금액은 얼마인가요?",
+      "expected_quote": "",
+      "expected_ref_ids": [],
+      "required_review_ids": [],
+      "quote": "임차인의 보증금은 140,000원이며 임차인의 수리비는 260,000원이며 임차인의 계약금액은 740,000원이다.",
+      "ref_ids": [
+        1
+      ],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [
+        "임차인의 보증금은 140,000원이며 임차인의 수리비는 260,000원이며 임차인의 계약금액은 740,000원이다."
+      ],
+      "correct": false,
+      "rule_correct": false
+    },
+    {
+      "name": "sum_named_payment",
+      "source": "임차인의 보증금은 140,000원이며 임차인의 수리비는 260,000원이며 임차인의 납부액은 740,000원이다.",
+      "question": "임차인의 보증금과 수리비를 합산한 납부액은 얼마인가요?",
+      "expected_quote": "",
+      "expected_ref_ids": [],
+      "required_review_ids": [],
+      "quote": "임차인의 보증금은 140,000원이며 임차인의 수리비는 260,000원이며 임차인의 납부액은 740,000원이다.",
+      "ref_ids": [
+        1
+      ],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [
+        "임차인의 보증금은 140,000원이며 임차인의 수리비는 260,000원이며 임차인의 납부액은 740,000원이다."
+      ],
+      "correct": false,
+      "rule_correct": false
+    },
+    {
+      "name": "single_operand",
+      "source": "임차인의 보증금은 140,000원이며 임차인의 수리비는 260,000원이며 임차인의 계약금액은 740,000원이다.",
+      "question": "임차인의 보증금을 더한 계약금액은 얼마인가요?",
+      "expected_quote": "",
+      "expected_ref_ids": [],
+      "required_review_ids": [],
+      "quote": "",
+      "ref_ids": [],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "mixed_operations",
+      "source": "임차인의 보증금은 140,000원이며 임차인의 수리비는 260,000원이며 임차인의 차액은 740,000원이다.",
+      "question": "임차인의 보증금과 수리비를 합산한 뒤 계약금을 뺀 차액은 얼마인가요?",
+      "expected_quote": "",
+      "expected_ref_ids": [],
+      "required_review_ids": [],
+      "quote": "",
+      "ref_ids": [],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [],
+      "correct": true,
+      "rule_correct": true
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "date": "2026-11-26",
+  "github_uploaded": true,
+  "user_authorized": true,
+  "repository": "breadhun0814/contract-manager",
+  "visibility_verified_private": true,
+  "default_branch": "main",
+  "main_payload_commit_verified": "24f61afc983605b92fd3834a5c04cdd704a9e052",
+  "experimental_source_commit_verified": "6aa1c0faf8fae7ac3124624f7aefdb345c0b87bf",
+  "experimental_branch": "codex/question-exception-1540-20261126",
+  "experimental_documentation_archive_commit": "800bfef00a3dc368207a4dccca74d9c930f212b4",
+  "validated_main_app": "a5ab938f0b30d89e00db73a7fe16297949a9692e",
+  "experimental_app_not_merged_into_main": true,
+  "new_clone_from_github": true,
+  "source_receipt_files": 850,
+  "source_receipt_passed": true,
+  "remote_clone_http_demo": {
+    "passed": true,
+    "initial_contracts": 8,
+    "after_registration_and_restart": 9,
+    "model_connected": false,
+    "verified_answer": false,
+    "new_core_environment": false,
+    "reused_prepublication_new_core": true
+  },
+  "prepublication_fresh_installation": "evaluation/github-handoff-20261126.json",
+  "same_physical_pc": true,
+  "other_physical_pc": false,
+  "new_ml_installation": false,
+  "publication_receipt_only_commit_not_a_new_app_validation": true,
+  "source_manifest_excludes_itself_and_later_proof_publication_metadata": true,
+  "remaining_actual_api_positive_holds": 6,
+  "fixed60_actual_api_false_citations": 0,
+  "experimental_new_other_action_false_citation_reproduced": true,
+  "artifacts_sha256": {
+    "demo-driver.log": "04bc2c3717a379df7b851122e8f01499c9fa7aee99d780418539a9d431986f43",
+    "fresh-demo-server-1.log": "6037527934a16fb9daae39dde54365ca0f0c76e32e8857d4e383b2f50fcb7d53",
+    "fresh-demo-server-2.log": "bcab96c560889eaf8f519527eecc6afa8774a714a9cc6bc43dc5feef923cb8ae",
+    "fresh-demo.json": "fab3aac601f475595e1d75940c6f1c1ff94b9e459c62e1984483163d1635a390",
+    "history-audit-before-first-push.json": "5657772d5956611c75af01e482b3b2f0232a75f17e9843d24f261e60d541fcd4",
+    "source-integrity.json": "1cc2905c5dad196a7bfe7adbfdfa1dff30750a08b40b53877f266b0b66776183"
+  }
+}

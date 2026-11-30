@@ -1,0 +1,278 @@
+{
+  "synthetic": true,
+  "role": "evaluation-only",
+  "n": 20,
+  "exact_cases": 17,
+  "true_positive": 8,
+  "false_positive": 1,
+  "false_negative": 2,
+  "link_precision": 0.8888888888888888,
+  "link_recall": 0.8,
+  "link_f1": 0.8421052631578947,
+  "cases": [
+    {
+      "case": "machine-access",
+      "expected_ids": [
+        2
+      ],
+      "found_ids": [
+        2
+      ],
+      "exact": true,
+      "candidate_reasons": [
+        {
+          "id": 2,
+          "page": null,
+          "kind": "adjacent",
+          "reason": "명시적 참조 없음 · 문단 1의 인접 문단 · 조건·예외 표현"
+        }
+      ],
+      "source_sha256": "e7c5cf5c03e521801a99a4603c0bb2d3c802c60e1cdcc8340f2a05ba7265fb4f"
+    },
+    {
+      "case": "preceding-permission",
+      "expected_ids": [
+        2
+      ],
+      "found_ids": [
+        2
+      ],
+      "exact": true,
+      "candidate_reasons": [
+        {
+          "id": 2,
+          "page": null,
+          "kind": "adjacent",
+          "reason": "명시적 참조 없음 · 문단 3의 인접 문단 · 조건·예외 표현"
+        }
+      ],
+      "source_sha256": "be02c7f167cf4294a8639e6f8be10c9a528a38c3ade363e2506ef16f050ca53d"
+    },
+    {
+      "case": "unheaded-after",
+      "expected_ids": [
+        2
+      ],
+      "found_ids": [
+        2
+      ],
+      "exact": true,
+      "candidate_reasons": [
+        {
+          "id": 2,
+          "page": null,
+          "kind": "adjacent",
+          "reason": "명시적 참조 없음 · 문단 1의 인접 문단 · 조건·예외 표현"
+        }
+      ],
+      "source_sha256": "8d09026dd1d0b9c226d45252544035652cf4b30d4ce2a1fb1415cd525327e1d5"
+    },
+    {
+      "case": "training-sheet",
+      "expected_ids": [
+        3
+      ],
+      "found_ids": [
+        3
+      ],
+      "exact": true,
+      "candidate_reasons": [
+        {
+          "id": 3,
+          "page": null,
+          "kind": "topic",
+          "reason": "명시적 참조 없음 · 같은 당사자(보수팀)와 표현(제출, 훈련표) · 원문 대조 필요"
+        }
+      ],
+      "source_sha256": "563357bb42f70bce50f89077d1ed6638ba81b41c9b8d4176a68875dcc66bd315"
+    },
+    {
+      "case": "deposit-refund",
+      "expected_ids": [
+        3
+      ],
+      "found_ids": [
+        3
+      ],
+      "exact": true,
+      "candidate_reasons": [
+        {
+          "id": 3,
+          "page": null,
+          "kind": "topic",
+          "reason": "명시적 참조 없음 · 같은 당사자(임대인)와 표현(반환, 예치금) · 원문 대조 필요"
+        }
+      ],
+      "source_sha256": "1cefd496166d1056882ad1405db1c87389839e586d37467bf35984b8cea8b6ff"
+    },
+    {
+      "case": "pdf-order",
+      "expected_ids": [
+        3
+      ],
+      "found_ids": [
+        3
+      ],
+      "exact": true,
+      "candidate_reasons": [
+        {
+          "id": 3,
+          "page": 1,
+          "kind": "adjacent",
+          "reason": "명시적 참조 없음 · 문단 1의 인접 문단 · 조건·예외 표현"
+        }
+      ],
+      "source_sha256": "84ab1de894d7a0feaaf707aca37dba8b4211940b167c25dcdf832b0acfd18032"
+    },
+    {
+      "case": "dispatch-delay",
+      "expected_ids": [
+        3
+      ],
+      "found_ids": [
+        3
+      ],
+      "exact": true,
+      "candidate_reasons": [
+        {
+          "id": 3,
+          "page": null,
+          "kind": "topic",
+          "reason": "명시적 참조 없음 · 같은 당사자(공급자)와 표현(발송, 자재) · 원문 대조 필요"
+        }
+      ],
+      "source_sha256": "d9e35e40197bbaf2519897de9bbb26967c285c5bde225d7786105d324f9eef93"
+    },
+    {
+      "case": "explicit-retained",
+      "expected_ids": [
+        2
+      ],
+      "found_ids": [
+        2
+      ],
+      "exact": true,
+      "candidate_reasons": [
+        {
+          "id": 2,
+          "page": null,
+          "kind": "reference",
+          "reason": "문단 1에서 제49조 참조"
+        }
+      ],
+      "source_sha256": "643991fe98e976ad19d58ca04aad18d9b843e7a6bfd70036e7b10e8fe8bdc215"
+    },
+    {
+      "case": "synonym-unlinked",
+      "expected_ids": [
+        3
+      ],
+      "found_ids": [],
+      "exact": false,
+      "candidate_reasons": [],
+      "source_sha256": "f33a767ed3e62d9d6a9be4cd609725b1808aa25525b35eedcf619eda57f18abf"
+    },
+    {
+      "case": "unrecognized-role",
+      "expected_ids": [
+        3
+      ],
+      "found_ids": [],
+      "exact": false,
+      "candidate_reasons": [],
+      "source_sha256": "e71ce9a2b636191ea188c3556929d148a704575277b6763945e3582207e4aa24"
+    },
+    {
+      "case": "different-party",
+      "expected_ids": [],
+      "found_ids": [],
+      "exact": true,
+      "candidate_reasons": [],
+      "source_sha256": "48b703378bb8371754246c7a485edd3c3a4e50f05766963e589215b7077a3050"
+    },
+    {
+      "case": "different-object",
+      "expected_ids": [],
+      "found_ids": [],
+      "exact": true,
+      "candidate_reasons": [],
+      "source_sha256": "7d20bb31aa707dfd8ffdf022a69c94ede1fb91b0afd8db971ab17fe79b66095b"
+    },
+    {
+      "case": "date-only-overlap",
+      "expected_ids": [],
+      "found_ids": [],
+      "exact": true,
+      "candidate_reasons": [],
+      "source_sha256": "e3d2d0b55bcdb0d212662edd0a74a8c4721d995c03033ad92bbb7c44b28b937f"
+    },
+    {
+      "case": "explicit-other-target",
+      "expected_ids": [],
+      "found_ids": [],
+      "exact": true,
+      "candidate_reasons": [],
+      "source_sha256": "b7ab3371279784270b049c94e02e37aa7da29b0bc7fcceb3c451f9cdb310d4f7"
+    },
+    {
+      "case": "duplicate-number",
+      "expected_ids": [],
+      "found_ids": [],
+      "exact": true,
+      "candidate_reasons": [],
+      "source_sha256": "6c6b9e8255078080485abb946362f071d9eb9da780445a74021bd1de3906f99f"
+    },
+    {
+      "case": "subjectless-distant",
+      "expected_ids": [],
+      "found_ids": [],
+      "exact": true,
+      "candidate_reasons": [],
+      "source_sha256": "5b5dd7a406e6b486835deb33569ce13c108da047c2cbdde765d56a38d22cefaa"
+    },
+    {
+      "case": "adjacent-other-duty",
+      "expected_ids": [],
+      "found_ids": [
+        2
+      ],
+      "exact": false,
+      "candidate_reasons": [
+        {
+          "id": 2,
+          "page": null,
+          "kind": "adjacent",
+          "reason": "명시적 참조 없음 · 문단 1의 인접 문단 · 조건·예외 표현"
+        }
+      ],
+      "source_sha256": "f7c475b002f35f98a8140ff070e6e2935e7c16c92248d364fafe5fa16d3c63de"
+    },
+    {
+      "case": "heading-only",
+      "expected_ids": [],
+      "found_ids": [],
+      "exact": true,
+      "candidate_reasons": [],
+      "source_sha256": "c707db9a01ca3f2279402cedcf85f77a02ca6a2f0a0d2b996e9c04f0967ce1fa"
+    },
+    {
+      "case": "plain-repeat",
+      "expected_ids": [],
+      "found_ids": [],
+      "exact": true,
+      "candidate_reasons": [],
+      "source_sha256": "e878500e421aa77cd43427e569f3626e6cc8977b9fc7a10c6908fd6ed8b2b451"
+    },
+    {
+      "case": "already-linked",
+      "expected_ids": [],
+      "found_ids": [],
+      "exact": true,
+      "candidate_reasons": [],
+      "source_sha256": "d297a901a4898b6efbafc747026e6ad336ea330f88a8dc6b38f71a81c0226707"
+    }
+  ],
+  "dataset": "evaluation\\fixtures\\implicit-clauses-20261124.json",
+  "dataset_sha256": "5081021efd2a6cfce11ff9a1814292bba28568e35905a97406efe3008a462769",
+  "clause_links_sha256": "97fad23fe97606c2c77ca78f8d50dcdff2c0d61722a918bf25817c53d8032835"
+}

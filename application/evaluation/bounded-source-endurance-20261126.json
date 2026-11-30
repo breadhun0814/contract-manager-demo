@@ -1,0 +1,157 @@
+{
+  "date": "2026-11-26",
+  "synthetic": true,
+  "independent_accuracy_evaluation": false,
+  "github_uploaded": false,
+  "purpose": "Source/version/cleanup endurance, separately identified app versions; no pooled current-app score",
+  "parallel_model_jobs": true,
+  "memory_leak_or_latency_threshold_test": false,
+  "runs": [
+    {
+      "app_commit": "f101dd067c203ef8478493e818f7a5a9e1b5904a",
+      "execution_commit": "ea2e2b0e79689b5a72b2b909ae76821f212de909",
+      "cycles": 100,
+      "queries": 900,
+      "verified_citations": 300,
+      "guarded_abstentions": 600,
+      "foreign_keys_and_cleanup_all_zero": true,
+      "temporary_stores_removed": true,
+      "rss_mib": {
+        "min": 2360.81,
+        "max": 2695.62,
+        "final": 2363.51
+      },
+      "handles": {
+        "min": 422,
+        "max": 433,
+        "final": 422
+      },
+      "elapsed_seconds": 3424.912
+    },
+    {
+      "app_commit": "23a76e2d8004c7535b32e7d26b3449fb7d4294ef",
+      "execution_commit": "23a76e2d8004c7535b32e7d26b3449fb7d4294ef",
+      "cycles": 20,
+      "queries": 180,
+      "verified_citations": 60,
+      "guarded_abstentions": 120,
+      "foreign_keys_and_cleanup_all_zero": true,
+      "temporary_stores_removed": true,
+      "rss_mib": {
+        "min": 2680.49,
+        "max": 2697.57,
+        "final": 2697.57
+      },
+      "handles": {
+        "min": 422,
+        "max": 434,
+        "final": 422
+      },
+      "elapsed_seconds": 518.511
+    },
+    {
+      "app_commit": "4075092274bb08f2fbc9aa3e24b61c6c117484df",
+      "execution_commit": "0bbeed1c37b91b66cde91f7db89aaec5f8068673",
+      "cycles": 100,
+      "queries": 900,
+      "verified_citations": 300,
+      "guarded_abstentions": 600,
+      "foreign_keys_and_cleanup_all_zero": true,
+      "temporary_stores_removed": true,
+      "rss_mib": {
+        "min": 2322.39,
+        "max": 2696.02,
+        "final": 2324.4
+      },
+      "handles": {
+        "min": 422,
+        "max": 432,
+        "final": 422
+      },
+      "elapsed_seconds": 4360.784
+    },
+    {
+      "app_commit": "d0defb742ca510c283c980250b69a44e5fcaabdd",
+      "execution_commit": "5f45d196b0896dd84421c1089f993fb938e20da9",
+      "cycles": 20,
+      "queries": 180,
+      "verified_citations": 60,
+      "guarded_abstentions": 120,
+      "foreign_keys_and_cleanup_all_zero": true,
+      "temporary_stores_removed": true,
+      "rss_mib": {
+        "min": 2678.25,
+        "max": 2680.62,
+        "final": 2680.02
+      },
+      "handles": {
+        "min": 421,
+        "max": 431,
+        "final": 422
+      },
+      "elapsed_seconds": 1128.659
+    },
+    {
+      "app_commit": "c52a1eac68b247b9e7371e9af0f1d2df5e8d7515",
+      "execution_commit": "5c85fa5103862e571812a75be528c5cd1965aad6",
+      "cycles": 20,
+      "queries": 180,
+      "verified_citations": 60,
+      "guarded_abstentions": 120,
+      "foreign_keys_and_cleanup_all_zero": true,
+      "temporary_stores_removed": true,
+      "rss_mib": {
+        "min": 2677.56,
+        "max": 2693.79,
+        "final": 2680.57
+      },
+      "handles": {
+        "min": 421,
+        "max": 431,
+        "final": 422
+      },
+      "elapsed_seconds": 1060.526
+    },
+    {
+      "app_commit": "a5ab938f0b30d89e00db73a7fe16297949a9692e",
+      "execution_commit": "44a32efdb0c836f68bb761e8f4b65f96e6ceffcf",
+      "cycles": 5,
+      "queries": 45,
+      "verified_citations": 15,
+      "guarded_abstentions": 30,
+      "foreign_keys_and_cleanup_all_zero": true,
+      "temporary_stores_removed": true,
+      "rss_mib": {
+        "min": 2677.29,
+        "max": 2679.46,
+        "final": 2679.45
+      },
+      "handles": {
+        "min": 413,
+        "max": 422,
+        "final": 413
+      },
+      "elapsed_seconds": 200.902
+    }
+  ],
+  "artifacts_sha256": {
+    "23a76e2-20.json": "f052f0a127895ff7ba7c9c2ce3ae5e6e495d087ad48e054e7af79642f753d49b",
+    "23a76e2-20.log": "b41b5b0b7c7a84447f81d1fdfe0815960f8586300c214af3de2bd717e6cb3cbd",
+    "23a76e2-20.progress.jsonl": "fc664eb1a969a6af567cb748ebc7abe547d9e5f52ae4ee31c65c14147d007fa1",
+    "4075092-100.json": "1c4b10e0a5a31b485a273ef1afad58ce621ffd90e750105d3fc1c7f84989d064",
+    "4075092-100.log": "e34f5b10acd2cc1958a80701b3842b93c2a6e6292290885858a68f366ff71a5b",
+    "4075092-100.progress.jsonl": "08beb18aac949c91349d883634cb9ccd7d0b99a46ea333b66296fdee8a708fcf",
+    "a5ab938-5.json": "cfc6ab96d7b7de8b01438d8d6af2265ad64ff192286727aea8c077c92ffa8c96",
+    "a5ab938-5.log": "f1050289d6b70f8e7d75c33b549d2436554374c52c3281b5bf83a3bb8ecc7d1b",
+    "a5ab938-5.progress.jsonl": "f5fac45480d61b60ea18353aa6f847c11eb1b5ad00ddc4ef95f219a76f25abfb",
+    "c52a1ea-20.json": "c7b960b9173cb8c407e81af984cd76e352278e50defdabe7950c5e66d85e963b",
+    "c52a1ea-20.log": "3dcd3153a3e3de60341248db6d883882d9bd469aefca819c15dd51612f572271",
+    "c52a1ea-20.progress.jsonl": "4406af77c577bccbd93f670ffa730ab8835e8fa632a69cddd7d9bdad2d938f44",
+    "d0defb7-20.json": "5d57a4e360e129bbd05088df6c0471c567b7c0900ec3c798ded7e9d87be2816f",
+    "d0defb7-20.log": "7ff915163891765907ca1d7e2bd9b460d1f6fdcf6650ab7b27e2d91b37a5f8c9",
+    "d0defb7-20.progress.jsonl": "658c13b684b9a43ae22ff7011bac1bc13b4d8ea3ea732d5ef4ae604db5e08049",
+    "f101dd0-100.json": "6e4eb1623a325e91ac06673eae36ff18379571aa6154278e1efe48efdb04a851",
+    "f101dd0-100.log": "894810962881f55fb87d24493df2607ce4f0207d5a8c2fac4be8b8e2790f776b",
+    "f101dd0-100.progress.jsonl": "a8f5173c08e18e7e08a485bfc013dddda327ca7d678a9bb9355a3e6ef89075a2"
+  }
+}

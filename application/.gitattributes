@@ -1,0 +1,4 @@
+index.html text eol=lf
+dist/**/*.js text eol=lf
+dist/**/*.css text eol=lf
+dist/*.html text eol=lf

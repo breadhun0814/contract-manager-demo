@@ -1,0 +1,10 @@
+test_binary_bytes_are_never_normalized (tests.test_handoff_integrity.HandoffIntegrityTests.test_binary_bytes_are_never_normalized) ... ok
+test_manifest_has_only_explicit_files_and_never_scans_database (tests.test_handoff_integrity.HandoffIntegrityTests.test_manifest_has_only_explicit_files_and_never_scans_database) ... ok
+test_missing_and_outside_paths_are_reported_without_reading_them (tests.test_handoff_integrity.HandoffIntegrityTests.test_missing_and_outside_paths_are_reported_without_reading_them) ... ok
+test_optional_models_keep_source_text_normalization_for_tracked_adapter (tests.test_handoff_integrity.HandoffIntegrityTests.test_optional_models_keep_source_text_normalization_for_tracked_adapter) ... ok
+test_text_line_endings_can_differ_but_content_cannot (tests.test_handoff_integrity.HandoffIntegrityTests.test_text_line_endings_can_differ_but_content_cannot) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.048s
+
+OK

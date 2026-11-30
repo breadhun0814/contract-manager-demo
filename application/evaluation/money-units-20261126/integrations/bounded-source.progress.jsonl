@@ -1,0 +1,5 @@
+{"cycle": 1, "queries": 9, "rss_mib": 2678.11, "handles": 423, "remaining_contracts": 0, "foreign_key_violations": 0, "elapsed_seconds": 51.887}
+{"cycle": 2, "queries": 18, "rss_mib": 2679.12, "handles": 421, "remaining_contracts": 0, "foreign_key_violations": 0, "elapsed_seconds": 94.958}
+{"cycle": 3, "queries": 27, "rss_mib": 2693.9, "handles": 413, "remaining_contracts": 0, "foreign_key_violations": 0, "elapsed_seconds": 139.587}
+{"cycle": 4, "queries": 36, "rss_mib": 2693.11, "handles": 413, "remaining_contracts": 0, "foreign_key_violations": 0, "elapsed_seconds": 179.22}
+{"cycle": 5, "queries": 45, "rss_mib": 2680.15, "handles": 413, "remaining_contracts": 0, "foreign_key_violations": 0, "elapsed_seconds": 221.566}

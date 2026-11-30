@@ -1,0 +1,11 @@
+C:\Users\Student\Documents\Codex\work\cm1124\Lib\site-packages\langgraph\checkpoint\base\__init__.py:17: LangChainPendingDeprecationWarning: The default value of `allowed_objects` will change in a future version. Pass an explicit value (e.g., allowed_objects='messages' or allowed_objects='core') to suppress this warning.
+  from langgraph.checkpoint.serde.jsonplus import JsonPlusSerializer
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "C:\Users\Student\Documents\Codex\2026-11-24\github-main-handoff-md-sqlite-https\work\contract-manager\tests\money_retrieval_rehearsal.py", line 131, in <module>
+    main()
+  File "C:\Users\Student\Documents\Codex\2026-11-24\github-main-handoff-md-sqlite-https\work\contract-manager\tests\money_retrieval_rehearsal.py", line 101, in main
+    assert stale.status_code == 409, stale.text
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: {"detail":"필수 입력 값과 형식을 확인하세요."}

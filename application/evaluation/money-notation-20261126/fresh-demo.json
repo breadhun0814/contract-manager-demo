@@ -1,0 +1,32 @@
+{
+  "synthetic": true,
+  "same_physical_windows": true,
+  "new_core_virtual_environment": true,
+  "new_ml_installation": false,
+  "other_physical_pc": false,
+  "model_connected": false,
+  "archive_commit": "5f45d19",
+  "archive_sha256": "645b3afd265d0430876b15624518bbac8d66f373bf98d3c75cae1555b9271bec",
+  "passed": true,
+  "runs": [
+    {
+      "round": 1,
+      "initial_contracts": 8,
+      "keyword_refs": 1,
+      "verified_answer": false,
+      "ready": false,
+      "server_stopped": true
+    },
+    {
+      "round": 2,
+      "initial_contracts": 9,
+      "keyword_refs": 1,
+      "verified_answer": false,
+      "ready": false,
+      "server_stopped": true
+    }
+  ],
+  "synthetic_contract": 9,
+  "synthetic_version": 10,
+  "core_python": "{\"version\": \"3.12.14 (main, Aug 25 2026, 14:01:42) [MSC v.1944 64 bit (AMD64)]\", \"base_prefix\": \"C:\\\\Program Files\\\\WindowsApps\\\\OpenAI.CodexPrimaryRuntime.v26-1123-915-0_26.1123.915.0_x64__3k8sg7r9htsxt\\\\dependencies\\\\python\"}"
+}

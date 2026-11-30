@@ -1,0 +1,7 @@
+C:\Users\Student\Documents\Codex\work\cm1124\Lib\site-packages\langgraph\checkpoint\base\__init__.py:17: LangChainPendingDeprecationWarning: The default value of `allowed_objects` will change in a future version. Pass an explicit value (e.g., allowed_objects='messages' or allowed_objects='core') to suppress this warning.
+  from langgraph.checkpoint.serde.jsonplus import JsonPlusSerializer
+{"case": "400_actor_control", "paragraphs": 400, "selected_text_characters": 11600, "status": 200, "expected_status": 200, "retrieved_ids": [1, 44, 156, 380], "seconds": 17.106, "expected_quote": "2098-04-17\uae4c\uc9c0", "correct": true}
+{"case": "400_last_explicit_denial", "paragraphs": 400, "selected_text_characters": 11591, "status": 200, "expected_status": 200, "retrieved_ids": [400, 1, 100, 380], "seconds": 8.317, "expected_quote": "", "correct": true}
+{"case": "401_paragraphs_rejected", "paragraphs": 401, "selected_text_characters": 11608, "status": 422, "expected_status": 422, "retrieved_ids": [], "seconds": 0.006, "correct": true}
+{"case": "150000_characters", "paragraphs": 2, "selected_text_characters": 150000, "status": 200, "expected_status": 200, "retrieved_ids": [1, 2], "seconds": 2.037, "expected_quote": "2098-04-17\uae4c\uc9c0", "correct": true}
+{"case": "150001_characters_rejected", "paragraphs": 2, "selected_text_characters": 150001, "status": 422, "expected_status": 422, "retrieved_ids": [], "seconds": 0.007, "correct": true}

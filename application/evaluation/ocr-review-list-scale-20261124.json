@@ -1,0 +1,11 @@
+{
+  "synthetic": true,
+  "documents": 40,
+  "obligations": 480,
+  "requests_per_phase": 5,
+  "candidate_queue_median_seconds": 0.10286,
+  "mixed_contract_list_median_seconds": 0.012652,
+  "mixed_ocr_pending": 240,
+  "unassigned_results": 0,
+  "passed": true
+}

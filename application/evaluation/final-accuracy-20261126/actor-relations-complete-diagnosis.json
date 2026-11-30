@@ -1,0 +1,32 @@
+{
+  "synthetic": true,
+  "individual_cases_printed_or_saved": false,
+  "purpose": "Aggregate relation-shape diagnosis, no row text or IDs",
+  "groups": [
+    {
+      "suite": "guard",
+      "counts": {}
+    },
+    {
+      "suite": "roles",
+      "counts": {
+        "single_actor_mismatch": 2,
+        "requested_actor_in_gold_source_False": 2,
+        "requested_actor_is_recipient_False": 2,
+        "query_receiving_action_False": 2,
+        "query_receiving_action_broad_False": 2,
+        "requested_actor_in_full_document_False": 2,
+        "explicit_role_declaration_False": 2,
+        "explicit_alias_apposition_False": 2
+      }
+    },
+    {
+      "suite": "calendar",
+      "counts": {}
+    },
+    {
+      "suite": "parties",
+      "counts": {}
+    }
+  ]
+}

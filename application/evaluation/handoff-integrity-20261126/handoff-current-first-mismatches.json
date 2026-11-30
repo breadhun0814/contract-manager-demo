@@ -1,0 +1,22 @@
+{
+  "schema": "contract-manager-handoff-v1",
+  "app_commit": "d0defb742ca510c283c980250b69a44e5fcaabdd",
+  "checked_files": 578,
+  "models_checked": false,
+  "passed": false,
+  "failures": [
+    {
+      "file": ".env.example",
+      "reason": "content_mismatch"
+    },
+    {
+      "file": "requirements-ml.in",
+      "reason": "content_mismatch"
+    },
+    {
+      "file": "requirements.in",
+      "reason": "content_mismatch"
+    }
+  ],
+  "meaning": "File consistency only; does not run installation, models, OCR or accuracy evaluation"
+}

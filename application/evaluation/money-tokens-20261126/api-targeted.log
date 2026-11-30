@@ -1,0 +1,8 @@
+C:\Users\Student\Documents\Codex\2026-11-24\github-main-handoff-md-sqlite-https\work\contract-manager\.venv\Lib\site-packages\langgraph\checkpoint\base\__init__.py:17: LangChainPendingDeprecationWarning: The default value of `allowed_objects` will change in a future version. Pass an explicit value (e.g., allowed_objects='messages' or allowed_objects='core') to suppress this warning.
+  from langgraph.checkpoint.serde.jsonplus import JsonPlusSerializer
+test_money_token_validation_applies_to_latest_ocr_without_changing_original (tests.test_workflow.WorkflowTests.test_money_token_validation_applies_to_latest_ocr_without_changing_original) ... ok
+
+----------------------------------------------------------------------
+Ran 1 test in 0.780s
+
+OK

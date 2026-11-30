@@ -1,0 +1,145 @@
+{
+  "synthetic": true,
+  "source": "manual-2026-11-v1",
+  "contracts": [
+    {
+      "file": "demo-1.txt",
+      "version": 1,
+      "title": "유리별 공급",
+      "counterparty": "가상 유리별상사",
+      "party": "매수인",
+      "action": "대금 지급",
+      "rule": {
+        "kind": "fixed",
+        "date": "2027-01-15"
+      },
+      "quotes": [
+        "매수인이 2027-01-15까지 대금 50만 원을 지급한다."
+      ]
+    },
+    {
+      "file": "demo-2.txt",
+      "version": 1,
+      "title": "해오름 장비",
+      "counterparty": "가상 해오름제작소",
+      "party": "공급자",
+      "action": "장비 납품",
+      "rule": {
+        "kind": "fixed",
+        "date": "2027-02-10"
+      },
+      "quotes": [
+        "공급자가 2027-02-10까지 장비 두 대를 납품한다."
+      ]
+    },
+    {
+      "file": "demo-3.txt",
+      "version": 1,
+      "title": "은하 검수",
+      "counterparty": "가상 은하연구소",
+      "party": "발주자",
+      "action": "검수 결과 통지",
+      "rule": {
+        "kind": "relative",
+        "event": "검수 완료",
+        "days": 5,
+        "inclusive": false,
+        "unit": "calendar",
+        "adjust": "none"
+      },
+      "quotes": [
+        "발주자는 검수 완료일 다음 날부터 5달력일 이내에 결과를 통지한다. 휴일 조정은 하지 않는다."
+      ]
+    },
+    {
+      "file": "demo-4.txt",
+      "version": 1,
+      "title": "바다 보고",
+      "counterparty": "가상 바다기획",
+      "party": "운영사",
+      "action": "월간 보고",
+      "rule": {
+        "kind": "monthly",
+        "start": "2027-01-31",
+        "count": 4,
+        "short_month": "last"
+      },
+      "quotes": [
+        "운영사는 2027-01-31부터 매월 같은 날 4회 보고한다. 해당일이 없으면 그 달 말일로 한다."
+      ]
+    },
+    {
+      "file": "demo-5.txt",
+      "version": 1,
+      "title": "별빛 관리",
+      "counterparty": "가상 별빛관리",
+      "party": "",
+      "action": "장비 목록 제출",
+      "rule": {
+        "kind": "unknown"
+      },
+      "quotes": [
+        "3월 5일까지 장비 목록을 제출해야 한다."
+      ]
+    },
+    {
+      "file": "demo-6.txt",
+      "version": 1,
+      "title": "나무 보관",
+      "counterparty": "가상 나무기록",
+      "party": "수탁자",
+      "action": "서류 반환",
+      "rule": {
+        "kind": "unknown"
+      },
+      "quotes": [
+        "수탁자는 요청 즉시 서류를 반환한다. 보존 명령이 있으면 해당 서류는 제외한다."
+      ]
+    },
+    {
+      "file": "demo-7.txt",
+      "version": 1,
+      "title": "돌담 설치",
+      "counterparty": "가상 돌담설비",
+      "party": "설치사",
+      "action": "설치",
+      "rule": {
+        "kind": "unknown"
+      },
+      "quotes": [
+        "제4조 설치사는 2027-03-01까지 설치한다.",
+        "제9조 설치사는 2027-03-20까지 설치한다."
+      ]
+    },
+    {
+      "file": "demo-8.txt",
+      "version": 1,
+      "title": "구름 납품 개정",
+      "counterparty": "가상 구름제조",
+      "party": "공급자",
+      "action": "부품 납품",
+      "rule": {
+        "kind": "fixed",
+        "date": "2027-04-01"
+      },
+      "quotes": [
+        "공급자는 2027-04-01까지 부품을 납품한다."
+      ]
+    },
+    {
+      "file": "demo-8-v2.txt",
+      "version": 2,
+      "title": "구름 납품 개정",
+      "counterparty": "가상 구름제조",
+      "party": "공급자",
+      "action": "부품 납품",
+      "rule": {
+        "kind": "fixed",
+        "date": "2027-04-09"
+      },
+      "quotes": [
+        "공급자는 2027-04-09까지 부품을 납품한다."
+      ]
+    }
+  ]
+}

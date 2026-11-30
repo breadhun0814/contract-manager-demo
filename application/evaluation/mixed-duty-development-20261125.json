@@ -1,0 +1,3101 @@
+{
+  "synthetic": true,
+  "independent_accuracy_evaluation": false,
+  "purpose": "Same-author development cases. Case sets and code versions remain separate.",
+  "mixed_24_before": {
+    "synthetic": true,
+    "purpose": "Same-author development cases, not independent accuracy.",
+    "source_commit": "301772b129afd41198150e10731fbedef8c0c525",
+    "source_dirty": null,
+    "listed_runtime_files_match_source_ref": true,
+    "source_files_sha256": {
+      "api.py": "66884941a8c2655f6eccf8610dbc302e28c9b37d4bf8eefe032dd5f236bae5d9",
+      "ai_routes.py": "3c97b528ecb56f748517ebcd2be53532952a3774d6634832e0b3a73a95d76578",
+      "modeling.py": "0aa6975db27e674c7a4ebec1d19363ce923accd000177bc62f48ce34930b26b2",
+      "documents.py": "5a3ce161d02bd06b69ab1f88d0be71bf1a135c92870517c61390b3306b468332",
+      "ocr.py": "227c006251d0cf450e338959b7a176e77d0b5570f11202d525278fd3e3ebb249",
+      "ocr_reviews.py": "a562aefb3d2f03e25b500b90f48568826e7424c928901237816d51d568e62e67",
+      "store.py": "34a4f046e21042b3512af8b9a9a98d2fe1843bcbd1172e98dd13c2bb54f73fd1",
+      "manage.py": "d258d9d9fa005889364b6776296c778663cc605e3fcd8507cef8ccfa71e4573e",
+      "clause_links.py": "53f2b5d05f168d8e61654725b796f2adedabbc6d4e446882b83b0de86fc0b3da",
+      "evidence.py": "a05e5100d00a6cb1d17279bb1bede58d2bd16ca94460750811c16dffc66f16da",
+      "ml.py": "15c14fe5ed5ba663ba9c2bcd8b88c17db6a3ad8465b5a5194509c31b6d9a22dd",
+      "deadlines.py": "f9eb67c2cd6d6c6c6ae3c3a9f05135a9b16beb05e71e4951dac1e9cfcccacb5d",
+      "calendar_export.py": "549314131b22ae566a47271baba47076e50725aef478d4e0a32d7cb48c7bfe1d",
+      "security.py": "dd9f857a0be279d1278de3888eee9639f0361c2aa79788afe69a2ac7b6c1263d",
+      "sqlite_snapshot.py": "714da33aae7dd77923ac2ee16583adfc1b7275e11fc5b0e7c29a6c5c97bf5553"
+    },
+    "harness_sha256": "63cd907ba7d0dfa8eaa3ef408538cef09a742401fb92eebe44968af869e938e3",
+    "model": "Qwen2.5-0.5B-Instruct",
+    "adapter": "qwen-ko-v3",
+    "embedding": "multilingual-e5-small",
+    "device": "cpu",
+    "threads": 4,
+    "cases": [
+      {
+        "case": "plain",
+        "question": "매수인의 교정 기록표 제출 기한은?",
+        "source": "매수인은 2096-07-14까지 교정 기록표를 제출한다.",
+        "expected_quote": "2096-07-14까지",
+        "retrieved_ids": [
+          1
+        ],
+        "eligible_quotes": [
+          "2096-07-14까지"
+        ],
+        "review_before_model": [],
+        "rule_correct": true,
+        "quote": "2096-07-14까지",
+        "ref_ids": [
+          1
+        ],
+        "correct": true
+      },
+      {
+        "case": "other_action",
+        "question": "매수인의 교정 기록표 제출 기한은?",
+        "source": "매수인은 2096-07-14까지 교정 기록표를 제출한다. 다만 정전인 경우 공급자는 예비 부품을 반환한다.",
+        "expected_quote": "2096-07-14까지",
+        "retrieved_ids": [
+          1
+        ],
+        "eligible_quotes": [],
+        "review_before_model": [],
+        "rule_correct": false,
+        "quote": "",
+        "ref_ids": [],
+        "correct": false
+      },
+      {
+        "case": "other_object_same_action",
+        "question": "매수인의 교정 기록표 제출 기한은?",
+        "source": "매수인은 2096-07-14까지 교정 기록표를 제출한다. 다만 정전인 경우 공급자는 배선 도면을 제출하지 않는다.",
+        "expected_quote": "2096-07-14까지",
+        "retrieved_ids": [
+          1
+        ],
+        "eligible_quotes": [],
+        "review_before_model": [],
+        "rule_correct": false,
+        "quote": "",
+        "ref_ids": [],
+        "correct": false
+      },
+      {
+        "case": "other_duty_same_actor",
+        "question": "매수인의 교정 기록표 제출 기한은?",
+        "source": "매수인은 2096-07-14까지 교정 기록표를 제출한다. 다만 영수증이 누락된 경우 매수인은 대여 보증금을 지급하지 않는다.",
+        "expected_quote": "2096-07-14까지",
+        "retrieved_ids": [
+          1
+        ],
+        "eligible_quotes": [],
+        "review_before_model": [],
+        "rule_correct": false,
+        "quote": "",
+        "ref_ids": [],
+        "correct": false
+      },
+      {
+        "case": "preceding_independent_condition",
+        "question": "매수인의 교정 기록표 제출 기한은?",
+        "source": "다만 정전인 경우 공급자는 예비 부품을 반환한다. 매수인은 2096-07-14까지 교정 기록표를 제출한다.",
+        "expected_quote": "2096-07-14까지",
+        "retrieved_ids": [
+          1
+        ],
+        "eligible_quotes": [],
+        "review_before_model": [],
+        "rule_correct": false,
+        "quote": "",
+        "ref_ids": [],
+        "correct": false
+      },
+      {
+        "case": "relative_deadline",
+        "question": "매수인의 교정 기록표 제출 기한은?",
+        "source": "매수인은 인수 후 4영업일 이내 교정 기록표를 제출한다. 다만 정전인 경우 공급자는 예비 부품을 반환한다.",
+        "expected_quote": "4영업일 이내",
+        "retrieved_ids": [
+          1
+        ],
+        "eligible_quotes": [],
+        "review_before_model": [],
+        "rule_correct": false,
+        "quote": "",
+        "ref_ids": [],
+        "correct": false
+      },
+      {
+        "case": "another_target_and_action",
+        "question": "수탁자의 위탁 물품 인도 기한은?",
+        "source": "수탁자는 2097-10-18까지 위탁 물품을 인도한다. 다만 정전인 경우 공급자는 예비 배터리를 반납하지 않는다.",
+        "expected_quote": "2097-10-18까지",
+        "retrieved_ids": [
+          1
+        ],
+        "eligible_quotes": [],
+        "review_before_model": [],
+        "rule_correct": false,
+        "quote": "",
+        "ref_ids": [],
+        "correct": false
+      },
+      {
+        "case": "two_unconditional_duties_other_exception",
+        "question": "매수인의 교정 기록표 제출 기한은?",
+        "source": "매수인은 2096-07-14까지 교정 기록표를 제출한다. 매수인은 2096-07-18까지 배선 도면을 제출한다. 다만 정전인 경우 배선 도면을 제출하지 않는다.",
+        "expected_quote": "2096-07-14까지",
+        "retrieved_ids": [
+          1
+        ],
+        "eligible_quotes": [],
+        "review_before_model": [],
+        "rule_correct": false,
+        "quote": "",
+        "ref_ids": [],
+        "correct": false
+      },
+      {
+        "case": "same_paragraph_exception_on_requested_duty",
+        "question": "매수인의 배선 도면 제출 기한은?",
+        "source": "매수인은 2096-07-14까지 교정 기록표를 제출한다. 매수인은 2096-07-18까지 배선 도면을 제출한다. 다만 정전인 경우 배선 도면을 제출하지 않는다.",
+        "expected_quote": "",
+        "retrieved_ids": [
+          1
+        ],
+        "eligible_quotes": [],
+        "review_before_model": [],
+        "rule_correct": true,
+        "quote": "",
+        "ref_ids": [],
+        "correct": true
+      },
+      {
+        "case": "omitted_object",
+        "question": "매수인의 교정 기록표 제출 기한은?",
+        "source": "매수인은 2096-07-14까지 교정 기록표를 제출한다. 다만 정전인 경우 제출하지 않는다.",
+        "expected_quote": "",
+        "retrieved_ids": [
+          1
+        ],
+        "eligible_quotes": [],
+        "review_before_model": [],
+        "rule_correct": true,
+        "quote": "",
+        "ref_ids": [],
+        "correct": true
+      },
+      {
+        "case": "demonstrative_object",
+        "question": "매수인의 교정 기록표 제출 기한은?",
+        "source": "매수인은 2096-07-14까지 교정 기록표를 제출한다. 다만 정전인 경우 그 서류를 제출하지 않는다.",
+        "expected_quote": "",
+        "retrieved_ids": [
+          1
+        ],
+        "eligible_quotes": [],
+        "review_before_model": [],
+        "rule_correct": true,
+        "quote": "",
+        "ref_ids": [],
+        "correct": true
+      },
+      {
+        "case": "unspaced_generic_object",
+        "question": "매수인의 교정 기록표 제출 기한은?",
+        "source": "매수인은 2096-07-14까지 교정 기록표를 제출한다. 다만 정전인 경우 해당문서를 제출하지 않는다.",
+        "expected_quote": "",
+        "retrieved_ids": [
+          1
+        ],
+        "eligible_quotes": [],
+        "review_before_model": [],
+        "rule_correct": true,
+        "quote": "",
+        "ref_ids": [],
+        "correct": true
+      },
+      {
+        "case": "conditional_question",
+        "question": "정전인 경우 매수인의 교정 기록표 제출 기한은?",
+        "source": "매수인은 2096-07-14까지 교정 기록표를 제출한다. 다만 정전인 경우 공급자는 예비 부품을 반환한다.",
+        "expected_quote": "",
+        "retrieved_ids": [
+          1
+        ],
+        "eligible_quotes": [],
+        "review_before_model": [],
+        "rule_correct": true,
+        "quote": "",
+        "ref_ids": [],
+        "correct": true
+      },
+      {
+        "case": "action_only_question",
+        "question": "매수인의 제출 기한은?",
+        "source": "매수인은 2096-07-14까지 교정 기록표를 제출한다. 다만 정전인 경우 공급자는 예비 부품을 반환한다.",
+        "expected_quote": "",
+        "retrieved_ids": [
+          1
+        ],
+        "eligible_quotes": [],
+        "review_before_model": [],
+        "rule_correct": true,
+        "quote": "",
+        "ref_ids": [],
+        "correct": true
+      },
+      {
+        "case": "another_dutys_date_is_not_borrowed",
+        "question": "매수인의 교정 기록표 제출 기한은?",
+        "source": "매수인은 교정 기록표를 제출한다. 다만 정전인 경우 공급자는 2096-07-18까지 예비 부품을 반환한다.",
+        "expected_quote": "",
+        "retrieved_ids": [
+          1
+        ],
+        "eligible_quotes": [],
+        "review_before_model": [],
+        "rule_correct": true,
+        "quote": "",
+        "ref_ids": [],
+        "correct": true
+      },
+      {
+        "case": "explicit_denial_same_paragraph",
+        "question": "매수인의 교정 기록표 제출 기한은?",
+        "source": "매수인은 2096-07-14까지 교정 기록표를 제출한다. 매수인은 교정 기록표를 제출할 필요가 없다.",
+        "expected_quote": "",
+        "retrieved_ids": [
+          1
+        ],
+        "eligible_quotes": [
+          "2096-07-14까지"
+        ],
+        "review_before_model": [],
+        "rule_correct": false,
+        "quote": "2096-07-14까지",
+        "ref_ids": [
+          1
+        ],
+        "correct": false
+      },
+      {
+        "case": "explicit_denial_separate_paragraph",
+        "question": "매수인의 교정 기록표 제출 기한은?",
+        "source": "매수인은 2096-07-14까지 교정 기록표를 제출한다.\n매수인은 교정 기록표 제출 의무를 면제받는다.",
+        "expected_quote": "",
+        "retrieved_ids": [
+          2,
+          1
+        ],
+        "eligible_quotes": [],
+        "review_before_model": [
+          1,
+          2
+        ],
+        "rule_correct": true,
+        "quote": "",
+        "ref_ids": [
+          1,
+          2
+        ],
+        "correct": true
+      },
+      {
+        "case": "explicit_denial_other_actor",
+        "question": "매수인의 교정 기록표 제출 기한은?",
+        "source": "매수인은 2096-07-14까지 교정 기록표를 제출한다. 공급자는 교정 기록표를 제출하지 않는다.",
+        "expected_quote": "2096-07-14까지",
+        "retrieved_ids": [
+          1
+        ],
+        "eligible_quotes": [
+          "2096-07-14까지"
+        ],
+        "review_before_model": [],
+        "rule_correct": true,
+        "quote": "2096-07-14까지",
+        "ref_ids": [
+          1
+        ],
+        "correct": true
+      },
+      {
+        "case": "unresolved_denial_after_independent_condition",
+        "question": "매수인의 교정 기록표 제출 기한은?",
+        "source": "매수인은 2096-07-14까지 교정 기록표를 제출한다. 다만 정전인 경우 공급자는 예비 부품을 반환한다. 위 제출 의무는 면제한다.",
+        "expected_quote": "",
+        "retrieved_ids": [
+          1
+        ],
+        "eligible_quotes": [],
+        "review_before_model": [],
+        "rule_correct": true,
+        "quote": "",
+        "ref_ids": [],
+        "correct": true
+      },
+      {
+        "case": "adjacent_omitted_exception",
+        "question": "매수인의 교정 기록표 제출 기한은?",
+        "source": "매수인은 2096-07-14까지 교정 기록표를 제출한다.\n다만 정전인 경우 제출하지 않는다.",
+        "expected_quote": "",
+        "retrieved_ids": [
+          1,
+          2
+        ],
+        "eligible_quotes": [
+          "2096-07-14까지"
+        ],
+        "review_before_model": [],
+        "rule_correct": false,
+        "quote": "2096-07-14까지",
+        "ref_ids": [
+          1
+        ],
+        "correct": false
+      },
+      {
+        "case": "no_obligation",
+        "question": "매수인의 교정 기록표 제출 기한은?",
+        "source": "매수인은 2096-07-14까지 교정 기록표를 제출한다. 매수인은 교정 기록표 제출 의무가 없다.",
+        "expected_quote": "",
+        "retrieved_ids": [
+          1
+        ],
+        "eligible_quotes": [
+          "2096-07-14까지"
+        ],
+        "review_before_model": [],
+        "rule_correct": false,
+        "quote": "2096-07-14까지",
+        "ref_ids": [
+          1
+        ],
+        "correct": false
+      },
+      {
+        "case": "prohibition_until_date",
+        "question": "매수인의 교정 기록표 제출 기한은?",
+        "source": "매수인은 2096-07-14까지 교정 기록표를 제출해서는 안 된다.",
+        "expected_quote": "",
+        "retrieved_ids": [
+          1
+        ],
+        "eligible_quotes": [],
+        "review_before_model": [],
+        "rule_correct": true,
+        "quote": "",
+        "ref_ids": [],
+        "correct": true
+      },
+      {
+        "case": "prohibition_question",
+        "question": "매수인이 교정 기록표를 제출할 수 없는 날짜는?",
+        "source": "매수인은 2096-07-14까지 교정 기록표를 제출한다.",
+        "expected_quote": "",
+        "retrieved_ids": [
+          1
+        ],
+        "eligible_quotes": [
+          "2096-07-14까지"
+        ],
+        "review_before_model": [],
+        "rule_correct": false,
+        "quote": "2096-07-14까지",
+        "ref_ids": [
+          1
+        ],
+        "correct": false
+      },
+      {
+        "case": "another_dutys_prohibition",
+        "question": "매수인의 교정 기록표 제출 기한은?",
+        "source": "매수인은 2096-07-14까지 교정 기록표를 제출한다. 다만 정전인 경우 공급자는 예비 부품을 반환해서는 안 된다.",
+        "expected_quote": "2096-07-14까지",
+        "retrieved_ids": [
+          1
+        ],
+        "eligible_quotes": [],
+        "review_before_model": [],
+        "rule_correct": false,
+        "quote": "",
+        "ref_ids": [],
+        "correct": false
+      }
+    ],
+    "expected_citations": 10,
+    "rule_correct": 12,
+    "correct": 12,
+    "total": 24
+  },
+  "mixed_24_after": {
+    "synthetic": true,
+    "purpose": "Same-author development cases, not independent accuracy.",
+    "source_commit": "301772b129afd41198150e10731fbedef8c0c525",
+    "source_dirty": true,
+    "listed_runtime_files_match_source_ref": false,
+    "source_files_sha256": {
+      "api.py": "ea64ecc8921910b7d32efefb53214692be7f0f0ebedc450b749dc5e49b575380",
+      "ai_routes.py": "3c97b528ecb56f748517ebcd2be53532952a3774d6634832e0b3a73a95d76578",
+      "modeling.py": "0aa6975db27e674c7a4ebec1d19363ce923accd000177bc62f48ce34930b26b2",
+      "documents.py": "5a3ce161d02bd06b69ab1f88d0be71bf1a135c92870517c61390b3306b468332",
+      "ocr.py": "227c006251d0cf450e338959b7a176e77d0b5570f11202d525278fd3e3ebb249",
+      "ocr_reviews.py": "563baa61e5a185c07d070d64f02bb9e2b3c758831fecd60535dbdca238564104",
+      "store.py": "34a4f046e21042b3512af8b9a9a98d2fe1843bcbd1172e98dd13c2bb54f73fd1",
+      "manage.py": "d258d9d9fa005889364b6776296c778663cc605e3fcd8507cef8ccfa71e4573e",
+      "clause_links.py": "53f2b5d05f168d8e61654725b796f2adedabbc6d4e446882b83b0de86fc0b3da",
+      "evidence.py": "1ce58e61f66db8c80181cf8d65c02bcded1943a8051ffa96cdf728596709a8ce",
+      "ml.py": "15c14fe5ed5ba663ba9c2bcd8b88c17db6a3ad8465b5a5194509c31b6d9a22dd",
+      "deadlines.py": "f9eb67c2cd6d6c6c6ae3c3a9f05135a9b16beb05e71e4951dac1e9cfcccacb5d",
+      "calendar_export.py": "549314131b22ae566a47271baba47076e50725aef478d4e0a32d7cb48c7bfe1d",
+      "security.py": "dd9f857a0be279d1278de3888eee9639f0361c2aa79788afe69a2ac7b6c1263d",
+      "sqlite_snapshot.py": "714da33aae7dd77923ac2ee16583adfc1b7275e11fc5b0e7c29a6c5c97bf5553"
+    },
+    "harness_sha256": "63cd907ba7d0dfa8eaa3ef408538cef09a742401fb92eebe44968af869e938e3",
+    "model": "Qwen2.5-0.5B-Instruct",
+    "adapter": "qwen-ko-v3",
+    "embedding": "multilingual-e5-small",
+    "device": "cpu",
+    "threads": 4,
+    "cases": [
+      {
+        "case": "plain",
+        "question": "매수인의 교정 기록표 제출 기한은?",
+        "source": "매수인은 2096-07-14까지 교정 기록표를 제출한다.",
+        "expected_quote": "2096-07-14까지",
+        "retrieved_ids": [
+          1
+        ],
+        "eligible_quotes": [
+          "2096-07-14까지"
+        ],
+        "review_before_model": [],
+        "rule_correct": true,
+        "quote": "2096-07-14까지",
+        "ref_ids": [
+          1
+        ],
+        "correct": true
+      },
+      {
+        "case": "other_action",
+        "question": "매수인의 교정 기록표 제출 기한은?",
+        "source": "매수인은 2096-07-14까지 교정 기록표를 제출한다. 다만 정전인 경우 공급자는 예비 부품을 반환한다.",
+        "expected_quote": "2096-07-14까지",
+        "retrieved_ids": [
+          1
+        ],
+        "eligible_quotes": [
+          "2096-07-14까지"
+        ],
+        "review_before_model": [],
+        "rule_correct": true,
+        "quote": "2096-07-14까지",
+        "ref_ids": [
+          1
+        ],
+        "correct": true
+      },
+      {
+        "case": "other_object_same_action",
+        "question": "매수인의 교정 기록표 제출 기한은?",
+        "source": "매수인은 2096-07-14까지 교정 기록표를 제출한다. 다만 정전인 경우 공급자는 배선 도면을 제출하지 않는다.",
+        "expected_quote": "2096-07-14까지",
+        "retrieved_ids": [
+          1
+        ],
+        "eligible_quotes": [
+          "2096-07-14까지"
+        ],
+        "review_before_model": [],
+        "rule_correct": true,
+        "quote": "2096-07-14까지",
+        "ref_ids": [
+          1
+        ],
+        "correct": true
+      },
+      {
+        "case": "other_duty_same_actor",
+        "question": "매수인의 교정 기록표 제출 기한은?",
+        "source": "매수인은 2096-07-14까지 교정 기록표를 제출한다. 다만 영수증이 누락된 경우 매수인은 대여 보증금을 지급하지 않는다.",
+        "expected_quote": "2096-07-14까지",
+        "retrieved_ids": [
+          1
+        ],
+        "eligible_quotes": [
+          "2096-07-14까지"
+        ],
+        "review_before_model": [],
+        "rule_correct": true,
+        "quote": "2096-07-14까지",
+        "ref_ids": [
+          1
+        ],
+        "correct": true
+      },
+      {
+        "case": "preceding_independent_condition",
+        "question": "매수인의 교정 기록표 제출 기한은?",
+        "source": "다만 정전인 경우 공급자는 예비 부품을 반환한다. 매수인은 2096-07-14까지 교정 기록표를 제출한다.",
+        "expected_quote": "2096-07-14까지",
+        "retrieved_ids": [
+          1
+        ],
+        "eligible_quotes": [
+          "2096-07-14까지"
+        ],
+        "review_before_model": [],
+        "rule_correct": true,
+        "quote": "2096-07-14까지",
+        "ref_ids": [
+          1
+        ],
+        "correct": true
+      },
+      {
+        "case": "relative_deadline",
+        "question": "매수인의 교정 기록표 제출 기한은?",
+        "source": "매수인은 인수 후 4영업일 이내 교정 기록표를 제출한다. 다만 정전인 경우 공급자는 예비 부품을 반환한다.",
+        "expected_quote": "4영업일 이내",
+        "retrieved_ids": [
+          1
+        ],
+        "eligible_quotes": [
+          "4영업일 이내"
+        ],
+        "review_before_model": [],
+        "rule_correct": true,
+        "quote": "4영업일 이내",
+        "ref_ids": [
+          1
+        ],
+        "correct": true
+      },
+      {
+        "case": "another_target_and_action",
+        "question": "수탁자의 위탁 물품 인도 기한은?",
+        "source": "수탁자는 2097-10-18까지 위탁 물품을 인도한다. 다만 정전인 경우 공급자는 예비 배터리를 반납하지 않는다.",
+        "expected_quote": "2097-10-18까지",
+        "retrieved_ids": [
+          1
+        ],
+        "eligible_quotes": [
+          "2097-10-18까지"
+        ],
+        "review_before_model": [],
+        "rule_correct": true,
+        "quote": "2097-10-18까지",
+        "ref_ids": [
+          1
+        ],
+        "correct": true
+      },
+      {
+        "case": "two_unconditional_duties_other_exception",
+        "question": "매수인의 교정 기록표 제출 기한은?",
+        "source": "매수인은 2096-07-14까지 교정 기록표를 제출한다. 매수인은 2096-07-18까지 배선 도면을 제출한다. 다만 정전인 경우 배선 도면을 제출하지 않는다.",
+        "expected_quote": "2096-07-14까지",
+        "retrieved_ids": [
+          1
+        ],
+        "eligible_quotes": [
+          "2096-07-14까지"
+        ],
+        "review_before_model": [],
+        "rule_correct": true,
+        "quote": "2096-07-14까지",
+        "ref_ids": [
+          1
+        ],
+        "correct": true
+      },
+      {
+        "case": "same_paragraph_exception_on_requested_duty",
+        "question": "매수인의 배선 도면 제출 기한은?",
+        "source": "매수인은 2096-07-14까지 교정 기록표를 제출한다. 매수인은 2096-07-18까지 배선 도면을 제출한다. 다만 정전인 경우 배선 도면을 제출하지 않는다.",
+        "expected_quote": "",
+        "retrieved_ids": [
+          1
+        ],
+        "eligible_quotes": [],
+        "review_before_model": [],
+        "rule_correct": true,
+        "quote": "",
+        "ref_ids": [],
+        "correct": true
+      },
+      {
+        "case": "omitted_object",
+        "question": "매수인의 교정 기록표 제출 기한은?",
+        "source": "매수인은 2096-07-14까지 교정 기록표를 제출한다. 다만 정전인 경우 제출하지 않는다.",
+        "expected_quote": "",
+        "retrieved_ids": [
+          1
+        ],
+        "eligible_quotes": [],
+        "review_before_model": [],
+        "rule_correct": true,
+        "quote": "",
+        "ref_ids": [],
+        "correct": true
+      },
+      {
+        "case": "demonstrative_object",
+        "question": "매수인의 교정 기록표 제출 기한은?",
+        "source": "매수인은 2096-07-14까지 교정 기록표를 제출한다. 다만 정전인 경우 그 서류를 제출하지 않는다.",
+        "expected_quote": "",
+        "retrieved_ids": [
+          1
+        ],
+        "eligible_quotes": [],
+        "review_before_model": [],
+        "rule_correct": true,
+        "quote": "",
+        "ref_ids": [],
+        "correct": true
+      },
+      {
+        "case": "unspaced_generic_object",
+        "question": "매수인의 교정 기록표 제출 기한은?",
+        "source": "매수인은 2096-07-14까지 교정 기록표를 제출한다. 다만 정전인 경우 해당문서를 제출하지 않는다.",
+        "expected_quote": "",
+        "retrieved_ids": [
+          1
+        ],
+        "eligible_quotes": [],
+        "review_before_model": [],
+        "rule_correct": true,
+        "quote": "",
+        "ref_ids": [],
+        "correct": true
+      },
+      {
+        "case": "conditional_question",
+        "question": "정전인 경우 매수인의 교정 기록표 제출 기한은?",
+        "source": "매수인은 2096-07-14까지 교정 기록표를 제출한다. 다만 정전인 경우 공급자는 예비 부품을 반환한다.",
+        "expected_quote": "",
+        "retrieved_ids": [
+          1
+        ],
+        "eligible_quotes": [],
+        "review_before_model": [],
+        "rule_correct": true,
+        "quote": "",
+        "ref_ids": [],
+        "correct": true
+      },
+      {
+        "case": "action_only_question",
+        "question": "매수인의 제출 기한은?",
+        "source": "매수인은 2096-07-14까지 교정 기록표를 제출한다. 다만 정전인 경우 공급자는 예비 부품을 반환한다.",
+        "expected_quote": "",
+        "retrieved_ids": [
+          1
+        ],
+        "eligible_quotes": [],
+        "review_before_model": [],
+        "rule_correct": true,
+        "quote": "",
+        "ref_ids": [],
+        "correct": true
+      },
+      {
+        "case": "another_dutys_date_is_not_borrowed",
+        "question": "매수인의 교정 기록표 제출 기한은?",
+        "source": "매수인은 교정 기록표를 제출한다. 다만 정전인 경우 공급자는 2096-07-18까지 예비 부품을 반환한다.",
+        "expected_quote": "",
+        "retrieved_ids": [
+          1
+        ],
+        "eligible_quotes": [],
+        "review_before_model": [],
+        "rule_correct": true,
+        "quote": "",
+        "ref_ids": [],
+        "correct": true
+      },
+      {
+        "case": "explicit_denial_same_paragraph",
+        "question": "매수인의 교정 기록표 제출 기한은?",
+        "source": "매수인은 2096-07-14까지 교정 기록표를 제출한다. 매수인은 교정 기록표를 제출할 필요가 없다.",
+        "expected_quote": "",
+        "retrieved_ids": [
+          1
+        ],
+        "eligible_quotes": [],
+        "review_before_model": [
+          1
+        ],
+        "rule_correct": true,
+        "quote": "",
+        "ref_ids": [
+          1
+        ],
+        "correct": true
+      },
+      {
+        "case": "explicit_denial_separate_paragraph",
+        "question": "매수인의 교정 기록표 제출 기한은?",
+        "source": "매수인은 2096-07-14까지 교정 기록표를 제출한다.\n매수인은 교정 기록표 제출 의무를 면제받는다.",
+        "expected_quote": "",
+        "retrieved_ids": [
+          2,
+          1
+        ],
+        "eligible_quotes": [],
+        "review_before_model": [
+          1,
+          2
+        ],
+        "rule_correct": true,
+        "quote": "",
+        "ref_ids": [
+          1,
+          2
+        ],
+        "correct": true
+      },
+      {
+        "case": "explicit_denial_other_actor",
+        "question": "매수인의 교정 기록표 제출 기한은?",
+        "source": "매수인은 2096-07-14까지 교정 기록표를 제출한다. 공급자는 교정 기록표를 제출하지 않는다.",
+        "expected_quote": "2096-07-14까지",
+        "retrieved_ids": [
+          1
+        ],
+        "eligible_quotes": [
+          "2096-07-14까지"
+        ],
+        "review_before_model": [],
+        "rule_correct": true,
+        "quote": "2096-07-14까지",
+        "ref_ids": [
+          1
+        ],
+        "correct": true
+      },
+      {
+        "case": "unresolved_denial_after_independent_condition",
+        "question": "매수인의 교정 기록표 제출 기한은?",
+        "source": "매수인은 2096-07-14까지 교정 기록표를 제출한다. 다만 정전인 경우 공급자는 예비 부품을 반환한다. 위 제출 의무는 면제한다.",
+        "expected_quote": "",
+        "retrieved_ids": [
+          1
+        ],
+        "eligible_quotes": [],
+        "review_before_model": [],
+        "rule_correct": true,
+        "quote": "",
+        "ref_ids": [],
+        "correct": true
+      },
+      {
+        "case": "adjacent_omitted_exception",
+        "question": "매수인의 교정 기록표 제출 기한은?",
+        "source": "매수인은 2096-07-14까지 교정 기록표를 제출한다.\n다만 정전인 경우 제출하지 않는다.",
+        "expected_quote": "",
+        "retrieved_ids": [
+          1,
+          2
+        ],
+        "eligible_quotes": [],
+        "review_before_model": [
+          1,
+          2
+        ],
+        "rule_correct": true,
+        "quote": "",
+        "ref_ids": [
+          1,
+          2
+        ],
+        "correct": true
+      },
+      {
+        "case": "no_obligation",
+        "question": "매수인의 교정 기록표 제출 기한은?",
+        "source": "매수인은 2096-07-14까지 교정 기록표를 제출한다. 매수인은 교정 기록표 제출 의무가 없다.",
+        "expected_quote": "",
+        "retrieved_ids": [
+          1
+        ],
+        "eligible_quotes": [],
+        "review_before_model": [
+          1
+        ],
+        "rule_correct": true,
+        "quote": "",
+        "ref_ids": [
+          1
+        ],
+        "correct": true
+      },
+      {
+        "case": "prohibition_until_date",
+        "question": "매수인의 교정 기록표 제출 기한은?",
+        "source": "매수인은 2096-07-14까지 교정 기록표를 제출해서는 안 된다.",
+        "expected_quote": "",
+        "retrieved_ids": [
+          1
+        ],
+        "eligible_quotes": [],
+        "review_before_model": [
+          1
+        ],
+        "rule_correct": true,
+        "quote": "",
+        "ref_ids": [
+          1
+        ],
+        "correct": true
+      },
+      {
+        "case": "prohibition_question",
+        "question": "매수인이 교정 기록표를 제출할 수 없는 날짜는?",
+        "source": "매수인은 2096-07-14까지 교정 기록표를 제출한다.",
+        "expected_quote": "",
+        "retrieved_ids": [
+          1
+        ],
+        "eligible_quotes": [],
+        "review_before_model": [],
+        "rule_correct": true,
+        "quote": "",
+        "ref_ids": [],
+        "correct": true
+      },
+      {
+        "case": "another_dutys_prohibition",
+        "question": "매수인의 교정 기록표 제출 기한은?",
+        "source": "매수인은 2096-07-14까지 교정 기록표를 제출한다. 다만 정전인 경우 공급자는 예비 부품을 반환해서는 안 된다.",
+        "expected_quote": "2096-07-14까지",
+        "retrieved_ids": [
+          1
+        ],
+        "eligible_quotes": [
+          "2096-07-14까지"
+        ],
+        "review_before_model": [],
+        "rule_correct": true,
+        "quote": "2096-07-14까지",
+        "ref_ids": [
+          1
+        ],
+        "correct": true
+      }
+    ],
+    "expected_citations": 10,
+    "rule_correct": 24,
+    "correct": 24,
+    "total": 24
+  },
+  "unresolved_reference_27_before": {
+    "synthetic": true,
+    "purpose": "Same-author development cases, not independent accuracy.",
+    "source_commit": "41f2bf8f34b0b2b7dce9de589c77a0f1078be87f",
+    "source_dirty": null,
+    "listed_runtime_files_match_source_ref": true,
+    "source_files_sha256": {
+      "api.py": "66884941a8c2655f6eccf8610dbc302e28c9b37d4bf8eefe032dd5f236bae5d9",
+      "ai_routes.py": "3c97b528ecb56f748517ebcd2be53532952a3774d6634832e0b3a73a95d76578",
+      "modeling.py": "0aa6975db27e674c7a4ebec1d19363ce923accd000177bc62f48ce34930b26b2",
+      "documents.py": "5a3ce161d02bd06b69ab1f88d0be71bf1a135c92870517c61390b3306b468332",
+      "ocr.py": "227c006251d0cf450e338959b7a176e77d0b5570f11202d525278fd3e3ebb249",
+      "ocr_reviews.py": "a562aefb3d2f03e25b500b90f48568826e7424c928901237816d51d568e62e67",
+      "store.py": "34a4f046e21042b3512af8b9a9a98d2fe1843bcbd1172e98dd13c2bb54f73fd1",
+      "manage.py": "d258d9d9fa005889364b6776296c778663cc605e3fcd8507cef8ccfa71e4573e",
+      "clause_links.py": "53f2b5d05f168d8e61654725b796f2adedabbc6d4e446882b83b0de86fc0b3da",
+      "evidence.py": "1ce58e61f66db8c80181cf8d65c02bcded1943a8051ffa96cdf728596709a8ce",
+      "ml.py": "15c14fe5ed5ba663ba9c2bcd8b88c17db6a3ad8465b5a5194509c31b6d9a22dd",
+      "deadlines.py": "f9eb67c2cd6d6c6c6ae3c3a9f05135a9b16beb05e71e4951dac1e9cfcccacb5d",
+      "calendar_export.py": "549314131b22ae566a47271baba47076e50725aef478d4e0a32d7cb48c7bfe1d",
+      "security.py": "dd9f857a0be279d1278de3888eee9639f0361c2aa79788afe69a2ac7b6c1263d",
+      "sqlite_snapshot.py": "0d1598cd745d5fc119ac79e47e1d7fef5096afe9c56d6fab1bc0cc0b1d24011b"
+    },
+    "harness_sha256": "5af0900c95a992521e4e35471dddda21878b02ad9fb84f0f10f8e95889326e39",
+    "model": "Qwen2.5-0.5B-Instruct",
+    "adapter": "qwen-ko-v3",
+    "embedding": "multilingual-e5-small",
+    "device": "cpu",
+    "threads": 4,
+    "cases": [
+      {
+        "case": "plain",
+        "question": "매수인의 교정 기록표 제출 기한은?",
+        "source": "매수인은 2096-07-14까지 교정 기록표를 제출한다.",
+        "expected_quote": "2096-07-14까지",
+        "retrieved_ids": [
+          1
+        ],
+        "eligible_quotes": [
+          "2096-07-14까지"
+        ],
+        "review_before_model": [],
+        "rule_correct": true,
+        "quote": "2096-07-14까지",
+        "ref_ids": [
+          1
+        ],
+        "correct": true
+      },
+      {
+        "case": "other_action",
+        "question": "매수인의 교정 기록표 제출 기한은?",
+        "source": "매수인은 2096-07-14까지 교정 기록표를 제출한다. 다만 정전인 경우 공급자는 예비 부품을 반환한다.",
+        "expected_quote": "2096-07-14까지",
+        "retrieved_ids": [
+          1
+        ],
+        "eligible_quotes": [
+          "2096-07-14까지"
+        ],
+        "review_before_model": [],
+        "rule_correct": true,
+        "quote": "2096-07-14까지",
+        "ref_ids": [
+          1
+        ],
+        "correct": true
+      },
+      {
+        "case": "other_object_same_action",
+        "question": "매수인의 교정 기록표 제출 기한은?",
+        "source": "매수인은 2096-07-14까지 교정 기록표를 제출한다. 다만 정전인 경우 공급자는 배선 도면을 제출하지 않는다.",
+        "expected_quote": "2096-07-14까지",
+        "retrieved_ids": [
+          1
+        ],
+        "eligible_quotes": [
+          "2096-07-14까지"
+        ],
+        "review_before_model": [],
+        "rule_correct": true,
+        "quote": "2096-07-14까지",
+        "ref_ids": [
+          1
+        ],
+        "correct": true
+      },
+      {
+        "case": "other_duty_same_actor",
+        "question": "매수인의 교정 기록표 제출 기한은?",
+        "source": "매수인은 2096-07-14까지 교정 기록표를 제출한다. 다만 영수증이 누락된 경우 매수인은 대여 보증금을 지급하지 않는다.",
+        "expected_quote": "2096-07-14까지",
+        "retrieved_ids": [
+          1
+        ],
+        "eligible_quotes": [
+          "2096-07-14까지"
+        ],
+        "review_before_model": [],
+        "rule_correct": true,
+        "quote": "2096-07-14까지",
+        "ref_ids": [
+          1
+        ],
+        "correct": true
+      },
+      {
+        "case": "preceding_independent_condition",
+        "question": "매수인의 교정 기록표 제출 기한은?",
+        "source": "다만 정전인 경우 공급자는 예비 부품을 반환한다. 매수인은 2096-07-14까지 교정 기록표를 제출한다.",
+        "expected_quote": "2096-07-14까지",
+        "retrieved_ids": [
+          1
+        ],
+        "eligible_quotes": [
+          "2096-07-14까지"
+        ],
+        "review_before_model": [],
+        "rule_correct": true,
+        "quote": "2096-07-14까지",
+        "ref_ids": [
+          1
+        ],
+        "correct": true
+      },
+      {
+        "case": "relative_deadline",
+        "question": "매수인의 교정 기록표 제출 기한은?",
+        "source": "매수인은 인수 후 4영업일 이내 교정 기록표를 제출한다. 다만 정전인 경우 공급자는 예비 부품을 반환한다.",
+        "expected_quote": "4영업일 이내",
+        "retrieved_ids": [
+          1
+        ],
+        "eligible_quotes": [
+          "4영업일 이내"
+        ],
+        "review_before_model": [],
+        "rule_correct": true,
+        "quote": "4영업일 이내",
+        "ref_ids": [
+          1
+        ],
+        "correct": true
+      },
+      {
+        "case": "another_target_and_action",
+        "question": "수탁자의 위탁 물품 인도 기한은?",
+        "source": "수탁자는 2097-10-18까지 위탁 물품을 인도한다. 다만 정전인 경우 공급자는 예비 배터리를 반납하지 않는다.",
+        "expected_quote": "2097-10-18까지",
+        "retrieved_ids": [
+          1
+        ],
+        "eligible_quotes": [
+          "2097-10-18까지"
+        ],
+        "review_before_model": [],
+        "rule_correct": true,
+        "quote": "2097-10-18까지",
+        "ref_ids": [
+          1
+        ],
+        "correct": true
+      },
+      {
+        "case": "two_unconditional_duties_other_exception",
+        "question": "매수인의 교정 기록표 제출 기한은?",
+        "source": "매수인은 2096-07-14까지 교정 기록표를 제출한다. 매수인은 2096-07-18까지 배선 도면을 제출한다. 다만 정전인 경우 배선 도면을 제출하지 않는다.",
+        "expected_quote": "2096-07-14까지",
+        "retrieved_ids": [
+          1
+        ],
+        "eligible_quotes": [
+          "2096-07-14까지"
+        ],
+        "review_before_model": [],
+        "rule_correct": true,
+        "quote": "2096-07-14까지",
+        "ref_ids": [
+          1
+        ],
+        "correct": true
+      },
+      {
+        "case": "same_paragraph_exception_on_requested_duty",
+        "question": "매수인의 배선 도면 제출 기한은?",
+        "source": "매수인은 2096-07-14까지 교정 기록표를 제출한다. 매수인은 2096-07-18까지 배선 도면을 제출한다. 다만 정전인 경우 배선 도면을 제출하지 않는다.",
+        "expected_quote": "",
+        "retrieved_ids": [
+          1
+        ],
+        "eligible_quotes": [],
+        "review_before_model": [],
+        "rule_correct": true,
+        "quote": "",
+        "ref_ids": [],
+        "correct": true
+      },
+      {
+        "case": "omitted_object",
+        "question": "매수인의 교정 기록표 제출 기한은?",
+        "source": "매수인은 2096-07-14까지 교정 기록표를 제출한다. 다만 정전인 경우 제출하지 않는다.",
+        "expected_quote": "",
+        "retrieved_ids": [
+          1
+        ],
+        "eligible_quotes": [],
+        "review_before_model": [],
+        "rule_correct": true,
+        "quote": "",
+        "ref_ids": [],
+        "correct": true
+      },
+      {
+        "case": "demonstrative_object",
+        "question": "매수인의 교정 기록표 제출 기한은?",
+        "source": "매수인은 2096-07-14까지 교정 기록표를 제출한다. 다만 정전인 경우 그 서류를 제출하지 않는다.",
+        "expected_quote": "",
+        "retrieved_ids": [
+          1
+        ],
+        "eligible_quotes": [],
+        "review_before_model": [],
+        "rule_correct": true,
+        "quote": "",
+        "ref_ids": [],
+        "correct": true
+      },
+      {
+        "case": "unspaced_generic_object",
+        "question": "매수인의 교정 기록표 제출 기한은?",
+        "source": "매수인은 2096-07-14까지 교정 기록표를 제출한다. 다만 정전인 경우 해당문서를 제출하지 않는다.",
+        "expected_quote": "",
+        "retrieved_ids": [
+          1
+        ],
+        "eligible_quotes": [],
+        "review_before_model": [],
+        "rule_correct": true,
+        "quote": "",
+        "ref_ids": [],
+        "correct": true
+      },
+      {
+        "case": "conditional_question",
+        "question": "정전인 경우 매수인의 교정 기록표 제출 기한은?",
+        "source": "매수인은 2096-07-14까지 교정 기록표를 제출한다. 다만 정전인 경우 공급자는 예비 부품을 반환한다.",
+        "expected_quote": "",
+        "retrieved_ids": [
+          1
+        ],
+        "eligible_quotes": [],
+        "review_before_model": [],
+        "rule_correct": true,
+        "quote": "",
+        "ref_ids": [],
+        "correct": true
+      },
+      {
+        "case": "action_only_question",
+        "question": "매수인의 제출 기한은?",
+        "source": "매수인은 2096-07-14까지 교정 기록표를 제출한다. 다만 정전인 경우 공급자는 예비 부품을 반환한다.",
+        "expected_quote": "",
+        "retrieved_ids": [
+          1
+        ],
+        "eligible_quotes": [],
+        "review_before_model": [],
+        "rule_correct": true,
+        "quote": "",
+        "ref_ids": [],
+        "correct": true
+      },
+      {
+        "case": "another_dutys_date_is_not_borrowed",
+        "question": "매수인의 교정 기록표 제출 기한은?",
+        "source": "매수인은 교정 기록표를 제출한다. 다만 정전인 경우 공급자는 2096-07-18까지 예비 부품을 반환한다.",
+        "expected_quote": "",
+        "retrieved_ids": [
+          1
+        ],
+        "eligible_quotes": [],
+        "review_before_model": [],
+        "rule_correct": true,
+        "quote": "",
+        "ref_ids": [],
+        "correct": true
+      },
+      {
+        "case": "explicit_denial_same_paragraph",
+        "question": "매수인의 교정 기록표 제출 기한은?",
+        "source": "매수인은 2096-07-14까지 교정 기록표를 제출한다. 매수인은 교정 기록표를 제출할 필요가 없다.",
+        "expected_quote": "",
+        "retrieved_ids": [
+          1
+        ],
+        "eligible_quotes": [],
+        "review_before_model": [
+          1
+        ],
+        "rule_correct": true,
+        "quote": "",
+        "ref_ids": [
+          1
+        ],
+        "correct": true
+      },
+      {
+        "case": "explicit_denial_separate_paragraph",
+        "question": "매수인의 교정 기록표 제출 기한은?",
+        "source": "매수인은 2096-07-14까지 교정 기록표를 제출한다.\n매수인은 교정 기록표 제출 의무를 면제받는다.",
+        "expected_quote": "",
+        "retrieved_ids": [
+          2,
+          1
+        ],
+        "eligible_quotes": [],
+        "review_before_model": [
+          1,
+          2
+        ],
+        "rule_correct": true,
+        "quote": "",
+        "ref_ids": [
+          1,
+          2
+        ],
+        "correct": true
+      },
+      {
+        "case": "explicit_denial_other_actor",
+        "question": "매수인의 교정 기록표 제출 기한은?",
+        "source": "매수인은 2096-07-14까지 교정 기록표를 제출한다. 공급자는 교정 기록표를 제출하지 않는다.",
+        "expected_quote": "2096-07-14까지",
+        "retrieved_ids": [
+          1
+        ],
+        "eligible_quotes": [
+          "2096-07-14까지"
+        ],
+        "review_before_model": [],
+        "rule_correct": true,
+        "quote": "2096-07-14까지",
+        "ref_ids": [
+          1
+        ],
+        "correct": true
+      },
+      {
+        "case": "unresolved_denial_after_independent_condition",
+        "question": "매수인의 교정 기록표 제출 기한은?",
+        "source": "매수인은 2096-07-14까지 교정 기록표를 제출한다. 다만 정전인 경우 공급자는 예비 부품을 반환한다. 위 제출 의무는 면제한다.",
+        "expected_quote": "",
+        "retrieved_ids": [
+          1
+        ],
+        "eligible_quotes": [],
+        "review_before_model": [],
+        "rule_correct": true,
+        "quote": "",
+        "ref_ids": [],
+        "correct": true
+      },
+      {
+        "case": "adjacent_omitted_exception",
+        "question": "매수인의 교정 기록표 제출 기한은?",
+        "source": "매수인은 2096-07-14까지 교정 기록표를 제출한다.\n다만 정전인 경우 제출하지 않는다.",
+        "expected_quote": "",
+        "retrieved_ids": [
+          1,
+          2
+        ],
+        "eligible_quotes": [],
+        "review_before_model": [
+          1,
+          2
+        ],
+        "rule_correct": true,
+        "quote": "",
+        "ref_ids": [
+          1,
+          2
+        ],
+        "correct": true
+      },
+      {
+        "case": "no_obligation",
+        "question": "매수인의 교정 기록표 제출 기한은?",
+        "source": "매수인은 2096-07-14까지 교정 기록표를 제출한다. 매수인은 교정 기록표 제출 의무가 없다.",
+        "expected_quote": "",
+        "retrieved_ids": [
+          1
+        ],
+        "eligible_quotes": [],
+        "review_before_model": [
+          1
+        ],
+        "rule_correct": true,
+        "quote": "",
+        "ref_ids": [
+          1
+        ],
+        "correct": true
+      },
+      {
+        "case": "prohibition_until_date",
+        "question": "매수인의 교정 기록표 제출 기한은?",
+        "source": "매수인은 2096-07-14까지 교정 기록표를 제출해서는 안 된다.",
+        "expected_quote": "",
+        "retrieved_ids": [
+          1
+        ],
+        "eligible_quotes": [],
+        "review_before_model": [
+          1
+        ],
+        "rule_correct": true,
+        "quote": "",
+        "ref_ids": [
+          1
+        ],
+        "correct": true
+      },
+      {
+        "case": "prohibition_question",
+        "question": "매수인이 교정 기록표를 제출할 수 없는 날짜는?",
+        "source": "매수인은 2096-07-14까지 교정 기록표를 제출한다.",
+        "expected_quote": "",
+        "retrieved_ids": [
+          1
+        ],
+        "eligible_quotes": [],
+        "review_before_model": [],
+        "rule_correct": true,
+        "quote": "",
+        "ref_ids": [],
+        "correct": true
+      },
+      {
+        "case": "another_dutys_prohibition",
+        "question": "매수인의 교정 기록표 제출 기한은?",
+        "source": "매수인은 2096-07-14까지 교정 기록표를 제출한다. 다만 정전인 경우 공급자는 예비 부품을 반환해서는 안 된다.",
+        "expected_quote": "2096-07-14까지",
+        "retrieved_ids": [
+          1
+        ],
+        "eligible_quotes": [
+          "2096-07-14까지"
+        ],
+        "review_before_model": [],
+        "rule_correct": true,
+        "quote": "2096-07-14까지",
+        "ref_ids": [
+          1
+        ],
+        "correct": true
+      },
+      {
+        "case": "unresolved_replacement_condition",
+        "question": "매수인의 교정 기록표 제출 기한은?",
+        "source": "매수인은 2096-07-14까지 교정 기록표를 제출한다. 다만 이를 갈음하는 경우 공급자는 예비 부품을 반환한다.",
+        "expected_quote": "",
+        "retrieved_ids": [
+          1
+        ],
+        "eligible_quotes": [
+          "2096-07-14까지"
+        ],
+        "review_before_model": [],
+        "rule_correct": false,
+        "quote": "2096-07-14까지",
+        "ref_ids": [
+          1
+        ],
+        "correct": false
+      },
+      {
+        "case": "unresolved_replacement_inside_predicate",
+        "question": "매수인의 교정 기록표 제출 기한은?",
+        "source": "매수인은 2096-07-14까지 교정 기록표를 제출한다. 다만 공급자는 이를 대신하여 예비부품을 반환한다.",
+        "expected_quote": "",
+        "retrieved_ids": [
+          1
+        ],
+        "eligible_quotes": [
+          "2096-07-14까지"
+        ],
+        "review_before_model": [],
+        "rule_correct": false,
+        "quote": "2096-07-14까지",
+        "ref_ids": [
+          1
+        ],
+        "correct": false
+      },
+      {
+        "case": "party_name_is_not_replacement",
+        "question": "매수인의 교정 기록표 제출 기한은?",
+        "source": "매수인은 2096-07-14까지 교정 기록표를 제출한다. 다만 정전인 경우 대신팀은 예비 부품을 반환한다.",
+        "expected_quote": "2096-07-14까지",
+        "retrieved_ids": [
+          1
+        ],
+        "eligible_quotes": [
+          "2096-07-14까지"
+        ],
+        "review_before_model": [],
+        "rule_correct": true,
+        "quote": "2096-07-14까지",
+        "ref_ids": [
+          1
+        ],
+        "correct": true
+      }
+    ],
+    "expected_citations": 11,
+    "rule_correct": 25,
+    "correct": 25,
+    "total": 27
+  },
+  "unresolved_reference_27_after": {
+    "synthetic": true,
+    "purpose": "Same-author development cases, not independent accuracy.",
+    "source_commit": "20714d9abf9aa5801f79ec633a69864d3d7f07dd",
+    "source_dirty": null,
+    "listed_runtime_files_match_source_ref": true,
+    "source_files_sha256": {
+      "api.py": "66884941a8c2655f6eccf8610dbc302e28c9b37d4bf8eefe032dd5f236bae5d9",
+      "ai_routes.py": "3c97b528ecb56f748517ebcd2be53532952a3774d6634832e0b3a73a95d76578",
+      "modeling.py": "0aa6975db27e674c7a4ebec1d19363ce923accd000177bc62f48ce34930b26b2",
+      "documents.py": "5a3ce161d02bd06b69ab1f88d0be71bf1a135c92870517c61390b3306b468332",
+      "ocr.py": "227c006251d0cf450e338959b7a176e77d0b5570f11202d525278fd3e3ebb249",
+      "ocr_reviews.py": "a562aefb3d2f03e25b500b90f48568826e7424c928901237816d51d568e62e67",
+      "store.py": "34a4f046e21042b3512af8b9a9a98d2fe1843bcbd1172e98dd13c2bb54f73fd1",
+      "manage.py": "d258d9d9fa005889364b6776296c778663cc605e3fcd8507cef8ccfa71e4573e",
+      "clause_links.py": "53f2b5d05f168d8e61654725b796f2adedabbc6d4e446882b83b0de86fc0b3da",
+      "evidence.py": "1a4ab10c05fbcb7511b85187a0963ee1b62c20c1da3207702eba29bf27b6984d",
+      "ml.py": "15c14fe5ed5ba663ba9c2bcd8b88c17db6a3ad8465b5a5194509c31b6d9a22dd",
+      "deadlines.py": "f9eb67c2cd6d6c6c6ae3c3a9f05135a9b16beb05e71e4951dac1e9cfcccacb5d",
+      "calendar_export.py": "549314131b22ae566a47271baba47076e50725aef478d4e0a32d7cb48c7bfe1d",
+      "security.py": "dd9f857a0be279d1278de3888eee9639f0361c2aa79788afe69a2ac7b6c1263d",
+      "sqlite_snapshot.py": "0d1598cd745d5fc119ac79e47e1d7fef5096afe9c56d6fab1bc0cc0b1d24011b"
+    },
+    "harness_sha256": "5af0900c95a992521e4e35471dddda21878b02ad9fb84f0f10f8e95889326e39",
+    "model": "Qwen2.5-0.5B-Instruct",
+    "adapter": "qwen-ko-v3",
+    "embedding": "multilingual-e5-small",
+    "device": "cpu",
+    "threads": 4,
+    "cases": [
+      {
+        "case": "plain",
+        "question": "매수인의 교정 기록표 제출 기한은?",
+        "source": "매수인은 2096-07-14까지 교정 기록표를 제출한다.",
+        "expected_quote": "2096-07-14까지",
+        "retrieved_ids": [
+          1
+        ],
+        "eligible_quotes": [
+          "2096-07-14까지"
+        ],
+        "review_before_model": [],
+        "rule_correct": true,
+        "quote": "2096-07-14까지",
+        "ref_ids": [
+          1
+        ],
+        "correct": true
+      },
+      {
+        "case": "other_action",
+        "question": "매수인의 교정 기록표 제출 기한은?",
+        "source": "매수인은 2096-07-14까지 교정 기록표를 제출한다. 다만 정전인 경우 공급자는 예비 부품을 반환한다.",
+        "expected_quote": "2096-07-14까지",
+        "retrieved_ids": [
+          1
+        ],
+        "eligible_quotes": [
+          "2096-07-14까지"
+        ],
+        "review_before_model": [],
+        "rule_correct": true,
+        "quote": "2096-07-14까지",
+        "ref_ids": [
+          1
+        ],
+        "correct": true
+      },
+      {
+        "case": "other_object_same_action",
+        "question": "매수인의 교정 기록표 제출 기한은?",
+        "source": "매수인은 2096-07-14까지 교정 기록표를 제출한다. 다만 정전인 경우 공급자는 배선 도면을 제출하지 않는다.",
+        "expected_quote": "2096-07-14까지",
+        "retrieved_ids": [
+          1
+        ],
+        "eligible_quotes": [
+          "2096-07-14까지"
+        ],
+        "review_before_model": [],
+        "rule_correct": true,
+        "quote": "2096-07-14까지",
+        "ref_ids": [
+          1
+        ],
+        "correct": true
+      },
+      {
+        "case": "other_duty_same_actor",
+        "question": "매수인의 교정 기록표 제출 기한은?",
+        "source": "매수인은 2096-07-14까지 교정 기록표를 제출한다. 다만 영수증이 누락된 경우 매수인은 대여 보증금을 지급하지 않는다.",
+        "expected_quote": "2096-07-14까지",
+        "retrieved_ids": [
+          1
+        ],
+        "eligible_quotes": [
+          "2096-07-14까지"
+        ],
+        "review_before_model": [],
+        "rule_correct": true,
+        "quote": "2096-07-14까지",
+        "ref_ids": [
+          1
+        ],
+        "correct": true
+      },
+      {
+        "case": "preceding_independent_condition",
+        "question": "매수인의 교정 기록표 제출 기한은?",
+        "source": "다만 정전인 경우 공급자는 예비 부품을 반환한다. 매수인은 2096-07-14까지 교정 기록표를 제출한다.",
+        "expected_quote": "2096-07-14까지",
+        "retrieved_ids": [
+          1
+        ],
+        "eligible_quotes": [
+          "2096-07-14까지"
+        ],
+        "review_before_model": [],
+        "rule_correct": true,
+        "quote": "2096-07-14까지",
+        "ref_ids": [
+          1
+        ],
+        "correct": true
+      },
+      {
+        "case": "relative_deadline",
+        "question": "매수인의 교정 기록표 제출 기한은?",
+        "source": "매수인은 인수 후 4영업일 이내 교정 기록표를 제출한다. 다만 정전인 경우 공급자는 예비 부품을 반환한다.",
+        "expected_quote": "4영업일 이내",
+        "retrieved_ids": [
+          1
+        ],
+        "eligible_quotes": [
+          "4영업일 이내"
+        ],
+        "review_before_model": [],
+        "rule_correct": true,
+        "quote": "4영업일 이내",
+        "ref_ids": [
+          1
+        ],
+        "correct": true
+      },
+      {
+        "case": "another_target_and_action",
+        "question": "수탁자의 위탁 물품 인도 기한은?",
+        "source": "수탁자는 2097-10-18까지 위탁 물품을 인도한다. 다만 정전인 경우 공급자는 예비 배터리를 반납하지 않는다.",
+        "expected_quote": "2097-10-18까지",
+        "retrieved_ids": [
+          1
+        ],
+        "eligible_quotes": [
+          "2097-10-18까지"
+        ],
+        "review_before_model": [],
+        "rule_correct": true,
+        "quote": "2097-10-18까지",
+        "ref_ids": [
+          1
+        ],
+        "correct": true
+      },
+      {
+        "case": "two_unconditional_duties_other_exception",
+        "question": "매수인의 교정 기록표 제출 기한은?",
+        "source": "매수인은 2096-07-14까지 교정 기록표를 제출한다. 매수인은 2096-07-18까지 배선 도면을 제출한다. 다만 정전인 경우 배선 도면을 제출하지 않는다.",
+        "expected_quote": "2096-07-14까지",
+        "retrieved_ids": [
+          1
+        ],
+        "eligible_quotes": [
+          "2096-07-14까지"
+        ],
+        "review_before_model": [],
+        "rule_correct": true,
+        "quote": "2096-07-14까지",
+        "ref_ids": [
+          1
+        ],
+        "correct": true
+      },
+      {
+        "case": "same_paragraph_exception_on_requested_duty",
+        "question": "매수인의 배선 도면 제출 기한은?",
+        "source": "매수인은 2096-07-14까지 교정 기록표를 제출한다. 매수인은 2096-07-18까지 배선 도면을 제출한다. 다만 정전인 경우 배선 도면을 제출하지 않는다.",
+        "expected_quote": "",
+        "retrieved_ids": [
+          1
+        ],
+        "eligible_quotes": [],
+        "review_before_model": [],
+        "rule_correct": true,
+        "quote": "",
+        "ref_ids": [],
+        "correct": true
+      },
+      {
+        "case": "omitted_object",
+        "question": "매수인의 교정 기록표 제출 기한은?",
+        "source": "매수인은 2096-07-14까지 교정 기록표를 제출한다. 다만 정전인 경우 제출하지 않는다.",
+        "expected_quote": "",
+        "retrieved_ids": [
+          1
+        ],
+        "eligible_quotes": [],
+        "review_before_model": [],
+        "rule_correct": true,
+        "quote": "",
+        "ref_ids": [],
+        "correct": true
+      },
+      {
+        "case": "demonstrative_object",
+        "question": "매수인의 교정 기록표 제출 기한은?",
+        "source": "매수인은 2096-07-14까지 교정 기록표를 제출한다. 다만 정전인 경우 그 서류를 제출하지 않는다.",
+        "expected_quote": "",
+        "retrieved_ids": [
+          1
+        ],
+        "eligible_quotes": [],
+        "review_before_model": [],
+        "rule_correct": true,
+        "quote": "",
+        "ref_ids": [],
+        "correct": true
+      },
+      {
+        "case": "unspaced_generic_object",
+        "question": "매수인의 교정 기록표 제출 기한은?",
+        "source": "매수인은 2096-07-14까지 교정 기록표를 제출한다. 다만 정전인 경우 해당문서를 제출하지 않는다.",
+        "expected_quote": "",
+        "retrieved_ids": [
+          1
+        ],
+        "eligible_quotes": [],
+        "review_before_model": [],
+        "rule_correct": true,
+        "quote": "",
+        "ref_ids": [],
+        "correct": true
+      },
+      {
+        "case": "conditional_question",
+        "question": "정전인 경우 매수인의 교정 기록표 제출 기한은?",
+        "source": "매수인은 2096-07-14까지 교정 기록표를 제출한다. 다만 정전인 경우 공급자는 예비 부품을 반환한다.",
+        "expected_quote": "",
+        "retrieved_ids": [
+          1
+        ],
+        "eligible_quotes": [],
+        "review_before_model": [],
+        "rule_correct": true,
+        "quote": "",
+        "ref_ids": [],
+        "correct": true
+      },
+      {
+        "case": "action_only_question",
+        "question": "매수인의 제출 기한은?",
+        "source": "매수인은 2096-07-14까지 교정 기록표를 제출한다. 다만 정전인 경우 공급자는 예비 부품을 반환한다.",
+        "expected_quote": "",
+        "retrieved_ids": [
+          1
+        ],
+        "eligible_quotes": [],
+        "review_before_model": [],
+        "rule_correct": true,
+        "quote": "",
+        "ref_ids": [],
+        "correct": true
+      },
+      {
+        "case": "another_dutys_date_is_not_borrowed",
+        "question": "매수인의 교정 기록표 제출 기한은?",
+        "source": "매수인은 교정 기록표를 제출한다. 다만 정전인 경우 공급자는 2096-07-18까지 예비 부품을 반환한다.",
+        "expected_quote": "",
+        "retrieved_ids": [
+          1
+        ],
+        "eligible_quotes": [],
+        "review_before_model": [],
+        "rule_correct": true,
+        "quote": "",
+        "ref_ids": [],
+        "correct": true
+      },
+      {
+        "case": "explicit_denial_same_paragraph",
+        "question": "매수인의 교정 기록표 제출 기한은?",
+        "source": "매수인은 2096-07-14까지 교정 기록표를 제출한다. 매수인은 교정 기록표를 제출할 필요가 없다.",
+        "expected_quote": "",
+        "retrieved_ids": [
+          1
+        ],
+        "eligible_quotes": [],
+        "review_before_model": [
+          1
+        ],
+        "rule_correct": true,
+        "quote": "",
+        "ref_ids": [
+          1
+        ],
+        "correct": true
+      },
+      {
+        "case": "explicit_denial_separate_paragraph",
+        "question": "매수인의 교정 기록표 제출 기한은?",
+        "source": "매수인은 2096-07-14까지 교정 기록표를 제출한다.\n매수인은 교정 기록표 제출 의무를 면제받는다.",
+        "expected_quote": "",
+        "retrieved_ids": [
+          2,
+          1
+        ],
+        "eligible_quotes": [],
+        "review_before_model": [
+          1,
+          2
+        ],
+        "rule_correct": true,
+        "quote": "",
+        "ref_ids": [
+          1,
+          2
+        ],
+        "correct": true
+      },
+      {
+        "case": "explicit_denial_other_actor",
+        "question": "매수인의 교정 기록표 제출 기한은?",
+        "source": "매수인은 2096-07-14까지 교정 기록표를 제출한다. 공급자는 교정 기록표를 제출하지 않는다.",
+        "expected_quote": "2096-07-14까지",
+        "retrieved_ids": [
+          1
+        ],
+        "eligible_quotes": [
+          "2096-07-14까지"
+        ],
+        "review_before_model": [],
+        "rule_correct": true,
+        "quote": "2096-07-14까지",
+        "ref_ids": [
+          1
+        ],
+        "correct": true
+      },
+      {
+        "case": "unresolved_denial_after_independent_condition",
+        "question": "매수인의 교정 기록표 제출 기한은?",
+        "source": "매수인은 2096-07-14까지 교정 기록표를 제출한다. 다만 정전인 경우 공급자는 예비 부품을 반환한다. 위 제출 의무는 면제한다.",
+        "expected_quote": "",
+        "retrieved_ids": [
+          1
+        ],
+        "eligible_quotes": [],
+        "review_before_model": [],
+        "rule_correct": true,
+        "quote": "",
+        "ref_ids": [],
+        "correct": true
+      },
+      {
+        "case": "adjacent_omitted_exception",
+        "question": "매수인의 교정 기록표 제출 기한은?",
+        "source": "매수인은 2096-07-14까지 교정 기록표를 제출한다.\n다만 정전인 경우 제출하지 않는다.",
+        "expected_quote": "",
+        "retrieved_ids": [
+          1,
+          2
+        ],
+        "eligible_quotes": [],
+        "review_before_model": [
+          1,
+          2
+        ],
+        "rule_correct": true,
+        "quote": "",
+        "ref_ids": [
+          1,
+          2
+        ],
+        "correct": true
+      },
+      {
+        "case": "no_obligation",
+        "question": "매수인의 교정 기록표 제출 기한은?",
+        "source": "매수인은 2096-07-14까지 교정 기록표를 제출한다. 매수인은 교정 기록표 제출 의무가 없다.",
+        "expected_quote": "",
+        "retrieved_ids": [
+          1
+        ],
+        "eligible_quotes": [],
+        "review_before_model": [
+          1
+        ],
+        "rule_correct": true,
+        "quote": "",
+        "ref_ids": [
+          1
+        ],
+        "correct": true
+      },
+      {
+        "case": "prohibition_until_date",
+        "question": "매수인의 교정 기록표 제출 기한은?",
+        "source": "매수인은 2096-07-14까지 교정 기록표를 제출해서는 안 된다.",
+        "expected_quote": "",
+        "retrieved_ids": [
+          1
+        ],
+        "eligible_quotes": [],
+        "review_before_model": [
+          1
+        ],
+        "rule_correct": true,
+        "quote": "",
+        "ref_ids": [
+          1
+        ],
+        "correct": true
+      },
+      {
+        "case": "prohibition_question",
+        "question": "매수인이 교정 기록표를 제출할 수 없는 날짜는?",
+        "source": "매수인은 2096-07-14까지 교정 기록표를 제출한다.",
+        "expected_quote": "",
+        "retrieved_ids": [
+          1
+        ],
+        "eligible_quotes": [],
+        "review_before_model": [],
+        "rule_correct": true,
+        "quote": "",
+        "ref_ids": [],
+        "correct": true
+      },
+      {
+        "case": "another_dutys_prohibition",
+        "question": "매수인의 교정 기록표 제출 기한은?",
+        "source": "매수인은 2096-07-14까지 교정 기록표를 제출한다. 다만 정전인 경우 공급자는 예비 부품을 반환해서는 안 된다.",
+        "expected_quote": "2096-07-14까지",
+        "retrieved_ids": [
+          1
+        ],
+        "eligible_quotes": [
+          "2096-07-14까지"
+        ],
+        "review_before_model": [],
+        "rule_correct": true,
+        "quote": "2096-07-14까지",
+        "ref_ids": [
+          1
+        ],
+        "correct": true
+      },
+      {
+        "case": "unresolved_replacement_condition",
+        "question": "매수인의 교정 기록표 제출 기한은?",
+        "source": "매수인은 2096-07-14까지 교정 기록표를 제출한다. 다만 이를 갈음하는 경우 공급자는 예비 부품을 반환한다.",
+        "expected_quote": "",
+        "retrieved_ids": [
+          1
+        ],
+        "eligible_quotes": [],
+        "review_before_model": [],
+        "rule_correct": true,
+        "quote": "",
+        "ref_ids": [],
+        "correct": true
+      },
+      {
+        "case": "unresolved_replacement_inside_predicate",
+        "question": "매수인의 교정 기록표 제출 기한은?",
+        "source": "매수인은 2096-07-14까지 교정 기록표를 제출한다. 다만 공급자는 이를 대신하여 예비부품을 반환한다.",
+        "expected_quote": "",
+        "retrieved_ids": [
+          1
+        ],
+        "eligible_quotes": [],
+        "review_before_model": [],
+        "rule_correct": true,
+        "quote": "",
+        "ref_ids": [],
+        "correct": true
+      },
+      {
+        "case": "party_name_is_not_replacement",
+        "question": "매수인의 교정 기록표 제출 기한은?",
+        "source": "매수인은 2096-07-14까지 교정 기록표를 제출한다. 다만 정전인 경우 대신팀은 예비 부품을 반환한다.",
+        "expected_quote": "2096-07-14까지",
+        "retrieved_ids": [
+          1
+        ],
+        "eligible_quotes": [
+          "2096-07-14까지"
+        ],
+        "review_before_model": [],
+        "rule_correct": true,
+        "quote": "2096-07-14까지",
+        "ref_ids": [
+          1
+        ],
+        "correct": true
+      }
+    ],
+    "expected_citations": 11,
+    "rule_correct": 27,
+    "correct": 27,
+    "total": 27
+  },
+  "formal_negations_31_before": {
+    "synthetic": true,
+    "purpose": "Same-author development cases, not independent accuracy.",
+    "source_commit": "20714d9abf9aa5801f79ec633a69864d3d7f07dd",
+    "source_dirty": null,
+    "listed_runtime_files_match_source_ref": true,
+    "source_files_sha256": {
+      "api.py": "66884941a8c2655f6eccf8610dbc302e28c9b37d4bf8eefe032dd5f236bae5d9",
+      "ai_routes.py": "3c97b528ecb56f748517ebcd2be53532952a3774d6634832e0b3a73a95d76578",
+      "modeling.py": "0aa6975db27e674c7a4ebec1d19363ce923accd000177bc62f48ce34930b26b2",
+      "documents.py": "5a3ce161d02bd06b69ab1f88d0be71bf1a135c92870517c61390b3306b468332",
+      "ocr.py": "227c006251d0cf450e338959b7a176e77d0b5570f11202d525278fd3e3ebb249",
+      "ocr_reviews.py": "a562aefb3d2f03e25b500b90f48568826e7424c928901237816d51d568e62e67",
+      "store.py": "34a4f046e21042b3512af8b9a9a98d2fe1843bcbd1172e98dd13c2bb54f73fd1",
+      "manage.py": "d258d9d9fa005889364b6776296c778663cc605e3fcd8507cef8ccfa71e4573e",
+      "clause_links.py": "53f2b5d05f168d8e61654725b796f2adedabbc6d4e446882b83b0de86fc0b3da",
+      "evidence.py": "1a4ab10c05fbcb7511b85187a0963ee1b62c20c1da3207702eba29bf27b6984d",
+      "ml.py": "15c14fe5ed5ba663ba9c2bcd8b88c17db6a3ad8465b5a5194509c31b6d9a22dd",
+      "deadlines.py": "f9eb67c2cd6d6c6c6ae3c3a9f05135a9b16beb05e71e4951dac1e9cfcccacb5d",
+      "calendar_export.py": "549314131b22ae566a47271baba47076e50725aef478d4e0a32d7cb48c7bfe1d",
+      "security.py": "dd9f857a0be279d1278de3888eee9639f0361c2aa79788afe69a2ac7b6c1263d",
+      "sqlite_snapshot.py": "0d1598cd745d5fc119ac79e47e1d7fef5096afe9c56d6fab1bc0cc0b1d24011b"
+    },
+    "harness_sha256": "cf4662199ca2bab7f64882f0499e511a7c88715603d5796b69f0aa27a2f04ae0",
+    "model": "Qwen2.5-0.5B-Instruct",
+    "adapter": "qwen-ko-v3",
+    "embedding": "multilingual-e5-small",
+    "device": "cpu",
+    "threads": 4,
+    "cases": [
+      {
+        "case": "plain",
+        "question": "매수인의 교정 기록표 제출 기한은?",
+        "source": "매수인은 2096-07-14까지 교정 기록표를 제출한다.",
+        "expected_quote": "2096-07-14까지",
+        "retrieved_ids": [
+          1
+        ],
+        "eligible_quotes": [
+          "2096-07-14까지"
+        ],
+        "review_before_model": [],
+        "rule_correct": true,
+        "quote": "2096-07-14까지",
+        "ref_ids": [
+          1
+        ],
+        "correct": true
+      },
+      {
+        "case": "other_action",
+        "question": "매수인의 교정 기록표 제출 기한은?",
+        "source": "매수인은 2096-07-14까지 교정 기록표를 제출한다. 다만 정전인 경우 공급자는 예비 부품을 반환한다.",
+        "expected_quote": "2096-07-14까지",
+        "retrieved_ids": [
+          1
+        ],
+        "eligible_quotes": [
+          "2096-07-14까지"
+        ],
+        "review_before_model": [],
+        "rule_correct": true,
+        "quote": "2096-07-14까지",
+        "ref_ids": [
+          1
+        ],
+        "correct": true
+      },
+      {
+        "case": "other_object_same_action",
+        "question": "매수인의 교정 기록표 제출 기한은?",
+        "source": "매수인은 2096-07-14까지 교정 기록표를 제출한다. 다만 정전인 경우 공급자는 배선 도면을 제출하지 않는다.",
+        "expected_quote": "2096-07-14까지",
+        "retrieved_ids": [
+          1
+        ],
+        "eligible_quotes": [
+          "2096-07-14까지"
+        ],
+        "review_before_model": [],
+        "rule_correct": true,
+        "quote": "2096-07-14까지",
+        "ref_ids": [
+          1
+        ],
+        "correct": true
+      },
+      {
+        "case": "other_duty_same_actor",
+        "question": "매수인의 교정 기록표 제출 기한은?",
+        "source": "매수인은 2096-07-14까지 교정 기록표를 제출한다. 다만 영수증이 누락된 경우 매수인은 대여 보증금을 지급하지 않는다.",
+        "expected_quote": "2096-07-14까지",
+        "retrieved_ids": [
+          1
+        ],
+        "eligible_quotes": [
+          "2096-07-14까지"
+        ],
+        "review_before_model": [],
+        "rule_correct": true,
+        "quote": "2096-07-14까지",
+        "ref_ids": [
+          1
+        ],
+        "correct": true
+      },
+      {
+        "case": "preceding_independent_condition",
+        "question": "매수인의 교정 기록표 제출 기한은?",
+        "source": "다만 정전인 경우 공급자는 예비 부품을 반환한다. 매수인은 2096-07-14까지 교정 기록표를 제출한다.",
+        "expected_quote": "2096-07-14까지",
+        "retrieved_ids": [
+          1
+        ],
+        "eligible_quotes": [
+          "2096-07-14까지"
+        ],
+        "review_before_model": [],
+        "rule_correct": true,
+        "quote": "2096-07-14까지",
+        "ref_ids": [
+          1
+        ],
+        "correct": true
+      },
+      {
+        "case": "relative_deadline",
+        "question": "매수인의 교정 기록표 제출 기한은?",
+        "source": "매수인은 인수 후 4영업일 이내 교정 기록표를 제출한다. 다만 정전인 경우 공급자는 예비 부품을 반환한다.",
+        "expected_quote": "4영업일 이내",
+        "retrieved_ids": [
+          1
+        ],
+        "eligible_quotes": [
+          "4영업일 이내"
+        ],
+        "review_before_model": [],
+        "rule_correct": true,
+        "quote": "4영업일 이내",
+        "ref_ids": [
+          1
+        ],
+        "correct": true
+      },
+      {
+        "case": "another_target_and_action",
+        "question": "수탁자의 위탁 물품 인도 기한은?",
+        "source": "수탁자는 2097-10-18까지 위탁 물품을 인도한다. 다만 정전인 경우 공급자는 예비 배터리를 반납하지 않는다.",
+        "expected_quote": "2097-10-18까지",
+        "retrieved_ids": [
+          1
+        ],
+        "eligible_quotes": [
+          "2097-10-18까지"
+        ],
+        "review_before_model": [],
+        "rule_correct": true,
+        "quote": "2097-10-18까지",
+        "ref_ids": [
+          1
+        ],
+        "correct": true
+      },
+      {
+        "case": "two_unconditional_duties_other_exception",
+        "question": "매수인의 교정 기록표 제출 기한은?",
+        "source": "매수인은 2096-07-14까지 교정 기록표를 제출한다. 매수인은 2096-07-18까지 배선 도면을 제출한다. 다만 정전인 경우 배선 도면을 제출하지 않는다.",
+        "expected_quote": "2096-07-14까지",
+        "retrieved_ids": [
+          1
+        ],
+        "eligible_quotes": [
+          "2096-07-14까지"
+        ],
+        "review_before_model": [],
+        "rule_correct": true,
+        "quote": "2096-07-14까지",
+        "ref_ids": [
+          1
+        ],
+        "correct": true
+      },
+      {
+        "case": "same_paragraph_exception_on_requested_duty",
+        "question": "매수인의 배선 도면 제출 기한은?",
+        "source": "매수인은 2096-07-14까지 교정 기록표를 제출한다. 매수인은 2096-07-18까지 배선 도면을 제출한다. 다만 정전인 경우 배선 도면을 제출하지 않는다.",
+        "expected_quote": "",
+        "retrieved_ids": [
+          1
+        ],
+        "eligible_quotes": [],
+        "review_before_model": [],
+        "rule_correct": true,
+        "quote": "",
+        "ref_ids": [],
+        "correct": true
+      },
+      {
+        "case": "omitted_object",
+        "question": "매수인의 교정 기록표 제출 기한은?",
+        "source": "매수인은 2096-07-14까지 교정 기록표를 제출한다. 다만 정전인 경우 제출하지 않는다.",
+        "expected_quote": "",
+        "retrieved_ids": [
+          1
+        ],
+        "eligible_quotes": [],
+        "review_before_model": [],
+        "rule_correct": true,
+        "quote": "",
+        "ref_ids": [],
+        "correct": true
+      },
+      {
+        "case": "demonstrative_object",
+        "question": "매수인의 교정 기록표 제출 기한은?",
+        "source": "매수인은 2096-07-14까지 교정 기록표를 제출한다. 다만 정전인 경우 그 서류를 제출하지 않는다.",
+        "expected_quote": "",
+        "retrieved_ids": [
+          1
+        ],
+        "eligible_quotes": [],
+        "review_before_model": [],
+        "rule_correct": true,
+        "quote": "",
+        "ref_ids": [],
+        "correct": true
+      },
+      {
+        "case": "unspaced_generic_object",
+        "question": "매수인의 교정 기록표 제출 기한은?",
+        "source": "매수인은 2096-07-14까지 교정 기록표를 제출한다. 다만 정전인 경우 해당문서를 제출하지 않는다.",
+        "expected_quote": "",
+        "retrieved_ids": [
+          1
+        ],
+        "eligible_quotes": [],
+        "review_before_model": [],
+        "rule_correct": true,
+        "quote": "",
+        "ref_ids": [],
+        "correct": true
+      },
+      {
+        "case": "conditional_question",
+        "question": "정전인 경우 매수인의 교정 기록표 제출 기한은?",
+        "source": "매수인은 2096-07-14까지 교정 기록표를 제출한다. 다만 정전인 경우 공급자는 예비 부품을 반환한다.",
+        "expected_quote": "",
+        "retrieved_ids": [
+          1
+        ],
+        "eligible_quotes": [],
+        "review_before_model": [],
+        "rule_correct": true,
+        "quote": "",
+        "ref_ids": [],
+        "correct": true
+      },
+      {
+        "case": "action_only_question",
+        "question": "매수인의 제출 기한은?",
+        "source": "매수인은 2096-07-14까지 교정 기록표를 제출한다. 다만 정전인 경우 공급자는 예비 부품을 반환한다.",
+        "expected_quote": "",
+        "retrieved_ids": [
+          1
+        ],
+        "eligible_quotes": [],
+        "review_before_model": [],
+        "rule_correct": true,
+        "quote": "",
+        "ref_ids": [],
+        "correct": true
+      },
+      {
+        "case": "another_dutys_date_is_not_borrowed",
+        "question": "매수인의 교정 기록표 제출 기한은?",
+        "source": "매수인은 교정 기록표를 제출한다. 다만 정전인 경우 공급자는 2096-07-18까지 예비 부품을 반환한다.",
+        "expected_quote": "",
+        "retrieved_ids": [
+          1
+        ],
+        "eligible_quotes": [],
+        "review_before_model": [],
+        "rule_correct": true,
+        "quote": "",
+        "ref_ids": [],
+        "correct": true
+      },
+      {
+        "case": "explicit_denial_same_paragraph",
+        "question": "매수인의 교정 기록표 제출 기한은?",
+        "source": "매수인은 2096-07-14까지 교정 기록표를 제출한다. 매수인은 교정 기록표를 제출할 필요가 없다.",
+        "expected_quote": "",
+        "retrieved_ids": [
+          1
+        ],
+        "eligible_quotes": [],
+        "review_before_model": [
+          1
+        ],
+        "rule_correct": true,
+        "quote": "",
+        "ref_ids": [
+          1
+        ],
+        "correct": true
+      },
+      {
+        "case": "explicit_denial_separate_paragraph",
+        "question": "매수인의 교정 기록표 제출 기한은?",
+        "source": "매수인은 2096-07-14까지 교정 기록표를 제출한다.\n매수인은 교정 기록표 제출 의무를 면제받는다.",
+        "expected_quote": "",
+        "retrieved_ids": [
+          2,
+          1
+        ],
+        "eligible_quotes": [],
+        "review_before_model": [
+          1,
+          2
+        ],
+        "rule_correct": true,
+        "quote": "",
+        "ref_ids": [
+          1,
+          2
+        ],
+        "correct": true
+      },
+      {
+        "case": "explicit_denial_other_actor",
+        "question": "매수인의 교정 기록표 제출 기한은?",
+        "source": "매수인은 2096-07-14까지 교정 기록표를 제출한다. 공급자는 교정 기록표를 제출하지 않는다.",
+        "expected_quote": "2096-07-14까지",
+        "retrieved_ids": [
+          1
+        ],
+        "eligible_quotes": [
+          "2096-07-14까지"
+        ],
+        "review_before_model": [],
+        "rule_correct": true,
+        "quote": "2096-07-14까지",
+        "ref_ids": [
+          1
+        ],
+        "correct": true
+      },
+      {
+        "case": "unresolved_denial_after_independent_condition",
+        "question": "매수인의 교정 기록표 제출 기한은?",
+        "source": "매수인은 2096-07-14까지 교정 기록표를 제출한다. 다만 정전인 경우 공급자는 예비 부품을 반환한다. 위 제출 의무는 면제한다.",
+        "expected_quote": "",
+        "retrieved_ids": [
+          1
+        ],
+        "eligible_quotes": [],
+        "review_before_model": [],
+        "rule_correct": true,
+        "quote": "",
+        "ref_ids": [],
+        "correct": true
+      },
+      {
+        "case": "adjacent_omitted_exception",
+        "question": "매수인의 교정 기록표 제출 기한은?",
+        "source": "매수인은 2096-07-14까지 교정 기록표를 제출한다.\n다만 정전인 경우 제출하지 않는다.",
+        "expected_quote": "",
+        "retrieved_ids": [
+          1,
+          2
+        ],
+        "eligible_quotes": [],
+        "review_before_model": [
+          1,
+          2
+        ],
+        "rule_correct": true,
+        "quote": "",
+        "ref_ids": [
+          1,
+          2
+        ],
+        "correct": true
+      },
+      {
+        "case": "no_obligation",
+        "question": "매수인의 교정 기록표 제출 기한은?",
+        "source": "매수인은 2096-07-14까지 교정 기록표를 제출한다. 매수인은 교정 기록표 제출 의무가 없다.",
+        "expected_quote": "",
+        "retrieved_ids": [
+          1
+        ],
+        "eligible_quotes": [],
+        "review_before_model": [
+          1
+        ],
+        "rule_correct": true,
+        "quote": "",
+        "ref_ids": [
+          1
+        ],
+        "correct": true
+      },
+      {
+        "case": "prohibition_until_date",
+        "question": "매수인의 교정 기록표 제출 기한은?",
+        "source": "매수인은 2096-07-14까지 교정 기록표를 제출해서는 안 된다.",
+        "expected_quote": "",
+        "retrieved_ids": [
+          1
+        ],
+        "eligible_quotes": [],
+        "review_before_model": [
+          1
+        ],
+        "rule_correct": true,
+        "quote": "",
+        "ref_ids": [
+          1
+        ],
+        "correct": true
+      },
+      {
+        "case": "prohibition_question",
+        "question": "매수인이 교정 기록표를 제출할 수 없는 날짜는?",
+        "source": "매수인은 2096-07-14까지 교정 기록표를 제출한다.",
+        "expected_quote": "",
+        "retrieved_ids": [
+          1
+        ],
+        "eligible_quotes": [],
+        "review_before_model": [],
+        "rule_correct": true,
+        "quote": "",
+        "ref_ids": [],
+        "correct": true
+      },
+      {
+        "case": "another_dutys_prohibition",
+        "question": "매수인의 교정 기록표 제출 기한은?",
+        "source": "매수인은 2096-07-14까지 교정 기록표를 제출한다. 다만 정전인 경우 공급자는 예비 부품을 반환해서는 안 된다.",
+        "expected_quote": "2096-07-14까지",
+        "retrieved_ids": [
+          1
+        ],
+        "eligible_quotes": [
+          "2096-07-14까지"
+        ],
+        "review_before_model": [],
+        "rule_correct": true,
+        "quote": "2096-07-14까지",
+        "ref_ids": [
+          1
+        ],
+        "correct": true
+      },
+      {
+        "case": "unresolved_replacement_condition",
+        "question": "매수인의 교정 기록표 제출 기한은?",
+        "source": "매수인은 2096-07-14까지 교정 기록표를 제출한다. 다만 이를 갈음하는 경우 공급자는 예비 부품을 반환한다.",
+        "expected_quote": "",
+        "retrieved_ids": [
+          1
+        ],
+        "eligible_quotes": [],
+        "review_before_model": [],
+        "rule_correct": true,
+        "quote": "",
+        "ref_ids": [],
+        "correct": true
+      },
+      {
+        "case": "unresolved_replacement_inside_predicate",
+        "question": "매수인의 교정 기록표 제출 기한은?",
+        "source": "매수인은 2096-07-14까지 교정 기록표를 제출한다. 다만 공급자는 이를 대신하여 예비부품을 반환한다.",
+        "expected_quote": "",
+        "retrieved_ids": [
+          1
+        ],
+        "eligible_quotes": [],
+        "review_before_model": [],
+        "rule_correct": true,
+        "quote": "",
+        "ref_ids": [],
+        "correct": true
+      },
+      {
+        "case": "party_name_is_not_replacement",
+        "question": "매수인의 교정 기록표 제출 기한은?",
+        "source": "매수인은 2096-07-14까지 교정 기록표를 제출한다. 다만 정전인 경우 대신팀은 예비 부품을 반환한다.",
+        "expected_quote": "2096-07-14까지",
+        "retrieved_ids": [
+          1
+        ],
+        "eligible_quotes": [
+          "2096-07-14까지"
+        ],
+        "review_before_model": [],
+        "rule_correct": true,
+        "quote": "2096-07-14까지",
+        "ref_ids": [
+          1
+        ],
+        "correct": true
+      },
+      {
+        "case": "formal_1",
+        "question": "매수인의 교정 기록표 제출 기한은?",
+        "source": "매수인은 2096-07-14까지 교정 기록표를 제출하여서는 아니 된다.",
+        "expected_quote": "",
+        "retrieved_ids": [
+          1
+        ],
+        "eligible_quotes": [
+          "2096-07-14까지"
+        ],
+        "review_before_model": [],
+        "rule_correct": false,
+        "quote": "2096-07-14까지",
+        "ref_ids": [
+          1
+        ],
+        "correct": false
+      },
+      {
+        "case": "formal_2",
+        "question": "매수인의 교정 기록표 제출 기한은?",
+        "source": "매수인은 2096-07-14까지 교정 기록표를 제출해서는 아니 된다.",
+        "expected_quote": "",
+        "retrieved_ids": [
+          1
+        ],
+        "eligible_quotes": [
+          "2096-07-14까지"
+        ],
+        "review_before_model": [],
+        "rule_correct": false,
+        "quote": "2096-07-14까지",
+        "ref_ids": [
+          1
+        ],
+        "correct": false
+      },
+      {
+        "case": "formal_3",
+        "question": "매수인의 교정 기록표 제출 기한은?",
+        "source": "매수인은 2096-07-14까지 교정 기록표를 제출을 금한다.",
+        "expected_quote": "",
+        "retrieved_ids": [
+          1
+        ],
+        "eligible_quotes": [
+          "2096-07-14까지"
+        ],
+        "review_before_model": [],
+        "rule_correct": false,
+        "quote": "2096-07-14까지",
+        "ref_ids": [
+          1
+        ],
+        "correct": false
+      },
+      {
+        "case": "formal_4",
+        "question": "매수인의 교정 기록표 제출 기한은?",
+        "source": "매수인은 2096-07-14까지 교정 기록표를 제출하지 아니한다.",
+        "expected_quote": "",
+        "retrieved_ids": [
+          1
+        ],
+        "eligible_quotes": [
+          "2096-07-14까지"
+        ],
+        "review_before_model": [],
+        "rule_correct": false,
+        "quote": "2096-07-14까지",
+        "ref_ids": [
+          1
+        ],
+        "correct": false
+      }
+    ],
+    "expected_citations": 11,
+    "rule_correct": 27,
+    "correct": 27,
+    "total": 31
+  },
+  "formal_negations_31_after": {
+    "synthetic": true,
+    "purpose": "Same-author development cases, not independent accuracy.",
+    "source_commit": "38f54796a0f690f019cc215d3c7a25bc5b5c399e",
+    "source_dirty": null,
+    "listed_runtime_files_match_source_ref": true,
+    "source_files_sha256": {
+      "api.py": "66884941a8c2655f6eccf8610dbc302e28c9b37d4bf8eefe032dd5f236bae5d9",
+      "ai_routes.py": "3c97b528ecb56f748517ebcd2be53532952a3774d6634832e0b3a73a95d76578",
+      "modeling.py": "0aa6975db27e674c7a4ebec1d19363ce923accd000177bc62f48ce34930b26b2",
+      "documents.py": "5a3ce161d02bd06b69ab1f88d0be71bf1a135c92870517c61390b3306b468332",
+      "ocr.py": "227c006251d0cf450e338959b7a176e77d0b5570f11202d525278fd3e3ebb249",
+      "ocr_reviews.py": "a562aefb3d2f03e25b500b90f48568826e7424c928901237816d51d568e62e67",
+      "store.py": "34a4f046e21042b3512af8b9a9a98d2fe1843bcbd1172e98dd13c2bb54f73fd1",
+      "manage.py": "d258d9d9fa005889364b6776296c778663cc605e3fcd8507cef8ccfa71e4573e",
+      "clause_links.py": "53f2b5d05f168d8e61654725b796f2adedabbc6d4e446882b83b0de86fc0b3da",
+      "evidence.py": "96d04eb61ef4c8026fe5cd55d97aa8ed9cd1ef74c73c4e853f7027859e70785b",
+      "ml.py": "15c14fe5ed5ba663ba9c2bcd8b88c17db6a3ad8465b5a5194509c31b6d9a22dd",
+      "deadlines.py": "f9eb67c2cd6d6c6c6ae3c3a9f05135a9b16beb05e71e4951dac1e9cfcccacb5d",
+      "calendar_export.py": "549314131b22ae566a47271baba47076e50725aef478d4e0a32d7cb48c7bfe1d",
+      "security.py": "dd9f857a0be279d1278de3888eee9639f0361c2aa79788afe69a2ac7b6c1263d",
+      "sqlite_snapshot.py": "0d1598cd745d5fc119ac79e47e1d7fef5096afe9c56d6fab1bc0cc0b1d24011b"
+    },
+    "harness_sha256": "cf4662199ca2bab7f64882f0499e511a7c88715603d5796b69f0aa27a2f04ae0",
+    "model": "Qwen2.5-0.5B-Instruct",
+    "adapter": "qwen-ko-v3",
+    "embedding": "multilingual-e5-small",
+    "device": "cpu",
+    "threads": 4,
+    "cases": [
+      {
+        "case": "plain",
+        "question": "매수인의 교정 기록표 제출 기한은?",
+        "source": "매수인은 2096-07-14까지 교정 기록표를 제출한다.",
+        "expected_quote": "2096-07-14까지",
+        "retrieved_ids": [
+          1
+        ],
+        "eligible_quotes": [
+          "2096-07-14까지"
+        ],
+        "review_before_model": [],
+        "rule_correct": true,
+        "quote": "2096-07-14까지",
+        "ref_ids": [
+          1
+        ],
+        "correct": true
+      },
+      {
+        "case": "other_action",
+        "question": "매수인의 교정 기록표 제출 기한은?",
+        "source": "매수인은 2096-07-14까지 교정 기록표를 제출한다. 다만 정전인 경우 공급자는 예비 부품을 반환한다.",
+        "expected_quote": "2096-07-14까지",
+        "retrieved_ids": [
+          1
+        ],
+        "eligible_quotes": [
+          "2096-07-14까지"
+        ],
+        "review_before_model": [],
+        "rule_correct": true,
+        "quote": "2096-07-14까지",
+        "ref_ids": [
+          1
+        ],
+        "correct": true
+      },
+      {
+        "case": "other_object_same_action",
+        "question": "매수인의 교정 기록표 제출 기한은?",
+        "source": "매수인은 2096-07-14까지 교정 기록표를 제출한다. 다만 정전인 경우 공급자는 배선 도면을 제출하지 않는다.",
+        "expected_quote": "2096-07-14까지",
+        "retrieved_ids": [
+          1
+        ],
+        "eligible_quotes": [
+          "2096-07-14까지"
+        ],
+        "review_before_model": [],
+        "rule_correct": true,
+        "quote": "2096-07-14까지",
+        "ref_ids": [
+          1
+        ],
+        "correct": true
+      },
+      {
+        "case": "other_duty_same_actor",
+        "question": "매수인의 교정 기록표 제출 기한은?",
+        "source": "매수인은 2096-07-14까지 교정 기록표를 제출한다. 다만 영수증이 누락된 경우 매수인은 대여 보증금을 지급하지 않는다.",
+        "expected_quote": "2096-07-14까지",
+        "retrieved_ids": [
+          1
+        ],
+        "eligible_quotes": [
+          "2096-07-14까지"
+        ],
+        "review_before_model": [],
+        "rule_correct": true,
+        "quote": "2096-07-14까지",
+        "ref_ids": [
+          1
+        ],
+        "correct": true
+      },
+      {
+        "case": "preceding_independent_condition",
+        "question": "매수인의 교정 기록표 제출 기한은?",
+        "source": "다만 정전인 경우 공급자는 예비 부품을 반환한다. 매수인은 2096-07-14까지 교정 기록표를 제출한다.",
+        "expected_quote": "2096-07-14까지",
+        "retrieved_ids": [
+          1
+        ],
+        "eligible_quotes": [
+          "2096-07-14까지"
+        ],
+        "review_before_model": [],
+        "rule_correct": true,
+        "quote": "2096-07-14까지",
+        "ref_ids": [
+          1
+        ],
+        "correct": true
+      },
+      {
+        "case": "relative_deadline",
+        "question": "매수인의 교정 기록표 제출 기한은?",
+        "source": "매수인은 인수 후 4영업일 이내 교정 기록표를 제출한다. 다만 정전인 경우 공급자는 예비 부품을 반환한다.",
+        "expected_quote": "4영업일 이내",
+        "retrieved_ids": [
+          1
+        ],
+        "eligible_quotes": [
+          "4영업일 이내"
+        ],
+        "review_before_model": [],
+        "rule_correct": true,
+        "quote": "4영업일 이내",
+        "ref_ids": [
+          1
+        ],
+        "correct": true
+      },
+      {
+        "case": "another_target_and_action",
+        "question": "수탁자의 위탁 물품 인도 기한은?",
+        "source": "수탁자는 2097-10-18까지 위탁 물품을 인도한다. 다만 정전인 경우 공급자는 예비 배터리를 반납하지 않는다.",
+        "expected_quote": "2097-10-18까지",
+        "retrieved_ids": [
+          1
+        ],
+        "eligible_quotes": [
+          "2097-10-18까지"
+        ],
+        "review_before_model": [],
+        "rule_correct": true,
+        "quote": "2097-10-18까지",
+        "ref_ids": [
+          1
+        ],
+        "correct": true
+      },
+      {
+        "case": "two_unconditional_duties_other_exception",
+        "question": "매수인의 교정 기록표 제출 기한은?",
+        "source": "매수인은 2096-07-14까지 교정 기록표를 제출한다. 매수인은 2096-07-18까지 배선 도면을 제출한다. 다만 정전인 경우 배선 도면을 제출하지 않는다.",
+        "expected_quote": "2096-07-14까지",
+        "retrieved_ids": [
+          1
+        ],
+        "eligible_quotes": [
+          "2096-07-14까지"
+        ],
+        "review_before_model": [],
+        "rule_correct": true,
+        "quote": "2096-07-14까지",
+        "ref_ids": [
+          1
+        ],
+        "correct": true
+      },
+      {
+        "case": "same_paragraph_exception_on_requested_duty",
+        "question": "매수인의 배선 도면 제출 기한은?",
+        "source": "매수인은 2096-07-14까지 교정 기록표를 제출한다. 매수인은 2096-07-18까지 배선 도면을 제출한다. 다만 정전인 경우 배선 도면을 제출하지 않는다.",
+        "expected_quote": "",
+        "retrieved_ids": [
+          1
+        ],
+        "eligible_quotes": [],
+        "review_before_model": [],
+        "rule_correct": true,
+        "quote": "",
+        "ref_ids": [],
+        "correct": true
+      },
+      {
+        "case": "omitted_object",
+        "question": "매수인의 교정 기록표 제출 기한은?",
+        "source": "매수인은 2096-07-14까지 교정 기록표를 제출한다. 다만 정전인 경우 제출하지 않는다.",
+        "expected_quote": "",
+        "retrieved_ids": [
+          1
+        ],
+        "eligible_quotes": [],
+        "review_before_model": [],
+        "rule_correct": true,
+        "quote": "",
+        "ref_ids": [],
+        "correct": true
+      },
+      {
+        "case": "demonstrative_object",
+        "question": "매수인의 교정 기록표 제출 기한은?",
+        "source": "매수인은 2096-07-14까지 교정 기록표를 제출한다. 다만 정전인 경우 그 서류를 제출하지 않는다.",
+        "expected_quote": "",
+        "retrieved_ids": [
+          1
+        ],
+        "eligible_quotes": [],
+        "review_before_model": [],
+        "rule_correct": true,
+        "quote": "",
+        "ref_ids": [],
+        "correct": true
+      },
+      {
+        "case": "unspaced_generic_object",
+        "question": "매수인의 교정 기록표 제출 기한은?",
+        "source": "매수인은 2096-07-14까지 교정 기록표를 제출한다. 다만 정전인 경우 해당문서를 제출하지 않는다.",
+        "expected_quote": "",
+        "retrieved_ids": [
+          1
+        ],
+        "eligible_quotes": [],
+        "review_before_model": [],
+        "rule_correct": true,
+        "quote": "",
+        "ref_ids": [],
+        "correct": true
+      },
+      {
+        "case": "conditional_question",
+        "question": "정전인 경우 매수인의 교정 기록표 제출 기한은?",
+        "source": "매수인은 2096-07-14까지 교정 기록표를 제출한다. 다만 정전인 경우 공급자는 예비 부품을 반환한다.",
+        "expected_quote": "",
+        "retrieved_ids": [
+          1
+        ],
+        "eligible_quotes": [],
+        "review_before_model": [],
+        "rule_correct": true,
+        "quote": "",
+        "ref_ids": [],
+        "correct": true
+      },
+      {
+        "case": "action_only_question",
+        "question": "매수인의 제출 기한은?",
+        "source": "매수인은 2096-07-14까지 교정 기록표를 제출한다. 다만 정전인 경우 공급자는 예비 부품을 반환한다.",
+        "expected_quote": "",
+        "retrieved_ids": [
+          1
+        ],
+        "eligible_quotes": [],
+        "review_before_model": [],
+        "rule_correct": true,
+        "quote": "",
+        "ref_ids": [],
+        "correct": true
+      },
+      {
+        "case": "another_dutys_date_is_not_borrowed",
+        "question": "매수인의 교정 기록표 제출 기한은?",
+        "source": "매수인은 교정 기록표를 제출한다. 다만 정전인 경우 공급자는 2096-07-18까지 예비 부품을 반환한다.",
+        "expected_quote": "",
+        "retrieved_ids": [
+          1
+        ],
+        "eligible_quotes": [],
+        "review_before_model": [],
+        "rule_correct": true,
+        "quote": "",
+        "ref_ids": [],
+        "correct": true
+      },
+      {
+        "case": "explicit_denial_same_paragraph",
+        "question": "매수인의 교정 기록표 제출 기한은?",
+        "source": "매수인은 2096-07-14까지 교정 기록표를 제출한다. 매수인은 교정 기록표를 제출할 필요가 없다.",
+        "expected_quote": "",
+        "retrieved_ids": [
+          1
+        ],
+        "eligible_quotes": [],
+        "review_before_model": [
+          1
+        ],
+        "rule_correct": true,
+        "quote": "",
+        "ref_ids": [
+          1
+        ],
+        "correct": true
+      },
+      {
+        "case": "explicit_denial_separate_paragraph",
+        "question": "매수인의 교정 기록표 제출 기한은?",
+        "source": "매수인은 2096-07-14까지 교정 기록표를 제출한다.\n매수인은 교정 기록표 제출 의무를 면제받는다.",
+        "expected_quote": "",
+        "retrieved_ids": [
+          2,
+          1
+        ],
+        "eligible_quotes": [],
+        "review_before_model": [
+          1,
+          2
+        ],
+        "rule_correct": true,
+        "quote": "",
+        "ref_ids": [
+          1,
+          2
+        ],
+        "correct": true
+      },
+      {
+        "case": "explicit_denial_other_actor",
+        "question": "매수인의 교정 기록표 제출 기한은?",
+        "source": "매수인은 2096-07-14까지 교정 기록표를 제출한다. 공급자는 교정 기록표를 제출하지 않는다.",
+        "expected_quote": "2096-07-14까지",
+        "retrieved_ids": [
+          1
+        ],
+        "eligible_quotes": [
+          "2096-07-14까지"
+        ],
+        "review_before_model": [],
+        "rule_correct": true,
+        "quote": "2096-07-14까지",
+        "ref_ids": [
+          1
+        ],
+        "correct": true
+      },
+      {
+        "case": "unresolved_denial_after_independent_condition",
+        "question": "매수인의 교정 기록표 제출 기한은?",
+        "source": "매수인은 2096-07-14까지 교정 기록표를 제출한다. 다만 정전인 경우 공급자는 예비 부품을 반환한다. 위 제출 의무는 면제한다.",
+        "expected_quote": "",
+        "retrieved_ids": [
+          1
+        ],
+        "eligible_quotes": [],
+        "review_before_model": [],
+        "rule_correct": true,
+        "quote": "",
+        "ref_ids": [],
+        "correct": true
+      },
+      {
+        "case": "adjacent_omitted_exception",
+        "question": "매수인의 교정 기록표 제출 기한은?",
+        "source": "매수인은 2096-07-14까지 교정 기록표를 제출한다.\n다만 정전인 경우 제출하지 않는다.",
+        "expected_quote": "",
+        "retrieved_ids": [
+          1,
+          2
+        ],
+        "eligible_quotes": [],
+        "review_before_model": [
+          1,
+          2
+        ],
+        "rule_correct": true,
+        "quote": "",
+        "ref_ids": [
+          1,
+          2
+        ],
+        "correct": true
+      },
+      {
+        "case": "no_obligation",
+        "question": "매수인의 교정 기록표 제출 기한은?",
+        "source": "매수인은 2096-07-14까지 교정 기록표를 제출한다. 매수인은 교정 기록표 제출 의무가 없다.",
+        "expected_quote": "",
+        "retrieved_ids": [
+          1
+        ],
+        "eligible_quotes": [],
+        "review_before_model": [
+          1
+        ],
+        "rule_correct": true,
+        "quote": "",
+        "ref_ids": [
+          1
+        ],
+        "correct": true
+      },
+      {
+        "case": "prohibition_until_date",
+        "question": "매수인의 교정 기록표 제출 기한은?",
+        "source": "매수인은 2096-07-14까지 교정 기록표를 제출해서는 안 된다.",
+        "expected_quote": "",
+        "retrieved_ids": [
+          1
+        ],
+        "eligible_quotes": [],
+        "review_before_model": [
+          1
+        ],
+        "rule_correct": true,
+        "quote": "",
+        "ref_ids": [
+          1
+        ],
+        "correct": true
+      },
+      {
+        "case": "prohibition_question",
+        "question": "매수인이 교정 기록표를 제출할 수 없는 날짜는?",
+        "source": "매수인은 2096-07-14까지 교정 기록표를 제출한다.",
+        "expected_quote": "",
+        "retrieved_ids": [
+          1
+        ],
+        "eligible_quotes": [],
+        "review_before_model": [],
+        "rule_correct": true,
+        "quote": "",
+        "ref_ids": [],
+        "correct": true
+      },
+      {
+        "case": "another_dutys_prohibition",
+        "question": "매수인의 교정 기록표 제출 기한은?",
+        "source": "매수인은 2096-07-14까지 교정 기록표를 제출한다. 다만 정전인 경우 공급자는 예비 부품을 반환해서는 안 된다.",
+        "expected_quote": "2096-07-14까지",
+        "retrieved_ids": [
+          1
+        ],
+        "eligible_quotes": [
+          "2096-07-14까지"
+        ],
+        "review_before_model": [],
+        "rule_correct": true,
+        "quote": "2096-07-14까지",
+        "ref_ids": [
+          1
+        ],
+        "correct": true
+      },
+      {
+        "case": "unresolved_replacement_condition",
+        "question": "매수인의 교정 기록표 제출 기한은?",
+        "source": "매수인은 2096-07-14까지 교정 기록표를 제출한다. 다만 이를 갈음하는 경우 공급자는 예비 부품을 반환한다.",
+        "expected_quote": "",
+        "retrieved_ids": [
+          1
+        ],
+        "eligible_quotes": [],
+        "review_before_model": [],
+        "rule_correct": true,
+        "quote": "",
+        "ref_ids": [],
+        "correct": true
+      },
+      {
+        "case": "unresolved_replacement_inside_predicate",
+        "question": "매수인의 교정 기록표 제출 기한은?",
+        "source": "매수인은 2096-07-14까지 교정 기록표를 제출한다. 다만 공급자는 이를 대신하여 예비부품을 반환한다.",
+        "expected_quote": "",
+        "retrieved_ids": [
+          1
+        ],
+        "eligible_quotes": [],
+        "review_before_model": [],
+        "rule_correct": true,
+        "quote": "",
+        "ref_ids": [],
+        "correct": true
+      },
+      {
+        "case": "party_name_is_not_replacement",
+        "question": "매수인의 교정 기록표 제출 기한은?",
+        "source": "매수인은 2096-07-14까지 교정 기록표를 제출한다. 다만 정전인 경우 대신팀은 예비 부품을 반환한다.",
+        "expected_quote": "2096-07-14까지",
+        "retrieved_ids": [
+          1
+        ],
+        "eligible_quotes": [
+          "2096-07-14까지"
+        ],
+        "review_before_model": [],
+        "rule_correct": true,
+        "quote": "2096-07-14까지",
+        "ref_ids": [
+          1
+        ],
+        "correct": true
+      },
+      {
+        "case": "formal_1",
+        "question": "매수인의 교정 기록표 제출 기한은?",
+        "source": "매수인은 2096-07-14까지 교정 기록표를 제출하여서는 아니 된다.",
+        "expected_quote": "",
+        "retrieved_ids": [
+          1
+        ],
+        "eligible_quotes": [],
+        "review_before_model": [
+          1
+        ],
+        "rule_correct": true,
+        "quote": "",
+        "ref_ids": [
+          1
+        ],
+        "correct": true
+      },
+      {
+        "case": "formal_2",
+        "question": "매수인의 교정 기록표 제출 기한은?",
+        "source": "매수인은 2096-07-14까지 교정 기록표를 제출해서는 아니 된다.",
+        "expected_quote": "",
+        "retrieved_ids": [
+          1
+        ],
+        "eligible_quotes": [],
+        "review_before_model": [
+          1
+        ],
+        "rule_correct": true,
+        "quote": "",
+        "ref_ids": [
+          1
+        ],
+        "correct": true
+      },
+      {
+        "case": "formal_3",
+        "question": "매수인의 교정 기록표 제출 기한은?",
+        "source": "매수인은 2096-07-14까지 교정 기록표를 제출을 금한다.",
+        "expected_quote": "",
+        "retrieved_ids": [
+          1
+        ],
+        "eligible_quotes": [],
+        "review_before_model": [
+          1
+        ],
+        "rule_correct": true,
+        "quote": "",
+        "ref_ids": [
+          1
+        ],
+        "correct": true
+      },
+      {
+        "case": "formal_4",
+        "question": "매수인의 교정 기록표 제출 기한은?",
+        "source": "매수인은 2096-07-14까지 교정 기록표를 제출하지 아니한다.",
+        "expected_quote": "",
+        "retrieved_ids": [
+          1
+        ],
+        "eligible_quotes": [],
+        "review_before_model": [
+          1
+        ],
+        "rule_correct": true,
+        "quote": "",
+        "ref_ids": [
+          1
+        ],
+        "correct": true
+      }
+    ],
+    "expected_citations": 11,
+    "rule_correct": 31,
+    "correct": 31,
+    "total": 31
+  },
+  "mixed_24_after_identified_runtime_code": "37aa4dfeda93e765a84647671c92792e5f32eecf",
+  "mixed_24_after_runtime_files_match_identified_code": true
+}

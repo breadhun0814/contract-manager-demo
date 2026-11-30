@@ -1,0 +1,21 @@
+{
+  "github_uploaded": false,
+  "package_name": "contract-manager-handoff-1500-20261126.zip",
+  "package_bytes": 10058783,
+  "package_sha256": "8fd64bf387b64bae169e6da4178f04a668a618626ad482d8805b29d75d7a7a1c",
+  "entries_sha256": {
+    "contract-manager-local-20261126-21b2c95.bundle": "edb211453d3b3ef26750fd11214bafcbb50845ad1189ed8a85df854e30851146",
+    "LOCAL_TRANSFER_20261126.md": "a1b171375bffa192bcb135083e6a8116389ecd0da8228881aca109393e0ae1d8",
+    "NEXT_ACCURACY_WORK_20261126.md": "d3aa81b40eccc06e1ef06ef72781ef0ea70adba9a931f7a9e7fffde44a825475",
+    "TRANSFER_CHECK.json": "504bf373cd6030513c224083a6b0c4d0919ae689785008456d66b4c719bfdd05"
+  },
+  "zip_crc_and_entry_hashes_passed": true,
+  "bundle_commit": "21b2c959650a27b0c582a4a1ee5dd4cce11a9f6a",
+  "app_commit": "a5ab938f0b30d89e00db73a7fe16297949a9692e",
+  "new_loose_handoff_metadata_in_zip": [
+    "NEXT_ACCURACY_WORK_20261126.md"
+  ],
+  "actual_local_clone_verified": true,
+  "other_physical_pc": false,
+  "new_environment_installed_in_clone": false
+}

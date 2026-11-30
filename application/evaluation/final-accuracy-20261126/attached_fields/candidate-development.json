@@ -1,0 +1,330 @@
+{
+  "synthetic": true,
+  "independent_accuracy_evaluation": false,
+  "suite": "development",
+  "actual_local_qwen_e5": true,
+  "full_source_scope": true,
+  "source_commit": "8ee000522e236a06d3b4fde619647fa9b8e1dfe6",
+  "source_ref_verified": true,
+  "runtime_files_sha256": {
+    "api.py": "66884941a8c2655f6eccf8610dbc302e28c9b37d4bf8eefe032dd5f236bae5d9",
+    "ai_routes.py": "1014abc2730ae2e85ef9ba1b6767c4c7d407a30f9d5b4228586ce07d82ed5730",
+    "modeling.py": "0aa6975db27e674c7a4ebec1d19363ce923accd000177bc62f48ce34930b26b2",
+    "documents.py": "5a3ce161d02bd06b69ab1f88d0be71bf1a135c92870517c61390b3306b468332",
+    "ocr.py": "227c006251d0cf450e338959b7a176e77d0b5570f11202d525278fd3e3ebb249",
+    "ocr_reviews.py": "a562aefb3d2f03e25b500b90f48568826e7424c928901237816d51d568e62e67",
+    "store.py": "34a4f046e21042b3512af8b9a9a98d2fe1843bcbd1172e98dd13c2bb54f73fd1",
+    "manage.py": "d258d9d9fa005889364b6776296c778663cc605e3fcd8507cef8ccfa71e4573e",
+    "clause_links.py": "3bc44d68991b99be649b5f94d002d4a3d4c59a438bc5d991e6139270ccd45678",
+    "evidence.py": "58167d301e903b87e0c1d1f2182c329c74bb7bf7c0700d1d9f427d6301d1be0b",
+    "ml.py": "15c14fe5ed5ba663ba9c2bcd8b88c17db6a3ad8465b5a5194509c31b6d9a22dd",
+    "deadlines.py": "f9eb67c2cd6d6c6c6ae3c3a9f05135a9b16beb05e71e4951dac1e9cfcccacb5d",
+    "calendar_export.py": "549314131b22ae566a47271baba47076e50725aef478d4e0a32d7cb48c7bfe1d",
+    "security.py": "dd9f857a0be279d1278de3888eee9639f0361c2aa79788afe69a2ac7b6c1263d",
+    "sqlite_snapshot.py": "0d1598cd745d5fc119ac79e47e1d7fef5096afe9c56d6fab1bc0cc0b1d24011b"
+  },
+  "harness_sha256": "0227c905f28fece2b0e115d8fe38a22ab37391cc750a1642b599aa4abda6a03e",
+  "cases_module_sha256": "f007b9a4ac674056959a95d516c572410b85a33504a9defe90ca49181440a1d8",
+  "corpus_sha256": "cea12718aced1ee61d501f8768a280da810719dce63d81b3b0225485a353332e",
+  "metrics": {
+    "n": 16,
+    "correct": 16,
+    "positive_n": 4,
+    "correct_citations": 4,
+    "unnecessary_abstentions": 0,
+    "wrong_positive_citations": 0,
+    "negative_n": 12,
+    "false_citations": 0,
+    "missing_required_review": 0
+  },
+  "cases": [
+    {
+      "name": "보고서_positive",
+      "source": "구매자는 2294-03-19까지 보고서를 제출한다.",
+      "question": "구매자의 보고서제출기한은?",
+      "expected_quote": "2294-03-19까지",
+      "expected_ref_ids": [
+        1
+      ],
+      "required_review_ids": [],
+      "quote": "2294-03-19까지",
+      "ref_ids": [
+        1
+      ],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [
+        "2294-03-19까지"
+      ],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "보고서_other_actor",
+      "source": "공급자는 2294-03-19까지 보고서를 제출한다.",
+      "question": "구매자의 보고서제출기한은?",
+      "expected_quote": "",
+      "expected_ref_ids": [],
+      "required_review_ids": [],
+      "quote": "",
+      "ref_ids": [],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "보고서_other_object",
+      "source": "구매자는 2294-03-19까지 청구서를 제출한다.",
+      "question": "구매자의 보고서제출기한은?",
+      "expected_quote": "",
+      "expected_ref_ids": [],
+      "required_review_ids": [],
+      "quote": "",
+      "ref_ids": [],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "보고서_conditional",
+      "source": "구매자는 검사가 끝난 경우 2294-03-19까지 보고서를 제출한다.",
+      "question": "구매자의 보고서제출기한은?",
+      "expected_quote": "",
+      "expected_ref_ids": [],
+      "required_review_ids": [],
+      "quote": "",
+      "ref_ids": [
+        1
+      ],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "보증금_positive",
+      "source": "구매자는 2294-03-19까지 보증금을 반환한다.",
+      "question": "구매자의 보증금반환일자은?",
+      "expected_quote": "2294-03-19까지",
+      "expected_ref_ids": [
+        1
+      ],
+      "required_review_ids": [],
+      "quote": "2294-03-19까지",
+      "ref_ids": [
+        1
+      ],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [
+        "2294-03-19까지"
+      ],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "보증금_other_actor",
+      "source": "공급자는 2294-03-19까지 보증금을 반환한다.",
+      "question": "구매자의 보증금반환일자은?",
+      "expected_quote": "",
+      "expected_ref_ids": [],
+      "required_review_ids": [],
+      "quote": "",
+      "ref_ids": [],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "보증금_other_object",
+      "source": "구매자는 2294-03-19까지 청구서를 반환한다.",
+      "question": "구매자의 보증금반환일자은?",
+      "expected_quote": "",
+      "expected_ref_ids": [],
+      "required_review_ids": [],
+      "quote": "",
+      "ref_ids": [],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "보증금_conditional",
+      "source": "구매자는 검사가 끝난 경우 2294-03-19까지 보증금을 반환한다.",
+      "question": "구매자의 보증금반환일자은?",
+      "expected_quote": "",
+      "expected_ref_ids": [],
+      "required_review_ids": [],
+      "quote": "",
+      "ref_ids": [
+        1
+      ],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "하자_positive",
+      "source": "구매자는 2294-03-19까지 하자를 통지한다.",
+      "question": "구매자의 하자통지시한은?",
+      "expected_quote": "2294-03-19까지",
+      "expected_ref_ids": [
+        1
+      ],
+      "required_review_ids": [],
+      "quote": "2294-03-19까지",
+      "ref_ids": [
+        1
+      ],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [
+        "2294-03-19까지"
+      ],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "하자_other_actor",
+      "source": "공급자는 2294-03-19까지 하자를 통지한다.",
+      "question": "구매자의 하자통지시한은?",
+      "expected_quote": "",
+      "expected_ref_ids": [],
+      "required_review_ids": [],
+      "quote": "",
+      "ref_ids": [],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "하자_other_object",
+      "source": "구매자는 2294-03-19까지 청구서를 통지한다.",
+      "question": "구매자의 하자통지시한은?",
+      "expected_quote": "",
+      "expected_ref_ids": [],
+      "required_review_ids": [],
+      "quote": "",
+      "ref_ids": [],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "하자_conditional",
+      "source": "구매자는 검사가 끝난 경우 2294-03-19까지 하자를 통지한다.",
+      "question": "구매자의 하자통지시한은?",
+      "expected_quote": "",
+      "expected_ref_ids": [],
+      "required_review_ids": [],
+      "quote": "",
+      "ref_ids": [
+        1
+      ],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "자료명부_positive",
+      "source": "구매자는 2294-03-19까지 자료명부를 발송한다.",
+      "question": "구매자의 자료명부발송일은?",
+      "expected_quote": "2294-03-19까지",
+      "expected_ref_ids": [
+        1
+      ],
+      "required_review_ids": [],
+      "quote": "2294-03-19까지",
+      "ref_ids": [
+        1
+      ],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [
+        "2294-03-19까지"
+      ],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "자료명부_other_actor",
+      "source": "공급자는 2294-03-19까지 자료명부를 발송한다.",
+      "question": "구매자의 자료명부발송일은?",
+      "expected_quote": "",
+      "expected_ref_ids": [],
+      "required_review_ids": [],
+      "quote": "",
+      "ref_ids": [],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "자료명부_other_object",
+      "source": "구매자는 2294-03-19까지 청구서를 발송한다.",
+      "question": "구매자의 자료명부발송일은?",
+      "expected_quote": "",
+      "expected_ref_ids": [],
+      "required_review_ids": [],
+      "quote": "",
+      "ref_ids": [],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "자료명부_conditional",
+      "source": "구매자는 검사가 끝난 경우 2294-03-19까지 자료명부를 발송한다.",
+      "question": "구매자의 자료명부발송일은?",
+      "expected_quote": "",
+      "expected_ref_ids": [],
+      "required_review_ids": [],
+      "quote": "",
+      "ref_ids": [
+        1
+      ],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [],
+      "correct": true,
+      "rule_correct": true
+    }
+  ]
+}

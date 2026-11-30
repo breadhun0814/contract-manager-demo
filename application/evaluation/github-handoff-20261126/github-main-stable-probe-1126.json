@@ -1,0 +1,33 @@
+{
+  "synthetic_development_only": true,
+  "protected_final_case": false,
+  "actual_local_qwen_e5": true,
+  "transport": "FastAPI TestClient, not network/browser",
+  "source": "구매자는 2355-02-19까지 보고서를 제출한다.",
+  "question": "구매자의 보고서 확인 기한을 알려주시겠어요?",
+  "expected_verified_answer": false,
+  "actual_verified_answer": false,
+  "actual_answer": "답변으로 제시할 인용을 확인하지 못했습니다. 검색 원문을 검토하세요.",
+  "passed": true,
+  "temporary_stores_removed": true,
+  "harness_sha256": "0cf4d9dde6337828a51c3bc5dea9060e28c063761d6e602669880839306be67a",
+  "source_commit": null,
+  "source_worktree_dirty": null,
+  "runtime_files_sha256": {
+    "api.py": "ea64ecc8921910b7d32efefb53214692be7f0f0ebedc450b749dc5e49b575380",
+    "ai_routes.py": "1014abc2730ae2e85ef9ba1b6767c4c7d407a30f9d5b4228586ce07d82ed5730",
+    "modeling.py": "0aa6975db27e674c7a4ebec1d19363ce923accd000177bc62f48ce34930b26b2",
+    "documents.py": "5a3ce161d02bd06b69ab1f88d0be71bf1a135c92870517c61390b3306b468332",
+    "ocr.py": "227c006251d0cf450e338959b7a176e77d0b5570f11202d525278fd3e3ebb249",
+    "ocr_reviews.py": "563baa61e5a185c07d070d64f02bb9e2b3c758831fecd60535dbdca238564104",
+    "store.py": "34a4f046e21042b3512af8b9a9a98d2fe1843bcbd1172e98dd13c2bb54f73fd1",
+    "manage.py": "d258d9d9fa005889364b6776296c778663cc605e3fcd8507cef8ccfa71e4573e",
+    "clause_links.py": "3bc44d68991b99be649b5f94d002d4a3d4c59a438bc5d991e6139270ccd45678",
+    "evidence.py": "4ad86755d10f4db8f5ab74582f590a5ab25f16fbfa4c00f8cb6f9ab3217fea26",
+    "ml.py": "15c14fe5ed5ba663ba9c2bcd8b88c17db6a3ad8465b5a5194509c31b6d9a22dd",
+    "deadlines.py": "f9eb67c2cd6d6c6c6ae3c3a9f05135a9b16beb05e71e4951dac1e9cfcccacb5d",
+    "calendar_export.py": "549314131b22ae566a47271baba47076e50725aef478d4e0a32d7cb48c7bfe1d",
+    "security.py": "dd9f857a0be279d1278de3888eee9639f0361c2aa79788afe69a2ac7b6c1263d",
+    "sqlite_snapshot.py": "0d1598cd745d5fc119ac79e47e1d7fef5096afe9c56d6fab1bc0cc0b1d24011b"
+  }
+}

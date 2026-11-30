@@ -1,0 +1,147 @@
+{
+  "synthetic": true,
+  "source_archive_commit": "6e7fa6bc24a6256e7ff3a491555a9faaef37313e",
+  "source_archive_sha256": "436d1e5cfd45ad514e99e5f8e74845c9cfd4c6c6bf1d860d6f73c9e31340bcb6",
+  "doctor_sha256": "5ca9dca3f8bd95304ac9c53fcaf9ae3a91c48bbd1d64e986e17ec1e3e43e8466",
+  "reports": {
+    "core": {
+      "format": 1,
+      "passed": true,
+      "scope": "설치 사전 점검. 앱 실행·모델 추론·문서 정확도 검증과 구분합니다.",
+      "warnings": 1,
+      "read_only": true,
+      "network_requests": false,
+      "model_inference": false,
+      "external_provider_enabled": false,
+      "checks": [
+        {
+          "name": "python",
+          "status": "ok",
+          "version": "3.12.14",
+          "required": "3.12"
+        },
+        {
+          "name": "core_packages",
+          "status": "ok",
+          "missing": [],
+          "mismatched": []
+        },
+        {
+          "name": "frontend",
+          "status": "ok",
+          "local_assets": 2
+        },
+        {
+          "name": "database",
+          "status": "ok",
+          "kind": "sqlite",
+          "schema": "0003",
+          "quick_check": "ok",
+          "read_only": true
+        },
+        {
+          "name": "local_model",
+          "status": "warn",
+          "detail": "로컬 AI 미설정. 수동 검토·키워드 조회는 사용할 수 있습니다."
+        },
+        {
+          "name": "ocr",
+          "status": "ok",
+          "available_language_count": 125,
+          "required": [
+            "eng",
+            "kor"
+          ],
+          "recognition_checked": false
+        }
+      ]
+    },
+    "local_models": {
+      "format": 1,
+      "passed": true,
+      "scope": "설치 사전 점검. 앱 실행·모델 추론·문서 정확도 검증과 구분합니다.",
+      "warnings": 0,
+      "read_only": true,
+      "network_requests": false,
+      "model_inference": false,
+      "external_provider_enabled": false,
+      "checks": [
+        {
+          "name": "python",
+          "status": "ok",
+          "version": "3.12.14",
+          "required": "3.12"
+        },
+        {
+          "name": "core_packages",
+          "status": "ok",
+          "missing": [],
+          "mismatched": []
+        },
+        {
+          "name": "frontend",
+          "status": "ok",
+          "local_assets": 2
+        },
+        {
+          "name": "database",
+          "status": "ok",
+          "kind": "sqlite",
+          "schema": "0003",
+          "quick_check": "ok",
+          "read_only": true
+        },
+        {
+          "name": "ml_packages",
+          "status": "ok",
+          "missing": [],
+          "mismatched": []
+        },
+        {
+          "name": "local_model",
+          "status": "ok",
+          "weight_files": 1,
+          "inference_checked": false
+        },
+        {
+          "name": "local_adapter",
+          "status": "ok",
+          "weight_files": 1,
+          "inference_checked": false
+        },
+        {
+          "name": "embedding_model",
+          "status": "ok",
+          "weight_files": 1,
+          "inference_checked": false
+        },
+        {
+          "name": "ocr",
+          "status": "ok",
+          "available_language_count": 125,
+          "required": [
+            "eng",
+            "kor"
+          ],
+          "recognition_checked": false
+        }
+      ]
+    }
+  },
+  "negative_controls": {
+    "missing_packages_exit": 1,
+    "missing_ocr_exit": 1,
+    "existing_output_exit": 2,
+    "ascii_normal_exit": 0,
+    "ascii_existing_output_exit": 2,
+    "stdout_and_stderr_utf8": true,
+    "postgres_credentials_not_printed": true
+  },
+  "model_modules_probe": {
+    "passed": true,
+    "torch_imported": false,
+    "transformers_imported": false
+  },
+  "data_store_files_bytes_unchanged": true,
+  "passed": true
+}

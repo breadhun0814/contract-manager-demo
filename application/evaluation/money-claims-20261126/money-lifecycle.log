@@ -1,0 +1,13 @@
+C:\Users\Student\Documents\Codex\work\cm1124\Lib\site-packages\langgraph\checkpoint\base\__init__.py:17: LangChainPendingDeprecationWarning: The default value of `allowed_objects` will change in a future version. Pass an explicit value (e.g., allowed_objects='messages' or allowed_objects='core') to suppress this warning.
+  from langgraph.checkpoint.serde.jsonplus import JsonPlusSerializer
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "C:\Users\Student\Documents\Codex\2026-11-24\github-main-handoff-md-sqlite-https\work\contract-manager\tests\money_claims_rehearsal.py", line 127, in <module>
+    main()
+  File "C:\Users\Student\Documents\Codex\2026-11-24\github-main-handoff-md-sqlite-https\work\contract-manager\tests\money_claims_rehearsal.py", line 95, in main
+    query(version, correction, expected)
+  File "C:\Users\Student\Documents\Codex\2026-11-24\github-main-handoff-md-sqlite-https\work\contract-manager\tests\money_claims_rehearsal.py", line 59, in query
+    assert result["refs"][0].get("correction_id", 0) == correction, result
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: {'answer': '답변으로 제시할 인용을 확인하지 못했습니다. 검색 원문을 검토하세요.', 'refs': [{'id': 2, 'text': '공급자의 보증금은 470,000원이다.', 'page': None, 'box': None}, {'id': 1, 'text': '위탁자의 보증금은 350,000원이다.', 'page': 1, 'box': None, 'source': 'ocr_corrected', 'correction_id': 1}, {'id': 3, 'text': '다만 폐업한 경우 공급자의 보증금은 면제된다.', 'page': None, 'box': None}], 'verified_answer': False}

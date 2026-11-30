@@ -1,0 +1,42 @@
+{
+  "synthetic": true,
+  "real_http": true,
+  "real_tesseract": true,
+  "purpose": "Live HTTP admission and browser recovery, not throughput or OCR accuracy.",
+  "admission_pause_before_real_engine": true,
+  "source_commit": null,
+  "source_worktree_dirty": null,
+  "runtime_files_sha256": {
+    "api.py": "66884941a8c2655f6eccf8610dbc302e28c9b37d4bf8eefe032dd5f236bae5d9",
+    "ai_routes.py": "379b65a8d8a1a981ce2bfb92efda6886b2e86f668dc9a1d85bcc423912bbbd79",
+    "modeling.py": "0aa6975db27e674c7a4ebec1d19363ce923accd000177bc62f48ce34930b26b2",
+    "documents.py": "5a3ce161d02bd06b69ab1f88d0be71bf1a135c92870517c61390b3306b468332",
+    "ocr.py": "227c006251d0cf450e338959b7a176e77d0b5570f11202d525278fd3e3ebb249",
+    "ocr_reviews.py": "a562aefb3d2f03e25b500b90f48568826e7424c928901237816d51d568e62e67",
+    "store.py": "34a4f046e21042b3512af8b9a9a98d2fe1843bcbd1172e98dd13c2bb54f73fd1",
+    "manage.py": "d258d9d9fa005889364b6776296c778663cc605e3fcd8507cef8ccfa71e4573e",
+    "clause_links.py": "97fad23fe97606c2c77ca78f8d50dcdff2c0d61722a918bf25817c53d8032835",
+    "deadlines.py": "f9eb67c2cd6d6c6c6ae3c3a9f05135a9b16beb05e71e4951dac1e9cfcccacb5d",
+    "calendar_export.py": "549314131b22ae566a47271baba47076e50725aef478d4e0a32d7cb48c7bfe1d",
+    "security.py": "dd9f857a0be279d1278de3888eee9639f0361c2aa79788afe69a2ac7b6c1263d",
+    "sqlite_snapshot.py": "714da33aae7dd77923ac2ee16583adfc1b7275e11fc5b0e7c29a6c5c97bf5553"
+  },
+  "harness_sha256": "790a9028362c3121060bce67fd6f0d83ed0a91c205db14ddc6e8198a47e558cc",
+  "passed": true,
+  "busy_status": 503,
+  "retry_status": 200,
+  "warning_cleared": true,
+  "real_chrome": true,
+  "duplicate_status": 409,
+  "first_two_statuses": [
+    200,
+    200
+  ],
+  "recognized_documents": 3,
+  "original_bytes_preserved": true,
+  "source_sha256": "c39f4516c91c514d6924657cd246d4ede62c2cb4ab26dea3f2e0ae2ef575ef6e",
+  "owned_processes_stopped": true,
+  "temporary_stores_removed": true,
+  "elapsed_seconds": 8.766,
+  "browser_harness_sha256": "07eb70cd2d861f40872434faf7fd02f5c81212e699a7dd28d01ef60a248b12e6"
+}

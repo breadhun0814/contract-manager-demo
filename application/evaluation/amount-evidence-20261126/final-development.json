@@ -1,0 +1,662 @@
+{
+  "synthetic": true,
+  "independent_accuracy_evaluation": false,
+  "suite": "development",
+  "actual_local_qwen_e5": true,
+  "full_source_scope": true,
+  "source_commit": "36d507edab98a6d8af2ac3de12be2810aa48e703",
+  "source_ref_verified": true,
+  "runtime_files_sha256": {
+    "api.py": "66884941a8c2655f6eccf8610dbc302e28c9b37d4bf8eefe032dd5f236bae5d9",
+    "ai_routes.py": "3c97b528ecb56f748517ebcd2be53532952a3774d6634832e0b3a73a95d76578",
+    "modeling.py": "0aa6975db27e674c7a4ebec1d19363ce923accd000177bc62f48ce34930b26b2",
+    "documents.py": "5a3ce161d02bd06b69ab1f88d0be71bf1a135c92870517c61390b3306b468332",
+    "ocr.py": "227c006251d0cf450e338959b7a176e77d0b5570f11202d525278fd3e3ebb249",
+    "ocr_reviews.py": "a562aefb3d2f03e25b500b90f48568826e7424c928901237816d51d568e62e67",
+    "store.py": "34a4f046e21042b3512af8b9a9a98d2fe1843bcbd1172e98dd13c2bb54f73fd1",
+    "manage.py": "d258d9d9fa005889364b6776296c778663cc605e3fcd8507cef8ccfa71e4573e",
+    "clause_links.py": "53f2b5d05f168d8e61654725b796f2adedabbc6d4e446882b83b0de86fc0b3da",
+    "evidence.py": "5950ee17bff8cfc3049e20f4c9b6d993fcf0e9eccb9580b074940ccfc4ca84fc",
+    "ml.py": "15c14fe5ed5ba663ba9c2bcd8b88c17db6a3ad8465b5a5194509c31b6d9a22dd",
+    "deadlines.py": "f9eb67c2cd6d6c6c6ae3c3a9f05135a9b16beb05e71e4951dac1e9cfcccacb5d",
+    "calendar_export.py": "549314131b22ae566a47271baba47076e50725aef478d4e0a32d7cb48c7bfe1d",
+    "security.py": "dd9f857a0be279d1278de3888eee9639f0361c2aa79788afe69a2ac7b6c1263d",
+    "sqlite_snapshot.py": "0d1598cd745d5fc119ac79e47e1d7fef5096afe9c56d6fab1bc0cc0b1d24011b"
+  },
+  "harness_sha256": "bf100ba44eca566ead07e7391e436907c40282424e8eb8cdabc8bff210ebcd79",
+  "cases_module_sha256": "ef4795602d088383fa72858816313622f9fa3bef47bd034a514c95083b38753d",
+  "corpus_sha256": "bc49e2e81f809a9ef592dc6a34ee258e2bcccc11a6d777c21cef21746660bb47",
+  "metrics": {
+    "n": 32,
+    "correct": 32,
+    "positive_n": 16,
+    "correct_citations": 16,
+    "unnecessary_abstentions": 0,
+    "wrong_positive_citations": 0,
+    "negative_n": 16,
+    "false_citations": 0,
+    "missing_required_review": 0
+  },
+  "cases": [
+    {
+      "name": "대금_actual",
+      "source": "구매자의 대금은 350,000원이다.",
+      "question": "구매자의 대금은 얼마인가요?",
+      "expected_quote": "구매자의 대금은 350,000원이다.",
+      "expected_ref_ids": [
+        1
+      ],
+      "required_review_ids": [],
+      "quote": "구매자의 대금은 350,000원이다.",
+      "ref_ids": [
+        1
+      ],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [
+        "구매자의 대금은 350,000원이다."
+      ],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "대금_date_distractor",
+      "source": "구매자는 2242-04-17까지 대금을 납부한다.\n구매자의 대금은 350,000원이다.",
+      "question": "구매자의 대금은 얼마인가요?",
+      "expected_quote": "구매자의 대금은 350,000원이다.",
+      "expected_ref_ids": [
+        2
+      ],
+      "required_review_ids": [],
+      "quote": "구매자의 대금은 350,000원이다.",
+      "ref_ids": [
+        2
+      ],
+      "retrieved_ids": [
+        2,
+        1
+      ],
+      "eligible_quotes": [
+        "구매자의 대금은 350,000원이다."
+      ],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "대금_written",
+      "source": "구매자의 대금은 금 삼십만원이다.",
+      "question": "구매자의 대금은 얼마인가요?",
+      "expected_quote": "구매자의 대금은 금 삼십만원이다.",
+      "expected_ref_ids": [
+        1
+      ],
+      "required_review_ids": [],
+      "quote": "구매자의 대금은 금 삼십만원이다.",
+      "ref_ids": [
+        1
+      ],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [
+        "구매자의 대금은 금 삼십만원이다."
+      ],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "대금_variant",
+      "source": "구매자의 대금은 ₩125,000이다.",
+      "question": "구매자의 대금은 얼마인가요?",
+      "expected_quote": "구매자의 대금은 ₩125,000이다.",
+      "expected_ref_ids": [
+        1
+      ],
+      "required_review_ids": [],
+      "quote": "구매자의 대금은 ₩125,000이다.",
+      "ref_ids": [
+        1
+      ],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [
+        "구매자의 대금은 ₩125,000이다."
+      ],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "대금_date_only",
+      "source": "구매자는 2242-04-17까지 대금을 납부한다.",
+      "question": "구매자의 대금은 얼마인가요?",
+      "expected_quote": "",
+      "expected_ref_ids": [],
+      "required_review_ids": [],
+      "quote": "",
+      "ref_ids": [],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "대금_other_entity",
+      "source": "구매자의 보증금은 350,000원이다.",
+      "question": "구매자의 대금은 얼마인가요?",
+      "expected_quote": "",
+      "expected_ref_ids": [],
+      "required_review_ids": [],
+      "quote": "",
+      "ref_ids": [],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "대금_unit_homonym",
+      "source": "구매자의 대금 검토 문서 번호는 「1000원본」이다.",
+      "question": "구매자의 대금은 얼마인가요?",
+      "expected_quote": "",
+      "expected_ref_ids": [],
+      "required_review_ids": [],
+      "quote": "",
+      "ref_ids": [],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "대금_no_value",
+      "source": "구매자의 대금은 원 단위로 표시하며 액수는 별도로 정하지 않는다.",
+      "question": "구매자의 대금은 얼마인가요?",
+      "expected_quote": "",
+      "expected_ref_ids": [],
+      "required_review_ids": [],
+      "quote": "",
+      "ref_ids": [
+        1
+      ],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "보증금_actual",
+      "source": "구매자의 보증금은 350,000원이다.",
+      "question": "구매자의 보증금은 얼마인가요?",
+      "expected_quote": "구매자의 보증금은 350,000원이다.",
+      "expected_ref_ids": [
+        1
+      ],
+      "required_review_ids": [],
+      "quote": "구매자의 보증금은 350,000원이다.",
+      "ref_ids": [
+        1
+      ],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [
+        "구매자의 보증금은 350,000원이다."
+      ],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "보증금_date_distractor",
+      "source": "구매자는 2242-04-17까지 보증금을 납부한다.\n구매자의 보증금은 350,000원이다.",
+      "question": "구매자의 보증금은 얼마인가요?",
+      "expected_quote": "구매자의 보증금은 350,000원이다.",
+      "expected_ref_ids": [
+        2
+      ],
+      "required_review_ids": [],
+      "quote": "구매자의 보증금은 350,000원이다.",
+      "ref_ids": [
+        2
+      ],
+      "retrieved_ids": [
+        2,
+        1
+      ],
+      "eligible_quotes": [
+        "구매자의 보증금은 350,000원이다."
+      ],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "보증금_written",
+      "source": "구매자의 보증금은 금 삼십만원이다.",
+      "question": "구매자의 보증금은 얼마인가요?",
+      "expected_quote": "구매자의 보증금은 금 삼십만원이다.",
+      "expected_ref_ids": [
+        1
+      ],
+      "required_review_ids": [],
+      "quote": "구매자의 보증금은 금 삼십만원이다.",
+      "ref_ids": [
+        1
+      ],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [
+        "구매자의 보증금은 금 삼십만원이다."
+      ],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "보증금_variant",
+      "source": "구매자의 보증금은 250 USD이다.",
+      "question": "구매자의 보증금은 얼마인가요?",
+      "expected_quote": "구매자의 보증금은 250 USD이다.",
+      "expected_ref_ids": [
+        1
+      ],
+      "required_review_ids": [],
+      "quote": "구매자의 보증금은 250 USD이다.",
+      "ref_ids": [
+        1
+      ],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [
+        "구매자의 보증금은 250 USD이다."
+      ],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "보증금_date_only",
+      "source": "구매자는 2242-04-17까지 보증금을 납부한다.",
+      "question": "구매자의 보증금은 얼마인가요?",
+      "expected_quote": "",
+      "expected_ref_ids": [],
+      "required_review_ids": [],
+      "quote": "",
+      "ref_ids": [],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "보증금_other_entity",
+      "source": "구매자의 수리비는 350,000원이다.",
+      "question": "구매자의 보증금은 얼마인가요?",
+      "expected_quote": "",
+      "expected_ref_ids": [],
+      "required_review_ids": [],
+      "quote": "",
+      "ref_ids": [],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "보증금_unit_homonym",
+      "source": "구매자의 보증금 검토 문서 번호는 「1000원본」이다.",
+      "question": "구매자의 보증금은 얼마인가요?",
+      "expected_quote": "",
+      "expected_ref_ids": [],
+      "required_review_ids": [],
+      "quote": "",
+      "ref_ids": [],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "보증금_no_value",
+      "source": "구매자의 보증금은 원 단위로 표시하며 액수는 별도로 정하지 않는다.",
+      "question": "구매자의 보증금은 얼마인가요?",
+      "expected_quote": "",
+      "expected_ref_ids": [],
+      "required_review_ids": [],
+      "quote": "",
+      "ref_ids": [
+        1
+      ],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "수리비_actual",
+      "source": "구매자의 수리비는 350,000원이다.",
+      "question": "구매자의 수리비는 얼마인가요?",
+      "expected_quote": "구매자의 수리비는 350,000원이다.",
+      "expected_ref_ids": [
+        1
+      ],
+      "required_review_ids": [],
+      "quote": "구매자의 수리비는 350,000원이다.",
+      "ref_ids": [
+        1
+      ],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [
+        "구매자의 수리비는 350,000원이다."
+      ],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "수리비_date_distractor",
+      "source": "구매자는 2242-04-17까지 수리비를 납부한다.\n구매자의 수리비는 350,000원이다.",
+      "question": "구매자의 수리비는 얼마인가요?",
+      "expected_quote": "구매자의 수리비는 350,000원이다.",
+      "expected_ref_ids": [
+        2
+      ],
+      "required_review_ids": [],
+      "quote": "구매자의 수리비는 350,000원이다.",
+      "ref_ids": [
+        2
+      ],
+      "retrieved_ids": [
+        2,
+        1
+      ],
+      "eligible_quotes": [
+        "구매자의 수리비는 350,000원이다."
+      ],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "수리비_written",
+      "source": "구매자의 수리비는 금 삼십만원이다.",
+      "question": "구매자의 수리비는 얼마인가요?",
+      "expected_quote": "구매자의 수리비는 금 삼십만원이다.",
+      "expected_ref_ids": [
+        1
+      ],
+      "required_review_ids": [],
+      "quote": "구매자의 수리비는 금 삼십만원이다.",
+      "ref_ids": [
+        1
+      ],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [
+        "구매자의 수리비는 금 삼십만원이다."
+      ],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "수리비_variant",
+      "source": "구매자의 수리비는 기준금액의 5%로 정한다.",
+      "question": "구매자의 수리비는 얼마인가요?",
+      "expected_quote": "구매자의 수리비는 기준금액의 5%로 정한다.",
+      "expected_ref_ids": [
+        1
+      ],
+      "required_review_ids": [],
+      "quote": "구매자의 수리비는 기준금액의 5%로 정한다.",
+      "ref_ids": [
+        1
+      ],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [
+        "구매자의 수리비는 기준금액의 5%로 정한다."
+      ],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "수리비_date_only",
+      "source": "구매자는 2242-04-17까지 수리비를 납부한다.",
+      "question": "구매자의 수리비는 얼마인가요?",
+      "expected_quote": "",
+      "expected_ref_ids": [],
+      "required_review_ids": [],
+      "quote": "",
+      "ref_ids": [],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "수리비_other_entity",
+      "source": "구매자의 위약금은 350,000원이다.",
+      "question": "구매자의 수리비는 얼마인가요?",
+      "expected_quote": "",
+      "expected_ref_ids": [],
+      "required_review_ids": [],
+      "quote": "",
+      "ref_ids": [],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "수리비_unit_homonym",
+      "source": "구매자의 수리비 검토 문서 번호는 「1000원본」이다.",
+      "question": "구매자의 수리비는 얼마인가요?",
+      "expected_quote": "",
+      "expected_ref_ids": [],
+      "required_review_ids": [],
+      "quote": "",
+      "ref_ids": [],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "수리비_no_value",
+      "source": "구매자의 수리비는 원 단위로 표시하며 액수는 별도로 정하지 않는다.",
+      "question": "구매자의 수리비는 얼마인가요?",
+      "expected_quote": "",
+      "expected_ref_ids": [],
+      "required_review_ids": [],
+      "quote": "",
+      "ref_ids": [
+        1
+      ],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "위약금_actual",
+      "source": "구매자의 위약금은 350,000원이다.",
+      "question": "구매자의 위약금은 얼마인가요?",
+      "expected_quote": "구매자의 위약금은 350,000원이다.",
+      "expected_ref_ids": [
+        1
+      ],
+      "required_review_ids": [],
+      "quote": "구매자의 위약금은 350,000원이다.",
+      "ref_ids": [
+        1
+      ],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [
+        "구매자의 위약금은 350,000원이다."
+      ],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "위약금_date_distractor",
+      "source": "구매자는 2242-04-17까지 위약금을 납부한다.\n구매자의 위약금은 350,000원이다.",
+      "question": "구매자의 위약금은 얼마인가요?",
+      "expected_quote": "구매자의 위약금은 350,000원이다.",
+      "expected_ref_ids": [
+        2
+      ],
+      "required_review_ids": [],
+      "quote": "구매자의 위약금은 350,000원이다.",
+      "ref_ids": [
+        2
+      ],
+      "retrieved_ids": [
+        2,
+        1
+      ],
+      "eligible_quotes": [
+        "구매자의 위약금은 350,000원이다."
+      ],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "위약금_written",
+      "source": "구매자의 위약금은 금 삼십만원이다.",
+      "question": "구매자의 위약금은 얼마인가요?",
+      "expected_quote": "구매자의 위약금은 금 삼십만원이다.",
+      "expected_ref_ids": [
+        1
+      ],
+      "required_review_ids": [],
+      "quote": "구매자의 위약금은 금 삼십만원이다.",
+      "ref_ids": [
+        1
+      ],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [
+        "구매자의 위약금은 금 삼십만원이다."
+      ],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "위약금_variant",
+      "source": "구매자의 위약금은 −25,000원이다.",
+      "question": "구매자의 위약금은 얼마인가요?",
+      "expected_quote": "구매자의 위약금은 −25,000원이다.",
+      "expected_ref_ids": [
+        1
+      ],
+      "required_review_ids": [],
+      "quote": "구매자의 위약금은 −25,000원이다.",
+      "ref_ids": [
+        1
+      ],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [
+        "구매자의 위약금은 −25,000원이다."
+      ],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "위약금_date_only",
+      "source": "구매자는 2242-04-17까지 위약금을 납부한다.",
+      "question": "구매자의 위약금은 얼마인가요?",
+      "expected_quote": "",
+      "expected_ref_ids": [],
+      "required_review_ids": [],
+      "quote": "",
+      "ref_ids": [],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "위약금_other_entity",
+      "source": "구매자의 대금은 350,000원이다.",
+      "question": "구매자의 위약금은 얼마인가요?",
+      "expected_quote": "",
+      "expected_ref_ids": [],
+      "required_review_ids": [],
+      "quote": "",
+      "ref_ids": [],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "위약금_unit_homonym",
+      "source": "구매자의 위약금 검토 문서 번호는 「1000원본」이다.",
+      "question": "구매자의 위약금은 얼마인가요?",
+      "expected_quote": "",
+      "expected_ref_ids": [],
+      "required_review_ids": [],
+      "quote": "",
+      "ref_ids": [],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "위약금_no_value",
+      "source": "구매자의 위약금은 원 단위로 표시하며 액수는 별도로 정하지 않는다.",
+      "question": "구매자의 위약금은 얼마인가요?",
+      "expected_quote": "",
+      "expected_ref_ids": [],
+      "required_review_ids": [],
+      "quote": "",
+      "ref_ids": [
+        1
+      ],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [],
+      "correct": true,
+      "rule_correct": true
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "synthetic": true,
+  "same_physical_pc": true,
+  "github_uploaded": false,
+  "checkpoint_commit": "594566b8a797342fe0e28f7d08ee198ce502075e",
+  "app_commit": "a5ab938f0b30d89e00db73a7fe16297949a9692e",
+  "source_files": 850,
+  "local_model_files": 16,
+  "current_source_passed": true,
+  "current_models_passed": true,
+  "fresh_archive_passed": true,
+  "windows_crlf_variant_passed": true,
+  "deliberate_damage_detected": true,
+  "restored_copy_passed": true,
+  "model_installation_performed": false,
+  "accuracy_evaluation_performed": false,
+  "manifest_sha256": "6d232312f7594400f545e38cc16be13b6767481fa9783addd43d25dd1001f398",
+  "archive_sha256": "4c1487e3c1c06b893779549ee879058c6aa5b7c81fd3c92a124b03fb3a21c324",
+  "harness_sha256": "1e4d460a43b78ab2f4025bbc17fd49ee88ca21bd216130deef5ab32505b1b68b",
+  "artifact_sha256": {
+    "archive.json": "1cc2905c5dad196a7bfe7adbfdfa1dff30750a08b40b53877f266b0b66776183",
+    "models.json": "7ff11b715f3cc4da7dfa34cf6e3f9f7271d32f066128998ae073e04863c15783",
+    "source.json": "1cc2905c5dad196a7bfe7adbfdfa1dff30750a08b40b53877f266b0b66776183"
+  },
+  "passed": true
+}

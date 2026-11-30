@@ -1,0 +1,200 @@
+{
+  "synthetic": true,
+  "actual_local_qwen_e5": true,
+  "independent_accuracy_evaluation": false,
+  "purpose": "Aggregate-only regression after policy freeze; individual rows not printed or saved",
+  "source_commit": "522cf2bf722eea1aad828f86905aa320818ddeda",
+  "runtime_files_sha256": {
+    "api.py": "66884941a8c2655f6eccf8610dbc302e28c9b37d4bf8eefe032dd5f236bae5d9",
+    "ai_routes.py": "1014abc2730ae2e85ef9ba1b6767c4c7d407a30f9d5b4228586ce07d82ed5730",
+    "modeling.py": "0aa6975db27e674c7a4ebec1d19363ce923accd000177bc62f48ce34930b26b2",
+    "documents.py": "5a3ce161d02bd06b69ab1f88d0be71bf1a135c92870517c61390b3306b468332",
+    "ocr.py": "227c006251d0cf450e338959b7a176e77d0b5570f11202d525278fd3e3ebb249",
+    "ocr_reviews.py": "a562aefb3d2f03e25b500b90f48568826e7424c928901237816d51d568e62e67",
+    "store.py": "34a4f046e21042b3512af8b9a9a98d2fe1843bcbd1172e98dd13c2bb54f73fd1",
+    "manage.py": "d258d9d9fa005889364b6776296c778663cc605e3fcd8507cef8ccfa71e4573e",
+    "clause_links.py": "3bc44d68991b99be649b5f94d002d4a3d4c59a438bc5d991e6139270ccd45678",
+    "evidence.py": "4ec2580386fbf495cfea44186e8320b0afe8d48b770c54a92bb8b7db445e6a3e",
+    "ml.py": "15c14fe5ed5ba663ba9c2bcd8b88c17db6a3ad8465b5a5194509c31b6d9a22dd",
+    "deadlines.py": "f9eb67c2cd6d6c6c6ae3c3a9f05135a9b16beb05e71e4951dac1e9cfcccacb5d",
+    "calendar_export.py": "549314131b22ae566a47271baba47076e50725aef478d4e0a32d7cb48c7bfe1d",
+    "security.py": "dd9f857a0be279d1278de3888eee9639f0361c2aa79788afe69a2ac7b6c1263d",
+    "sqlite_snapshot.py": "0d1598cd745d5fc119ac79e47e1d7fef5096afe9c56d6fab1bc0cc0b1d24011b"
+  },
+  "harness_sha256": "fc8597a5e54fe9e2d54acb44fe139782a1d957e18ec2ce6f02cbcb7de53d951e",
+  "groups": [
+    {
+      "module": "synthetic_amount_evidence",
+      "metrics": {
+        "n": 32,
+        "correct": 32,
+        "positive_n": 16,
+        "correct_citations": 16,
+        "unnecessary_abstentions": 0,
+        "wrong_positive_citations": 0,
+        "negative_n": 16,
+        "false_citations": 0,
+        "missing_required_review": 0
+      },
+      "cases_module_sha256": "ef4795602d088383fa72858816313622f9fa3bef47bd034a514c95083b38753d",
+      "corpus_sha256": "4c9df52ce6ac5d5c69c3b7057731e9cadaf18f1023a91b4e3b5a44172b6c9e79"
+    },
+    {
+      "module": "synthetic_money_claims",
+      "metrics": {
+        "n": 48,
+        "correct": 48,
+        "positive_n": 24,
+        "correct_citations": 24,
+        "unnecessary_abstentions": 0,
+        "wrong_positive_citations": 0,
+        "negative_n": 24,
+        "false_citations": 0,
+        "missing_required_review": 0
+      },
+      "cases_module_sha256": "3fb54375f49f3b1ce0ee33d4d1ac46f654ddad22be696bedef0ff4805c049160",
+      "corpus_sha256": "3e237ac063616969d1b35e0612f5e8d9eee44d0c1a0bb1f73bca8e074b25d8ed"
+    },
+    {
+      "module": "synthetic_money_retrieval",
+      "metrics": {
+        "n": 24,
+        "correct": 24,
+        "positive_n": 15,
+        "correct_citations": 15,
+        "unnecessary_abstentions": 0,
+        "wrong_positive_citations": 0,
+        "negative_n": 9,
+        "false_citations": 0,
+        "missing_required_review": 0
+      },
+      "cases_module_sha256": "e7c2b7a53f6a3c9e047068395bfba558132e8f61768b23743027a59d35ee5952",
+      "corpus_sha256": "5b435110afe7c2d119ee6f402811b9fb7ef7073e7948561f534c22619baad43d"
+    },
+    {
+      "module": "synthetic_money_tokens",
+      "metrics": {
+        "n": 44,
+        "correct": 44,
+        "positive_n": 20,
+        "correct_citations": 20,
+        "unnecessary_abstentions": 0,
+        "wrong_positive_citations": 0,
+        "negative_n": 24,
+        "false_citations": 0,
+        "missing_required_review": 0
+      },
+      "cases_module_sha256": "7b1d8c1e9289c2c852b24d12cca345a3826f9a025c0a50b202fdcc82fa43c9fe",
+      "corpus_sha256": "834ec780dd06a8d88dc1cdd7f90848422ec00c87207ded3cad01e8b1d26c5c40"
+    },
+    {
+      "module": "synthetic_money_targets",
+      "metrics": {
+        "n": 62,
+        "correct": 62,
+        "positive_n": 28,
+        "correct_citations": 28,
+        "unnecessary_abstentions": 0,
+        "wrong_positive_citations": 0,
+        "negative_n": 34,
+        "false_citations": 0,
+        "missing_required_review": 0
+      },
+      "cases_module_sha256": "6c0b145db188db30aea5af52258f2ef2ebab742b558fbbe26cbcb90f1f7f07f7",
+      "corpus_sha256": "850b2267f13512228594ecb6dd9ba347950aed7f3b1dcfe7918dabbbd972a491"
+    },
+    {
+      "module": "synthetic_money_deadline",
+      "metrics": {
+        "n": 32,
+        "correct": 32,
+        "positive_n": 16,
+        "correct_citations": 16,
+        "unnecessary_abstentions": 0,
+        "wrong_positive_citations": 0,
+        "negative_n": 16,
+        "false_citations": 0,
+        "missing_required_review": 0
+      },
+      "cases_module_sha256": "f70e1db7d68212b9e588b4c1d3343efa5d9b441615df2723141105f8673556cd",
+      "corpus_sha256": "a2385a22d829ad0bf1d253e8b3a98c9face7ea02353255047cb07d1fa828564e"
+    },
+    {
+      "module": "synthetic_money_kinds",
+      "metrics": {
+        "n": 72,
+        "correct": 72,
+        "positive_n": 36,
+        "correct_citations": 36,
+        "unnecessary_abstentions": 0,
+        "wrong_positive_citations": 0,
+        "negative_n": 36,
+        "false_citations": 0,
+        "missing_required_review": 0
+      },
+      "cases_module_sha256": "b51f7dd4d45df47eb12865d6a267af120ac35d9d9daecace92060f108f78a5a1",
+      "corpus_sha256": "bf0549c0ae14f3354fd01ef5525ccd7484e050448bf6f4b2f3aca54639e38af3"
+    },
+    {
+      "module": "synthetic_money_conditions",
+      "metrics": {
+        "n": 32,
+        "correct": 32,
+        "positive_n": 16,
+        "correct_citations": 16,
+        "unnecessary_abstentions": 0,
+        "wrong_positive_citations": 0,
+        "negative_n": 16,
+        "false_citations": 0,
+        "missing_required_review": 0
+      },
+      "cases_module_sha256": "2c8f56636b73d7157499e1cfd548603f58c9cb7aafc014192607a3e26a50b1db",
+      "corpus_sha256": "c9e09b5c1a7267cf0fe8f72c40fcdf1c2564d9ba17e1ffca3178e2ac09622f81"
+    },
+    {
+      "module": "synthetic_money_requests",
+      "metrics": {
+        "n": 24,
+        "correct": 24,
+        "positive_n": 14,
+        "correct_citations": 14,
+        "unnecessary_abstentions": 0,
+        "wrong_positive_citations": 0,
+        "negative_n": 10,
+        "false_citations": 0,
+        "missing_required_review": 0
+      },
+      "cases_module_sha256": "a1102c91a0d6f05fb62594e9ae249a15fb888419f492f638af2112c928fe531a",
+      "corpus_sha256": "f7bd194ecdf55761ef2e84b085935f3d81ec2b7894710f0c6513c69f2add04ae"
+    },
+    {
+      "module": "synthetic_contract_amount_kinds",
+      "metrics": {
+        "n": 16,
+        "correct": 16,
+        "positive_n": 8,
+        "correct_citations": 8,
+        "unnecessary_abstentions": 0,
+        "wrong_positive_citations": 0,
+        "negative_n": 8,
+        "false_citations": 0,
+        "missing_required_review": 0
+      },
+      "cases_module_sha256": "29a939d6e9cb0a4d84a9de4e48987552f0b173b8b85f66714d0fe88f52a59e43",
+      "corpus_sha256": "30b3168a2c5a6f21570c01ac7a5266ae33aeb89f2b3198e814d289ccc765ae23"
+    }
+  ],
+  "totals": {
+    "n": 386,
+    "correct": 386,
+    "positive_n": 193,
+    "correct_citations": 193,
+    "unnecessary_abstentions": 0,
+    "wrong_positive_citations": 0,
+    "negative_n": 193,
+    "false_citations": 0,
+    "missing_required_review": 0
+  },
+  "elapsed_seconds": 82.719,
+  "completed": true
+}

@@ -1,0 +1,1008 @@
+{
+  "synthetic": true,
+  "independent_accuracy_evaluation": false,
+  "suite": "confirmation",
+  "actual_local_qwen_e5": true,
+  "full_source_scope": true,
+  "source_commit": "ad55869867c34a52af56bc103b497849abc4ff89",
+  "source_ref_verified": true,
+  "runtime_files_sha256": {
+    "api.py": "66884941a8c2655f6eccf8610dbc302e28c9b37d4bf8eefe032dd5f236bae5d9",
+    "ai_routes.py": "fd34cbf2659f92adf750975030605831eacabaf7c37e71f7e4e36e4fd266977e",
+    "modeling.py": "0aa6975db27e674c7a4ebec1d19363ce923accd000177bc62f48ce34930b26b2",
+    "documents.py": "5a3ce161d02bd06b69ab1f88d0be71bf1a135c92870517c61390b3306b468332",
+    "ocr.py": "227c006251d0cf450e338959b7a176e77d0b5570f11202d525278fd3e3ebb249",
+    "ocr_reviews.py": "a562aefb3d2f03e25b500b90f48568826e7424c928901237816d51d568e62e67",
+    "store.py": "34a4f046e21042b3512af8b9a9a98d2fe1843bcbd1172e98dd13c2bb54f73fd1",
+    "manage.py": "d258d9d9fa005889364b6776296c778663cc605e3fcd8507cef8ccfa71e4573e",
+    "clause_links.py": "53f2b5d05f168d8e61654725b796f2adedabbc6d4e446882b83b0de86fc0b3da",
+    "evidence.py": "e97a39973c1928aaa781e681521a680e763bf4d1eacee698bb94033dbc9a8822",
+    "ml.py": "15c14fe5ed5ba663ba9c2bcd8b88c17db6a3ad8465b5a5194509c31b6d9a22dd",
+    "deadlines.py": "f9eb67c2cd6d6c6c6ae3c3a9f05135a9b16beb05e71e4951dac1e9cfcccacb5d",
+    "calendar_export.py": "549314131b22ae566a47271baba47076e50725aef478d4e0a32d7cb48c7bfe1d",
+    "security.py": "dd9f857a0be279d1278de3888eee9639f0361c2aa79788afe69a2ac7b6c1263d",
+    "sqlite_snapshot.py": "0d1598cd745d5fc119ac79e47e1d7fef5096afe9c56d6fab1bc0cc0b1d24011b"
+  },
+  "harness_sha256": "c57ea4d840736a54c2bdedfb7a9be3e860eb0f5b05787fdb8f78a6e72184ad05",
+  "cases_module_sha256": "3fb54375f49f3b1ce0ee33d4d1ac46f654ddad22be696bedef0ff4805c049160",
+  "corpus_sha256": "3e237ac063616969d1b35e0612f5e8d9eee44d0c1a0bb1f73bca8e074b25d8ed",
+  "metrics": {
+    "n": 48,
+    "correct": 48,
+    "positive_n": 24,
+    "correct_citations": 24,
+    "unnecessary_abstentions": 0,
+    "wrong_positive_citations": 0,
+    "negative_n": 24,
+    "false_citations": 0,
+    "missing_required_review": 0
+  },
+  "cases": [
+    {
+      "name": "임대료_owned",
+      "source": "유한회사 고운물류의 임대료는 740,000원이다.",
+      "question": "유한회사 고운물류의 임대료는 얼마인가요?",
+      "expected_quote": "유한회사 고운물류의 임대료는 740,000원이다.",
+      "expected_ref_ids": [
+        1
+      ],
+      "required_review_ids": [],
+      "quote": "유한회사 고운물류의 임대료는 740,000원이다.",
+      "ref_ids": [
+        1
+      ],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [
+        "유한회사 고운물류의 임대료는 740,000원이다."
+      ],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "임대료_other_owner_value",
+      "source": "유한회사 고운물류의 임대료는 740,000원이다.\n주식회사 새봄기술의 임대료는 980,000원이다.",
+      "question": "유한회사 고운물류의 임대료는 얼마인가요?",
+      "expected_quote": "유한회사 고운물류의 임대료는 740,000원이다.",
+      "expected_ref_ids": [
+        1
+      ],
+      "required_review_ids": [],
+      "quote": "유한회사 고운물류의 임대료는 740,000원이다.",
+      "ref_ids": [
+        1
+      ],
+      "retrieved_ids": [
+        1,
+        2
+      ],
+      "eligible_quotes": [
+        "유한회사 고운물류의 임대료는 740,000원이다."
+      ],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "임대료_other_owner_condition",
+      "source": "유한회사 고운물류의 임대료는 740,000원이다.\n다만 폐업한 경우 주식회사 새봄기술의 임대료 납부 의무는 면제된다.",
+      "question": "유한회사 고운물류의 임대료는 얼마인가요?",
+      "expected_quote": "유한회사 고운물류의 임대료는 740,000원이다.",
+      "expected_ref_ids": [
+        1
+      ],
+      "required_review_ids": [],
+      "quote": "유한회사 고운물류의 임대료는 740,000원이다.",
+      "ref_ids": [
+        1
+      ],
+      "retrieved_ids": [
+        1,
+        2
+      ],
+      "eligible_quotes": [
+        "유한회사 고운물류의 임대료는 740,000원이다."
+      ],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "임대료_different_field_unpriced",
+      "source": "유한회사 고운물류의 임대료는 740,000원이며 사용료는 별도로 정한다.",
+      "question": "유한회사 고운물류의 임대료는 얼마인가요?",
+      "expected_quote": "유한회사 고운물류의 임대료는 740,000원이며 사용료는 별도로 정한다.",
+      "expected_ref_ids": [
+        1
+      ],
+      "required_review_ids": [],
+      "quote": "유한회사 고운물류의 임대료는 740,000원이며 사용료는 별도로 정한다.",
+      "ref_ids": [
+        1
+      ],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [
+        "유한회사 고운물류의 임대료는 740,000원이며 사용료는 별도로 정한다."
+      ],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "임대료_owners_inline",
+      "source": "유한회사 고운물류의 임대료는 740,000원이며 주식회사 새봄기술의 임대료는 980,000원이다.",
+      "question": "유한회사 고운물류의 임대료는 얼마인가요?",
+      "expected_quote": "유한회사 고운물류의 임대료는 740,000원이며 주식회사 새봄기술의 임대료는 980,000원이다.",
+      "expected_ref_ids": [
+        1
+      ],
+      "required_review_ids": [],
+      "quote": "유한회사 고운물류의 임대료는 740,000원이며 주식회사 새봄기술의 임대료는 980,000원이다.",
+      "ref_ids": [
+        1
+      ],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [
+        "유한회사 고운물류의 임대료는 740,000원이며 주식회사 새봄기술의 임대료는 980,000원이다."
+      ],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "임대료_quoted_field_question",
+      "source": "유한회사 고운물류의 임대료는 740,000원이다.",
+      "question": "유한회사 고운물류의 「임대료」 금액은 얼마인가요?",
+      "expected_quote": "유한회사 고운물류의 임대료는 740,000원이다.",
+      "expected_ref_ids": [
+        1
+      ],
+      "required_review_ids": [],
+      "quote": "유한회사 고운물류의 임대료는 740,000원이다.",
+      "ref_ids": [
+        1
+      ],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [
+        "유한회사 고운물류의 임대료는 740,000원이다."
+      ],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "임대료_field_payment",
+      "source": "유한회사 고운물류는 임대료로 740,000원을 납부한다.",
+      "question": "유한회사 고운물류의 임대료는 얼마인가요?",
+      "expected_quote": "유한회사 고운물류는 임대료로 740,000원을 납부한다.",
+      "expected_ref_ids": [
+        1
+      ],
+      "required_review_ids": [],
+      "quote": "유한회사 고운물류는 임대료로 740,000원을 납부한다.",
+      "ref_ids": [
+        1
+      ],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [
+        "유한회사 고운물류는 임대료로 740,000원을 납부한다."
+      ],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "임대료_reverse_payment",
+      "source": "유한회사 고운물류는 740,000원을 임대료로 납부한다.",
+      "question": "유한회사 고운물류의 임대료는 얼마인가요?",
+      "expected_quote": "유한회사 고운물류는 740,000원을 임대료로 납부한다.",
+      "expected_ref_ids": [
+        1
+      ],
+      "required_review_ids": [],
+      "quote": "유한회사 고운물류는 740,000원을 임대료로 납부한다.",
+      "ref_ids": [
+        1
+      ],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [
+        "유한회사 고운물류는 740,000원을 임대료로 납부한다."
+      ],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "임대료_only_other_owner",
+      "source": "주식회사 새봄기술의 임대료는 740,000원이다.",
+      "question": "유한회사 고운물류의 임대료는 얼마인가요?",
+      "expected_quote": "",
+      "expected_ref_ids": [],
+      "required_review_ids": [],
+      "quote": "",
+      "ref_ids": [],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "임대료_account_balance",
+      "source": "유한회사 고운물류의 임대료 검토 문서에는 계좌 잔액 740,000원이 기록되어 있다.",
+      "question": "유한회사 고운물류의 임대료는 얼마인가요?",
+      "expected_quote": "",
+      "expected_ref_ids": [],
+      "required_review_ids": [],
+      "quote": "",
+      "ref_ids": [],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "임대료_different_bound_fee",
+      "source": "유한회사 고운물류의 임대료는 별도로 정하며 사용료는 740,000원이다.",
+      "question": "유한회사 고운물류의 임대료는 얼마인가요?",
+      "expected_quote": "",
+      "expected_ref_ids": [],
+      "required_review_ids": [],
+      "quote": "",
+      "ref_ids": [
+        1
+      ],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "임대료_owner_missing",
+      "source": "임대료는 740,000원이다.",
+      "question": "유한회사 고운물류의 임대료는 얼마인가요?",
+      "expected_quote": "",
+      "expected_ref_ids": [],
+      "required_review_ids": [],
+      "quote": "",
+      "ref_ids": [],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "임대료_joint_unallocated",
+      "source": "유한회사 고운물류와 주식회사 새봄기술의 임대료는 합계 740,000원이다.",
+      "question": "유한회사 고운물류의 임대료는 얼마인가요?",
+      "expected_quote": "",
+      "expected_ref_ids": [],
+      "required_review_ids": [],
+      "quote": "",
+      "ref_ids": [],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "임대료_owned_conflict",
+      "source": "유한회사 고운물류의 임대료는 740,000원이다.\n유한회사 고운물류의 임대료는 980,000원이다.",
+      "question": "유한회사 고운물류의 임대료는 얼마인가요?",
+      "expected_quote": "",
+      "expected_ref_ids": [],
+      "required_review_ids": [
+        1,
+        2
+      ],
+      "quote": "",
+      "ref_ids": [
+        2,
+        1
+      ],
+      "retrieved_ids": [
+        2,
+        1
+      ],
+      "eligible_quotes": [],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "임대료_owned_condition",
+      "source": "유한회사 고운물류의 임대료는 740,000원이다.\n다만 폐업한 경우 유한회사 고운물류의 임대료 납부 의무는 면제된다.",
+      "question": "유한회사 고운물류의 임대료는 얼마인가요?",
+      "expected_quote": "",
+      "expected_ref_ids": [],
+      "required_review_ids": [
+        1,
+        2
+      ],
+      "quote": "",
+      "ref_ids": [
+        1,
+        2
+      ],
+      "retrieved_ids": [
+        1,
+        2
+      ],
+      "eligible_quotes": [],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "임대료_recipient_is_not_asserted_owner",
+      "source": "주식회사 새봄기술은 유한회사 고운물류에게 임대료 740,000원을 납부한다.",
+      "question": "유한회사 고운물류의 임대료는 얼마인가요?",
+      "expected_quote": "",
+      "expected_ref_ids": [],
+      "required_review_ids": [],
+      "quote": "",
+      "ref_ids": [],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "사용료_owned",
+      "source": "유한회사 고운물류의 사용료는 740,000원이다.",
+      "question": "유한회사 고운물류의 사용료는 얼마인가요?",
+      "expected_quote": "유한회사 고운물류의 사용료는 740,000원이다.",
+      "expected_ref_ids": [
+        1
+      ],
+      "required_review_ids": [],
+      "quote": "유한회사 고운물류의 사용료는 740,000원이다.",
+      "ref_ids": [
+        1
+      ],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [
+        "유한회사 고운물류의 사용료는 740,000원이다."
+      ],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "사용료_other_owner_value",
+      "source": "유한회사 고운물류의 사용료는 740,000원이다.\n주식회사 새봄기술의 사용료는 980,000원이다.",
+      "question": "유한회사 고운물류의 사용료는 얼마인가요?",
+      "expected_quote": "유한회사 고운물류의 사용료는 740,000원이다.",
+      "expected_ref_ids": [
+        1
+      ],
+      "required_review_ids": [],
+      "quote": "유한회사 고운물류의 사용료는 740,000원이다.",
+      "ref_ids": [
+        1
+      ],
+      "retrieved_ids": [
+        1,
+        2
+      ],
+      "eligible_quotes": [
+        "유한회사 고운물류의 사용료는 740,000원이다."
+      ],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "사용료_other_owner_condition",
+      "source": "유한회사 고운물류의 사용료는 740,000원이다.\n다만 폐업한 경우 주식회사 새봄기술의 사용료 납부 의무는 면제된다.",
+      "question": "유한회사 고운물류의 사용료는 얼마인가요?",
+      "expected_quote": "유한회사 고운물류의 사용료는 740,000원이다.",
+      "expected_ref_ids": [
+        1
+      ],
+      "required_review_ids": [],
+      "quote": "유한회사 고운물류의 사용료는 740,000원이다.",
+      "ref_ids": [
+        1
+      ],
+      "retrieved_ids": [
+        1,
+        2
+      ],
+      "eligible_quotes": [
+        "유한회사 고운물류의 사용료는 740,000원이다."
+      ],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "사용료_different_field_unpriced",
+      "source": "유한회사 고운물류의 사용료는 740,000원이며 계약금은 별도로 정한다.",
+      "question": "유한회사 고운물류의 사용료는 얼마인가요?",
+      "expected_quote": "유한회사 고운물류의 사용료는 740,000원이며 계약금은 별도로 정한다.",
+      "expected_ref_ids": [
+        1
+      ],
+      "required_review_ids": [],
+      "quote": "유한회사 고운물류의 사용료는 740,000원이며 계약금은 별도로 정한다.",
+      "ref_ids": [
+        1
+      ],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [
+        "유한회사 고운물류의 사용료는 740,000원이며 계약금은 별도로 정한다."
+      ],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "사용료_owners_inline",
+      "source": "유한회사 고운물류의 사용료는 740,000원이며 주식회사 새봄기술의 사용료는 980,000원이다.",
+      "question": "유한회사 고운물류의 사용료는 얼마인가요?",
+      "expected_quote": "유한회사 고운물류의 사용료는 740,000원이며 주식회사 새봄기술의 사용료는 980,000원이다.",
+      "expected_ref_ids": [
+        1
+      ],
+      "required_review_ids": [],
+      "quote": "유한회사 고운물류의 사용료는 740,000원이며 주식회사 새봄기술의 사용료는 980,000원이다.",
+      "ref_ids": [
+        1
+      ],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [
+        "유한회사 고운물류의 사용료는 740,000원이며 주식회사 새봄기술의 사용료는 980,000원이다."
+      ],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "사용료_quoted_field_question",
+      "source": "유한회사 고운물류의 사용료는 740,000원이다.",
+      "question": "유한회사 고운물류의 「사용료」 금액은 얼마인가요?",
+      "expected_quote": "유한회사 고운물류의 사용료는 740,000원이다.",
+      "expected_ref_ids": [
+        1
+      ],
+      "required_review_ids": [],
+      "quote": "유한회사 고운물류의 사용료는 740,000원이다.",
+      "ref_ids": [
+        1
+      ],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [
+        "유한회사 고운물류의 사용료는 740,000원이다."
+      ],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "사용료_field_payment",
+      "source": "유한회사 고운물류는 사용료로 740,000원을 납부한다.",
+      "question": "유한회사 고운물류의 사용료는 얼마인가요?",
+      "expected_quote": "유한회사 고운물류는 사용료로 740,000원을 납부한다.",
+      "expected_ref_ids": [
+        1
+      ],
+      "required_review_ids": [],
+      "quote": "유한회사 고운물류는 사용료로 740,000원을 납부한다.",
+      "ref_ids": [
+        1
+      ],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [
+        "유한회사 고운물류는 사용료로 740,000원을 납부한다."
+      ],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "사용료_reverse_payment",
+      "source": "유한회사 고운물류는 740,000원을 사용료로 납부한다.",
+      "question": "유한회사 고운물류의 사용료는 얼마인가요?",
+      "expected_quote": "유한회사 고운물류는 740,000원을 사용료로 납부한다.",
+      "expected_ref_ids": [
+        1
+      ],
+      "required_review_ids": [],
+      "quote": "유한회사 고운물류는 740,000원을 사용료로 납부한다.",
+      "ref_ids": [
+        1
+      ],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [
+        "유한회사 고운물류는 740,000원을 사용료로 납부한다."
+      ],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "사용료_only_other_owner",
+      "source": "주식회사 새봄기술의 사용료는 740,000원이다.",
+      "question": "유한회사 고운물류의 사용료는 얼마인가요?",
+      "expected_quote": "",
+      "expected_ref_ids": [],
+      "required_review_ids": [],
+      "quote": "",
+      "ref_ids": [],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "사용료_account_balance",
+      "source": "유한회사 고운물류의 사용료 검토 문서에는 계좌 잔액 740,000원이 기록되어 있다.",
+      "question": "유한회사 고운물류의 사용료는 얼마인가요?",
+      "expected_quote": "",
+      "expected_ref_ids": [],
+      "required_review_ids": [],
+      "quote": "",
+      "ref_ids": [],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "사용료_different_bound_fee",
+      "source": "유한회사 고운물류의 사용료는 별도로 정하며 계약금은 740,000원이다.",
+      "question": "유한회사 고운물류의 사용료는 얼마인가요?",
+      "expected_quote": "",
+      "expected_ref_ids": [],
+      "required_review_ids": [],
+      "quote": "",
+      "ref_ids": [
+        1
+      ],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "사용료_owner_missing",
+      "source": "사용료는 740,000원이다.",
+      "question": "유한회사 고운물류의 사용료는 얼마인가요?",
+      "expected_quote": "",
+      "expected_ref_ids": [],
+      "required_review_ids": [],
+      "quote": "",
+      "ref_ids": [],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "사용료_joint_unallocated",
+      "source": "유한회사 고운물류와 주식회사 새봄기술의 사용료는 합계 740,000원이다.",
+      "question": "유한회사 고운물류의 사용료는 얼마인가요?",
+      "expected_quote": "",
+      "expected_ref_ids": [],
+      "required_review_ids": [],
+      "quote": "",
+      "ref_ids": [],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "사용료_owned_conflict",
+      "source": "유한회사 고운물류의 사용료는 740,000원이다.\n유한회사 고운물류의 사용료는 980,000원이다.",
+      "question": "유한회사 고운물류의 사용료는 얼마인가요?",
+      "expected_quote": "",
+      "expected_ref_ids": [],
+      "required_review_ids": [
+        1,
+        2
+      ],
+      "quote": "",
+      "ref_ids": [
+        2,
+        1
+      ],
+      "retrieved_ids": [
+        2,
+        1
+      ],
+      "eligible_quotes": [],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "사용료_owned_condition",
+      "source": "유한회사 고운물류의 사용료는 740,000원이다.\n다만 폐업한 경우 유한회사 고운물류의 사용료 납부 의무는 면제된다.",
+      "question": "유한회사 고운물류의 사용료는 얼마인가요?",
+      "expected_quote": "",
+      "expected_ref_ids": [],
+      "required_review_ids": [
+        1,
+        2
+      ],
+      "quote": "",
+      "ref_ids": [
+        1,
+        2
+      ],
+      "retrieved_ids": [
+        1,
+        2
+      ],
+      "eligible_quotes": [],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "사용료_recipient_is_not_asserted_owner",
+      "source": "주식회사 새봄기술은 유한회사 고운물류에게 사용료 740,000원을 납부한다.",
+      "question": "유한회사 고운물류의 사용료는 얼마인가요?",
+      "expected_quote": "",
+      "expected_ref_ids": [],
+      "required_review_ids": [],
+      "quote": "",
+      "ref_ids": [],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "계약금_owned",
+      "source": "유한회사 고운물류의 계약금은 740,000원이다.",
+      "question": "유한회사 고운물류의 계약금은 얼마인가요?",
+      "expected_quote": "유한회사 고운물류의 계약금은 740,000원이다.",
+      "expected_ref_ids": [
+        1
+      ],
+      "required_review_ids": [],
+      "quote": "유한회사 고운물류의 계약금은 740,000원이다.",
+      "ref_ids": [
+        1
+      ],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [
+        "유한회사 고운물류의 계약금은 740,000원이다."
+      ],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "계약금_other_owner_value",
+      "source": "유한회사 고운물류의 계약금은 740,000원이다.\n주식회사 새봄기술의 계약금은 980,000원이다.",
+      "question": "유한회사 고운물류의 계약금은 얼마인가요?",
+      "expected_quote": "유한회사 고운물류의 계약금은 740,000원이다.",
+      "expected_ref_ids": [
+        1
+      ],
+      "required_review_ids": [],
+      "quote": "유한회사 고운물류의 계약금은 740,000원이다.",
+      "ref_ids": [
+        1
+      ],
+      "retrieved_ids": [
+        1,
+        2
+      ],
+      "eligible_quotes": [
+        "유한회사 고운물류의 계약금은 740,000원이다."
+      ],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "계약금_other_owner_condition",
+      "source": "유한회사 고운물류의 계약금은 740,000원이다.\n다만 폐업한 경우 주식회사 새봄기술의 계약금 납부 의무는 면제된다.",
+      "question": "유한회사 고운물류의 계약금은 얼마인가요?",
+      "expected_quote": "유한회사 고운물류의 계약금은 740,000원이다.",
+      "expected_ref_ids": [
+        1
+      ],
+      "required_review_ids": [],
+      "quote": "유한회사 고운물류의 계약금은 740,000원이다.",
+      "ref_ids": [
+        1
+      ],
+      "retrieved_ids": [
+        1,
+        2
+      ],
+      "eligible_quotes": [
+        "유한회사 고운물류의 계약금은 740,000원이다."
+      ],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "계약금_different_field_unpriced",
+      "source": "유한회사 고운물류의 계약금은 740,000원이며 임대료는 별도로 정한다.",
+      "question": "유한회사 고운물류의 계약금은 얼마인가요?",
+      "expected_quote": "유한회사 고운물류의 계약금은 740,000원이며 임대료는 별도로 정한다.",
+      "expected_ref_ids": [
+        1
+      ],
+      "required_review_ids": [],
+      "quote": "유한회사 고운물류의 계약금은 740,000원이며 임대료는 별도로 정한다.",
+      "ref_ids": [
+        1
+      ],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [
+        "유한회사 고운물류의 계약금은 740,000원이며 임대료는 별도로 정한다."
+      ],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "계약금_owners_inline",
+      "source": "유한회사 고운물류의 계약금은 740,000원이며 주식회사 새봄기술의 계약금은 980,000원이다.",
+      "question": "유한회사 고운물류의 계약금은 얼마인가요?",
+      "expected_quote": "유한회사 고운물류의 계약금은 740,000원이며 주식회사 새봄기술의 계약금은 980,000원이다.",
+      "expected_ref_ids": [
+        1
+      ],
+      "required_review_ids": [],
+      "quote": "유한회사 고운물류의 계약금은 740,000원이며 주식회사 새봄기술의 계약금은 980,000원이다.",
+      "ref_ids": [
+        1
+      ],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [
+        "유한회사 고운물류의 계약금은 740,000원이며 주식회사 새봄기술의 계약금은 980,000원이다."
+      ],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "계약금_quoted_field_question",
+      "source": "유한회사 고운물류의 계약금은 740,000원이다.",
+      "question": "유한회사 고운물류의 「계약금」 금액은 얼마인가요?",
+      "expected_quote": "유한회사 고운물류의 계약금은 740,000원이다.",
+      "expected_ref_ids": [
+        1
+      ],
+      "required_review_ids": [],
+      "quote": "유한회사 고운물류의 계약금은 740,000원이다.",
+      "ref_ids": [
+        1
+      ],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [
+        "유한회사 고운물류의 계약금은 740,000원이다."
+      ],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "계약금_field_payment",
+      "source": "유한회사 고운물류는 계약금으로 740,000원을 납부한다.",
+      "question": "유한회사 고운물류의 계약금은 얼마인가요?",
+      "expected_quote": "유한회사 고운물류는 계약금으로 740,000원을 납부한다.",
+      "expected_ref_ids": [
+        1
+      ],
+      "required_review_ids": [],
+      "quote": "유한회사 고운물류는 계약금으로 740,000원을 납부한다.",
+      "ref_ids": [
+        1
+      ],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [
+        "유한회사 고운물류는 계약금으로 740,000원을 납부한다."
+      ],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "계약금_reverse_payment",
+      "source": "유한회사 고운물류는 740,000원을 계약금으로 납부한다.",
+      "question": "유한회사 고운물류의 계약금은 얼마인가요?",
+      "expected_quote": "유한회사 고운물류는 740,000원을 계약금으로 납부한다.",
+      "expected_ref_ids": [
+        1
+      ],
+      "required_review_ids": [],
+      "quote": "유한회사 고운물류는 740,000원을 계약금으로 납부한다.",
+      "ref_ids": [
+        1
+      ],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [
+        "유한회사 고운물류는 740,000원을 계약금으로 납부한다."
+      ],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "계약금_only_other_owner",
+      "source": "주식회사 새봄기술의 계약금은 740,000원이다.",
+      "question": "유한회사 고운물류의 계약금은 얼마인가요?",
+      "expected_quote": "",
+      "expected_ref_ids": [],
+      "required_review_ids": [],
+      "quote": "",
+      "ref_ids": [],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "계약금_account_balance",
+      "source": "유한회사 고운물류의 계약금 검토 문서에는 계좌 잔액 740,000원이 기록되어 있다.",
+      "question": "유한회사 고운물류의 계약금은 얼마인가요?",
+      "expected_quote": "",
+      "expected_ref_ids": [],
+      "required_review_ids": [],
+      "quote": "",
+      "ref_ids": [],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "계약금_different_bound_fee",
+      "source": "유한회사 고운물류의 계약금은 별도로 정하며 임대료는 740,000원이다.",
+      "question": "유한회사 고운물류의 계약금은 얼마인가요?",
+      "expected_quote": "",
+      "expected_ref_ids": [],
+      "required_review_ids": [],
+      "quote": "",
+      "ref_ids": [
+        1
+      ],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "계약금_owner_missing",
+      "source": "계약금은 740,000원이다.",
+      "question": "유한회사 고운물류의 계약금은 얼마인가요?",
+      "expected_quote": "",
+      "expected_ref_ids": [],
+      "required_review_ids": [],
+      "quote": "",
+      "ref_ids": [],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "계약금_joint_unallocated",
+      "source": "유한회사 고운물류와 주식회사 새봄기술의 계약금은 합계 740,000원이다.",
+      "question": "유한회사 고운물류의 계약금은 얼마인가요?",
+      "expected_quote": "",
+      "expected_ref_ids": [],
+      "required_review_ids": [],
+      "quote": "",
+      "ref_ids": [],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "계약금_owned_conflict",
+      "source": "유한회사 고운물류의 계약금은 740,000원이다.\n유한회사 고운물류의 계약금은 980,000원이다.",
+      "question": "유한회사 고운물류의 계약금은 얼마인가요?",
+      "expected_quote": "",
+      "expected_ref_ids": [],
+      "required_review_ids": [
+        1,
+        2
+      ],
+      "quote": "",
+      "ref_ids": [
+        2,
+        1
+      ],
+      "retrieved_ids": [
+        2,
+        1
+      ],
+      "eligible_quotes": [],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "계약금_owned_condition",
+      "source": "유한회사 고운물류의 계약금은 740,000원이다.\n다만 폐업한 경우 유한회사 고운물류의 계약금 납부 의무는 면제된다.",
+      "question": "유한회사 고운물류의 계약금은 얼마인가요?",
+      "expected_quote": "",
+      "expected_ref_ids": [],
+      "required_review_ids": [
+        1,
+        2
+      ],
+      "quote": "",
+      "ref_ids": [
+        1,
+        2
+      ],
+      "retrieved_ids": [
+        1,
+        2
+      ],
+      "eligible_quotes": [],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "계약금_recipient_is_not_asserted_owner",
+      "source": "주식회사 새봄기술은 유한회사 고운물류에게 계약금 740,000원을 납부한다.",
+      "question": "유한회사 고운물류의 계약금은 얼마인가요?",
+      "expected_quote": "",
+      "expected_ref_ids": [],
+      "required_review_ids": [],
+      "quote": "",
+      "ref_ids": [],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [],
+      "correct": true,
+      "rule_correct": true
+    }
+  ]
+}

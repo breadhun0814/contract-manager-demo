@@ -1,0 +1,38 @@
+import json
+import os
+from pathlib import Path
+import subprocess
+import sys
+
+work=Path(__file__).resolve().parent
+repo=work/'contract-manager'
+logs=work/'amount-1126/integrations'
+logs.mkdir(parents=True, exist_ok=True)
+sys.path.insert(0,str(repo))
+from tests.runtime_metadata import source_metadata
+env=dict(os.environ,PYTHONUTF8='1',PYTHONIOENCODING='utf-8',
+         HF_HUB_OFFLINE='1',TRANSFORMERS_OFFLINE='1',HF_HUB_DISABLE_TELEMETRY='1',AI_ALLOW_OPENAI='0',
+         AI_LOCAL_MODEL=str(repo/'runs/models/qwen'),AI_LOCAL_EMBED_MODEL=str(repo/'runs/models/e5'),
+         AI_LOCAL_ADAPTER=str(repo/'evaluation/adapter-qwen-ko-v3'),AI_EXTRACTION_MODE='spans',AI_LOCAL_DEVICE='cpu',
+         OMP_NUM_THREADS='4',MKL_NUM_THREADS='4',TEST_REAL_ANALYSIS='1',
+         TEST_BROWSER_PATH=r'C:/Program Files/Google/Chrome/Application/chrome.exe',
+         OCR_TESSERACT=str(work/'ocr-env/Library/bin/tesseract.exe'),
+         OCR_TESSDATA=str(work/'ocr-env/share/tessdata'),OCR_LANGUAGES='kor+eng',
+         TEST_OCR_PDF=str(work/'continuation-1125/browser-ocr.pdf'),
+         TEST_OCR_MULTIPAGE_PDF=str(work/'continuation-1125/ocr-baseline.pdf'))
+python=r'C:/Users/Student/Documents/Codex/work/cm1124/Scripts/python.exe'
+report={'synthetic':True,**source_metadata(__file__),'passed':False,'stages':{}}
+for name,args in [('browser',[python,'tests/run_browser.py']),
+                  ('restore',[python,'-m','tests.restore_rehearsal','--real-model']),
+                  ('amount-lifecycle',[python,'-m','tests.amount_evidence_rehearsal','--cycles','5','--output',str(logs/'amount-lifecycle.json')])]:
+    with (logs/(name+'.log')).open('w',encoding='utf-8') as stream:
+        completed=subprocess.run(args,cwd=repo,env=env,stdout=stream,stderr=subprocess.STDOUT,timeout=600,
+                                 creationflags=subprocess.CREATE_NO_WINDOW)
+    report['stages'][name]={'returncode':completed.returncode}
+    (logs/'integrations.json').write_text(json.dumps(report,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
+    if completed.returncode:
+        raise SystemExit(completed.returncode)
+    print(name+': passed',flush=True)
+report['passed']=True
+(logs/'integrations.json').write_text(json.dumps(report,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
+print('All actual-model/OCR integrations completed.',flush=True)

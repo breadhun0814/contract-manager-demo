@@ -1,0 +1,57 @@
+{
+  "date": "2026-11-26",
+  "synthetic": true,
+  "github_uploaded": false,
+  "app_commit": "c52a1eac68b247b9e7371e9af0f1d2df5e8d7515",
+  "execution_checkpoint": "67b9e9a2a98abee1af3985bc24c978d3f31d56b9",
+  "source_worktree_dirty": false,
+  "runtime_files_sha256_lf": {
+    "api.py": "ea64ecc8921910b7d32efefb53214692be7f0f0ebedc450b749dc5e49b575380",
+    "ai_routes.py": "dd8b0948d18986adc49ccf36cfd21c3cbf6cc47c8253335420b4541d3a6b2330",
+    "modeling.py": "ea7517bf2625d62ab8aaf8f0ba60369b74a0199c4e300e160ab34ecd869a3457",
+    "documents.py": "c6687223984ec497933b056d18852fd5f5d7b265c54433a8d783b5fd7e7ab26b",
+    "ocr.py": "14a97cf888575f1101c99b945abe64533353915806790de1c4b11d4fa35e7d0f",
+    "ocr_reviews.py": "563baa61e5a185c07d070d64f02bb9e2b3c758831fecd60535dbdca238564104",
+    "store.py": "a6b2b835e0425fadd5e22e972ded6c8a89fecfe8e0a21453413e5d8804c6a169",
+    "manage.py": "ec5d3ab6f8b72778420749f276c3ef7dabfa469a54e590e673acbe05b3eed692",
+    "clause_links.py": "e7f741b645fae153fa6c4ffdadbcdf89c6535ef70d1fcec7398756c51a4d1c63",
+    "evidence.py": "08692d55ee158a9a0263a47285878e61b46d7141c8fc12e73c290f3e92eab200",
+    "ml.py": "2355a0e69bbd805f6fd6dfe608bdec39ba584a6224406a3803c134b080cc32f3",
+    "deadlines.py": "7f98011440e483fd4d25e0eca4880ee1ca18e6fc4d5674fead0a90d7a50431d0",
+    "calendar_export.py": "4178b6044fd3d0abf6fe88bacd7d61b3998b3e4353c6e7acce807ffe5e69e991",
+    "security.py": "7dc572de85779a8f43dcb2bef167cec3ce3dd7000cb20bec280179bfb0fbc6d8",
+    "sqlite_snapshot.py": "7177950d83ac6701c990fe0ba55244fcfe5da53eb5d56afbcc323e5a15317a7c"
+  },
+  "helper_sha256": "d652c7f2a4bc6634e6c29fd5089bdeeec23431eaeb80c1d35907aad80fbd15d1",
+  "sqlite": {
+    "discovered": 314,
+    "passed": 312,
+    "skipped_postgres_only": 2
+  },
+  "postgres": {
+    "synthetic": true,
+    "server": "postgres (PostgreSQL) 17.12",
+    "authentication": "scram-sha-256",
+    "host": "127.0.0.1",
+    "tests": 314,
+    "returncode": 0,
+    "server_stopped": true,
+    "real_ocr_enabled": true
+  },
+  "build_passed": true,
+  "ui_repeated_in_this_core_stage": false,
+  "ui_execution_checkpoint": "5c85fa5",
+  "ui_flows_on_identical_runtime": 36,
+  "fresh_core_check_is_separate": "c52a1ea archive;313 tests with5 environment-only skips",
+  "limitations": [
+    "Synthetic checks, not independent enterprise or OCR accuracy.",
+    "Other physical PC and new ML installation remain unverified."
+  ],
+  "artifacts_sha256": {
+    "build.log": "cb6c0a79d2b7252d43a2e2c07afb76a710871986ca299e49609c9a650deb6a0a",
+    "postgres-driver.log": "1166433e19d0e7b0d30d8d7296606d40bc370d5317f09a177d6c92e46df2cecc",
+    "postgres.json": "be16be8074d42e8af4ea0365a0aa48f485bc44f51f996b476e3c384bb77c603a",
+    "source.json": "698229560d7ccd4e7ce050c6e7db955e4b5dd9c081621dabed646e9b5999e6cd",
+    "sqlite.log": "e9620b121cc836c0e0a5163cc2f6556024e6732e7d1605d8e130f950f7c24fd7"
+  }
+}

@@ -1,0 +1,750 @@
+{
+  "synthetic": true,
+  "splits": {
+    "train": 120,
+    "validation": 18
+  },
+  "model": "../../work/qwen15",
+  "adapter": "../../work/qwen15-ko-adapter",
+  "prompt": "extract-ko-spans-v2",
+  "device": "cuda",
+  "dataset": "ko-2026-11-v2",
+  "split": "validation",
+  "embedding_path": null,
+  "model_revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+  "max_new_tokens": 384,
+  "gpu": "NVIDIA GeForce RTX 4060",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "python": "3.12.14",
+  "torch": "2.9.1+cu128",
+  "split_sha256": "4c8693365ede99972f1a743831b2d22001637ac532dbd58f9d872ff25c4c2810",
+  "deadline_gold_rule_accuracy": 1.0,
+  "extraction": {
+    "base": {
+      "metrics": {
+        "party": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 12,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "action": {
+          "tp": 0,
+          "fp": 2,
+          "fn": 12,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "condition": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 6,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "deadline_text": {
+          "tp": 2,
+          "fp": 0,
+          "fn": 10,
+          "precision": 1.0,
+          "recall": 0.16666666666666666,
+          "f1": 0.2857142857142857
+        },
+        "obligation": {
+          "tp": 0,
+          "fp": 2,
+          "fn": 12,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "evidence": {
+          "tp": 2,
+          "fp": 0,
+          "fn": 10,
+          "precision": 1.0,
+          "recall": 0.16666666666666666,
+          "f1": 0.2857142857142857
+        },
+        "defer": {
+          "tp": 0,
+          "fp": 2,
+          "fn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        }
+      },
+      "valid_rate": 0.1111111111111111,
+      "exact_case_accuracy": 0.0,
+      "median_seconds": 2.318,
+      "failures": [
+        {
+          "contract": "ko-2026-11-v2/inverted-date/00",
+          "kind": "invalid JSON/schema/evidence",
+          "expected": [
+            {
+              "party": "가상 조사자",
+              "action": "요약 문서를 인계한다",
+              "condition": "",
+              "deadline_text": "2039년 3월 11일 오전",
+              "refs": [
+                {
+                  "id": 1,
+                  "quote": "인계 처리 시점은 2039년 3월 11일 오전으로 하고, 가상 조사자 측에서 요약 문서를 인계한다."
+                }
+              ]
+            }
+          ],
+          "actual": []
+        },
+        {
+          "contract": "ko-2026-11-v2/termination-negotiated/00",
+          "kind": "invalid JSON/schema/evidence",
+          "expected": [
+            {
+              "party": "가상 조사자",
+              "action": "위임 철회서를 제출한다",
+              "condition": "계약 종료 시",
+              "deadline_text": "별도 협의",
+              "refs": [
+                {
+                  "id": 1,
+                  "quote": "계약 종료 시 가상 조사자에서 위임 철회서를 제출한다. 제출일은 별도 협의한다."
+                }
+              ]
+            }
+          ],
+          "actual": []
+        },
+        {
+          "contract": "ko-2026-11-v2/classification-policy/00",
+          "kind": "invalid JSON/schema/evidence",
+          "expected": [],
+          "actual": []
+        },
+        {
+          "contract": "ko-2026-11-v2/inverted-date/01",
+          "kind": "mismatch",
+          "expected": [
+            {
+              "party": "가상 기록실",
+              "action": "복구 결과를 인계한다",
+              "condition": "",
+              "deadline_text": "2039년 4월 12일 오전",
+              "refs": [
+                {
+                  "id": 1,
+                  "quote": "인계 처리 시점은 2039년 4월 12일 오전으로 하고, 가상 기록실 측에서 복구 결과를 인계한다."
+                }
+              ]
+            }
+          ],
+          "actual": [
+            {
+              "party": "",
+              "action": "인계 처리",
+              "condition": "",
+              "deadline_text": "2039년 4월 12일 오전",
+              "refs": [
+                {
+                  "id": 1,
+                  "quote": "인계 처리 시점은 2039년 4월 12일 오전으로 하고, 가상 기록실 측에서 복구 결과를 인계한다."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "contract": "ko-2026-11-v2/termination-negotiated/01",
+          "kind": "invalid JSON/schema/evidence",
+          "expected": [
+            {
+              "party": "가상 기록실",
+              "action": "위임 철회서를 제출한다",
+              "condition": "계약 종료 시",
+              "deadline_text": "별도 협의",
+              "refs": [
+                {
+                  "id": 1,
+                  "quote": "계약 종료 시 가상 기록실에서 위임 철회서를 제출한다. 제출일은 별도 협의한다."
+                }
+              ]
+            }
+          ],
+          "actual": []
+        },
+        {
+          "contract": "ko-2026-11-v2/classification-policy/01",
+          "kind": "invalid JSON/schema/evidence",
+          "expected": [],
+          "actual": []
+        },
+        {
+          "contract": "ko-2026-11-v2/inverted-date/02",
+          "kind": "invalid JSON/schema/evidence",
+          "expected": [
+            {
+              "party": "가상 설계처",
+              "action": "재설계 내역를 인계한다",
+              "condition": "",
+              "deadline_text": "2039년 5월 13일 오전",
+              "refs": [
+                {
+                  "id": 1,
+                  "quote": "인계 처리 시점은 2039년 5월 13일 오전으로 하고, 가상 설계처 측에서 재설계 내역를 인계한다."
+                }
+              ]
+            }
+          ],
+          "actual": []
+        },
+        {
+          "contract": "ko-2026-11-v2/termination-negotiated/02",
+          "kind": "invalid JSON/schema/evidence",
+          "expected": [
+            {
+              "party": "가상 설계처",
+              "action": "위임 철회서를 제출한다",
+              "condition": "계약 종료 시",
+              "deadline_text": "별도 협의",
+              "refs": [
+                {
+                  "id": 1,
+                  "quote": "계약 종료 시 가상 설계처에서 위임 철회서를 제출한다. 제출일은 별도 협의한다."
+                }
+              ]
+            }
+          ],
+          "actual": []
+        },
+        {
+          "contract": "ko-2026-11-v2/classification-policy/02",
+          "kind": "invalid JSON/schema/evidence",
+          "expected": [],
+          "actual": []
+        },
+        {
+          "contract": "ko-2026-11-v2/inverted-date/03",
+          "kind": "invalid JSON/schema/evidence",
+          "expected": [
+            {
+              "party": "가상 경비업체",
+              "action": "현장 일지를 인계한다",
+              "condition": "",
+              "deadline_text": "2039년 6월 14일 오전",
+              "refs": [
+                {
+                  "id": 1,
+                  "quote": "인계 처리 시점은 2039년 6월 14일 오전으로 하고, 가상 경비업체 측에서 현장 일지를 인계한다."
+                }
+              ]
+            }
+          ],
+          "actual": []
+        },
+        {
+          "contract": "ko-2026-11-v2/termination-negotiated/03",
+          "kind": "invalid JSON/schema/evidence",
+          "expected": [
+            {
+              "party": "가상 경비업체",
+              "action": "위임 철회서를 제출한다",
+              "condition": "계약 종료 시",
+              "deadline_text": "별도 협의",
+              "refs": [
+                {
+                  "id": 1,
+                  "quote": "계약 종료 시 가상 경비업체에서 위임 철회서를 제출한다. 제출일은 별도 협의한다."
+                }
+              ]
+            }
+          ],
+          "actual": []
+        },
+        {
+          "contract": "ko-2026-11-v2/classification-policy/03",
+          "kind": "invalid JSON/schema/evidence",
+          "expected": [],
+          "actual": []
+        },
+        {
+          "contract": "ko-2026-11-v2/inverted-date/04",
+          "kind": "invalid JSON/schema/evidence",
+          "expected": [
+            {
+              "party": "가상 전산실",
+              "action": "작업 현황를 인계한다",
+              "condition": "",
+              "deadline_text": "2039년 7월 15일 오전",
+              "refs": [
+                {
+                  "id": 1,
+                  "quote": "인계 처리 시점은 2039년 7월 15일 오전으로 하고, 가상 전산실 측에서 작업 현황를 인계한다."
+                }
+              ]
+            }
+          ],
+          "actual": []
+        },
+        {
+          "contract": "ko-2026-11-v2/termination-negotiated/04",
+          "kind": "invalid JSON/schema/evidence",
+          "expected": [
+            {
+              "party": "가상 전산실",
+              "action": "위임 철회서를 제출한다",
+              "condition": "계약 종료 시",
+              "deadline_text": "별도 협의",
+              "refs": [
+                {
+                  "id": 1,
+                  "quote": "계약 종료 시 가상 전산실에서 위임 철회서를 제출한다. 제출일은 별도 협의한다."
+                }
+              ]
+            }
+          ],
+          "actual": []
+        },
+        {
+          "contract": "ko-2026-11-v2/classification-policy/04",
+          "kind": "invalid JSON/schema/evidence",
+          "expected": [],
+          "actual": []
+        },
+        {
+          "contract": "ko-2026-11-v2/inverted-date/05",
+          "kind": "mismatch",
+          "expected": [
+            {
+              "party": "가상 안전업체",
+              "action": "보호구 명세를 인계한다",
+              "condition": "",
+              "deadline_text": "2039년 8월 16일 오전",
+              "refs": [
+                {
+                  "id": 1,
+                  "quote": "인계 처리 시점은 2039년 8월 16일 오전으로 하고, 가상 안전업체 측에서 보호구 명세를 인계한다."
+                }
+              ]
+            }
+          ],
+          "actual": [
+            {
+              "party": "",
+              "action": "보관",
+              "condition": "",
+              "deadline_text": "2039년 8월 16일 오전",
+              "refs": [
+                {
+                  "id": 1,
+                  "quote": "인계 처리 시점은 2039년 8월 16일 오전으로 하고, 가상 안전업체 측에서 보호구 명세를 인계한다."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "contract": "ko-2026-11-v2/termination-negotiated/05",
+          "kind": "invalid JSON/schema/evidence",
+          "expected": [
+            {
+              "party": "가상 안전업체",
+              "action": "위임 철회서를 제출한다",
+              "condition": "계약 종료 시",
+              "deadline_text": "별도 협의",
+              "refs": [
+                {
+                  "id": 1,
+                  "quote": "계약 종료 시 가상 안전업체에서 위임 철회서를 제출한다. 제출일은 별도 협의한다."
+                }
+              ]
+            }
+          ],
+          "actual": []
+        },
+        {
+          "contract": "ko-2026-11-v2/classification-policy/05",
+          "kind": "invalid JSON/schema/evidence",
+          "expected": [],
+          "actual": []
+        }
+      ]
+    },
+    "lora": {
+      "metrics": {
+        "party": {
+          "tp": 6,
+          "fp": 0,
+          "fn": 6,
+          "precision": 1.0,
+          "recall": 0.5,
+          "f1": 0.6666666666666666
+        },
+        "action": {
+          "tp": 6,
+          "fp": 0,
+          "fn": 6,
+          "precision": 1.0,
+          "recall": 0.5,
+          "f1": 0.6666666666666666
+        },
+        "condition": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 6,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "deadline_text": {
+          "tp": 0,
+          "fp": 6,
+          "fn": 12,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "obligation": {
+          "tp": 6,
+          "fp": 0,
+          "fn": 6,
+          "precision": 1.0,
+          "recall": 0.5,
+          "f1": 0.6666666666666666
+        },
+        "evidence": {
+          "tp": 6,
+          "fp": 0,
+          "fn": 6,
+          "precision": 1.0,
+          "recall": 0.5,
+          "f1": 0.6666666666666666
+        },
+        "defer": {
+          "tp": 0,
+          "fp": 3,
+          "fn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        }
+      },
+      "valid_rate": 0.6666666666666666,
+      "exact_case_accuracy": 0.33333333333333337,
+      "median_seconds": 4.684,
+      "failures": [
+        {
+          "contract": "ko-2026-11-v2/inverted-date/00",
+          "kind": "mismatch",
+          "expected": [
+            {
+              "party": "가상 조사자",
+              "action": "요약 문서를 인계한다",
+              "condition": "",
+              "deadline_text": "2039년 3월 11일 오전",
+              "refs": [
+                {
+                  "id": 1,
+                  "quote": "인계 처리 시점은 2039년 3월 11일 오전으로 하고, 가상 조사자 측에서 요약 문서를 인계한다."
+                }
+              ]
+            }
+          ],
+          "actual": [
+            {
+              "party": "가상 조사자",
+              "action": "요약 문서를 인계한다",
+              "condition": "",
+              "deadline_text": "인계 처리 시점은 2039년 3월 11일 오전으로 한다",
+              "refs": [
+                {
+                  "id": 1,
+                  "quote": "인계 처리 시점은 2039년 3월 11일 오전으로 하고, 가상 조사자 측에서 요약 문서를 인계한다."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "contract": "ko-2026-11-v2/termination-negotiated/00",
+          "kind": "mismatch",
+          "expected": [
+            {
+              "party": "가상 조사자",
+              "action": "위임 철회서를 제출한다",
+              "condition": "계약 종료 시",
+              "deadline_text": "별도 협의",
+              "refs": [
+                {
+                  "id": 1,
+                  "quote": "계약 종료 시 가상 조사자에서 위임 철회서를 제출한다. 제출일은 별도 협의한다."
+                }
+              ]
+            }
+          ],
+          "actual": [
+            {
+              "party": "가상 조사자",
+              "action": "위임 철회서를 제출한다",
+              "condition": "",
+              "deadline_text": "제출일은 별도 협의한다",
+              "refs": [
+                {
+                  "id": 1,
+                  "quote": "계약 종료 시 가상 조사자에서 위임 철회서를 제출한다. 제출일은 별도 협의한다."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "contract": "ko-2026-11-v2/inverted-date/01",
+          "kind": "mismatch",
+          "expected": [
+            {
+              "party": "가상 기록실",
+              "action": "복구 결과를 인계한다",
+              "condition": "",
+              "deadline_text": "2039년 4월 12일 오전",
+              "refs": [
+                {
+                  "id": 1,
+                  "quote": "인계 처리 시점은 2039년 4월 12일 오전으로 하고, 가상 기록실 측에서 복구 결과를 인계한다."
+                }
+              ]
+            }
+          ],
+          "actual": [
+            {
+              "party": "가상 기록실",
+              "action": "복구 결과를 인계한다",
+              "condition": "",
+              "deadline_text": "인계 처리 시점은 2039년 4월 12일 오전으로 한다",
+              "refs": [
+                {
+                  "id": 1,
+                  "quote": "인계 처리 시점은 2039년 4월 12일 오전으로 하고, 가상 기록실 측에서 복구 결과를 인계한다."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "contract": "ko-2026-11-v2/termination-negotiated/01",
+          "kind": "invalid JSON/schema/evidence",
+          "expected": [
+            {
+              "party": "가상 기록실",
+              "action": "위임 철회서를 제출한다",
+              "condition": "계약 종료 시",
+              "deadline_text": "별도 협의",
+              "refs": [
+                {
+                  "id": 1,
+                  "quote": "계약 종료 시 가상 기록실에서 위임 철회서를 제출한다. 제출일은 별도 협의한다."
+                }
+              ]
+            }
+          ],
+          "actual": []
+        },
+        {
+          "contract": "ko-2026-11-v2/inverted-date/02",
+          "kind": "invalid JSON/schema/evidence",
+          "expected": [
+            {
+              "party": "가상 설계처",
+              "action": "재설계 내역를 인계한다",
+              "condition": "",
+              "deadline_text": "2039년 5월 13일 오전",
+              "refs": [
+                {
+                  "id": 1,
+                  "quote": "인계 처리 시점은 2039년 5월 13일 오전으로 하고, 가상 설계처 측에서 재설계 내역를 인계한다."
+                }
+              ]
+            }
+          ],
+          "actual": []
+        },
+        {
+          "contract": "ko-2026-11-v2/termination-negotiated/02",
+          "kind": "mismatch",
+          "expected": [
+            {
+              "party": "가상 설계처",
+              "action": "위임 철회서를 제출한다",
+              "condition": "계약 종료 시",
+              "deadline_text": "별도 협의",
+              "refs": [
+                {
+                  "id": 1,
+                  "quote": "계약 종료 시 가상 설계처에서 위임 철회서를 제출한다. 제출일은 별도 협의한다."
+                }
+              ]
+            }
+          ],
+          "actual": [
+            {
+              "party": "가상 설계처",
+              "action": "위임 철회서를 제출한다",
+              "condition": "",
+              "deadline_text": "제출일은 별도 협의한다",
+              "refs": [
+                {
+                  "id": 1,
+                  "quote": "계약 종료 시 가상 설계처에서 위임 철회서를 제출한다. 제출일은 별도 협의한다."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "contract": "ko-2026-11-v2/inverted-date/03",
+          "kind": "mismatch",
+          "expected": [
+            {
+              "party": "가상 경비업체",
+              "action": "현장 일지를 인계한다",
+              "condition": "",
+              "deadline_text": "2039년 6월 14일 오전",
+              "refs": [
+                {
+                  "id": 1,
+                  "quote": "인계 처리 시점은 2039년 6월 14일 오전으로 하고, 가상 경비업체 측에서 현장 일지를 인계한다."
+                }
+              ]
+            }
+          ],
+          "actual": [
+            {
+              "party": "가상 경비업체",
+              "action": "현장 일지를 인계한다",
+              "condition": "",
+              "deadline_text": "인계 처리 시점은 2039년 6월 14일 오전으로 하고",
+              "refs": [
+                {
+                  "id": 1,
+                  "quote": "인계 처리 시점은 2039년 6월 14일 오전으로 하고, 가상 경비업체 측에서 현장 일지를 인계한다."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "contract": "ko-2026-11-v2/termination-negotiated/03",
+          "kind": "invalid JSON/schema/evidence",
+          "expected": [
+            {
+              "party": "가상 경비업체",
+              "action": "위임 철회서를 제출한다",
+              "condition": "계약 종료 시",
+              "deadline_text": "별도 협의",
+              "refs": [
+                {
+                  "id": 1,
+                  "quote": "계약 종료 시 가상 경비업체에서 위임 철회서를 제출한다. 제출일은 별도 협의한다."
+                }
+              ]
+            }
+          ],
+          "actual": []
+        },
+        {
+          "contract": "ko-2026-11-v2/inverted-date/04",
+          "kind": "invalid JSON/schema/evidence",
+          "expected": [
+            {
+              "party": "가상 전산실",
+              "action": "작업 현황를 인계한다",
+              "condition": "",
+              "deadline_text": "2039년 7월 15일 오전",
+              "refs": [
+                {
+                  "id": 1,
+                  "quote": "인계 처리 시점은 2039년 7월 15일 오전으로 하고, 가상 전산실 측에서 작업 현황를 인계한다."
+                }
+              ]
+            }
+          ],
+          "actual": []
+        },
+        {
+          "contract": "ko-2026-11-v2/termination-negotiated/04",
+          "kind": "mismatch",
+          "expected": [
+            {
+              "party": "가상 전산실",
+              "action": "위임 철회서를 제출한다",
+              "condition": "계약 종료 시",
+              "deadline_text": "별도 협의",
+              "refs": [
+                {
+                  "id": 1,
+                  "quote": "계약 종료 시 가상 전산실에서 위임 철회서를 제출한다. 제출일은 별도 협의한다."
+                }
+              ]
+            }
+          ],
+          "actual": [
+            {
+              "party": "가상 전산실",
+              "action": "위임 철회서를 제출한다",
+              "condition": "",
+              "deadline_text": "제출일은 별도 협의한다",
+              "refs": [
+                {
+                  "id": 1,
+                  "quote": "계약 종료 시 가상 전산실에서 위임 철회서를 제출한다. 제출일은 별도 협의한다."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "contract": "ko-2026-11-v2/inverted-date/05",
+          "kind": "invalid JSON/schema/evidence",
+          "expected": [
+            {
+              "party": "가상 안전업체",
+              "action": "보호구 명세를 인계한다",
+              "condition": "",
+              "deadline_text": "2039년 8월 16일 오전",
+              "refs": [
+                {
+                  "id": 1,
+                  "quote": "인계 처리 시점은 2039년 8월 16일 오전으로 하고, 가상 안전업체 측에서 보호구 명세를 인계한다."
+                }
+              ]
+            }
+          ],
+          "actual": []
+        },
+        {
+          "contract": "ko-2026-11-v2/termination-negotiated/05",
+          "kind": "invalid JSON/schema/evidence",
+          "expected": [
+            {
+              "party": "가상 안전업체",
+              "action": "위임 철회서를 제출한다",
+              "condition": "계약 종료 시",
+              "deadline_text": "별도 협의",
+              "refs": [
+                {
+                  "id": 1,
+                  "quote": "계약 종료 시 가상 안전업체에서 위임 철회서를 제출한다. 제출일은 별도 협의한다."
+                }
+              ]
+            }
+          ],
+          "actual": []
+        }
+      ]
+    }
+  }
+}

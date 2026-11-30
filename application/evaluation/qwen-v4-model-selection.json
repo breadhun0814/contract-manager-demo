@@ -1,0 +1,35 @@
+{
+  "synthetic": true,
+  "dataset": "ko-2026-11-v4",
+  "split": "validation",
+  "examples": 60,
+  "criterion": {
+    "deadline_text": 0.4,
+    "condition": 0.3,
+    "obligation": 0.2,
+    "evidence": 0.1
+  },
+  "adapters": {
+    "qwen_v3": {
+      "f1": {
+        "deadline_text": 0.4878048780487805,
+        "condition": 0.15384615384615385,
+        "obligation": 0.6097560975609756,
+        "evidence": 0.975609756097561
+      },
+      "score": 0.46078799249530955,
+      "report": "qwen-v3-on-v4-validation.json"
+    },
+    "qwen_v4": {
+      "f1": {
+        "deadline_text": 0.5128205128205128,
+        "condition": 0.08695652173913043,
+        "obligation": 0.6410256410256411,
+        "evidence": 0.9230769230769231
+      },
+      "score": 0.4517279821627648,
+      "report": "qwen-v4-validation.json"
+    }
+  },
+  "selected_for_new_holdout": "qwen_v3"
+}

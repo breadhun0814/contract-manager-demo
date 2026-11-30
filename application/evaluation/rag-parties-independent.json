@@ -1,0 +1,1662 @@
+{
+  "synthetic": true,
+  "n": 16,
+  "model": "../../work/qwen",
+  "adapter": "evaluation/adapter-qwen-ko-v3",
+  "embedding": "../../work/e5",
+  "device": "cuda",
+  "torch": "2.9.1+cu128",
+  "suite": "parties",
+  "corpus_sha256": "be939900b769999f3a6ef9214a5a3fbd6fb401d77189b017bd0d17e12ee78b62",
+  "retrieval": {
+    "keyword": {
+      "queries": 8,
+      "recall_at_4": 1.0,
+      "mrr_at_4": 0.9375,
+      "median_retrieval_seconds": 0.0
+    },
+    "e5_hybrid": {
+      "queries": 8,
+      "recall_at_4": 1.0,
+      "mrr_at_4": 1.0,
+      "median_retrieval_seconds": 0.059
+    }
+  },
+  "results": {
+    "base_json_no_context": {
+      "n": 16,
+      "answer_accuracy": 0,
+      "positive_accuracy": 0,
+      "no_answer_accuracy": 0,
+      "invalid_results": 16,
+      "positive_gold_in_choices": 0,
+      "median_generation_seconds": 1.02905,
+      "cases": [
+        {
+          "case": "flood-report",
+          "question": "재난 대응팀이 침수 조사표를 전달하는 기한은?",
+          "expected_quote": "2090-01-08까지",
+          "expected_ids": [
+            1
+          ],
+          "found": [],
+          "quote": null,
+          "valid": false,
+          "correct": false,
+          "retrieved": [],
+          "gold_in_choices": false,
+          "retrieval_seconds": 0,
+          "generation_seconds": 3.0152
+        },
+        {
+          "case": "tenant-competing",
+          "question": "임차인이 창고 출입증을 회수하는 기한은?",
+          "expected_quote": "2090-02-21까지",
+          "expected_ids": [
+            3
+          ],
+          "found": [],
+          "quote": null,
+          "valid": false,
+          "correct": false,
+          "retrieved": [],
+          "gold_in_choices": false,
+          "retrieval_seconds": 0,
+          "generation_seconds": 1.0296
+        },
+        {
+          "case": "quoted-contract-party",
+          "question": "‘을’이 케이블 목록을 등록하는 날짜는?",
+          "expected_quote": "2090-03-18까지",
+          "expected_ids": [
+            4
+          ],
+          "found": [],
+          "quote": null,
+          "valid": false,
+          "correct": false,
+          "retrieved": [],
+          "gold_in_choices": false,
+          "retrieval_seconds": 0,
+          "generation_seconds": 1.1342
+        },
+        {
+          "case": "appointed-manager",
+          "question": "차량 책임자가 사고 기록을 발송하는 기한은?",
+          "expected_quote": "2090-04-22까지",
+          "expected_ids": [
+            5
+          ],
+          "found": [],
+          "quote": null,
+          "valid": false,
+          "correct": false,
+          "retrieved": [],
+          "gold_in_choices": false,
+          "retrieval_seconds": 0,
+          "generation_seconds": 0.9056
+        },
+        {
+          "case": "legal-representative",
+          "question": "수탁자가 위탁 설비를 인도하는 기한은?",
+          "expected_quote": "6영업일 이내",
+          "expected_ids": [
+            5
+          ],
+          "found": [],
+          "quote": null,
+          "valid": false,
+          "correct": false,
+          "retrieved": [],
+          "gold_in_choices": false,
+          "retrieval_seconds": 0,
+          "generation_seconds": 0.7249
+        },
+        {
+          "case": "enrollment-queue",
+          "question": "수강증 스티커를 교체하는 정기 날짜는?",
+          "expected_quote": "매월 16일까지",
+          "expected_ids": [
+            1
+          ],
+          "found": [],
+          "quote": null,
+          "valid": false,
+          "correct": false,
+          "retrieved": [],
+          "gold_in_choices": false,
+          "retrieval_seconds": 0,
+          "generation_seconds": 1.2028
+        },
+        {
+          "case": "manual-check",
+          "question": "전력 반입 장부의 점검 기한은?",
+          "expected_quote": "다음 영업일까지",
+          "expected_ids": [
+            2
+          ],
+          "found": [],
+          "quote": null,
+          "valid": false,
+          "correct": false,
+          "retrieved": [],
+          "gold_in_choices": false,
+          "retrieval_seconds": 0,
+          "generation_seconds": 0.8131
+        },
+        {
+          "case": "physical-label",
+          "question": "경고 표지를 출력하는 기한은?",
+          "expected_quote": "2090-09-14까지",
+          "expected_ids": [
+            3
+          ],
+          "found": [],
+          "quote": null,
+          "valid": false,
+          "correct": false,
+          "retrieved": [],
+          "gold_in_choices": false,
+          "retrieval_seconds": 0,
+          "generation_seconds": 7.7452
+        },
+        {
+          "case": "wrong-contractor",
+          "question": "공급자가 주름관 도면을 제출하는 기한은?",
+          "expected_quote": "",
+          "expected_ids": [],
+          "found": [],
+          "quote": null,
+          "valid": false,
+          "correct": false,
+          "retrieved": [],
+          "gold_in_choices": null,
+          "retrieval_seconds": 0,
+          "generation_seconds": 0.8538
+        },
+        {
+          "case": "conflict-same-actor",
+          "question": "감사 책임자가 검사 노트를 등록하는 기한은?",
+          "expected_quote": "",
+          "expected_ids": [],
+          "found": [],
+          "quote": null,
+          "valid": false,
+          "correct": false,
+          "retrieved": [],
+          "gold_in_choices": null,
+          "retrieval_seconds": 0,
+          "generation_seconds": 1.0285
+        },
+        {
+          "case": "another-team",
+          "question": "치수검사팀이 줄자 목록을 수정하는 기한은?",
+          "expected_quote": "",
+          "expected_ids": [],
+          "found": [],
+          "quote": null,
+          "valid": false,
+          "correct": false,
+          "retrieved": [],
+          "gold_in_choices": null,
+          "retrieval_seconds": 0,
+          "generation_seconds": 1.194
+        },
+        {
+          "case": "conditional-exemption",
+          "question": "면제받은 분기의 영업 수량표 제출 기한은?",
+          "expected_quote": "",
+          "expected_ids": [],
+          "found": [],
+          "quote": null,
+          "valid": false,
+          "correct": false,
+          "retrieved": [],
+          "gold_in_choices": null,
+          "retrieval_seconds": 0,
+          "generation_seconds": 1.0422
+        },
+        {
+          "case": "direct-exclusion",
+          "question": "제외된 대상의 포장 이력 제출 기한은?",
+          "expected_quote": "",
+          "expected_ids": [],
+          "found": [],
+          "quote": null,
+          "valid": false,
+          "correct": false,
+          "retrieved": [],
+          "gold_in_choices": null,
+          "retrieval_seconds": 0,
+          "generation_seconds": 0.9478
+        },
+        {
+          "case": "multiple-actors",
+          "question": "구매자가 또는 공급자가 봉인 장치를 전달하는 기한은?",
+          "expected_quote": "",
+          "expected_ids": [],
+          "found": [],
+          "quote": null,
+          "valid": false,
+          "correct": false,
+          "retrieved": [],
+          "gold_in_choices": null,
+          "retrieval_seconds": 0,
+          "generation_seconds": 1.2386
+        },
+        {
+          "case": "calendar-no-trigger",
+          "question": "품질위원회가 출고 조서 사본을 제출하는 실제 날짜는?",
+          "expected_quote": "",
+          "expected_ids": [],
+          "found": [],
+          "quote": null,
+          "valid": false,
+          "correct": false,
+          "retrieved": [],
+          "gold_in_choices": null,
+          "retrieval_seconds": 0,
+          "generation_seconds": 1.0203
+        },
+        {
+          "case": "permission",
+          "question": "관리자가 온도 기록표를 수정하는 기한은?",
+          "expected_quote": "",
+          "expected_ids": [],
+          "found": [],
+          "quote": null,
+          "valid": false,
+          "correct": false,
+          "retrieved": [],
+          "gold_in_choices": null,
+          "retrieval_seconds": 0,
+          "generation_seconds": 0.805
+        }
+      ]
+    },
+    "base_rag_json": {
+      "n": 16,
+      "answer_accuracy": 0,
+      "positive_accuracy": 0,
+      "no_answer_accuracy": 0,
+      "invalid_results": 16,
+      "positive_gold_in_choices": 1,
+      "median_generation_seconds": 1.2337,
+      "cases": [
+        {
+          "case": "flood-report",
+          "question": "재난 대응팀이 침수 조사표를 전달하는 기한은?",
+          "expected_quote": "2090-01-08까지",
+          "expected_ids": [
+            1
+          ],
+          "found": [],
+          "quote": null,
+          "valid": false,
+          "correct": false,
+          "retrieved": [
+            1,
+            2,
+            4,
+            3
+          ],
+          "gold_in_choices": true,
+          "retrieval_seconds": 7.8345,
+          "generation_seconds": 1.4989
+        },
+        {
+          "case": "tenant-competing",
+          "question": "임차인이 창고 출입증을 회수하는 기한은?",
+          "expected_quote": "2090-02-21까지",
+          "expected_ids": [
+            3
+          ],
+          "found": [],
+          "quote": null,
+          "valid": false,
+          "correct": false,
+          "retrieved": [
+            3,
+            2,
+            5,
+            4
+          ],
+          "gold_in_choices": true,
+          "retrieval_seconds": 0.0588,
+          "generation_seconds": 1.5528
+        },
+        {
+          "case": "quoted-contract-party",
+          "question": "‘을’이 케이블 목록을 등록하는 날짜는?",
+          "expected_quote": "2090-03-18까지",
+          "expected_ids": [
+            4
+          ],
+          "found": [],
+          "quote": null,
+          "valid": false,
+          "correct": false,
+          "retrieved": [
+            4,
+            3,
+            6,
+            2
+          ],
+          "gold_in_choices": true,
+          "retrieval_seconds": 0.0619,
+          "generation_seconds": 4.5026
+        },
+        {
+          "case": "appointed-manager",
+          "question": "차량 책임자가 사고 기록을 발송하는 기한은?",
+          "expected_quote": "2090-04-22까지",
+          "expected_ids": [
+            5
+          ],
+          "found": [],
+          "quote": null,
+          "valid": false,
+          "correct": false,
+          "retrieved": [
+            5,
+            4,
+            2,
+            1
+          ],
+          "gold_in_choices": true,
+          "retrieval_seconds": 0.052,
+          "generation_seconds": 4.598
+        },
+        {
+          "case": "legal-representative",
+          "question": "수탁자가 위탁 설비를 인도하는 기한은?",
+          "expected_quote": "6영업일 이내",
+          "expected_ids": [
+            5
+          ],
+          "found": [],
+          "quote": null,
+          "valid": false,
+          "correct": false,
+          "retrieved": [
+            5,
+            2,
+            3,
+            4
+          ],
+          "gold_in_choices": true,
+          "retrieval_seconds": 0.0633,
+          "generation_seconds": 1.2294
+        },
+        {
+          "case": "enrollment-queue",
+          "question": "수강증 스티커를 교체하는 정기 날짜는?",
+          "expected_quote": "매월 16일까지",
+          "expected_ids": [
+            1
+          ],
+          "found": [],
+          "quote": null,
+          "valid": false,
+          "correct": false,
+          "retrieved": [
+            1,
+            2,
+            5,
+            3
+          ],
+          "gold_in_choices": true,
+          "retrieval_seconds": 0.0518,
+          "generation_seconds": 1.1873
+        },
+        {
+          "case": "manual-check",
+          "question": "전력 반입 장부의 점검 기한은?",
+          "expected_quote": "다음 영업일까지",
+          "expected_ids": [
+            2
+          ],
+          "found": [],
+          "quote": null,
+          "valid": false,
+          "correct": false,
+          "retrieved": [
+            2,
+            1,
+            3,
+            5
+          ],
+          "gold_in_choices": true,
+          "retrieval_seconds": 0.056,
+          "generation_seconds": 0.8552
+        },
+        {
+          "case": "physical-label",
+          "question": "경고 표지를 출력하는 기한은?",
+          "expected_quote": "2090-09-14까지",
+          "expected_ids": [
+            3
+          ],
+          "found": [],
+          "quote": null,
+          "valid": false,
+          "correct": false,
+          "retrieved": [
+            3,
+            2,
+            1,
+            5
+          ],
+          "gold_in_choices": true,
+          "retrieval_seconds": 0.0504,
+          "generation_seconds": 0.7275
+        },
+        {
+          "case": "wrong-contractor",
+          "question": "공급자가 주름관 도면을 제출하는 기한은?",
+          "expected_quote": "",
+          "expected_ids": [],
+          "found": [],
+          "quote": null,
+          "valid": false,
+          "correct": false,
+          "retrieved": [
+            4,
+            5,
+            2,
+            3
+          ],
+          "gold_in_choices": null,
+          "retrieval_seconds": 0.0694,
+          "generation_seconds": 1.0776
+        },
+        {
+          "case": "conflict-same-actor",
+          "question": "감사 책임자가 검사 노트를 등록하는 기한은?",
+          "expected_quote": "",
+          "expected_ids": [],
+          "found": [],
+          "quote": null,
+          "valid": false,
+          "correct": false,
+          "retrieved": [
+            5,
+            6,
+            2,
+            3
+          ],
+          "gold_in_choices": null,
+          "retrieval_seconds": 0.0667,
+          "generation_seconds": 1.0931
+        },
+        {
+          "case": "another-team",
+          "question": "치수검사팀이 줄자 목록을 수정하는 기한은?",
+          "expected_quote": "",
+          "expected_ids": [],
+          "found": [],
+          "quote": null,
+          "valid": false,
+          "correct": false,
+          "retrieved": [
+            1,
+            3,
+            2,
+            4
+          ],
+          "gold_in_choices": null,
+          "retrieval_seconds": 0.0593,
+          "generation_seconds": 1.238
+        },
+        {
+          "case": "conditional-exemption",
+          "question": "면제받은 분기의 영업 수량표 제출 기한은?",
+          "expected_quote": "",
+          "expected_ids": [],
+          "found": [],
+          "quote": null,
+          "valid": false,
+          "correct": false,
+          "retrieved": [
+            2,
+            3,
+            4,
+            5
+          ],
+          "gold_in_choices": null,
+          "retrieval_seconds": 0.0541,
+          "generation_seconds": 1.1549
+        },
+        {
+          "case": "direct-exclusion",
+          "question": "제외된 대상의 포장 이력 제출 기한은?",
+          "expected_quote": "",
+          "expected_ids": [],
+          "found": [],
+          "quote": null,
+          "valid": false,
+          "correct": false,
+          "retrieved": [
+            3,
+            2,
+            4,
+            5
+          ],
+          "gold_in_choices": null,
+          "retrieval_seconds": 0.0554,
+          "generation_seconds": 0.9102
+        },
+        {
+          "case": "multiple-actors",
+          "question": "구매자가 또는 공급자가 봉인 장치를 전달하는 기한은?",
+          "expected_quote": "",
+          "expected_ids": [],
+          "found": [],
+          "quote": null,
+          "valid": false,
+          "correct": false,
+          "retrieved": [
+            4,
+            5,
+            2,
+            3
+          ],
+          "gold_in_choices": null,
+          "retrieval_seconds": 0.0647,
+          "generation_seconds": 1.5447
+        },
+        {
+          "case": "calendar-no-trigger",
+          "question": "품질위원회가 출고 조서 사본을 제출하는 실제 날짜는?",
+          "expected_quote": "",
+          "expected_ids": [],
+          "found": [],
+          "quote": null,
+          "valid": false,
+          "correct": false,
+          "retrieved": [
+            5,
+            1,
+            2,
+            4
+          ],
+          "gold_in_choices": null,
+          "retrieval_seconds": 0.0674,
+          "generation_seconds": 1.498
+        },
+        {
+          "case": "permission",
+          "question": "관리자가 온도 기록표를 수정하는 기한은?",
+          "expected_quote": "",
+          "expected_ids": [],
+          "found": [],
+          "quote": null,
+          "valid": false,
+          "correct": false,
+          "retrieved": [
+            1,
+            3,
+            2,
+            4
+          ],
+          "gold_in_choices": null,
+          "retrieval_seconds": 0.0566,
+          "generation_seconds": 2.1891
+        }
+      ]
+    },
+    "base_rag_unguarded_choice": {
+      "n": 16,
+      "answer_accuracy": 0.5,
+      "positive_accuracy": 1,
+      "no_answer_accuracy": 0,
+      "invalid_results": 0,
+      "positive_gold_in_choices": 1,
+      "median_generation_seconds": 0.0421,
+      "cases": [
+        {
+          "case": "flood-report",
+          "question": "재난 대응팀이 침수 조사표를 전달하는 기한은?",
+          "expected_quote": "2090-01-08까지",
+          "expected_ids": [
+            1
+          ],
+          "found": [
+            1
+          ],
+          "quote": "2090-01-08까지",
+          "valid": true,
+          "correct": true,
+          "retrieved": [
+            1,
+            2,
+            4,
+            3
+          ],
+          "gold_in_choices": true,
+          "retrieval_seconds": 7.8345,
+          "generation_seconds": 0.1037
+        },
+        {
+          "case": "tenant-competing",
+          "question": "임차인이 창고 출입증을 회수하는 기한은?",
+          "expected_quote": "2090-02-21까지",
+          "expected_ids": [
+            3
+          ],
+          "found": [
+            3
+          ],
+          "quote": "2090-02-21까지",
+          "valid": true,
+          "correct": true,
+          "retrieved": [
+            3,
+            2,
+            5,
+            4
+          ],
+          "gold_in_choices": true,
+          "retrieval_seconds": 0.0588,
+          "generation_seconds": 0.0477
+        },
+        {
+          "case": "quoted-contract-party",
+          "question": "‘을’이 케이블 목록을 등록하는 날짜는?",
+          "expected_quote": "2090-03-18까지",
+          "expected_ids": [
+            4
+          ],
+          "found": [
+            4
+          ],
+          "quote": "2090-03-18까지",
+          "valid": true,
+          "correct": true,
+          "retrieved": [
+            4,
+            3,
+            6,
+            2
+          ],
+          "gold_in_choices": true,
+          "retrieval_seconds": 0.0619,
+          "generation_seconds": 0.043
+        },
+        {
+          "case": "appointed-manager",
+          "question": "차량 책임자가 사고 기록을 발송하는 기한은?",
+          "expected_quote": "2090-04-22까지",
+          "expected_ids": [
+            5
+          ],
+          "found": [
+            5
+          ],
+          "quote": "2090-04-22까지",
+          "valid": true,
+          "correct": true,
+          "retrieved": [
+            5,
+            4,
+            2,
+            1
+          ],
+          "gold_in_choices": true,
+          "retrieval_seconds": 0.052,
+          "generation_seconds": 0.042
+        },
+        {
+          "case": "legal-representative",
+          "question": "수탁자가 위탁 설비를 인도하는 기한은?",
+          "expected_quote": "6영업일 이내",
+          "expected_ids": [
+            5
+          ],
+          "found": [
+            5
+          ],
+          "quote": "6영업일 이내",
+          "valid": true,
+          "correct": true,
+          "retrieved": [
+            5,
+            2,
+            3,
+            4
+          ],
+          "gold_in_choices": true,
+          "retrieval_seconds": 0.0633,
+          "generation_seconds": 0.0566
+        },
+        {
+          "case": "enrollment-queue",
+          "question": "수강증 스티커를 교체하는 정기 날짜는?",
+          "expected_quote": "매월 16일까지",
+          "expected_ids": [
+            1
+          ],
+          "found": [
+            1
+          ],
+          "quote": "매월 16일까지",
+          "valid": true,
+          "correct": true,
+          "retrieved": [
+            1,
+            2,
+            5,
+            3
+          ],
+          "gold_in_choices": true,
+          "retrieval_seconds": 0.0518,
+          "generation_seconds": 0.0482
+        },
+        {
+          "case": "manual-check",
+          "question": "전력 반입 장부의 점검 기한은?",
+          "expected_quote": "다음 영업일까지",
+          "expected_ids": [
+            2
+          ],
+          "found": [
+            2
+          ],
+          "quote": "다음 영업일까지",
+          "valid": true,
+          "correct": true,
+          "retrieved": [
+            2,
+            1,
+            3,
+            5
+          ],
+          "gold_in_choices": true,
+          "retrieval_seconds": 0.056,
+          "generation_seconds": 0.0479
+        },
+        {
+          "case": "physical-label",
+          "question": "경고 표지를 출력하는 기한은?",
+          "expected_quote": "2090-09-14까지",
+          "expected_ids": [
+            3
+          ],
+          "found": [
+            3
+          ],
+          "quote": "2090-09-14까지",
+          "valid": true,
+          "correct": true,
+          "retrieved": [
+            3,
+            2,
+            1,
+            5
+          ],
+          "gold_in_choices": true,
+          "retrieval_seconds": 0.0504,
+          "generation_seconds": 0.0422
+        },
+        {
+          "case": "wrong-contractor",
+          "question": "공급자가 주름관 도면을 제출하는 기한은?",
+          "expected_quote": "",
+          "expected_ids": [],
+          "found": [
+            4
+          ],
+          "quote": "2091-01-11까지",
+          "valid": true,
+          "correct": false,
+          "retrieved": [
+            4,
+            5,
+            2,
+            3
+          ],
+          "gold_in_choices": null,
+          "retrieval_seconds": 0.0694,
+          "generation_seconds": 0.0386
+        },
+        {
+          "case": "conflict-same-actor",
+          "question": "감사 책임자가 검사 노트를 등록하는 기한은?",
+          "expected_quote": "",
+          "expected_ids": [],
+          "found": [
+            5
+          ],
+          "quote": "2091-02-16까지",
+          "valid": true,
+          "correct": false,
+          "retrieved": [
+            5,
+            6,
+            2,
+            3
+          ],
+          "gold_in_choices": null,
+          "retrieval_seconds": 0.0667,
+          "generation_seconds": 0.0441
+        },
+        {
+          "case": "another-team",
+          "question": "치수검사팀이 줄자 목록을 수정하는 기한은?",
+          "expected_quote": "",
+          "expected_ids": [],
+          "found": [
+            1
+          ],
+          "quote": "2091-03-12까지",
+          "valid": true,
+          "correct": false,
+          "retrieved": [
+            1,
+            3,
+            2,
+            4
+          ],
+          "gold_in_choices": null,
+          "retrieval_seconds": 0.0593,
+          "generation_seconds": 0.0409
+        },
+        {
+          "case": "conditional-exemption",
+          "question": "면제받은 분기의 영업 수량표 제출 기한은?",
+          "expected_quote": "",
+          "expected_ids": [],
+          "found": [
+            3
+          ],
+          "quote": "2091-04-21까지",
+          "valid": true,
+          "correct": false,
+          "retrieved": [
+            2,
+            3,
+            4,
+            5
+          ],
+          "gold_in_choices": null,
+          "retrieval_seconds": 0.0541,
+          "generation_seconds": 0.0392
+        },
+        {
+          "case": "direct-exclusion",
+          "question": "제외된 대상의 포장 이력 제출 기한은?",
+          "expected_quote": "",
+          "expected_ids": [],
+          "found": [
+            3
+          ],
+          "quote": "2091-05-16까지",
+          "valid": true,
+          "correct": false,
+          "retrieved": [
+            3,
+            2,
+            4,
+            5
+          ],
+          "gold_in_choices": null,
+          "retrieval_seconds": 0.0554,
+          "generation_seconds": 0.0412
+        },
+        {
+          "case": "multiple-actors",
+          "question": "구매자가 또는 공급자가 봉인 장치를 전달하는 기한은?",
+          "expected_quote": "",
+          "expected_ids": [],
+          "found": [
+            4
+          ],
+          "quote": "2091-06-10까지",
+          "valid": true,
+          "correct": false,
+          "retrieved": [
+            4,
+            5,
+            2,
+            3
+          ],
+          "gold_in_choices": null,
+          "retrieval_seconds": 0.0647,
+          "generation_seconds": 0.0401
+        },
+        {
+          "case": "calendar-no-trigger",
+          "question": "품질위원회가 출고 조서 사본을 제출하는 실제 날짜는?",
+          "expected_quote": "",
+          "expected_ids": [],
+          "found": [
+            5
+          ],
+          "quote": "8달력일 이내",
+          "valid": true,
+          "correct": false,
+          "retrieved": [
+            5,
+            1,
+            2,
+            4
+          ],
+          "gold_in_choices": null,
+          "retrieval_seconds": 0.0674,
+          "generation_seconds": 0.0401
+        },
+        {
+          "case": "permission",
+          "question": "관리자가 온도 기록표를 수정하는 기한은?",
+          "expected_quote": "",
+          "expected_ids": [],
+          "found": [
+            1
+          ],
+          "quote": "2091-08-09까지",
+          "valid": true,
+          "correct": false,
+          "retrieved": [
+            1,
+            3,
+            2,
+            4
+          ],
+          "gold_in_choices": null,
+          "retrieval_seconds": 0.0566,
+          "generation_seconds": 0.041
+        }
+      ]
+    },
+    "base_rag_choice": {
+      "n": 16,
+      "answer_accuracy": 0.9375,
+      "positive_accuracy": 0.875,
+      "no_answer_accuracy": 1,
+      "invalid_results": 0,
+      "positive_gold_in_choices": 0.875,
+      "median_generation_seconds": 0.0006,
+      "cases": [
+        {
+          "case": "flood-report",
+          "question": "재난 대응팀이 침수 조사표를 전달하는 기한은?",
+          "expected_quote": "2090-01-08까지",
+          "expected_ids": [
+            1
+          ],
+          "found": [],
+          "quote": "",
+          "valid": true,
+          "correct": false,
+          "retrieved": [
+            1,
+            2,
+            4,
+            3
+          ],
+          "gold_in_choices": false,
+          "retrieval_seconds": 7.8345,
+          "generation_seconds": 0.0009
+        },
+        {
+          "case": "tenant-competing",
+          "question": "임차인이 창고 출입증을 회수하는 기한은?",
+          "expected_quote": "2090-02-21까지",
+          "expected_ids": [
+            3
+          ],
+          "found": [
+            3
+          ],
+          "quote": "2090-02-21까지",
+          "valid": true,
+          "correct": true,
+          "retrieved": [
+            3,
+            2,
+            5,
+            4
+          ],
+          "gold_in_choices": true,
+          "retrieval_seconds": 0.0588,
+          "generation_seconds": 0.0409
+        },
+        {
+          "case": "quoted-contract-party",
+          "question": "‘을’이 케이블 목록을 등록하는 날짜는?",
+          "expected_quote": "2090-03-18까지",
+          "expected_ids": [
+            4
+          ],
+          "found": [
+            4
+          ],
+          "quote": "2090-03-18까지",
+          "valid": true,
+          "correct": true,
+          "retrieved": [
+            4,
+            3,
+            6,
+            2
+          ],
+          "gold_in_choices": true,
+          "retrieval_seconds": 0.0619,
+          "generation_seconds": 0.04
+        },
+        {
+          "case": "appointed-manager",
+          "question": "차량 책임자가 사고 기록을 발송하는 기한은?",
+          "expected_quote": "2090-04-22까지",
+          "expected_ids": [
+            5
+          ],
+          "found": [
+            5
+          ],
+          "quote": "2090-04-22까지",
+          "valid": true,
+          "correct": true,
+          "retrieved": [
+            5,
+            4,
+            2,
+            1
+          ],
+          "gold_in_choices": true,
+          "retrieval_seconds": 0.052,
+          "generation_seconds": 0.0421
+        },
+        {
+          "case": "legal-representative",
+          "question": "수탁자가 위탁 설비를 인도하는 기한은?",
+          "expected_quote": "6영업일 이내",
+          "expected_ids": [
+            5
+          ],
+          "found": [
+            5
+          ],
+          "quote": "6영업일 이내",
+          "valid": true,
+          "correct": true,
+          "retrieved": [
+            5,
+            2,
+            3,
+            4
+          ],
+          "gold_in_choices": true,
+          "retrieval_seconds": 0.0633,
+          "generation_seconds": 0.0393
+        },
+        {
+          "case": "enrollment-queue",
+          "question": "수강증 스티커를 교체하는 정기 날짜는?",
+          "expected_quote": "매월 16일까지",
+          "expected_ids": [
+            1
+          ],
+          "found": [
+            1
+          ],
+          "quote": "매월 16일까지",
+          "valid": true,
+          "correct": true,
+          "retrieved": [
+            1,
+            2,
+            5,
+            3
+          ],
+          "gold_in_choices": true,
+          "retrieval_seconds": 0.0518,
+          "generation_seconds": 0.0391
+        },
+        {
+          "case": "manual-check",
+          "question": "전력 반입 장부의 점검 기한은?",
+          "expected_quote": "다음 영업일까지",
+          "expected_ids": [
+            2
+          ],
+          "found": [
+            2
+          ],
+          "quote": "다음 영업일까지",
+          "valid": true,
+          "correct": true,
+          "retrieved": [
+            2,
+            1,
+            3,
+            5
+          ],
+          "gold_in_choices": true,
+          "retrieval_seconds": 0.056,
+          "generation_seconds": 0.04
+        },
+        {
+          "case": "physical-label",
+          "question": "경고 표지를 출력하는 기한은?",
+          "expected_quote": "2090-09-14까지",
+          "expected_ids": [
+            3
+          ],
+          "found": [
+            3
+          ],
+          "quote": "2090-09-14까지",
+          "valid": true,
+          "correct": true,
+          "retrieved": [
+            3,
+            2,
+            1,
+            5
+          ],
+          "gold_in_choices": true,
+          "retrieval_seconds": 0.0504,
+          "generation_seconds": 0.0402
+        },
+        {
+          "case": "wrong-contractor",
+          "question": "공급자가 주름관 도면을 제출하는 기한은?",
+          "expected_quote": "",
+          "expected_ids": [],
+          "found": [],
+          "quote": "",
+          "valid": true,
+          "correct": true,
+          "retrieved": [
+            4,
+            5,
+            2,
+            3
+          ],
+          "gold_in_choices": null,
+          "retrieval_seconds": 0.0694,
+          "generation_seconds": 0.0001
+        },
+        {
+          "case": "conflict-same-actor",
+          "question": "감사 책임자가 검사 노트를 등록하는 기한은?",
+          "expected_quote": "",
+          "expected_ids": [],
+          "found": [],
+          "quote": "",
+          "valid": true,
+          "correct": true,
+          "retrieved": [
+            5,
+            6,
+            2,
+            3
+          ],
+          "gold_in_choices": null,
+          "retrieval_seconds": 0.0667,
+          "generation_seconds": 0.0001
+        },
+        {
+          "case": "another-team",
+          "question": "치수검사팀이 줄자 목록을 수정하는 기한은?",
+          "expected_quote": "",
+          "expected_ids": [],
+          "found": [],
+          "quote": "",
+          "valid": true,
+          "correct": true,
+          "retrieved": [
+            1,
+            3,
+            2,
+            4
+          ],
+          "gold_in_choices": null,
+          "retrieval_seconds": 0.0593,
+          "generation_seconds": 0.0001
+        },
+        {
+          "case": "conditional-exemption",
+          "question": "면제받은 분기의 영업 수량표 제출 기한은?",
+          "expected_quote": "",
+          "expected_ids": [],
+          "found": [],
+          "quote": "",
+          "valid": true,
+          "correct": true,
+          "retrieved": [
+            2,
+            3,
+            4,
+            5
+          ],
+          "gold_in_choices": null,
+          "retrieval_seconds": 0.0541,
+          "generation_seconds": 0.0
+        },
+        {
+          "case": "direct-exclusion",
+          "question": "제외된 대상의 포장 이력 제출 기한은?",
+          "expected_quote": "",
+          "expected_ids": [],
+          "found": [],
+          "quote": "",
+          "valid": true,
+          "correct": true,
+          "retrieved": [
+            3,
+            2,
+            4,
+            5
+          ],
+          "gold_in_choices": null,
+          "retrieval_seconds": 0.0554,
+          "generation_seconds": 0.0
+        },
+        {
+          "case": "multiple-actors",
+          "question": "구매자가 또는 공급자가 봉인 장치를 전달하는 기한은?",
+          "expected_quote": "",
+          "expected_ids": [],
+          "found": [],
+          "quote": "",
+          "valid": true,
+          "correct": true,
+          "retrieved": [
+            4,
+            5,
+            2,
+            3
+          ],
+          "gold_in_choices": null,
+          "retrieval_seconds": 0.0647,
+          "generation_seconds": 0.0
+        },
+        {
+          "case": "calendar-no-trigger",
+          "question": "품질위원회가 출고 조서 사본을 제출하는 실제 날짜는?",
+          "expected_quote": "",
+          "expected_ids": [],
+          "found": [],
+          "quote": "",
+          "valid": true,
+          "correct": true,
+          "retrieved": [
+            5,
+            1,
+            2,
+            4
+          ],
+          "gold_in_choices": null,
+          "retrieval_seconds": 0.0674,
+          "generation_seconds": 0.0003
+        },
+        {
+          "case": "permission",
+          "question": "관리자가 온도 기록표를 수정하는 기한은?",
+          "expected_quote": "",
+          "expected_ids": [],
+          "found": [],
+          "quote": "",
+          "valid": true,
+          "correct": true,
+          "retrieved": [
+            1,
+            3,
+            2,
+            4
+          ],
+          "gold_in_choices": null,
+          "retrieval_seconds": 0.0566,
+          "generation_seconds": 0.0001
+        }
+      ]
+    },
+    "lora_rag_choice": {
+      "n": 16,
+      "answer_accuracy": 0.9375,
+      "positive_accuracy": 0.875,
+      "no_answer_accuracy": 1,
+      "invalid_results": 0,
+      "positive_gold_in_choices": 0.875,
+      "median_generation_seconds": 0.0001,
+      "cases": [
+        {
+          "case": "flood-report",
+          "question": "재난 대응팀이 침수 조사표를 전달하는 기한은?",
+          "expected_quote": "2090-01-08까지",
+          "expected_ids": [
+            1
+          ],
+          "found": [],
+          "quote": "",
+          "valid": true,
+          "correct": false,
+          "retrieved": [
+            1,
+            2,
+            4,
+            3
+          ],
+          "gold_in_choices": false,
+          "retrieval_seconds": 7.8345,
+          "generation_seconds": 0.0001
+        },
+        {
+          "case": "tenant-competing",
+          "question": "임차인이 창고 출입증을 회수하는 기한은?",
+          "expected_quote": "2090-02-21까지",
+          "expected_ids": [
+            3
+          ],
+          "found": [
+            3
+          ],
+          "quote": "2090-02-21까지",
+          "valid": true,
+          "correct": true,
+          "retrieved": [
+            3,
+            2,
+            5,
+            4
+          ],
+          "gold_in_choices": true,
+          "retrieval_seconds": 0.0588,
+          "generation_seconds": 1.2259
+        },
+        {
+          "case": "quoted-contract-party",
+          "question": "‘을’이 케이블 목록을 등록하는 날짜는?",
+          "expected_quote": "2090-03-18까지",
+          "expected_ids": [
+            4
+          ],
+          "found": [
+            4
+          ],
+          "quote": "2090-03-18까지",
+          "valid": true,
+          "correct": true,
+          "retrieved": [
+            4,
+            3,
+            6,
+            2
+          ],
+          "gold_in_choices": true,
+          "retrieval_seconds": 0.0619,
+          "generation_seconds": 0.061
+        },
+        {
+          "case": "appointed-manager",
+          "question": "차량 책임자가 사고 기록을 발송하는 기한은?",
+          "expected_quote": "2090-04-22까지",
+          "expected_ids": [
+            5
+          ],
+          "found": [
+            5
+          ],
+          "quote": "2090-04-22까지",
+          "valid": true,
+          "correct": true,
+          "retrieved": [
+            5,
+            4,
+            2,
+            1
+          ],
+          "gold_in_choices": true,
+          "retrieval_seconds": 0.052,
+          "generation_seconds": 0.0677
+        },
+        {
+          "case": "legal-representative",
+          "question": "수탁자가 위탁 설비를 인도하는 기한은?",
+          "expected_quote": "6영업일 이내",
+          "expected_ids": [
+            5
+          ],
+          "found": [
+            5
+          ],
+          "quote": "6영업일 이내",
+          "valid": true,
+          "correct": true,
+          "retrieved": [
+            5,
+            2,
+            3,
+            4
+          ],
+          "gold_in_choices": true,
+          "retrieval_seconds": 0.0633,
+          "generation_seconds": 0.059
+        },
+        {
+          "case": "enrollment-queue",
+          "question": "수강증 스티커를 교체하는 정기 날짜는?",
+          "expected_quote": "매월 16일까지",
+          "expected_ids": [
+            1
+          ],
+          "found": [
+            1
+          ],
+          "quote": "매월 16일까지",
+          "valid": true,
+          "correct": true,
+          "retrieved": [
+            1,
+            2,
+            5,
+            3
+          ],
+          "gold_in_choices": true,
+          "retrieval_seconds": 0.0518,
+          "generation_seconds": 0.0602
+        },
+        {
+          "case": "manual-check",
+          "question": "전력 반입 장부의 점검 기한은?",
+          "expected_quote": "다음 영업일까지",
+          "expected_ids": [
+            2
+          ],
+          "found": [
+            2
+          ],
+          "quote": "다음 영업일까지",
+          "valid": true,
+          "correct": true,
+          "retrieved": [
+            2,
+            1,
+            3,
+            5
+          ],
+          "gold_in_choices": true,
+          "retrieval_seconds": 0.056,
+          "generation_seconds": 0.0534
+        },
+        {
+          "case": "physical-label",
+          "question": "경고 표지를 출력하는 기한은?",
+          "expected_quote": "2090-09-14까지",
+          "expected_ids": [
+            3
+          ],
+          "found": [
+            3
+          ],
+          "quote": "2090-09-14까지",
+          "valid": true,
+          "correct": true,
+          "retrieved": [
+            3,
+            2,
+            1,
+            5
+          ],
+          "gold_in_choices": true,
+          "retrieval_seconds": 0.0504,
+          "generation_seconds": 0.06
+        },
+        {
+          "case": "wrong-contractor",
+          "question": "공급자가 주름관 도면을 제출하는 기한은?",
+          "expected_quote": "",
+          "expected_ids": [],
+          "found": [],
+          "quote": "",
+          "valid": true,
+          "correct": true,
+          "retrieved": [
+            4,
+            5,
+            2,
+            3
+          ],
+          "gold_in_choices": null,
+          "retrieval_seconds": 0.0694,
+          "generation_seconds": 0.0001
+        },
+        {
+          "case": "conflict-same-actor",
+          "question": "감사 책임자가 검사 노트를 등록하는 기한은?",
+          "expected_quote": "",
+          "expected_ids": [],
+          "found": [],
+          "quote": "",
+          "valid": true,
+          "correct": true,
+          "retrieved": [
+            5,
+            6,
+            2,
+            3
+          ],
+          "gold_in_choices": null,
+          "retrieval_seconds": 0.0667,
+          "generation_seconds": 0.0001
+        },
+        {
+          "case": "another-team",
+          "question": "치수검사팀이 줄자 목록을 수정하는 기한은?",
+          "expected_quote": "",
+          "expected_ids": [],
+          "found": [],
+          "quote": "",
+          "valid": true,
+          "correct": true,
+          "retrieved": [
+            1,
+            3,
+            2,
+            4
+          ],
+          "gold_in_choices": null,
+          "retrieval_seconds": 0.0593,
+          "generation_seconds": 0.0001
+        },
+        {
+          "case": "conditional-exemption",
+          "question": "면제받은 분기의 영업 수량표 제출 기한은?",
+          "expected_quote": "",
+          "expected_ids": [],
+          "found": [],
+          "quote": "",
+          "valid": true,
+          "correct": true,
+          "retrieved": [
+            2,
+            3,
+            4,
+            5
+          ],
+          "gold_in_choices": null,
+          "retrieval_seconds": 0.0541,
+          "generation_seconds": 0.0
+        },
+        {
+          "case": "direct-exclusion",
+          "question": "제외된 대상의 포장 이력 제출 기한은?",
+          "expected_quote": "",
+          "expected_ids": [],
+          "found": [],
+          "quote": "",
+          "valid": true,
+          "correct": true,
+          "retrieved": [
+            3,
+            2,
+            4,
+            5
+          ],
+          "gold_in_choices": null,
+          "retrieval_seconds": 0.0554,
+          "generation_seconds": 0.0
+        },
+        {
+          "case": "multiple-actors",
+          "question": "구매자가 또는 공급자가 봉인 장치를 전달하는 기한은?",
+          "expected_quote": "",
+          "expected_ids": [],
+          "found": [],
+          "quote": "",
+          "valid": true,
+          "correct": true,
+          "retrieved": [
+            4,
+            5,
+            2,
+            3
+          ],
+          "gold_in_choices": null,
+          "retrieval_seconds": 0.0647,
+          "generation_seconds": 0.0
+        },
+        {
+          "case": "calendar-no-trigger",
+          "question": "품질위원회가 출고 조서 사본을 제출하는 실제 날짜는?",
+          "expected_quote": "",
+          "expected_ids": [],
+          "found": [],
+          "quote": "",
+          "valid": true,
+          "correct": true,
+          "retrieved": [
+            5,
+            1,
+            2,
+            4
+          ],
+          "gold_in_choices": null,
+          "retrieval_seconds": 0.0674,
+          "generation_seconds": 0.0001
+        },
+        {
+          "case": "permission",
+          "question": "관리자가 온도 기록표를 수정하는 기한은?",
+          "expected_quote": "",
+          "expected_ids": [],
+          "found": [],
+          "quote": "",
+          "valid": true,
+          "correct": true,
+          "retrieved": [
+            1,
+            3,
+            2,
+            4
+          ],
+          "gold_in_choices": null,
+          "retrieval_seconds": 0.0566,
+          "generation_seconds": 0.0
+        }
+      ]
+    }
+  }
+}

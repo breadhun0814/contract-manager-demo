@@ -1,0 +1,61 @@
+{
+  "synthetic": true,
+  "actual_qwen_e5": true,
+  "synthetic_ocr_metadata": true,
+  "source_blocks_per_version": 400,
+  "negative_correction_ref_optional_when_outside_retrieval": true,
+  "cycles": 1,
+  "completed_cycles": 1,
+  "queries": 9,
+  "verified_citations": 3,
+  "guarded_abstentions": 6,
+  "unauthorized_queries": 1,
+  "stale_corrections": 1,
+  "purpose": "Maximum400-block source endurance, not independent accuracy or latency evaluation",
+  "resource_samples": [
+    {
+      "cycle": 1,
+      "queries": 9,
+      "rss_mib": 2677.15,
+      "handles": 432,
+      "remaining_contracts": 0,
+      "foreign_key_violations": 0,
+      "elapsed_seconds": 47.113
+    }
+  ],
+  "query_seconds": [
+    11.5466,
+    5.3254,
+    6.3851,
+    5.4315,
+    5.3302,
+    5.3736,
+    0.0809,
+    6.1077,
+    0.1061
+  ],
+  "passed": true,
+  "source_commit": "ea2e2b0e79689b5a72b2b909ae76821f212de909",
+  "source_worktree_dirty": false,
+  "runtime_files_sha256": {
+    "api.py": "66884941a8c2655f6eccf8610dbc302e28c9b37d4bf8eefe032dd5f236bae5d9",
+    "ai_routes.py": "fd34cbf2659f92adf750975030605831eacabaf7c37e71f7e4e36e4fd266977e",
+    "modeling.py": "0aa6975db27e674c7a4ebec1d19363ce923accd000177bc62f48ce34930b26b2",
+    "documents.py": "5a3ce161d02bd06b69ab1f88d0be71bf1a135c92870517c61390b3306b468332",
+    "ocr.py": "227c006251d0cf450e338959b7a176e77d0b5570f11202d525278fd3e3ebb249",
+    "ocr_reviews.py": "a562aefb3d2f03e25b500b90f48568826e7424c928901237816d51d568e62e67",
+    "store.py": "34a4f046e21042b3512af8b9a9a98d2fe1843bcbd1172e98dd13c2bb54f73fd1",
+    "manage.py": "d258d9d9fa005889364b6776296c778663cc605e3fcd8507cef8ccfa71e4573e",
+    "clause_links.py": "53f2b5d05f168d8e61654725b796f2adedabbc6d4e446882b83b0de86fc0b3da",
+    "evidence.py": "a62aae4bd0ab4d474110369bfae3d2d96a559044cdaf1c0540fddbd9acf1731e",
+    "ml.py": "15c14fe5ed5ba663ba9c2bcd8b88c17db6a3ad8465b5a5194509c31b6d9a22dd",
+    "deadlines.py": "f9eb67c2cd6d6c6c6ae3c3a9f05135a9b16beb05e71e4951dac1e9cfcccacb5d",
+    "calendar_export.py": "549314131b22ae566a47271baba47076e50725aef478d4e0a32d7cb48c7bfe1d",
+    "security.py": "dd9f857a0be279d1278de3888eee9639f0361c2aa79788afe69a2ac7b6c1263d",
+    "sqlite_snapshot.py": "0d1598cd745d5fc119ac79e47e1d7fef5096afe9c56d6fab1bc0cc0b1d24011b"
+  },
+  "harness_sha256": "11ef634272eb118d9a24f79083f1c9d4a7cd7b307325f1714e3deaac9d64b0ab",
+  "remaining_contracts_collections": 0,
+  "temporary_stores_removed": true,
+  "elapsed_seconds": 47.135
+}

@@ -1,0 +1,28 @@
+{
+  "synthetic_source_only": true,
+  "same_physical_pc": true,
+  "github_uploaded": false,
+  "bundle_commit": "21b2c959650a27b0c582a4a1ee5dd4cce11a9f6a",
+  "app_commit": "a5ab938f0b30d89e00db73a7fe16297949a9692e",
+  "bundle_filename": "contract-manager-local-20261126-21b2c95.bundle",
+  "bundle_sha256": "edb211453d3b3ef26750fd11214bafcbb50845ad1189ed8a85df854e30851146",
+  "bundle_bytes": 10074730,
+  "bundle_self_contained_verified": true,
+  "fresh_clone_branch": "codex/money-claims-20261126",
+  "fresh_clone_clean": true,
+  "app_commit_history_preserved": true,
+  "source_integrity": {
+    "schema": "contract-manager-handoff-v1",
+    "app_commit": "a5ab938f0b30d89e00db73a7fe16297949a9692e",
+    "checked_files": 819,
+    "models_checked": false,
+    "passed": true,
+    "failures": [],
+    "meaning": "File consistency only; does not run installation, models, OCR or accuracy evaluation"
+  },
+  "new_environment_installation": false,
+  "models_or_ocr_run_in_clone": false,
+  "other_physical_pc": false,
+  "harness_sha256": "94ff13512e3984184ef44365b533ab058d13919d97f3afc366fc61c2282ea12a",
+  "passed": true
+}

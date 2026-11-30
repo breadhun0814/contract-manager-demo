@@ -1,0 +1,35 @@
+C:\Users\Student\Documents\Codex\work\cm1124\Lib\site-packages\langgraph\checkpoint\base\__init__.py:17: LangChainPendingDeprecationWarning: The default value of `allowed_objects` will change in a future version. Pass an explicit value (e.g., allowed_objects='messages' or allowed_objects='core') to suppress this warning.
+  from langgraph.checkpoint.serde.jsonplus import JsonPlusSerializer
+C:\Users\Student\Documents\Codex\work\cm1124\Lib\site-packages\langgraph\checkpoint\base\__init__.py:17: LangChainPendingDeprecationWarning: The default value of `allowed_objects` will change in a future version. Pass an explicit value (e.g., allowed_objects='messages' or allowed_objects='core') to suppress this warning.
+  from langgraph.checkpoint.serde.jsonplus import JsonPlusSerializer
+C:\Users\Student\Documents\Codex\work\cm1124\Lib\site-packages\langgraph\checkpoint\base\__init__.py:17: LangChainPendingDeprecationWarning: The default value of `allowed_objects` will change in a future version. Pass an explicit value (e.g., allowed_objects='messages' or allowed_objects='core') to suppress this warning.
+  from langgraph.checkpoint.serde.jsonplus import JsonPlusSerializer
+INFO:     Started server process [23800]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:61334 (Press CTRL+C to quit)
+PASS: Korean OCR and separate correction history.
+PASS: preserved a corrected negative amount and displayed its sign difference from actual OCR.
+PASS: versioned review of later OCR corrections without replacing pinned evidence.
+PASS: replaced a previous approved version while retaining its successor's OCR confirmation.
+PASS: mixed 24-page OCR, first-batch remainder, second-batch completion, white blank page notice and original bytes.
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+PASS: background real-model inference, suggested deadline, durable approval, and verified RAG citation.
+PASS: withheld a date quote when a replacement condition had an unresolved reference.
+PASS: withheld a date quote from a formal prohibition and preserved the original wording.
+PASS: money evidence 다른 주체 금액 분리 and displayed source/answer.
+PASS: money evidence 같은 주체 상충 금액 and displayed source/answer.
+PASS: money evidence 400문단 원문 근거 보완 and displayed source/answer.
+PASS: money evidence 금액과 기한 전체 답변 and displayed source/answer.
+PASS: money evidence 기한만 있는 복합 질문 보류 and displayed source/answer.
+PASS: money evidence 명시된 합계 and displayed source/answer.
+PASS: money evidence 명시되지 않은 합계 보류 and displayed source/answer.
+PASS: money evidence 기본 금액을 반환액으로 사용하지 않음 and displayed source/answer.
+PASS: money evidence 자연스러운 금액 요청 and displayed source/answer.
+PASS: money evidence 금액 없는 자연스러운 요청 보류 and displayed source/answer.
+PASS: money evidence 다른 조항의 금액 조건 대조 and displayed source/answer.
+PASS: money evidence 생략된 금액 조건 대조 and displayed source/answer.
+PASS: money evidence 다른 비용을 가리키는 조건 분리 and displayed source/answer.
+PASS: linked an exception from a different article and audited the approval.
+PASS: reviewed an implicit condition candidate, excluded another actor, audited an unlinked candidate reason, manually linked evidence, and approved.
+PASS: register, cite exact excerpt, edit, approve, view calendar, complete, replace a version, attach and download recurrence evidence, create a business calendar.

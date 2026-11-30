@@ -1,0 +1,10 @@
+C:\Users\Student\Documents\Codex\2026-11-24\github-main-handoff-md-sqlite-https\work\fresh-net-1126\.venv\Lib\site-packages\langgraph\checkpoint\base\__init__.py:17: LangChainPendingDeprecationWarning: The default value of `allowed_objects` will change in a future version. Pass an explicit value (e.g., allowed_objects='messages' or allowed_objects='core') to suppress this warning.
+  from langgraph.checkpoint.serde.jsonplus import JsonPlusSerializer
+test_white_pages_do_not_starve_later_ocr_and_nonwhite_pages_remain_pending (tests.test_workflow.WorkflowTests.test_white_pages_do_not_starve_later_ocr_and_nonwhite_pages_remain_pending) ... ok
+test_ocr_start_page_can_reach_text_after_unresolved_nonwhite_pages (tests.test_workflow.WorkflowTests.test_ocr_start_page_can_reach_text_after_unresolved_nonwhite_pages) ... ok
+test_korean_tesseract_preserves_raw_and_citations (tests.test_workflow.WorkflowTests.test_korean_tesseract_preserves_raw_and_citations) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 10.007s
+
+OK

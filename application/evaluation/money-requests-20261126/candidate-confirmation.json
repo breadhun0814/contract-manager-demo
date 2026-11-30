@@ -1,0 +1,514 @@
+{
+  "synthetic": true,
+  "independent_accuracy_evaluation": false,
+  "suite": "confirmation",
+  "actual_local_qwen_e5": true,
+  "full_source_scope": true,
+  "source_commit": "5baeb9aaac5f931f1abfefa5ba1d28b0272841af",
+  "source_ref_verified": true,
+  "runtime_files_sha256": {
+    "api.py": "66884941a8c2655f6eccf8610dbc302e28c9b37d4bf8eefe032dd5f236bae5d9",
+    "ai_routes.py": "1014abc2730ae2e85ef9ba1b6767c4c7d407a30f9d5b4228586ce07d82ed5730",
+    "modeling.py": "0aa6975db27e674c7a4ebec1d19363ce923accd000177bc62f48ce34930b26b2",
+    "documents.py": "5a3ce161d02bd06b69ab1f88d0be71bf1a135c92870517c61390b3306b468332",
+    "ocr.py": "227c006251d0cf450e338959b7a176e77d0b5570f11202d525278fd3e3ebb249",
+    "ocr_reviews.py": "a562aefb3d2f03e25b500b90f48568826e7424c928901237816d51d568e62e67",
+    "store.py": "34a4f046e21042b3512af8b9a9a98d2fe1843bcbd1172e98dd13c2bb54f73fd1",
+    "manage.py": "d258d9d9fa005889364b6776296c778663cc605e3fcd8507cef8ccfa71e4573e",
+    "clause_links.py": "3bc44d68991b99be649b5f94d002d4a3d4c59a438bc5d991e6139270ccd45678",
+    "evidence.py": "59fb65b29cf8effae6da1f106963f5ee0b7cad35df8b4d8408dce35b41a302bf",
+    "ml.py": "15c14fe5ed5ba663ba9c2bcd8b88c17db6a3ad8465b5a5194509c31b6d9a22dd",
+    "deadlines.py": "f9eb67c2cd6d6c6c6ae3c3a9f05135a9b16beb05e71e4951dac1e9cfcccacb5d",
+    "calendar_export.py": "549314131b22ae566a47271baba47076e50725aef478d4e0a32d7cb48c7bfe1d",
+    "security.py": "dd9f857a0be279d1278de3888eee9639f0361c2aa79788afe69a2ac7b6c1263d",
+    "sqlite_snapshot.py": "0d1598cd745d5fc119ac79e47e1d7fef5096afe9c56d6fab1bc0cc0b1d24011b"
+  },
+  "harness_sha256": "8d57f2703b8965095852c1a1952e68d1cf42be521aa4be6e3bf0e4ff969acef0",
+  "cases_module_sha256": "a1102c91a0d6f05fb62594e9ae249a15fb888419f492f638af2112c928fe531a",
+  "corpus_sha256": "f7bd194ecdf55761ef2e84b085935f3d81ec2b7894710f0c6513c69f2add04ae",
+  "metrics": {
+    "n": 24,
+    "correct": 24,
+    "positive_n": 14,
+    "correct_citations": 14,
+    "unnecessary_abstentions": 0,
+    "wrong_positive_citations": 0,
+    "negative_n": 10,
+    "false_citations": 0,
+    "missing_required_review": 0
+  },
+  "cases": [
+    {
+      "name": "request_0_priced",
+      "source": "위탁자의 대금은 263,000원이다.",
+      "question": "위탁자의 대금 액수 좀 알려주세요",
+      "expected_quote": "위탁자의 대금은 263,000원이다.",
+      "expected_ref_ids": [
+        1
+      ],
+      "required_review_ids": [],
+      "quote": "위탁자의 대금은 263,000원이다.",
+      "ref_ids": [
+        1
+      ],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [
+        "위탁자의 대금은 263,000원이다."
+      ],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "request_0_unpriced",
+      "source": "위탁자는 2293-04-17까지 대금을 납부한다.",
+      "question": "위탁자의 대금 액수 좀 알려주세요",
+      "expected_quote": "",
+      "expected_ref_ids": [],
+      "required_review_ids": [],
+      "quote": "",
+      "ref_ids": [],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "request_1_priced",
+      "source": "위탁자의 대금은 263,000원이다.",
+      "question": "위탁자의 대금 금액을 말해주세요",
+      "expected_quote": "위탁자의 대금은 263,000원이다.",
+      "expected_ref_ids": [
+        1
+      ],
+      "required_review_ids": [],
+      "quote": "위탁자의 대금은 263,000원이다.",
+      "ref_ids": [
+        1
+      ],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [
+        "위탁자의 대금은 263,000원이다."
+      ],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "request_1_unpriced",
+      "source": "위탁자는 2293-04-17까지 대금을 납부한다.",
+      "question": "위탁자의 대금 금액을 말해주세요",
+      "expected_quote": "",
+      "expected_ref_ids": [],
+      "required_review_ids": [],
+      "quote": "",
+      "ref_ids": [],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "request_2_priced",
+      "source": "위탁자의 대금은 263,000원이다.",
+      "question": "위탁자의 대금 금액만 보여줘",
+      "expected_quote": "위탁자의 대금은 263,000원이다.",
+      "expected_ref_ids": [
+        1
+      ],
+      "required_review_ids": [],
+      "quote": "위탁자의 대금은 263,000원이다.",
+      "ref_ids": [
+        1
+      ],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [
+        "위탁자의 대금은 263,000원이다."
+      ],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "request_2_unpriced",
+      "source": "위탁자는 2293-04-17까지 대금을 납부한다.",
+      "question": "위탁자의 대금 금액만 보여줘",
+      "expected_quote": "",
+      "expected_ref_ids": [],
+      "required_review_ids": [],
+      "quote": "",
+      "ref_ids": [],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "request_3_priced",
+      "source": "위탁자의 대금은 263,000원이다.",
+      "question": "위탁자의 대금 액수",
+      "expected_quote": "위탁자의 대금은 263,000원이다.",
+      "expected_ref_ids": [
+        1
+      ],
+      "required_review_ids": [],
+      "quote": "위탁자의 대금은 263,000원이다.",
+      "ref_ids": [
+        1
+      ],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [
+        "위탁자의 대금은 263,000원이다."
+      ],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "request_3_unpriced",
+      "source": "위탁자는 2293-04-17까지 대금을 납부한다.",
+      "question": "위탁자의 대금 액수",
+      "expected_quote": "",
+      "expected_ref_ids": [],
+      "required_review_ids": [],
+      "quote": "",
+      "ref_ids": [],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "request_4_priced",
+      "source": "위탁자의 대금은 263,000원이다.",
+      "question": "위탁자의 대금 얼만가요?",
+      "expected_quote": "위탁자의 대금은 263,000원이다.",
+      "expected_ref_ids": [
+        1
+      ],
+      "required_review_ids": [],
+      "quote": "위탁자의 대금은 263,000원이다.",
+      "ref_ids": [
+        1
+      ],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [
+        "위탁자의 대금은 263,000원이다."
+      ],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "request_4_unpriced",
+      "source": "위탁자는 2293-04-17까지 대금을 납부한다.",
+      "question": "위탁자의 대금 얼만가요?",
+      "expected_quote": "",
+      "expected_ref_ids": [],
+      "required_review_ids": [],
+      "quote": "",
+      "ref_ids": [],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "request_5_priced",
+      "source": "위탁자의 대금은 263,000원이다.",
+      "question": "위탁자의 대금 얼만지 확인해줘",
+      "expected_quote": "위탁자의 대금은 263,000원이다.",
+      "expected_ref_ids": [
+        1
+      ],
+      "required_review_ids": [],
+      "quote": "위탁자의 대금은 263,000원이다.",
+      "ref_ids": [
+        1
+      ],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [
+        "위탁자의 대금은 263,000원이다."
+      ],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "request_5_unpriced",
+      "source": "위탁자는 2293-04-17까지 대금을 납부한다.",
+      "question": "위탁자의 대금 얼만지 확인해줘",
+      "expected_quote": "",
+      "expected_ref_ids": [],
+      "required_review_ids": [],
+      "quote": "",
+      "ref_ids": [],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "property_0_stated",
+      "source": "위탁자의 대금 금액은 263,000원이다.",
+      "question": "위탁자의 대금 금액은 얼마인가요?",
+      "expected_quote": "위탁자의 대금 금액은 263,000원이다.",
+      "expected_ref_ids": [
+        1
+      ],
+      "required_review_ids": [],
+      "quote": "위탁자의 대금 금액은 263,000원이다.",
+      "ref_ids": [
+        1
+      ],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [
+        "위탁자의 대금 금액은 263,000원이다."
+      ],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "property_0_joined",
+      "source": "위탁자의 대금금액은 263,000원이다.",
+      "question": "위탁자의 대금 금액은 얼마인가요?",
+      "expected_quote": "위탁자의 대금금액은 263,000원이다.",
+      "expected_ref_ids": [
+        1
+      ],
+      "required_review_ids": [],
+      "quote": "위탁자의 대금금액은 263,000원이다.",
+      "ref_ids": [
+        1
+      ],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [
+        "위탁자의 대금금액은 263,000원이다."
+      ],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "property_0_not_other_fee",
+      "source": "위탁자의 임대료 금액은 263,000원이다.",
+      "question": "위탁자의 대금 금액은 얼마인가요?",
+      "expected_quote": "",
+      "expected_ref_ids": [],
+      "required_review_ids": [],
+      "quote": "",
+      "ref_ids": [],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "property_1_stated",
+      "source": "위탁자의 대금 액수는 263,000원이다.",
+      "question": "위탁자의 대금 금액은 얼마인가요?",
+      "expected_quote": "위탁자의 대금 액수는 263,000원이다.",
+      "expected_ref_ids": [
+        1
+      ],
+      "required_review_ids": [],
+      "quote": "위탁자의 대금 액수는 263,000원이다.",
+      "ref_ids": [
+        1
+      ],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [
+        "위탁자의 대금 액수는 263,000원이다."
+      ],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "property_1_joined",
+      "source": "위탁자의 대금액수는 263,000원이다.",
+      "question": "위탁자의 대금 금액은 얼마인가요?",
+      "expected_quote": "위탁자의 대금액수는 263,000원이다.",
+      "expected_ref_ids": [
+        1
+      ],
+      "required_review_ids": [],
+      "quote": "위탁자의 대금액수는 263,000원이다.",
+      "ref_ids": [
+        1
+      ],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [
+        "위탁자의 대금액수는 263,000원이다."
+      ],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "property_1_not_other_fee",
+      "source": "위탁자의 임대료 액수는 263,000원이다.",
+      "question": "위탁자의 대금 금액은 얼마인가요?",
+      "expected_quote": "",
+      "expected_ref_ids": [],
+      "required_review_ids": [],
+      "quote": "",
+      "ref_ids": [],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "property_2_stated",
+      "source": "위탁자의 대금 가격은 263,000원이다.",
+      "question": "위탁자의 대금 금액은 얼마인가요?",
+      "expected_quote": "위탁자의 대금 가격은 263,000원이다.",
+      "expected_ref_ids": [
+        1
+      ],
+      "required_review_ids": [],
+      "quote": "위탁자의 대금 가격은 263,000원이다.",
+      "ref_ids": [
+        1
+      ],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [
+        "위탁자의 대금 가격은 263,000원이다."
+      ],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "property_2_joined",
+      "source": "위탁자의 대금가격은 263,000원이다.",
+      "question": "위탁자의 대금 금액은 얼마인가요?",
+      "expected_quote": "위탁자의 대금가격은 263,000원이다.",
+      "expected_ref_ids": [
+        1
+      ],
+      "required_review_ids": [],
+      "quote": "위탁자의 대금가격은 263,000원이다.",
+      "ref_ids": [
+        1
+      ],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [
+        "위탁자의 대금가격은 263,000원이다."
+      ],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "property_2_not_other_fee",
+      "source": "위탁자의 임대료 가격은 263,000원이다.",
+      "question": "위탁자의 대금 금액은 얼마인가요?",
+      "expected_quote": "",
+      "expected_ref_ids": [],
+      "required_review_ids": [],
+      "quote": "",
+      "ref_ids": [],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "explicit_source_inspection",
+      "source": "위탁자는 2293-04-17까지 대금을 납부한다.",
+      "question": "대금 금액 관련 원문",
+      "expected_quote": "위탁자는 2293-04-17까지 대금을 납부한다.",
+      "expected_ref_ids": [
+        1
+      ],
+      "required_review_ids": [],
+      "quote": "위탁자는 2293-04-17까지 대금을 납부한다.",
+      "ref_ids": [
+        1
+      ],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [
+        "위탁자는 2293-04-17까지 대금을 납부한다."
+      ],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "quantity_keeps_its_kind",
+      "source": "위탁자의 납품 수량은 30개이다.",
+      "question": "위탁자의 납품 수량은 얼만가요?",
+      "expected_quote": "위탁자의 납품 수량은 30개이다.",
+      "expected_ref_ids": [
+        1
+      ],
+      "required_review_ids": [],
+      "quote": "위탁자의 납품 수량은 30개이다.",
+      "ref_ids": [
+        1
+      ],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [
+        "위탁자의 납품 수량은 30개이다."
+      ],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "generic_multiple_fees",
+      "source": "위탁자의 대금은 263,000원이다.\n위탁자의 임대료는 74,000원이다.",
+      "question": "위탁자의 금액 좀 알려줘",
+      "expected_quote": "",
+      "expected_ref_ids": [],
+      "required_review_ids": [],
+      "quote": "",
+      "ref_ids": [
+        1,
+        2
+      ],
+      "retrieved_ids": [
+        1,
+        2
+      ],
+      "eligible_quotes": [],
+      "correct": true,
+      "rule_correct": true
+    }
+  ]
+}

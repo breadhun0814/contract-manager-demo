@@ -1,0 +1,12 @@
+{
+  "synthetic": true,
+  "simulated_monotonic_time": true,
+  "model_invoked": false,
+  "expected_failure_observed": true,
+  "run_passed": false,
+  "completed_cycles": 0,
+  "error": "RuntimeError: 제한 시간 안에 완료한 반복 검증이 없습니다.",
+  "temporary_workspace_removed": true,
+  "source_commit": "10af05531ce7d781bcf34922afbd0113f37efcec",
+  "harness_sha256": "ef4f7effbc085968e58f11fa78807a119814933c947eeeedf17b7511e7bad4de"
+}

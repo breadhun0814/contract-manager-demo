@@ -1,0 +1,32 @@
+{
+  "intermediate_runs_only": true,
+  "final_run_continues": true,
+  "runs": [
+    {
+      "run": "model-date-final-v2-1000",
+      "reason": "Superseded intermediate source; prioritize the final a5ab938 run before15:00 KST",
+      "counted_as_complete": false,
+      "last_progress": {
+        "completed": 676,
+        "correct": 676,
+        "false_citations": 0,
+        "unnecessary_abstentions": 0,
+        "elapsed_seconds": 1234.58
+      },
+      "stopped_owned_process_trees": 1
+    },
+    {
+      "run": "model-closure-v2-1000",
+      "reason": "Superseded intermediate source; prioritize the final a5ab938 run before15:00 KST",
+      "counted_as_complete": false,
+      "last_progress": {
+        "completed": 279,
+        "correct": 279,
+        "false_citations": 0,
+        "unnecessary_abstentions": 0,
+        "elapsed_seconds": 641.247
+      },
+      "stopped_owned_process_trees": 1
+    }
+  ]
+}

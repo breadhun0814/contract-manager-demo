@@ -1,0 +1,22 @@
+C:\Users\Student\Documents\Codex\work\cm1124\Lib\site-packages\langgraph\checkpoint\base\__init__.py:17: LangChainPendingDeprecationWarning: The default value of `allowed_objects` will change in a future version. Pass an explicit value (e.g., allowed_objects='messages' or allowed_objects='core') to suppress this warning.
+  from langgraph.checkpoint.serde.jsonplus import JsonPlusSerializer
+Traceback (most recent call last):
+  File "C:\Users\Student\Documents\Codex\2026-11-24\github-main-handoff-md-sqlite-https\work\contract-manager\evaluation\diagnose_fixed60_aggregate.py", line 97, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "C:\Users\Student\Documents\Codex\2026-11-24\github-main-handoff-md-sqlite-https\work\contract-manager\evaluation\diagnose_fixed60_aggregate.py", line 50, in main
+    quote,refs=evidence.choose_evidence(model,question,hits,source_blocks=source)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Student\Documents\Codex\2026-11-24\github-main-handoff-md-sqlite-https\work\cm1126-net-api-retry\evidence.py", line 1032, in choose_evidence
+    offers, review = (guarded_evidence(question, hits, source_blocks=source_blocks) if guarded
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Student\Documents\Codex\2026-11-24\github-main-handoff-md-sqlite-https\work\cm1126-net-api-retry\evidence.py", line 877, in guarded_evidence
+    links = ClauseLinks(source_blocks)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Student\Documents\Codex\2026-11-24\github-main-handoff-md-sqlite-https\work\cm1126-net-api-retry\clause_links.py", line 52, in __init__
+    ordered = sorted(blocks, key=lambda block: (
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Student\Documents\Codex\2026-11-24\github-main-handoff-md-sqlite-https\work\cm1126-net-api-retry\clause_links.py", line 54, in <lambda>
+    block["box"][1] if block["box"] else float("inf"),
+                       ~~~~~^^^^^^^
+KeyError: 'box'

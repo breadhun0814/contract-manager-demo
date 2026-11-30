@@ -1,0 +1,1146 @@
+{
+  "synthetic": true,
+  "splits": {
+    "train": 300,
+    "validation": 42,
+    "test": 20
+  },
+  "model": "../../work/qwen",
+  "adapter": "../../work/qwen-ko-v3-adapter",
+  "prompt": "extract-ko-spans-v2",
+  "device": "cuda",
+  "dataset": "ko-2026-11-v3",
+  "split": "test",
+  "embedding_path": null,
+  "model_revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+  "max_new_tokens": 384,
+  "gpu": "NVIDIA GeForce RTX 4060",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "python": "3.12.14",
+  "torch": "2.9.1+cu128",
+  "split_sha256": "471652775ed6ec235958ca7283e2fd3dede813cc39237619b6a3d32ec5123cd8",
+  "deadline_gold_rule_accuracy": 1.0,
+  "extraction": {
+    "base": {
+      "metrics": {
+        "party": {
+          "tp": 1,
+          "fp": 2,
+          "fn": 14,
+          "precision": 0.3333333333333333,
+          "recall": 0.06666666666666667,
+          "f1": 0.1111111111111111
+        },
+        "action": {
+          "tp": 0,
+          "fp": 14,
+          "fn": 16,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "condition": {
+          "tp": 1,
+          "fp": 7,
+          "fn": 5,
+          "precision": 0.125,
+          "recall": 0.16666666666666666,
+          "f1": 0.14285714285714285
+        },
+        "deadline_text": {
+          "tp": 1,
+          "fp": 13,
+          "fn": 15,
+          "precision": 0.07142857142857142,
+          "recall": 0.0625,
+          "f1": 0.06666666666666667
+        },
+        "obligation": {
+          "tp": 0,
+          "fp": 14,
+          "fn": 16,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "evidence": {
+          "tp": 2,
+          "fp": 12,
+          "fn": 15,
+          "precision": 0.14285714285714285,
+          "recall": 0.11764705882352941,
+          "f1": 0.12903225806451613
+        },
+        "defer": {
+          "tp": 7,
+          "fp": 4,
+          "fn": 2,
+          "precision": 0.6363636363636364,
+          "recall": 0.7777777777777778,
+          "f1": 0.7
+        }
+      },
+      "valid_rate": 0.65,
+      "exact_case_accuracy": 0.0,
+      "median_seconds": 5.338,
+      "failures": [
+        {
+          "contract": "ko-2026-11-v3/refund-proof/00",
+          "kind": "mismatch",
+          "expected": [
+            {
+              "party": "세금 환급반",
+              "action": "제휴 확인서를 송달한다",
+              "condition": "",
+              "deadline_text": "2063-03-22",
+              "refs": [
+                {
+                  "id": 1,
+                  "quote": "공제 증빙의 법정 시한을 이 약정에서는 2063-03-22로 정한다. 세금 환급반이 제휴 확인서를 송달한다."
+                }
+              ]
+            }
+          ],
+          "actual": [
+            {
+              "party": "",
+              "action": "공제 증빙의 법정 시한을 이",
+              "condition": "2063-03-22",
+              "deadline_text": "세금 환급반이 제휴 확인서를 송달한다.",
+              "refs": [
+                {
+                  "id": 1,
+                  "quote": "공제 증빙의 법정 시한을 이 약정에서는 2063-03-22로 정한다."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "contract": "ko-2026-11-v3/calibration-chart/01",
+          "kind": "mismatch",
+          "expected": [
+            {
+              "party": "정비조장",
+              "action": "작성한다",
+              "condition": "검정 기관에서 확인을 받은 뒤",
+              "deadline_text": "4달력일 안에",
+              "refs": [
+                {
+                  "id": 1,
+                  "quote": "계수기 교정표를 정비조장이 작성한다. 검정 기관에서 확인을 받은 뒤 4달력일 안에 끝내야 한다."
+                }
+              ]
+            }
+          ],
+          "actual": [
+            {
+              "party": "",
+              "action": "계수기 교정표를 정비",
+              "condition": "검정 기관에서 확인을 받은 뒤 4달력일 안에 끝내야 합니다.",
+              "deadline_text": "4달력일 안에 끝내야 합니다.",
+              "refs": [
+                {
+                  "id": 1,
+                  "quote": "계수기 교정표를 정비"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "contract": "ko-2026-11-v3/duplicated-training/02",
+          "kind": "mismatch",
+          "expected": [
+            {
+              "party": "가상 예방교육실",
+              "action": "중복 교육을 중단한다",
+              "condition": "재검 결과가 없으면",
+              "deadline_text": "2062-01-26까지",
+              "refs": [
+                {
+                  "id": 1,
+                  "quote": "재검 결과가 없으면 가상 예방교육실이 2062-01-26까지 중복 교육을 중단한다."
+                }
+              ]
+            }
+          ],
+          "actual": [
+            {
+              "party": "",
+              "action": "중止",
+              "condition": "재검 결과가 없으면",
+              "deadline_text": "2062-01-26까지 중복 교육을 중단합니다.",
+              "refs": [
+                {
+                  "id": 1,
+                  "quote": "재검 결과가 없으면"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "contract": "ko-2026-11-v3/meeting-cross-reference/03",
+          "kind": "mismatch",
+          "expected": [
+            {
+              "party": "보급담당실",
+              "action": "차액 내역을 대조한다",
+              "condition": "",
+              "deadline_text": "다음 회의 종료 시점까지",
+              "refs": [
+                {
+                  "id": 1,
+                  "quote": "장비 수령인 필요 경비 정산 책임: 보급담당실이 차액 내역을 대조한다."
+                },
+                {
+                  "id": 2,
+                  "quote": "차액 내역 대조는 다음 회의 종료 시점까지 완료한다."
+                }
+              ]
+            }
+          ],
+          "actual": [
+            {
+              "party": "보급담당실",
+              "action": "차액 내역 대조",
+              "condition": "",
+              "deadline_text": "차액 내역 대조는 다음 회의 종료 시점까지 완료한다.",
+              "refs": [
+                {
+                  "id": 1,
+                  "quote": "장비 수령인 필요 경비 정산 책임"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "contract": "ko-2026-11-v3/form-example/04",
+          "kind": "invalid JSON/schema/evidence",
+          "expected": [],
+          "actual": []
+        },
+        {
+          "contract": "ko-2026-11-v3/noon-amendment/05",
+          "kind": "mismatch",
+          "expected": [
+            {
+              "party": "가상 운송처",
+              "action": "노선 분류를 정정하는",
+              "condition": "",
+              "deadline_text": "2066년 12월 9일 정오까지",
+              "refs": [
+                {
+                  "id": 1,
+                  "quote": "우편 목록 기준표의 기한은 가상 운송처가 2066년 12월 9일 정오까지 노선 분류를 정정하는 것으로 한다."
+                }
+              ]
+            }
+          ],
+          "actual": [
+            {
+              "party": "",
+              "action": "운송처가 2066년 12월 9일 정오까지 노선 분류를 정정합니다.",
+              "condition": "",
+              "deadline_text": "2066년 12월 9일",
+              "refs": [
+                {
+                  "id": 1,
+                  "quote": "우편 목록 기준표의 기한은"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "contract": "ko-2026-11-v3/second-paragraph/06",
+          "kind": "invalid JSON/schema/evidence",
+          "expected": [
+            {
+              "party": "전자납부팀",
+              "action": "신규 스캔 첨부",
+              "condition": "",
+              "deadline_text": "2061-11-10까지",
+              "refs": [
+                {
+                  "id": 2,
+                  "quote": "업무 대조표에서 신규 스캔 첨부는 전자납부팀이 2061-11-10까지 완료할 책임이 있다."
+                }
+              ]
+            }
+          ],
+          "actual": []
+        },
+        {
+          "contract": "ko-2026-11-v3/nonbinding-budget/07",
+          "kind": "invalid JSON/schema/evidence",
+          "expected": [],
+          "actual": []
+        },
+        {
+          "contract": "ko-2026-11-v3/distractor-date/08",
+          "kind": "mismatch",
+          "expected": [
+            {
+              "party": "서류접수실",
+              "action": "목록을 묶는",
+              "condition": "",
+              "deadline_text": "2062-10-02",
+              "refs": [
+                {
+                  "id": 1,
+                  "quote": "인수증 수정일 2062-09-10과 목록 묶음 만료일 2062-10-02 중, 목록을 묶는 책임은 서류접수실에 있다."
+                }
+              ]
+            }
+          ],
+          "actual": [
+            {
+              "party": "",
+              "action": "목록을 묶는 책임",
+              "condition": "서류접수실에",
+              "deadline_text": "2062-10-02",
+              "refs": [
+                {
+                  "id": 1,
+                  "quote": "인수증 수정일 2062-09-10과 목록 묶음 만료일 2062-10-02 중, 목록을 묶는 책임은 서류접수실에 있다."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "contract": "ko-2026-11-v3/unknown-owner/09",
+          "kind": "mismatch",
+          "expected": [
+            {
+              "party": "",
+              "action": "전송한다",
+              "condition": "서약서 취합 시",
+              "deadline_text": "확인 직후",
+              "refs": [
+                {
+                  "id": 1,
+                  "quote": "서약서 취합 시 승인 부서 확인 직후 전송한다. 주체는 약정에서 정하지 않았다."
+                }
+              ]
+            }
+          ],
+          "actual": [
+            {
+              "party": "",
+              "action": "서약서 취합",
+              "condition": "승인 부서 확인",
+              "deadline_text": "일주일 후",
+              "refs": [
+                {
+                  "id": 1,
+                  "quote": "서약서 취합 시 승인 부서 확인 직후 전송한다."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "contract": "ko-2026-11-v3/registry-recurrence/10",
+          "kind": "invalid JSON/schema/evidence",
+          "expected": [
+            {
+              "party": "데이터 수탁자",
+              "action": "대장을 재작성한다",
+              "condition": "",
+              "deadline_text": "2064-01-31 첫 수정 후 월말마다 3회",
+              "refs": [
+                {
+                  "id": 1,
+                  "quote": "반납 대장 롤백을 맡는 데이터 수탁자는 2064-01-31 첫 수정 후 월말마다 3회 대장을 재작성한다."
+                }
+              ]
+            }
+          ],
+          "actual": []
+        },
+        {
+          "contract": "ko-2026-11-v3/opening-hours/11",
+          "kind": "invalid JSON/schema/evidence",
+          "expected": [],
+          "actual": []
+        },
+        {
+          "contract": "ko-2026-11-v3/acceptance-exception/12",
+          "kind": "mismatch",
+          "expected": [
+            {
+              "party": "검사부",
+              "action": "청산 신청을 반려하며",
+              "condition": "검수 기록이 오기 전에는",
+              "deadline_text": "통지가 전달된 바로 그날",
+              "refs": [
+                {
+                  "id": 1,
+                  "quote": "검수 기록이 오기 전에는 검사부가 청산 신청을 반려하며, 반려 기한은 통지가 전달된 바로 그날이다."
+                }
+              ]
+            }
+          ],
+          "actual": [
+            {
+              "party": "",
+              "action": "반려",
+              "condition": "통지가 전달된 바로 그날",
+              "deadline_text": "검수 기록이 오기 전에는 검사부가 청산 신청을 반려하며, 반려 기한은 통지가 전달된 바로 그날",
+              "refs": [
+                {
+                  "id": 1,
+                  "quote": "검수 기록이 오기 전에는 검사부가 청산 신청을 반려하며, 반려 기한은 통지가 전달된 바로 그날"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "contract": "ko-2026-11-v3/two-duty-one-date/13",
+          "kind": "mismatch",
+          "expected": [
+            {
+              "party": "가상 고객안심팀",
+              "action": "명찰을 소각한다",
+              "condition": "",
+              "deadline_text": "2067-04-09까지",
+              "refs": [
+                {
+                  "id": 1,
+                  "quote": "가상 고객안심팀은 2067-04-09까지 명찰을 소각한다."
+                }
+              ]
+            },
+            {
+              "party": "물류사업실 담당자",
+              "action": "안내서를 기록한다",
+              "condition": "",
+              "deadline_text": "업무 종료 후",
+              "refs": [
+                {
+                  "id": 2,
+                  "quote": "물류사업실 담당자는 업무 종료 후 안내서를 기록한다. 공통 자료에는 두 번째 일정이 명시되지 않았다."
+                }
+              ]
+            }
+          ],
+          "actual": [
+            {
+              "party": "",
+              "action": "명찰 소각",
+              "condition": "",
+              "deadline_text": "2067-04-09",
+              "refs": [
+                {
+                  "id": 1,
+                  "quote": "가상 고객안심팀은 2067-04-09까지 명찰을 소각한다."
+                }
+              ]
+            },
+            {
+              "party": "",
+              "action": "업무 종료",
+              "condition": "",
+              "deadline_text": "공통 자료에는 두 번째 일정이 명시되지 않았다.",
+              "refs": [
+                {
+                  "id": 2,
+                  "quote": "물류사업실 담당자는 업무 종료 후 안내서를 기록한다."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "contract": "ko-2026-11-v3/directive-table/14",
+          "kind": "invalid JSON/schema/evidence",
+          "expected": [
+            {
+              "party": "결산운영실",
+              "action": "이체 명세 회수",
+              "condition": "",
+              "deadline_text": "2067-08-04",
+              "refs": [
+                {
+                  "id": 1,
+                  "quote": "업무 확인 전표 | 검증처: 결산운영실 | 작업: 이체 명세 회수 | 사내 교환 마감: 2067-08-04"
+                }
+              ]
+            }
+          ],
+          "actual": []
+        },
+        {
+          "contract": "ko-2026-11-v3/example-answer/15",
+          "kind": "mismatch",
+          "expected": [],
+          "actual": [
+            {
+              "party": "가상 설비",
+              "action": "반려소에 문의할 경우 응답 예시 시점이 2068-01-01",
+              "condition": "",
+              "deadline_text": "2068-01-01",
+              "refs": [
+                {
+                  "id": 1,
+                  "quote": "가상 설비 반려소에 문의할 경우 응답 예시 시점이 2068-01-01이고 의무 회신 한도는 따로 두지 않는다."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "contract": "ko-2026-11-v3/unfixed-security-record/16",
+          "kind": "mismatch",
+          "expected": [
+            {
+              "party": "보안기록실",
+              "action": "보호화 처리 로그를 봉인한다",
+              "condition": "자료가 파기 요청 대상일 때에는",
+              "deadline_text": "당사자 협의",
+              "refs": [
+                {
+                  "id": 1,
+                  "quote": "자료가 파기 요청 대상일 때에는 보안기록실에서 보호화 처리 로그를 봉인한다. 당사자 협의로 작업 날짜를 정한다."
+                }
+              ]
+            }
+          ],
+          "actual": [
+            {
+              "party": "자료",
+              "action": "보안기록실에서 보호화 처리 로그를 봉인",
+              "condition": "",
+              "deadline_text": "당사자 협의로 작업 날짜를 정합니다.",
+              "refs": [
+                {
+                  "id": 1,
+                  "quote": "자료가 파기 요청 대상일 때"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "contract": "ko-2026-11-v3/concept-explanation/17",
+          "kind": "mismatch",
+          "expected": [],
+          "actual": [
+            {
+              "party": "",
+              "action": "추후 합의",
+              "condition": "다시 합의",
+              "deadline_text": "이 약정에서 다루지 않는다.",
+              "refs": [
+                {
+                  "id": 1,
+                  "quote": "한가위 전에라는 표현의 의미는 추후 합의한다."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "contract": "ko-2026-11-v3/utc-exact/18",
+          "kind": "mismatch",
+          "expected": [
+            {
+              "party": "기획확인자",
+              "action": "면책 설명서를 보내야 한다",
+              "condition": "",
+              "deadline_text": "2069-06-07 17:45 UTC까지",
+              "refs": [
+                {
+                  "id": 1,
+                  "quote": "제77조. 기획확인자가 2069-06-07 17:45 UTC까지 면책 설명서를 보내야 한다."
+                }
+              ]
+            }
+          ],
+          "actual": [
+            {
+              "party": "",
+              "action": "기획확인자",
+              "condition": "2069-06-07 17:45 UTC까지 면책 설명서를 보내야 한다.",
+              "deadline_text": "2069-06-08 17:45 UTC",
+              "refs": [
+                {
+                  "id": 1,
+                  "quote": "제77조"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "contract": "ko-2026-11-v3/listed-business-day/19",
+          "kind": "invalid JSON/schema/evidence",
+          "expected": [
+            {
+              "party": "후속 조직화실",
+              "action": "반출 수량의 목록을 다시 정리한다",
+              "condition": "취합 접수를 기준으로",
+              "deadline_text": "3영업일 이내에",
+              "refs": [
+                {
+                  "id": 1,
+                  "quote": "후속 조직화실에서 반출 수량의 목록을 다시 정리한다. 취합 접수를 기준으로 3영업일 이내에 처리한다."
+                }
+              ]
+            }
+          ],
+          "actual": []
+        }
+      ]
+    },
+    "lora": {
+      "metrics": {
+        "party": {
+          "tp": 10,
+          "fp": 8,
+          "fn": 5,
+          "precision": 0.5555555555555556,
+          "recall": 0.6666666666666666,
+          "f1": 0.6060606060606061
+        },
+        "action": {
+          "tp": 10,
+          "fp": 8,
+          "fn": 6,
+          "precision": 0.5555555555555556,
+          "recall": 0.625,
+          "f1": 0.5882352941176471
+        },
+        "condition": {
+          "tp": 0,
+          "fp": 3,
+          "fn": 6,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "deadline_text": {
+          "tp": 8,
+          "fp": 10,
+          "fn": 8,
+          "precision": 0.4444444444444444,
+          "recall": 0.5,
+          "f1": 0.47058823529411764
+        },
+        "obligation": {
+          "tp": 8,
+          "fp": 10,
+          "fn": 8,
+          "precision": 0.4444444444444444,
+          "recall": 0.5,
+          "f1": 0.47058823529411764
+        },
+        "evidence": {
+          "tp": 15,
+          "fp": 4,
+          "fn": 2,
+          "precision": 0.7894736842105263,
+          "recall": 0.8823529411764706,
+          "f1": 0.8333333333333334
+        },
+        "defer": {
+          "tp": 3,
+          "fp": 0,
+          "fn": 6,
+          "precision": 1.0,
+          "recall": 0.3333333333333333,
+          "f1": 0.5
+        }
+      },
+      "valid_rate": 1.0,
+      "exact_case_accuracy": 0.30000000000000004,
+      "median_seconds": 4.703,
+      "failures": [
+        {
+          "contract": "ko-2026-11-v3/refund-proof/00",
+          "kind": "mismatch",
+          "expected": [
+            {
+              "party": "세금 환급반",
+              "action": "제휴 확인서를 송달한다",
+              "condition": "",
+              "deadline_text": "2063-03-22",
+              "refs": [
+                {
+                  "id": 1,
+                  "quote": "공제 증빙의 법정 시한을 이 약정에서는 2063-03-22로 정한다. 세금 환급반이 제휴 확인서를 송달한다."
+                }
+              ]
+            }
+          ],
+          "actual": [
+            {
+              "party": "공제",
+              "action": "증빙의 법정 시한을 이",
+              "condition": "",
+              "deadline_text": "2063-03-22",
+              "refs": [
+                {
+                  "id": 1,
+                  "quote": "세금 환급반이 제휴 확인서를 송달한다."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "contract": "ko-2026-11-v3/calibration-chart/01",
+          "kind": "mismatch",
+          "expected": [
+            {
+              "party": "정비조장",
+              "action": "작성한다",
+              "condition": "검정 기관에서 확인을 받은 뒤",
+              "deadline_text": "4달력일 안에",
+              "refs": [
+                {
+                  "id": 1,
+                  "quote": "계수기 교정표를 정비조장이 작성한다. 검정 기관에서 확인을 받은 뒤 4달력일 안에 끝내야 한다."
+                }
+              ]
+            }
+          ],
+          "actual": [
+            {
+              "party": "계수기 교정표",
+              "action": "정비 조장이 작성한다",
+              "condition": "검정 기관에서 확인을 받은 뒤 4달력일 안에 끝내야 한다",
+              "deadline_text": "4달력일 안에 끝내야 한다",
+              "refs": [
+                {
+                  "id": 1,
+                  "quote": "계수기 교정표를 정비조장이 작성한다. 검정 기관에서 확인을 받은 뒤 4달력일 안에 끝내야 한다."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "contract": "ko-2026-11-v3/duplicated-training/02",
+          "kind": "mismatch",
+          "expected": [
+            {
+              "party": "가상 예방교육실",
+              "action": "중복 교육을 중단한다",
+              "condition": "재검 결과가 없으면",
+              "deadline_text": "2062-01-26까지",
+              "refs": [
+                {
+                  "id": 1,
+                  "quote": "재검 결과가 없으면 가상 예방교육실이 2062-01-26까지 중복 교육을 중단한다."
+                }
+              ]
+            }
+          ],
+          "actual": [
+            {
+              "party": "가상 예방교육실",
+              "action": "중복 교육을 중단한다",
+              "condition": "",
+              "deadline_text": "2062-01-26까지",
+              "refs": [
+                {
+                  "id": 1,
+                  "quote": "재검 결과가 없으면 가상 예방교육실이 2062-01-26까지 중복 교육을 중단한다."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "contract": "ko-2026-11-v3/meeting-cross-reference/03",
+          "kind": "mismatch",
+          "expected": [
+            {
+              "party": "보급담당실",
+              "action": "차액 내역을 대조한다",
+              "condition": "",
+              "deadline_text": "다음 회의 종료 시점까지",
+              "refs": [
+                {
+                  "id": 1,
+                  "quote": "장비 수령인 필요 경비 정산 책임: 보급담당실이 차액 내역을 대조한다."
+                },
+                {
+                  "id": 2,
+                  "quote": "차액 내역 대조는 다음 회의 종료 시점까지 완료한다."
+                }
+              ]
+            }
+          ],
+          "actual": [
+            {
+              "party": "보급담당실",
+              "action": "차액 내역을 대조한다",
+              "condition": "",
+              "deadline_text": "종료 시점까지",
+              "refs": [
+                {
+                  "id": 1,
+                  "quote": "장비 수령인 필요 경비 정산 책임: 보급담당실이 차액 내역을 대조한다."
+                },
+                {
+                  "id": 2,
+                  "quote": "차액 내역 대조는 다음 회의 종료 시점까지 완료한다."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "contract": "ko-2026-11-v3/noon-amendment/05",
+          "kind": "mismatch",
+          "expected": [
+            {
+              "party": "가상 운송처",
+              "action": "노선 분류를 정정하는",
+              "condition": "",
+              "deadline_text": "2066년 12월 9일 정오까지",
+              "refs": [
+                {
+                  "id": 1,
+                  "quote": "우편 목록 기준표의 기한은 가상 운송처가 2066년 12월 9일 정오까지 노선 분류를 정정하는 것으로 한다."
+                }
+              ]
+            }
+          ],
+          "actual": [
+            {
+              "party": "가상 운송처",
+              "action": "노선 분류를 정정하는 것으로 한다",
+              "condition": "",
+              "deadline_text": "2066년 12월 9일 정오까지",
+              "refs": [
+                {
+                  "id": 1,
+                  "quote": "우편 목록 기준표의 기한은 가상 운송처가 2066년 12월 9일 정오까지 노선 분류를 정정하는 것으로 한다."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "contract": "ko-2026-11-v3/second-paragraph/06",
+          "kind": "mismatch",
+          "expected": [
+            {
+              "party": "전자납부팀",
+              "action": "신규 스캔 첨부",
+              "condition": "",
+              "deadline_text": "2061-11-10까지",
+              "refs": [
+                {
+                  "id": 2,
+                  "quote": "업무 대조표에서 신규 스캔 첨부는 전자납부팀이 2061-11-10까지 완료할 책임이 있다."
+                }
+              ]
+            }
+          ],
+          "actual": [
+            {
+              "party": "공동권리",
+              "action": "검사항목을 종종 새로 고를 수 있다",
+              "condition": "",
+              "deadline_text": "전자납부팀이 2061-11-10까지 완료할 책임이 있다",
+              "refs": [
+                {
+                  "id": 1,
+                  "quote": "공동권리 계약에서는 검사항목을 종종 새로 고를 수 있다."
+                }
+              ]
+            },
+            {
+              "party": "업무 대조표",
+              "action": "신규 스캔 첨부는 전자납부팀이 2061-11-10까지 완료할 책임이 있다",
+              "condition": "",
+              "deadline_text": "전자납부팀이 2061-11-10까지 완료할 책임이 있다",
+              "refs": [
+                {
+                  "id": 2,
+                  "quote": "업무 대조표에서 신규 스캔 첨부는 전자납부팀이 2061-11-10까지 완료할 책임이 있다."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "contract": "ko-2026-11-v3/distractor-date/08",
+          "kind": "mismatch",
+          "expected": [
+            {
+              "party": "서류접수실",
+              "action": "목록을 묶는",
+              "condition": "",
+              "deadline_text": "2062-10-02",
+              "refs": [
+                {
+                  "id": 1,
+                  "quote": "인수증 수정일 2062-09-10과 목록 묶음 만료일 2062-10-02 중, 목록을 묶는 책임은 서류접수실에 있다."
+                }
+              ]
+            }
+          ],
+          "actual": [
+            {
+              "party": "서류접수실",
+              "action": "목록을 묶는 책임",
+              "condition": "",
+              "deadline_text": "2062-10-02",
+              "refs": [
+                {
+                  "id": 1,
+                  "quote": "인수증 수정일 2062-09-10과 목록 묶음 만료일 2062-10-02 중, 목록을 묶는 책임은 서류접수실에 있다."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "contract": "ko-2026-11-v3/unknown-owner/09",
+          "kind": "mismatch",
+          "expected": [
+            {
+              "party": "",
+              "action": "전송한다",
+              "condition": "서약서 취합 시",
+              "deadline_text": "확인 직후",
+              "refs": [
+                {
+                  "id": 1,
+                  "quote": "서약서 취합 시 승인 부서 확인 직후 전송한다. 주체는 약정에서 정하지 않았다."
+                }
+              ]
+            }
+          ],
+          "actual": [
+            {
+              "party": "약정",
+              "action": "서약서 취합 시 승인 부서 확인 직후 전송한다",
+              "condition": "",
+              "deadline_text": "주체는 약정에서 정하지 않았다",
+              "refs": [
+                {
+                  "id": 1,
+                  "quote": "서약서 취합 시 승인 부서 확인 직후 전송한다. 주체는 약정에서 정하지 않았다."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "contract": "ko-2026-11-v3/registry-recurrence/10",
+          "kind": "mismatch",
+          "expected": [
+            {
+              "party": "데이터 수탁자",
+              "action": "대장을 재작성한다",
+              "condition": "",
+              "deadline_text": "2064-01-31 첫 수정 후 월말마다 3회",
+              "refs": [
+                {
+                  "id": 1,
+                  "quote": "반납 대장 롤백을 맡는 데이터 수탁자는 2064-01-31 첫 수정 후 월말마다 3회 대장을 재작성한다."
+                }
+              ]
+            }
+          ],
+          "actual": [
+            {
+              "party": "반납 대장",
+              "action": "대장을 재작성한다",
+              "condition": "",
+              "deadline_text": "월말마다 3회",
+              "refs": [
+                {
+                  "id": 1,
+                  "quote": "반납 대장 롤백을 맡는 데이터 수탁자는 2064-01-31 첫 수정 후 월말마다 3회 대장을 재작성한다."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "contract": "ko-2026-11-v3/opening-hours/11",
+          "kind": "mismatch",
+          "expected": [],
+          "actual": [
+            {
+              "party": "안내",
+              "action": "퇴실 관련 사내 안내",
+              "condition": "",
+              "deadline_text": "오전 7시부터 오후 11시까지",
+              "refs": [
+                {
+                  "id": 1,
+                  "quote": "퇴실 관련 사내 안내 시간은 오전 7시부터 오후 11시까지다. 전자 이행 신호는 별도 약정에서 다룬다."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "contract": "ko-2026-11-v3/acceptance-exception/12",
+          "kind": "mismatch",
+          "expected": [
+            {
+              "party": "검사부",
+              "action": "청산 신청을 반려하며",
+              "condition": "검수 기록이 오기 전에는",
+              "deadline_text": "통지가 전달된 바로 그날",
+              "refs": [
+                {
+                  "id": 1,
+                  "quote": "검수 기록이 오기 전에는 검사부가 청산 신청을 반려하며, 반려 기한은 통지가 전달된 바로 그날이다."
+                }
+              ]
+            }
+          ],
+          "actual": [
+            {
+              "party": "검사부",
+              "action": "청산 신청을 반려하며",
+              "condition": "통지가 전달된 바로 그날",
+              "deadline_text": "반려 기한",
+              "refs": [
+                {
+                  "id": 1,
+                  "quote": "검수 기록이 오기 전에는 검사부가 청산 신청을 반려하며, 반려 기한은 통지가 전달된 바로 그날이다."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "contract": "ko-2026-11-v3/two-duty-one-date/13",
+          "kind": "mismatch",
+          "expected": [
+            {
+              "party": "가상 고객안심팀",
+              "action": "명찰을 소각한다",
+              "condition": "",
+              "deadline_text": "2067-04-09까지",
+              "refs": [
+                {
+                  "id": 1,
+                  "quote": "가상 고객안심팀은 2067-04-09까지 명찰을 소각한다."
+                }
+              ]
+            },
+            {
+              "party": "물류사업실 담당자",
+              "action": "안내서를 기록한다",
+              "condition": "",
+              "deadline_text": "업무 종료 후",
+              "refs": [
+                {
+                  "id": 2,
+                  "quote": "물류사업실 담당자는 업무 종료 후 안내서를 기록한다. 공통 자료에는 두 번째 일정이 명시되지 않았다."
+                }
+              ]
+            }
+          ],
+          "actual": [
+            {
+              "party": "가상 고객안심팀",
+              "action": "명찰을 소각한다",
+              "condition": "",
+              "deadline_text": "2067-04-09까지",
+              "refs": [
+                {
+                  "id": 1,
+                  "quote": "가상 고객안심팀은 2067-04-09까지 명찰을 소각한다."
+                }
+              ]
+            },
+            {
+              "party": "물류사업실",
+              "action": "안내서를 기록한다",
+              "condition": "",
+              "deadline_text": "업무 종료 후",
+              "refs": [
+                {
+                  "id": 2,
+                  "quote": "공통 자료에는 두 번째 일정이 명시되지 않았다."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "contract": "ko-2026-11-v3/unfixed-security-record/16",
+          "kind": "mismatch",
+          "expected": [
+            {
+              "party": "보안기록실",
+              "action": "보호화 처리 로그를 봉인한다",
+              "condition": "자료가 파기 요청 대상일 때에는",
+              "deadline_text": "당사자 협의",
+              "refs": [
+                {
+                  "id": 1,
+                  "quote": "자료가 파기 요청 대상일 때에는 보안기록실에서 보호화 처리 로그를 봉인한다. 당사자 협의로 작업 날짜를 정한다."
+                }
+              ]
+            }
+          ],
+          "actual": [
+            {
+              "party": "보안기록실",
+              "action": "보호화 처리 로그를 봉인한다",
+              "condition": "",
+              "deadline_text": "작업 날짜를 정한다",
+              "refs": [
+                {
+                  "id": 1,
+                  "quote": "자료가 파기 요청 대상일 때에는 보안기록실에서 보호화 처리 로그를 봉인한다. 당사자 협의로 작업 날짜를 정한다."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "contract": "ko-2026-11-v3/listed-business-day/19",
+          "kind": "mismatch",
+          "expected": [
+            {
+              "party": "후속 조직화실",
+              "action": "반출 수량의 목록을 다시 정리한다",
+              "condition": "취합 접수를 기준으로",
+              "deadline_text": "3영업일 이내에",
+              "refs": [
+                {
+                  "id": 1,
+                  "quote": "후속 조직화실에서 반출 수량의 목록을 다시 정리한다. 취합 접수를 기준으로 3영업일 이내에 처리한다."
+                }
+              ]
+            }
+          ],
+          "actual": [
+            {
+              "party": "후속 조직화실",
+              "action": "반출 수량의 목록을 다시 정리한다",
+              "condition": "취합 접수를 기준으로 3영업일 이내에 처리한다",
+              "deadline_text": "3영업일 이내에 처리한다",
+              "refs": [
+                {
+                  "id": 1,
+                  "quote": "후속 조직화실에서 반출 수량의 목록을 다시 정리한다. 취합 접수를 기준으로 3영업일 이내에 처리한다."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "model": "../../work/qwen",
+  "adapter": null,
+  "synthetic": true,
+  "query": {
+    "status": 200,
+    "body": {
+      "answer": "모델 답변을 검증하지 못했습니다. 아래는 검색된 원문 후보입니다.",
+      "refs": [
+        {
+          "id": 1,
+          "text": "가상의 운영자는 2035-01-09까지 목록을 제출한다.",
+          "page": null
+        }
+      ],
+      "verified_answer": false
+    }
+  },
+  "analysis": {
+    "status": 200,
+    "body": {
+      "state": "waiting"
+    },
+    "job": {
+      "id": 1,
+      "version_id": 1,
+      "state": "waiting",
+      "details": {
+        "model": "qwen",
+        "prompt": "extract-ko-v1-app-v3"
+      }
+    },
+    "candidates": 1,
+    "candidate_fields": [
+      {
+        "party": "",
+        "beneficiary": "",
+        "action": "제출",
+        "target": "",
+        "condition": "목록을 제출합니다.",
+        "condition_confirmed": false,
+        "exception": "",
+        "deadline_text": "2035-01-09까지",
+        "assignee": "",
+        "reason": "입력 문단 전체를 연결했습니다. 정확한 근거와 조건을 검토하세요.",
+        "rule": {
+          "kind": "unknown",
+          "date": null,
+          "local_time": null,
+          "event": null,
+          "days": null,
+          "inclusive": null,
+          "unit": null,
+          "adjust": null,
+          "start": null,
+          "count": null,
+          "short_month": null
+        },
+        "events": {},
+        "holidays": [],
+        "refs": [
+          {
+            "id": 1,
+            "page": null,
+            "quote": "가상의 운영자는 2035-01-09까지 목록을 제출한다.",
+            "start": 0,
+            "end": 31,
+            "box": null
+          }
+        ],
+        "previous_id": null,
+        "source": "model",
+        "model": "qwen",
+        "prompt": "extract-ko-v1-app-v3"
+      }
+    ],
+    "review": {
+      "finish_status": 200,
+      "body": {
+        "state": "finished"
+      },
+      "approved_dates": [
+        "2035-01-09"
+      ]
+    }
+  },
+  "index_created": true
+}

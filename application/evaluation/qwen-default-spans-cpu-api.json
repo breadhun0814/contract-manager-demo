@@ -1,0 +1,104 @@
+{
+  "model": "runs/models/qwen",
+  "adapter": "evaluation/adapter-qwen-ko-v3",
+  "synthetic": true,
+  "embedding": "runs/models/e5",
+  "device": "cpu",
+  "spans": true,
+  "extraction_mode": "spans",
+  "query": {
+    "status": 200,
+    "body": {
+      "answer": "2035-01-09까지",
+      "refs": [
+        {
+          "id": 1,
+          "text": "가상의 운영자는 2035-01-09까지 목록을 제출한다.",
+          "page": null,
+          "box": null
+        }
+      ],
+      "verified_answer": true
+    }
+  },
+  "analysis": {
+    "status": 200,
+    "body": {
+      "state": "waiting"
+    },
+    "job": {
+      "id": 1,
+      "version_id": 1,
+      "state": "waiting",
+      "details": {
+        "model": "qwen",
+        "prompt": "extract-ko-spans-v2-retry1",
+        "model_key": "d705ecb1892562fe2968608e58587642c74c9cabe370f4a7ec023475a5f95733",
+        "issues": [],
+        "issue_count": 0,
+        "retry_batches": 0,
+        "recovered_batches": 0
+      }
+    },
+    "candidates": 1,
+    "candidate_fields": [
+      {
+        "party": "가상의 운영자",
+        "beneficiary": "",
+        "action": "목록을 제출한다",
+        "target": "",
+        "condition": "",
+        "condition_confirmed": false,
+        "exception": "",
+        "exception_status": "unreviewed",
+        "deadline_text": "2035-01-09까지",
+        "assignee": "",
+        "reason": "원문 기한 표현에서 제안한 항목입니다. 원문과 계산 조건을 검토하세요.",
+        "rule": {
+          "kind": "fixed",
+          "date": "2035-01-09",
+          "local_time": null,
+          "time_zone": null,
+          "event": null,
+          "event_policy": "single",
+          "event_options": [],
+          "days": null,
+          "inclusive": null,
+          "unit": null,
+          "adjust": null,
+          "start": null,
+          "count": null,
+          "short_month": null
+        },
+        "events": {},
+        "holidays": [],
+        "calendar_id": null,
+        "refs": [
+          {
+            "id": 1,
+            "page": null,
+            "quote": "가상의 운영자는 2035-01-09까지 목록을 제출한다.",
+            "start": 0,
+            "end": 31,
+            "box": null
+          }
+        ],
+        "previous_id": null,
+        "source": "model",
+        "model": "qwen",
+        "prompt": "extract-ko-spans-v2-retry1"
+      }
+    ],
+    "review": {
+      "finish_status": 200,
+      "body": {
+        "state": "finished"
+      },
+      "approved_dates": [
+        "2035-01-09"
+      ]
+    }
+  },
+  "index_created": true,
+  "passed": true
+}

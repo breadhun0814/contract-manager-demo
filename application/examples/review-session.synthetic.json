@@ -1,0 +1,85 @@
+{
+  "synthetic": true,
+  "purpose": "record-format-example-only; not an enterprise evaluation result",
+  "evaluation_state": "not-run",
+  "source_freeze": {
+    "app_commit": "RECORD_LOCAL_COMMIT",
+    "model_revision": "RECORD_MODEL_REVISION",
+    "embedding_revision": "RECORD_EMBEDDING_REVISION",
+    "adapter_sha256": "RECORD_ADAPTER_SHA256",
+    "extraction_mode": "spans",
+    "device": "RECORD_DEVICE",
+    "threads": null,
+    "ocr_version_and_languages": "RECORD_IF_USED",
+    "calendar_version": "RECORD_IF_USED"
+  },
+  "example_source_only": {
+    "contract_id": "SYNTHETIC-C001",
+    "version": 1,
+    "original_sha256": "REPLACE_WITH_SOURCE_FILE_SHA256",
+    "block_id": 1,
+    "correction_id": null,
+    "text": "가상 발주자는 2084-07-08까지 납품 목록을 제출한다."
+  },
+  "cases": [
+    {
+      "case_id": "SYNTHETIC-Q001",
+      "phase": "rag_raw",
+      "question": "가상 발주자의 납품 목록 제출 기한은?",
+      "gold": {
+        "state": "quote",
+        "quote": "2084-07-08까지",
+        "block_id": 1,
+        "correction_id": null,
+        "frozen_before_run": false
+      },
+      "observed": {
+        "state": "not-run",
+        "quote": null,
+        "block_id": null,
+        "correction_id": null,
+        "elapsed_ms": null,
+        "error_type": null
+      },
+      "review": {
+        "state": "not-reviewed",
+        "gold_author_id": null,
+        "result_reviewer_id": null,
+        "same_actor_and_duty": null,
+        "qualifiers_checked": null,
+        "correct": null,
+        "reason": ""
+      }
+    },
+    {
+      "case_id": "SYNTHETIC-Q002",
+      "phase": "rag_raw",
+      "question": "가상 공급자의 납품 목록 제출 기한은?",
+      "gold": {
+        "state": "abstain",
+        "quote": null,
+        "block_id": null,
+        "correction_id": null,
+        "reason": "예시 원문에는 발주자의 의무만 있다.",
+        "frozen_before_run": false
+      },
+      "observed": {
+        "state": "not-run",
+        "quote": null,
+        "block_id": null,
+        "correction_id": null,
+        "elapsed_ms": null,
+        "error_type": null
+      },
+      "review": {
+        "state": "not-reviewed",
+        "gold_author_id": null,
+        "result_reviewer_id": null,
+        "same_actor_and_duty": null,
+        "qualifiers_checked": null,
+        "correct": null,
+        "reason": ""
+      }
+    }
+  ]
+}

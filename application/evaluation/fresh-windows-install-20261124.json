@@ -1,0 +1,19 @@
+{
+  "synthetic": true,
+  "source_commit": "b1b39467b3bd8d989fbd1d2099859a86b9230e98",
+  "windows_powershell": "5.1",
+  "fresh_venv": true,
+  "frontend_rebuilt": true,
+  "system_npm_available": false,
+  "npm_task_local_wrapper": true,
+  "passed": true,
+  "documented_demo_launcher": true,
+  "chrome_with_real_tesseract": true,
+  "originals_checked": 14,
+  "evidence_files_checked": 1,
+  "stopped_backup_restore": true,
+  "restored_snapshot_identical": true,
+  "servers_stopped": true,
+  "synthetic_contracts": 12,
+  "synthetic_agenda_rows": 10
+}

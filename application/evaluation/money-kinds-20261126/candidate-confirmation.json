@@ -1,0 +1,1410 @@
+{
+  "synthetic": true,
+  "independent_accuracy_evaluation": false,
+  "suite": "confirmation",
+  "actual_local_qwen_e5": true,
+  "full_source_scope": true,
+  "source_commit": "b88e9c20d2f7d9e1337341542b605157e81faa18",
+  "source_ref_verified": true,
+  "runtime_files_sha256": {
+    "api.py": "66884941a8c2655f6eccf8610dbc302e28c9b37d4bf8eefe032dd5f236bae5d9",
+    "ai_routes.py": "1014abc2730ae2e85ef9ba1b6767c4c7d407a30f9d5b4228586ce07d82ed5730",
+    "modeling.py": "0aa6975db27e674c7a4ebec1d19363ce923accd000177bc62f48ce34930b26b2",
+    "documents.py": "5a3ce161d02bd06b69ab1f88d0be71bf1a135c92870517c61390b3306b468332",
+    "ocr.py": "227c006251d0cf450e338959b7a176e77d0b5570f11202d525278fd3e3ebb249",
+    "ocr_reviews.py": "a562aefb3d2f03e25b500b90f48568826e7424c928901237816d51d568e62e67",
+    "store.py": "34a4f046e21042b3512af8b9a9a98d2fe1843bcbd1172e98dd13c2bb54f73fd1",
+    "manage.py": "d258d9d9fa005889364b6776296c778663cc605e3fcd8507cef8ccfa71e4573e",
+    "clause_links.py": "53f2b5d05f168d8e61654725b796f2adedabbc6d4e446882b83b0de86fc0b3da",
+    "evidence.py": "fba50c0d074788ae557e309ccbf81b381ab1f82b66f615a972c10b76a9b55111",
+    "ml.py": "15c14fe5ed5ba663ba9c2bcd8b88c17db6a3ad8465b5a5194509c31b6d9a22dd",
+    "deadlines.py": "f9eb67c2cd6d6c6c6ae3c3a9f05135a9b16beb05e71e4951dac1e9cfcccacb5d",
+    "calendar_export.py": "549314131b22ae566a47271baba47076e50725aef478d4e0a32d7cb48c7bfe1d",
+    "security.py": "dd9f857a0be279d1278de3888eee9639f0361c2aa79788afe69a2ac7b6c1263d",
+    "sqlite_snapshot.py": "0d1598cd745d5fc119ac79e47e1d7fef5096afe9c56d6fab1bc0cc0b1d24011b"
+  },
+  "harness_sha256": "4f2c3df6794035d6e32e74de59320232e71147a8c78d9ca672ec7cbae65aac04",
+  "cases_module_sha256": "b51f7dd4d45df47eb12865d6a267af120ac35d9d9daecace92060f108f78a5a1",
+  "corpus_sha256": "bf0549c0ae14f3354fd01ef5525ccd7484e050448bf6f4b2f3aca54639e38af3",
+  "metrics": {
+    "n": 72,
+    "correct": 72,
+    "positive_n": 36,
+    "correct_citations": 36,
+    "unnecessary_abstentions": 0,
+    "wrong_positive_citations": 0,
+    "negative_n": 36,
+    "false_citations": 0,
+    "missing_required_review": 0
+  },
+  "cases": [
+    {
+      "name": "수수료_환급액_stated",
+      "source": "공급자의 수수료 환급액은 297,000원이다.",
+      "question": "공급자의 수수료 환급액은 얼마인가요?",
+      "expected_quote": "공급자의 수수료 환급액은 297,000원이다.",
+      "expected_ref_ids": [
+        1
+      ],
+      "required_review_ids": [],
+      "quote": "공급자의 수수료 환급액은 297,000원이다.",
+      "ref_ids": [
+        1
+      ],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [
+        "공급자의 수수료 환급액은 297,000원이다."
+      ],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "수수료_환급액_stated_topics",
+      "source": "공급자의 수수료와 임대료의 환급액은 297,000원이다.",
+      "question": "공급자의 수수료와 임대료의 환급액은 얼마인가요?",
+      "expected_quote": "공급자의 수수료와 임대료의 환급액은 297,000원이다.",
+      "expected_ref_ids": [
+        1
+      ],
+      "required_review_ids": [],
+      "quote": "공급자의 수수료와 임대료의 환급액은 297,000원이다.",
+      "ref_ids": [
+        1
+      ],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [
+        "공급자의 수수료와 임대료의 환급액은 297,000원이다."
+      ],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "수수료_환급액_qualified",
+      "source": "공급자의 수수료 조정 환급액은 297,000원이다.",
+      "question": "공급자의 수수료 조정 환급액은 얼마인가요?",
+      "expected_quote": "공급자의 수수료 조정 환급액은 297,000원이다.",
+      "expected_ref_ids": [
+        1
+      ],
+      "required_review_ids": [],
+      "quote": "공급자의 수수료 조정 환급액은 297,000원이다.",
+      "ref_ids": [
+        1
+      ],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [
+        "공급자의 수수료 조정 환급액은 297,000원이다."
+      ],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "수수료_환급액_alias",
+      "source": "공급자의 수수료 환급 금액은 297,000원이다.",
+      "question": "공급자의 수수료 환급금액은 얼마인가요?",
+      "expected_quote": "공급자의 수수료 환급 금액은 297,000원이다.",
+      "expected_ref_ids": [
+        1
+      ],
+      "required_review_ids": [],
+      "quote": "공급자의 수수료 환급 금액은 297,000원이다.",
+      "ref_ids": [
+        1
+      ],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [
+        "공급자의 수수료 환급 금액은 297,000원이다."
+      ],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "수수료_환급액_base_not_answer",
+      "source": "공급자의 수수료는 230,000원이다.",
+      "question": "공급자의 수수료 환급액은 얼마인가요?",
+      "expected_quote": "",
+      "expected_ref_ids": [],
+      "required_review_ids": [],
+      "quote": "",
+      "ref_ids": [],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "수수료_환급액_not_computed",
+      "source": "공급자의 수수료는 230,000원이며 임대료는 67,000원이다.",
+      "question": "공급자의 수수료와 임대료의 환급액은 얼마인가요?",
+      "expected_quote": "",
+      "expected_ref_ids": [],
+      "required_review_ids": [],
+      "quote": "",
+      "ref_ids": [],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "수수료_환급액_wrong_kind",
+      "source": "공급자의 수수료 총액은 297,000원이다.",
+      "question": "공급자의 수수료 환급액은 얼마인가요?",
+      "expected_quote": "",
+      "expected_ref_ids": [],
+      "required_review_ids": [],
+      "quote": "",
+      "ref_ids": [],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "수수료_환급액_wrong_owner",
+      "source": "임차인의 수수료 환급액은 297,000원이다.",
+      "question": "공급자의 수수료 환급액은 얼마인가요?",
+      "expected_quote": "",
+      "expected_ref_ids": [],
+      "required_review_ids": [],
+      "quote": "",
+      "ref_ids": [],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "수수료_총액_stated",
+      "source": "공급자의 수수료 총액은 297,000원이다.",
+      "question": "공급자의 수수료 총액은 얼마인가요?",
+      "expected_quote": "공급자의 수수료 총액은 297,000원이다.",
+      "expected_ref_ids": [
+        1
+      ],
+      "required_review_ids": [],
+      "quote": "공급자의 수수료 총액은 297,000원이다.",
+      "ref_ids": [
+        1
+      ],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [
+        "공급자의 수수료 총액은 297,000원이다."
+      ],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "수수료_총액_stated_topics",
+      "source": "공급자의 수수료와 임대료의 총액은 297,000원이다.",
+      "question": "공급자의 수수료와 임대료의 총액은 얼마인가요?",
+      "expected_quote": "공급자의 수수료와 임대료의 총액은 297,000원이다.",
+      "expected_ref_ids": [
+        1
+      ],
+      "required_review_ids": [],
+      "quote": "공급자의 수수료와 임대료의 총액은 297,000원이다.",
+      "ref_ids": [
+        1
+      ],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [
+        "공급자의 수수료와 임대료의 총액은 297,000원이다."
+      ],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "수수료_총액_qualified",
+      "source": "공급자의 수수료 조정 총액은 297,000원이다.",
+      "question": "공급자의 수수료 조정 총액은 얼마인가요?",
+      "expected_quote": "공급자의 수수료 조정 총액은 297,000원이다.",
+      "expected_ref_ids": [
+        1
+      ],
+      "required_review_ids": [],
+      "quote": "공급자의 수수료 조정 총액은 297,000원이다.",
+      "ref_ids": [
+        1
+      ],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [
+        "공급자의 수수료 조정 총액은 297,000원이다."
+      ],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "수수료_총액_components_and_total",
+      "source": "공급자의 수수료는 230,000원이며 임대료는 67,000원이고 총액은 297,000원이다.",
+      "question": "공급자의 수수료와 임대료의 총액은 얼마인가요?",
+      "expected_quote": "공급자의 수수료는 230,000원이며 임대료는 67,000원이고 총액은 297,000원이다.",
+      "expected_ref_ids": [
+        1
+      ],
+      "required_review_ids": [],
+      "quote": "공급자의 수수료는 230,000원이며 임대료는 67,000원이고 총액은 297,000원이다.",
+      "ref_ids": [
+        1
+      ],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [
+        "공급자의 수수료는 230,000원이며 임대료는 67,000원이고 총액은 297,000원이다."
+      ],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "수수료_총액_base_not_answer",
+      "source": "공급자의 수수료는 230,000원이다.",
+      "question": "공급자의 수수료 총액은 얼마인가요?",
+      "expected_quote": "",
+      "expected_ref_ids": [],
+      "required_review_ids": [],
+      "quote": "",
+      "ref_ids": [],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "수수료_총액_not_computed",
+      "source": "공급자의 수수료는 230,000원이며 임대료는 67,000원이다.",
+      "question": "공급자의 수수료와 임대료의 총액은 얼마인가요?",
+      "expected_quote": "",
+      "expected_ref_ids": [],
+      "required_review_ids": [],
+      "quote": "",
+      "ref_ids": [],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "수수료_총액_wrong_kind",
+      "source": "공급자의 수수료 환급액은 297,000원이다.",
+      "question": "공급자의 수수료 총액은 얼마인가요?",
+      "expected_quote": "",
+      "expected_ref_ids": [],
+      "required_review_ids": [],
+      "quote": "",
+      "ref_ids": [],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "수수료_총액_wrong_owner",
+      "source": "임차인의 수수료 총액은 297,000원이다.",
+      "question": "공급자의 수수료 총액은 얼마인가요?",
+      "expected_quote": "",
+      "expected_ref_ids": [],
+      "required_review_ids": [],
+      "quote": "",
+      "ref_ids": [],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "수수료_합계_stated",
+      "source": "공급자의 수수료 합계는 297,000원이다.",
+      "question": "공급자의 수수료 합계는 얼마인가요?",
+      "expected_quote": "공급자의 수수료 합계는 297,000원이다.",
+      "expected_ref_ids": [
+        1
+      ],
+      "required_review_ids": [],
+      "quote": "공급자의 수수료 합계는 297,000원이다.",
+      "ref_ids": [
+        1
+      ],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [
+        "공급자의 수수료 합계는 297,000원이다."
+      ],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "수수료_합계_stated_topics",
+      "source": "공급자의 수수료와 임대료의 합계는 297,000원이다.",
+      "question": "공급자의 수수료와 임대료의 합계는 얼마인가요?",
+      "expected_quote": "공급자의 수수료와 임대료의 합계는 297,000원이다.",
+      "expected_ref_ids": [
+        1
+      ],
+      "required_review_ids": [],
+      "quote": "공급자의 수수료와 임대료의 합계는 297,000원이다.",
+      "ref_ids": [
+        1
+      ],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [
+        "공급자의 수수료와 임대료의 합계는 297,000원이다."
+      ],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "수수료_합계_qualified",
+      "source": "공급자의 수수료 조정 합계는 297,000원이다.",
+      "question": "공급자의 수수료 조정 합계는 얼마인가요?",
+      "expected_quote": "공급자의 수수료 조정 합계는 297,000원이다.",
+      "expected_ref_ids": [
+        1
+      ],
+      "required_review_ids": [],
+      "quote": "공급자의 수수료 조정 합계는 297,000원이다.",
+      "ref_ids": [
+        1
+      ],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [
+        "공급자의 수수료 조정 합계는 297,000원이다."
+      ],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "수수료_합계_operation_stated",
+      "source": "공급자의 수수료와 임대료를 더한 합계는 297,000원이다.",
+      "question": "공급자의 수수료와 임대료를 더하면 얼마인가요?",
+      "expected_quote": "공급자의 수수료와 임대료를 더한 합계는 297,000원이다.",
+      "expected_ref_ids": [
+        1
+      ],
+      "required_review_ids": [],
+      "quote": "공급자의 수수료와 임대료를 더한 합계는 297,000원이다.",
+      "ref_ids": [
+        1
+      ],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [
+        "공급자의 수수료와 임대료를 더한 합계는 297,000원이다."
+      ],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "수수료_합계_base_not_answer",
+      "source": "공급자의 수수료는 230,000원이다.",
+      "question": "공급자의 수수료 합계는 얼마인가요?",
+      "expected_quote": "",
+      "expected_ref_ids": [],
+      "required_review_ids": [],
+      "quote": "",
+      "ref_ids": [],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "수수료_합계_not_computed",
+      "source": "공급자의 수수료는 230,000원이며 임대료는 67,000원이다.",
+      "question": "공급자의 수수료와 임대료의 합계는 얼마인가요?",
+      "expected_quote": "",
+      "expected_ref_ids": [],
+      "required_review_ids": [],
+      "quote": "",
+      "ref_ids": [],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "수수료_합계_wrong_kind",
+      "source": "공급자의 수수료 총액는 297,000원이다.",
+      "question": "공급자의 수수료 합계는 얼마인가요?",
+      "expected_quote": "",
+      "expected_ref_ids": [],
+      "required_review_ids": [],
+      "quote": "",
+      "ref_ids": [],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "수수료_합계_wrong_owner",
+      "source": "임차인의 수수료 합계는 297,000원이다.",
+      "question": "공급자의 수수료 합계는 얼마인가요?",
+      "expected_quote": "",
+      "expected_ref_ids": [],
+      "required_review_ids": [],
+      "quote": "",
+      "ref_ids": [],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "수수료_차액_stated",
+      "source": "공급자의 수수료 차액은 163,000원이다.",
+      "question": "공급자의 수수료 차액은 얼마인가요?",
+      "expected_quote": "공급자의 수수료 차액은 163,000원이다.",
+      "expected_ref_ids": [
+        1
+      ],
+      "required_review_ids": [],
+      "quote": "공급자의 수수료 차액은 163,000원이다.",
+      "ref_ids": [
+        1
+      ],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [
+        "공급자의 수수료 차액은 163,000원이다."
+      ],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "수수료_차액_stated_topics",
+      "source": "공급자의 수수료와 임대료의 차액은 163,000원이다.",
+      "question": "공급자의 수수료와 임대료의 차액은 얼마인가요?",
+      "expected_quote": "공급자의 수수료와 임대료의 차액은 163,000원이다.",
+      "expected_ref_ids": [
+        1
+      ],
+      "required_review_ids": [],
+      "quote": "공급자의 수수료와 임대료의 차액은 163,000원이다.",
+      "ref_ids": [
+        1
+      ],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [
+        "공급자의 수수료와 임대료의 차액은 163,000원이다."
+      ],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "수수료_차액_qualified",
+      "source": "공급자의 수수료 조정 차액은 163,000원이다.",
+      "question": "공급자의 수수료 조정 차액은 얼마인가요?",
+      "expected_quote": "공급자의 수수료 조정 차액은 163,000원이다.",
+      "expected_ref_ids": [
+        1
+      ],
+      "required_review_ids": [],
+      "quote": "공급자의 수수료 조정 차액은 163,000원이다.",
+      "ref_ids": [
+        1
+      ],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [
+        "공급자의 수수료 조정 차액은 163,000원이다."
+      ],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "수수료_차액_operation_stated",
+      "source": "공급자의 수수료에서 임대료를 차감한 차액은 163,000원이다.",
+      "question": "공급자의 수수료에서 임대료를 빼면 얼마인가요?",
+      "expected_quote": "공급자의 수수료에서 임대료를 차감한 차액은 163,000원이다.",
+      "expected_ref_ids": [
+        1
+      ],
+      "required_review_ids": [],
+      "quote": "공급자의 수수료에서 임대료를 차감한 차액은 163,000원이다.",
+      "ref_ids": [
+        1
+      ],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [
+        "공급자의 수수료에서 임대료를 차감한 차액은 163,000원이다."
+      ],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "수수료_차액_base_not_answer",
+      "source": "공급자의 수수료는 230,000원이다.",
+      "question": "공급자의 수수료 차액은 얼마인가요?",
+      "expected_quote": "",
+      "expected_ref_ids": [],
+      "required_review_ids": [],
+      "quote": "",
+      "ref_ids": [],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "수수료_차액_not_computed",
+      "source": "공급자의 수수료는 230,000원이며 임대료는 67,000원이다.",
+      "question": "공급자의 수수료와 임대료의 차액은 얼마인가요?",
+      "expected_quote": "",
+      "expected_ref_ids": [],
+      "required_review_ids": [],
+      "quote": "",
+      "ref_ids": [],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "수수료_차액_wrong_kind",
+      "source": "공급자의 수수료 총액은 163,000원이다.",
+      "question": "공급자의 수수료 차액은 얼마인가요?",
+      "expected_quote": "",
+      "expected_ref_ids": [],
+      "required_review_ids": [],
+      "quote": "",
+      "ref_ids": [],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "수수료_차액_wrong_owner",
+      "source": "임차인의 수수료 차액은 163,000원이다.",
+      "question": "공급자의 수수료 차액은 얼마인가요?",
+      "expected_quote": "",
+      "expected_ref_ids": [],
+      "required_review_ids": [],
+      "quote": "",
+      "ref_ids": [],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "수수료_총액_generic_stated",
+      "source": "공급자의 총액은 297,000원이다.",
+      "question": "공급자의 총액은 얼마인가요?",
+      "expected_quote": "공급자의 총액은 297,000원이다.",
+      "expected_ref_ids": [
+        1
+      ],
+      "required_review_ids": [],
+      "quote": "공급자의 총액은 297,000원이다.",
+      "ref_ids": [
+        1
+      ],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [
+        "공급자의 총액은 297,000원이다."
+      ],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "수수료_총액_generic_not_base",
+      "source": "공급자의 수수료는 230,000원이다.",
+      "question": "공급자의 총액은 얼마인가요?",
+      "expected_quote": "",
+      "expected_ref_ids": [],
+      "required_review_ids": [],
+      "quote": "",
+      "ref_ids": [],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "수수료_합계_generic_stated",
+      "source": "공급자의 합계는 297,000원이다.",
+      "question": "공급자의 합계는 얼마인가요?",
+      "expected_quote": "공급자의 합계는 297,000원이다.",
+      "expected_ref_ids": [
+        1
+      ],
+      "required_review_ids": [],
+      "quote": "공급자의 합계는 297,000원이다.",
+      "ref_ids": [
+        1
+      ],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [
+        "공급자의 합계는 297,000원이다."
+      ],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "수수료_합계_generic_not_base",
+      "source": "공급자의 수수료는 230,000원이다.",
+      "question": "공급자의 합계는 얼마인가요?",
+      "expected_quote": "",
+      "expected_ref_ids": [],
+      "required_review_ids": [],
+      "quote": "",
+      "ref_ids": [],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "임대료_환급액_stated",
+      "source": "공급자의 임대료 환급액은 297,000원이다.",
+      "question": "공급자의 임대료 환급액은 얼마인가요?",
+      "expected_quote": "공급자의 임대료 환급액은 297,000원이다.",
+      "expected_ref_ids": [
+        1
+      ],
+      "required_review_ids": [],
+      "quote": "공급자의 임대료 환급액은 297,000원이다.",
+      "ref_ids": [
+        1
+      ],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [
+        "공급자의 임대료 환급액은 297,000원이다."
+      ],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "임대료_환급액_stated_topics",
+      "source": "공급자의 임대료와 수수료의 환급액은 297,000원이다.",
+      "question": "공급자의 임대료와 수수료의 환급액은 얼마인가요?",
+      "expected_quote": "공급자의 임대료와 수수료의 환급액은 297,000원이다.",
+      "expected_ref_ids": [
+        1
+      ],
+      "required_review_ids": [],
+      "quote": "공급자의 임대료와 수수료의 환급액은 297,000원이다.",
+      "ref_ids": [
+        1
+      ],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [
+        "공급자의 임대료와 수수료의 환급액은 297,000원이다."
+      ],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "임대료_환급액_qualified",
+      "source": "공급자의 임대료 조정 환급액은 297,000원이다.",
+      "question": "공급자의 임대료 조정 환급액은 얼마인가요?",
+      "expected_quote": "공급자의 임대료 조정 환급액은 297,000원이다.",
+      "expected_ref_ids": [
+        1
+      ],
+      "required_review_ids": [],
+      "quote": "공급자의 임대료 조정 환급액은 297,000원이다.",
+      "ref_ids": [
+        1
+      ],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [
+        "공급자의 임대료 조정 환급액은 297,000원이다."
+      ],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "임대료_환급액_alias",
+      "source": "공급자의 임대료 환급 금액은 297,000원이다.",
+      "question": "공급자의 임대료 환급금액은 얼마인가요?",
+      "expected_quote": "공급자의 임대료 환급 금액은 297,000원이다.",
+      "expected_ref_ids": [
+        1
+      ],
+      "required_review_ids": [],
+      "quote": "공급자의 임대료 환급 금액은 297,000원이다.",
+      "ref_ids": [
+        1
+      ],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [
+        "공급자의 임대료 환급 금액은 297,000원이다."
+      ],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "임대료_환급액_base_not_answer",
+      "source": "공급자의 임대료는 230,000원이다.",
+      "question": "공급자의 임대료 환급액은 얼마인가요?",
+      "expected_quote": "",
+      "expected_ref_ids": [],
+      "required_review_ids": [],
+      "quote": "",
+      "ref_ids": [],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "임대료_환급액_not_computed",
+      "source": "공급자의 임대료는 230,000원이며 수수료는 67,000원이다.",
+      "question": "공급자의 임대료와 수수료의 환급액은 얼마인가요?",
+      "expected_quote": "",
+      "expected_ref_ids": [],
+      "required_review_ids": [],
+      "quote": "",
+      "ref_ids": [],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "임대료_환급액_wrong_kind",
+      "source": "공급자의 임대료 총액은 297,000원이다.",
+      "question": "공급자의 임대료 환급액은 얼마인가요?",
+      "expected_quote": "",
+      "expected_ref_ids": [],
+      "required_review_ids": [],
+      "quote": "",
+      "ref_ids": [],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "임대료_환급액_wrong_owner",
+      "source": "임차인의 임대료 환급액은 297,000원이다.",
+      "question": "공급자의 임대료 환급액은 얼마인가요?",
+      "expected_quote": "",
+      "expected_ref_ids": [],
+      "required_review_ids": [],
+      "quote": "",
+      "ref_ids": [],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "임대료_총액_stated",
+      "source": "공급자의 임대료 총액은 297,000원이다.",
+      "question": "공급자의 임대료 총액은 얼마인가요?",
+      "expected_quote": "공급자의 임대료 총액은 297,000원이다.",
+      "expected_ref_ids": [
+        1
+      ],
+      "required_review_ids": [],
+      "quote": "공급자의 임대료 총액은 297,000원이다.",
+      "ref_ids": [
+        1
+      ],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [
+        "공급자의 임대료 총액은 297,000원이다."
+      ],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "임대료_총액_stated_topics",
+      "source": "공급자의 임대료와 수수료의 총액은 297,000원이다.",
+      "question": "공급자의 임대료와 수수료의 총액은 얼마인가요?",
+      "expected_quote": "공급자의 임대료와 수수료의 총액은 297,000원이다.",
+      "expected_ref_ids": [
+        1
+      ],
+      "required_review_ids": [],
+      "quote": "공급자의 임대료와 수수료의 총액은 297,000원이다.",
+      "ref_ids": [
+        1
+      ],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [
+        "공급자의 임대료와 수수료의 총액은 297,000원이다."
+      ],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "임대료_총액_qualified",
+      "source": "공급자의 임대료 조정 총액은 297,000원이다.",
+      "question": "공급자의 임대료 조정 총액은 얼마인가요?",
+      "expected_quote": "공급자의 임대료 조정 총액은 297,000원이다.",
+      "expected_ref_ids": [
+        1
+      ],
+      "required_review_ids": [],
+      "quote": "공급자의 임대료 조정 총액은 297,000원이다.",
+      "ref_ids": [
+        1
+      ],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [
+        "공급자의 임대료 조정 총액은 297,000원이다."
+      ],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "임대료_총액_components_and_total",
+      "source": "공급자의 임대료는 230,000원이며 수수료는 67,000원이고 총액은 297,000원이다.",
+      "question": "공급자의 임대료와 수수료의 총액은 얼마인가요?",
+      "expected_quote": "공급자의 임대료는 230,000원이며 수수료는 67,000원이고 총액은 297,000원이다.",
+      "expected_ref_ids": [
+        1
+      ],
+      "required_review_ids": [],
+      "quote": "공급자의 임대료는 230,000원이며 수수료는 67,000원이고 총액은 297,000원이다.",
+      "ref_ids": [
+        1
+      ],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [
+        "공급자의 임대료는 230,000원이며 수수료는 67,000원이고 총액은 297,000원이다."
+      ],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "임대료_총액_base_not_answer",
+      "source": "공급자의 임대료는 230,000원이다.",
+      "question": "공급자의 임대료 총액은 얼마인가요?",
+      "expected_quote": "",
+      "expected_ref_ids": [],
+      "required_review_ids": [],
+      "quote": "",
+      "ref_ids": [],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "임대료_총액_not_computed",
+      "source": "공급자의 임대료는 230,000원이며 수수료는 67,000원이다.",
+      "question": "공급자의 임대료와 수수료의 총액은 얼마인가요?",
+      "expected_quote": "",
+      "expected_ref_ids": [],
+      "required_review_ids": [],
+      "quote": "",
+      "ref_ids": [],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "임대료_총액_wrong_kind",
+      "source": "공급자의 임대료 환급액은 297,000원이다.",
+      "question": "공급자의 임대료 총액은 얼마인가요?",
+      "expected_quote": "",
+      "expected_ref_ids": [],
+      "required_review_ids": [],
+      "quote": "",
+      "ref_ids": [],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "임대료_총액_wrong_owner",
+      "source": "임차인의 임대료 총액은 297,000원이다.",
+      "question": "공급자의 임대료 총액은 얼마인가요?",
+      "expected_quote": "",
+      "expected_ref_ids": [],
+      "required_review_ids": [],
+      "quote": "",
+      "ref_ids": [],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "임대료_합계_stated",
+      "source": "공급자의 임대료 합계는 297,000원이다.",
+      "question": "공급자의 임대료 합계는 얼마인가요?",
+      "expected_quote": "공급자의 임대료 합계는 297,000원이다.",
+      "expected_ref_ids": [
+        1
+      ],
+      "required_review_ids": [],
+      "quote": "공급자의 임대료 합계는 297,000원이다.",
+      "ref_ids": [
+        1
+      ],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [
+        "공급자의 임대료 합계는 297,000원이다."
+      ],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "임대료_합계_stated_topics",
+      "source": "공급자의 임대료와 수수료의 합계는 297,000원이다.",
+      "question": "공급자의 임대료와 수수료의 합계는 얼마인가요?",
+      "expected_quote": "공급자의 임대료와 수수료의 합계는 297,000원이다.",
+      "expected_ref_ids": [
+        1
+      ],
+      "required_review_ids": [],
+      "quote": "공급자의 임대료와 수수료의 합계는 297,000원이다.",
+      "ref_ids": [
+        1
+      ],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [
+        "공급자의 임대료와 수수료의 합계는 297,000원이다."
+      ],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "임대료_합계_qualified",
+      "source": "공급자의 임대료 조정 합계는 297,000원이다.",
+      "question": "공급자의 임대료 조정 합계는 얼마인가요?",
+      "expected_quote": "공급자의 임대료 조정 합계는 297,000원이다.",
+      "expected_ref_ids": [
+        1
+      ],
+      "required_review_ids": [],
+      "quote": "공급자의 임대료 조정 합계는 297,000원이다.",
+      "ref_ids": [
+        1
+      ],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [
+        "공급자의 임대료 조정 합계는 297,000원이다."
+      ],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "임대료_합계_operation_stated",
+      "source": "공급자의 임대료와 수수료를 더한 합계는 297,000원이다.",
+      "question": "공급자의 임대료와 수수료를 더하면 얼마인가요?",
+      "expected_quote": "공급자의 임대료와 수수료를 더한 합계는 297,000원이다.",
+      "expected_ref_ids": [
+        1
+      ],
+      "required_review_ids": [],
+      "quote": "공급자의 임대료와 수수료를 더한 합계는 297,000원이다.",
+      "ref_ids": [
+        1
+      ],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [
+        "공급자의 임대료와 수수료를 더한 합계는 297,000원이다."
+      ],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "임대료_합계_base_not_answer",
+      "source": "공급자의 임대료는 230,000원이다.",
+      "question": "공급자의 임대료 합계는 얼마인가요?",
+      "expected_quote": "",
+      "expected_ref_ids": [],
+      "required_review_ids": [],
+      "quote": "",
+      "ref_ids": [],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "임대료_합계_not_computed",
+      "source": "공급자의 임대료는 230,000원이며 수수료는 67,000원이다.",
+      "question": "공급자의 임대료와 수수료의 합계는 얼마인가요?",
+      "expected_quote": "",
+      "expected_ref_ids": [],
+      "required_review_ids": [],
+      "quote": "",
+      "ref_ids": [],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "임대료_합계_wrong_kind",
+      "source": "공급자의 임대료 총액는 297,000원이다.",
+      "question": "공급자의 임대료 합계는 얼마인가요?",
+      "expected_quote": "",
+      "expected_ref_ids": [],
+      "required_review_ids": [],
+      "quote": "",
+      "ref_ids": [],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "임대료_합계_wrong_owner",
+      "source": "임차인의 임대료 합계는 297,000원이다.",
+      "question": "공급자의 임대료 합계는 얼마인가요?",
+      "expected_quote": "",
+      "expected_ref_ids": [],
+      "required_review_ids": [],
+      "quote": "",
+      "ref_ids": [],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "임대료_차액_stated",
+      "source": "공급자의 임대료 차액은 163,000원이다.",
+      "question": "공급자의 임대료 차액은 얼마인가요?",
+      "expected_quote": "공급자의 임대료 차액은 163,000원이다.",
+      "expected_ref_ids": [
+        1
+      ],
+      "required_review_ids": [],
+      "quote": "공급자의 임대료 차액은 163,000원이다.",
+      "ref_ids": [
+        1
+      ],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [
+        "공급자의 임대료 차액은 163,000원이다."
+      ],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "임대료_차액_stated_topics",
+      "source": "공급자의 임대료와 수수료의 차액은 163,000원이다.",
+      "question": "공급자의 임대료와 수수료의 차액은 얼마인가요?",
+      "expected_quote": "공급자의 임대료와 수수료의 차액은 163,000원이다.",
+      "expected_ref_ids": [
+        1
+      ],
+      "required_review_ids": [],
+      "quote": "공급자의 임대료와 수수료의 차액은 163,000원이다.",
+      "ref_ids": [
+        1
+      ],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [
+        "공급자의 임대료와 수수료의 차액은 163,000원이다."
+      ],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "임대료_차액_qualified",
+      "source": "공급자의 임대료 조정 차액은 163,000원이다.",
+      "question": "공급자의 임대료 조정 차액은 얼마인가요?",
+      "expected_quote": "공급자의 임대료 조정 차액은 163,000원이다.",
+      "expected_ref_ids": [
+        1
+      ],
+      "required_review_ids": [],
+      "quote": "공급자의 임대료 조정 차액은 163,000원이다.",
+      "ref_ids": [
+        1
+      ],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [
+        "공급자의 임대료 조정 차액은 163,000원이다."
+      ],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "임대료_차액_operation_stated",
+      "source": "공급자의 임대료에서 수수료를 차감한 차액은 163,000원이다.",
+      "question": "공급자의 임대료에서 수수료를 빼면 얼마인가요?",
+      "expected_quote": "공급자의 임대료에서 수수료를 차감한 차액은 163,000원이다.",
+      "expected_ref_ids": [
+        1
+      ],
+      "required_review_ids": [],
+      "quote": "공급자의 임대료에서 수수료를 차감한 차액은 163,000원이다.",
+      "ref_ids": [
+        1
+      ],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [
+        "공급자의 임대료에서 수수료를 차감한 차액은 163,000원이다."
+      ],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "임대료_차액_base_not_answer",
+      "source": "공급자의 임대료는 230,000원이다.",
+      "question": "공급자의 임대료 차액은 얼마인가요?",
+      "expected_quote": "",
+      "expected_ref_ids": [],
+      "required_review_ids": [],
+      "quote": "",
+      "ref_ids": [],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "임대료_차액_not_computed",
+      "source": "공급자의 임대료는 230,000원이며 수수료는 67,000원이다.",
+      "question": "공급자의 임대료와 수수료의 차액은 얼마인가요?",
+      "expected_quote": "",
+      "expected_ref_ids": [],
+      "required_review_ids": [],
+      "quote": "",
+      "ref_ids": [],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "임대료_차액_wrong_kind",
+      "source": "공급자의 임대료 총액은 163,000원이다.",
+      "question": "공급자의 임대료 차액은 얼마인가요?",
+      "expected_quote": "",
+      "expected_ref_ids": [],
+      "required_review_ids": [],
+      "quote": "",
+      "ref_ids": [],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "임대료_차액_wrong_owner",
+      "source": "임차인의 임대료 차액은 163,000원이다.",
+      "question": "공급자의 임대료 차액은 얼마인가요?",
+      "expected_quote": "",
+      "expected_ref_ids": [],
+      "required_review_ids": [],
+      "quote": "",
+      "ref_ids": [],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "임대료_총액_generic_stated",
+      "source": "공급자의 총액은 297,000원이다.",
+      "question": "공급자의 총액은 얼마인가요?",
+      "expected_quote": "공급자의 총액은 297,000원이다.",
+      "expected_ref_ids": [
+        1
+      ],
+      "required_review_ids": [],
+      "quote": "공급자의 총액은 297,000원이다.",
+      "ref_ids": [
+        1
+      ],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [
+        "공급자의 총액은 297,000원이다."
+      ],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "임대료_총액_generic_not_base",
+      "source": "공급자의 임대료는 230,000원이다.",
+      "question": "공급자의 총액은 얼마인가요?",
+      "expected_quote": "",
+      "expected_ref_ids": [],
+      "required_review_ids": [],
+      "quote": "",
+      "ref_ids": [],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "임대료_합계_generic_stated",
+      "source": "공급자의 합계는 297,000원이다.",
+      "question": "공급자의 합계는 얼마인가요?",
+      "expected_quote": "공급자의 합계는 297,000원이다.",
+      "expected_ref_ids": [
+        1
+      ],
+      "required_review_ids": [],
+      "quote": "공급자의 합계는 297,000원이다.",
+      "ref_ids": [
+        1
+      ],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [
+        "공급자의 합계는 297,000원이다."
+      ],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "임대료_합계_generic_not_base",
+      "source": "공급자의 임대료는 230,000원이다.",
+      "question": "공급자의 합계는 얼마인가요?",
+      "expected_quote": "",
+      "expected_ref_ids": [],
+      "required_review_ids": [],
+      "quote": "",
+      "ref_ids": [],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [],
+      "correct": true,
+      "rule_correct": true
+    }
+  ]
+}

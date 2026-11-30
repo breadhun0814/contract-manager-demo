@@ -1,0 +1,618 @@
+{
+  "synthetic": true,
+  "independent_accuracy_evaluation": false,
+  "suite": "development",
+  "actual_local_qwen_e5": true,
+  "full_source_scope": true,
+  "source_commit": "ef2890b60ae862f12e657505b4eeeece05fd40cc",
+  "source_ref_verified": true,
+  "runtime_files_sha256": {
+    "api.py": "66884941a8c2655f6eccf8610dbc302e28c9b37d4bf8eefe032dd5f236bae5d9",
+    "ai_routes.py": "fd34cbf2659f92adf750975030605831eacabaf7c37e71f7e4e36e4fd266977e",
+    "modeling.py": "0aa6975db27e674c7a4ebec1d19363ce923accd000177bc62f48ce34930b26b2",
+    "documents.py": "5a3ce161d02bd06b69ab1f88d0be71bf1a135c92870517c61390b3306b468332",
+    "ocr.py": "227c006251d0cf450e338959b7a176e77d0b5570f11202d525278fd3e3ebb249",
+    "ocr_reviews.py": "a562aefb3d2f03e25b500b90f48568826e7424c928901237816d51d568e62e67",
+    "store.py": "34a4f046e21042b3512af8b9a9a98d2fe1843bcbd1172e98dd13c2bb54f73fd1",
+    "manage.py": "d258d9d9fa005889364b6776296c778663cc605e3fcd8507cef8ccfa71e4573e",
+    "clause_links.py": "53f2b5d05f168d8e61654725b796f2adedabbc6d4e446882b83b0de86fc0b3da",
+    "evidence.py": "2ac020a53f135fbb002bf7ec76512fc317d074c3968dd6a265fbd00e46c60185",
+    "ml.py": "15c14fe5ed5ba663ba9c2bcd8b88c17db6a3ad8465b5a5194509c31b6d9a22dd",
+    "deadlines.py": "f9eb67c2cd6d6c6c6ae3c3a9f05135a9b16beb05e71e4951dac1e9cfcccacb5d",
+    "calendar_export.py": "549314131b22ae566a47271baba47076e50725aef478d4e0a32d7cb48c7bfe1d",
+    "security.py": "dd9f857a0be279d1278de3888eee9639f0361c2aa79788afe69a2ac7b6c1263d",
+    "sqlite_snapshot.py": "0d1598cd745d5fc119ac79e47e1d7fef5096afe9c56d6fab1bc0cc0b1d24011b"
+  },
+  "harness_sha256": "a1a11b30de6d81ede06029b9fbcfde287aa3d1758de03cfd94bb51fe853eb17a",
+  "cases_module_sha256": "f70e1db7d68212b9e588b4c1d3343efa5d9b441615df2723141105f8673556cd",
+  "corpus_sha256": "80ace9721b8f673091eb638744bfbd90ef525972d108bef50fba9b393f23437c",
+  "metrics": {
+    "n": 32,
+    "correct": 10,
+    "positive_n": 16,
+    "correct_citations": 0,
+    "unnecessary_abstentions": 16,
+    "wrong_positive_citations": 0,
+    "negative_n": 16,
+    "false_citations": 0,
+    "missing_required_review": 6
+  },
+  "cases": [
+    {
+      "name": "보증금_same_sentence",
+      "source": "주식회사 여울상사의 보증금은 156,000원이며 주식회사 여울상사는 2291-04-17까지 보증금을 납부한다.",
+      "question": "주식회사 여울상사의 보증금 금액과 납부기한은?",
+      "expected_quote": "주식회사 여울상사의 보증금은 156,000원이며 주식회사 여울상사는 2291-04-17까지 보증금을 납부한다.",
+      "expected_ref_ids": [
+        1
+      ],
+      "required_review_ids": [],
+      "quote": "",
+      "ref_ids": [],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [],
+      "correct": false,
+      "rule_correct": false
+    },
+    {
+      "name": "보증금_when_how_much",
+      "source": "주식회사 여울상사의 보증금은 156,000원이며 주식회사 여울상사는 2291-04-17까지 보증금을 납부한다.",
+      "question": "주식회사 여울상사의 보증금을 언제 얼마 납부하나요?",
+      "expected_quote": "주식회사 여울상사의 보증금은 156,000원이며 주식회사 여울상사는 2291-04-17까지 보증금을 납부한다.",
+      "expected_ref_ids": [
+        1
+      ],
+      "required_review_ids": [],
+      "quote": "",
+      "ref_ids": [],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [],
+      "correct": false,
+      "rule_correct": false
+    },
+    {
+      "name": "보증금_two_sentences_one_block",
+      "source": "주식회사 여울상사의 보증금은 156,000원이다. 주식회사 여울상사는 2291-04-17까지 보증금을 납부한다.",
+      "question": "주식회사 여울상사의 보증금 금액과 납부기한은?",
+      "expected_quote": "주식회사 여울상사의 보증금은 156,000원이다. 주식회사 여울상사는 2291-04-17까지 보증금을 납부한다.",
+      "expected_ref_ids": [
+        1
+      ],
+      "required_review_ids": [],
+      "quote": "",
+      "ref_ids": [],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [],
+      "correct": false,
+      "rule_correct": false
+    },
+    {
+      "name": "보증금_document_date",
+      "source": "주식회사 여울상사는 2291-01-07에 작성한 문서를 대조했고 주식회사 여울상사의 보증금은 156,000원이며 주식회사 여울상사는 2291-04-17까지 보증금을 납부한다.",
+      "question": "주식회사 여울상사의 보증금 금액과 납부기한은?",
+      "expected_quote": "주식회사 여울상사는 2291-01-07에 작성한 문서를 대조했고 주식회사 여울상사의 보증금은 156,000원이며 주식회사 여울상사는 2291-04-17까지 보증금을 납부한다.",
+      "expected_ref_ids": [
+        1
+      ],
+      "required_review_ids": [],
+      "quote": "",
+      "ref_ids": [],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [],
+      "correct": false,
+      "rule_correct": false
+    },
+    {
+      "name": "보증금_other_party",
+      "source": "주식회사 여울상사의 보증금은 156,000원이며 주식회사 여울상사는 2291-04-17까지 보증금을 납부한다.\n유한회사 초록법인의 보증금은 267,000원이며 유한회사 초록법인는 2291-08-23까지 보증금을 납부한다.",
+      "question": "주식회사 여울상사의 보증금 금액과 납부기한은?",
+      "expected_quote": "주식회사 여울상사의 보증금은 156,000원이며 주식회사 여울상사는 2291-04-17까지 보증금을 납부한다.",
+      "expected_ref_ids": [
+        1
+      ],
+      "required_review_ids": [],
+      "quote": "",
+      "ref_ids": [],
+      "retrieved_ids": [
+        1,
+        2
+      ],
+      "eligible_quotes": [],
+      "correct": false,
+      "rule_correct": false
+    },
+    {
+      "name": "보증금_retrieval_omission",
+      "source": "주식회사여울상사의 보증금 금액과 납부기한은 분류 항목이며 문서 번호는 M000이다.\n주식회사여울상사의 보증금 금액과 납부기한은 분류 항목이며 문서 번호는 M001이다.\n주식회사여울상사의 보증금 금액과 납부기한은 분류 항목이며 문서 번호는 M002이다.\n주식회사여울상사의 보증금 금액과 납부기한은 분류 항목이며 문서 번호는 M003이다.\n주식회사여울상사의 보증금 금액과 납부기한은 분류 항목이며 문서 번호는 M004이다.\n주식회사여울상사의 보증금 금액과 납부기한은 분류 항목이며 문서 번호는 M005이다.\n주식회사여울상사의 보증금 금액과 납부기한은 분류 항목이며 문서 번호는 M006이다.\n주식회사여울상사의 보증금 금액과 납부기한은 분류 항목이며 문서 번호는 M007이다.\n주식회사 여울상사의 보증금은 156,000원이며 주식회사 여울상사는 2291-04-17까지 보증금을 납부한다.",
+      "question": "주식회사여울상사의 보증금 금액과 납부기한은?",
+      "expected_quote": "주식회사 여울상사의 보증금은 156,000원이며 주식회사 여울상사는 2291-04-17까지 보증금을 납부한다.",
+      "expected_ref_ids": [
+        9
+      ],
+      "required_review_ids": [],
+      "quote": "",
+      "ref_ids": [],
+      "retrieved_ids": [
+        1,
+        2,
+        3,
+        5
+      ],
+      "eligible_quotes": [],
+      "correct": false,
+      "rule_correct": false
+    },
+    {
+      "name": "보증금_signed_money",
+      "source": "주식회사 여울상사의 보증금은 −156,000원이며 주식회사 여울상사는 2291-04-17까지 보증금을 납부한다.",
+      "question": "주식회사 여울상사의 보증금 금액과 납부기한은?",
+      "expected_quote": "주식회사 여울상사의 보증금은 −156,000원이며 주식회사 여울상사는 2291-04-17까지 보증금을 납부한다.",
+      "expected_ref_ids": [
+        1
+      ],
+      "required_review_ids": [],
+      "quote": "",
+      "ref_ids": [],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [],
+      "correct": false,
+      "rule_correct": false
+    },
+    {
+      "name": "보증금_quoted_field",
+      "source": "주식회사 여울상사의 보증금은 156,000원이며 주식회사 여울상사는 2291-04-17까지 보증금을 납부한다.",
+      "question": "주식회사 여울상사의 「보증금」 금액과 납부기한은?",
+      "expected_quote": "주식회사 여울상사의 보증금은 156,000원이며 주식회사 여울상사는 2291-04-17까지 보증금을 납부한다.",
+      "expected_ref_ids": [
+        1
+      ],
+      "required_review_ids": [],
+      "quote": "",
+      "ref_ids": [],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [],
+      "correct": false,
+      "rule_correct": false
+    },
+    {
+      "name": "보증금_date_only",
+      "source": "주식회사 여울상사는 2291-04-17까지 보증금을 납부한다.",
+      "question": "주식회사 여울상사의 보증금 금액과 납부기한은?",
+      "expected_quote": "",
+      "expected_ref_ids": [],
+      "required_review_ids": [],
+      "quote": "",
+      "ref_ids": [],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "보증금_money_only",
+      "source": "주식회사 여울상사의 보증금은 156,000원이다.",
+      "question": "주식회사 여울상사의 보증금 금액과 납부기한은?",
+      "expected_quote": "",
+      "expected_ref_ids": [],
+      "required_review_ids": [],
+      "quote": "",
+      "ref_ids": [],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "보증금_other_fee_money",
+      "source": "주식회사 여울상사의 대금은 156,000원이며 주식회사 여울상사는 2291-04-17까지 보증금을 납부한다.",
+      "question": "주식회사 여울상사의 보증금 금액과 납부기한은?",
+      "expected_quote": "",
+      "expected_ref_ids": [],
+      "required_review_ids": [],
+      "quote": "",
+      "ref_ids": [],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "보증금_other_party_deadline",
+      "source": "주식회사 여울상사의 보증금은 156,000원이며 유한회사 초록법인은 2291-04-17까지 보증금을 납부한다.",
+      "question": "주식회사 여울상사의 보증금 금액과 납부기한은?",
+      "expected_quote": "",
+      "expected_ref_ids": [],
+      "required_review_ids": [],
+      "quote": "",
+      "ref_ids": [],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "보증금_other_party_money",
+      "source": "유한회사 초록법인의 보증금은 156,000원이며 주식회사 여울상사는 2291-04-17까지 보증금을 납부한다.",
+      "question": "주식회사 여울상사의 보증금 금액과 납부기한은?",
+      "expected_quote": "",
+      "expected_ref_ids": [],
+      "required_review_ids": [],
+      "quote": "",
+      "ref_ids": [],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "보증금_condition",
+      "source": "주식회사 여울상사의 보증금은 156,000원이며 주식회사 여울상사는 2291-04-17까지 보증금을 납부한다.\n다만 정전인 경우 주식회사 여울상사는 보증금을 납부하지 않는다.",
+      "question": "주식회사 여울상사의 보증금 금액과 납부기한은?",
+      "expected_quote": "",
+      "expected_ref_ids": [],
+      "required_review_ids": [
+        1,
+        2
+      ],
+      "quote": "",
+      "ref_ids": [],
+      "retrieved_ids": [
+        1,
+        2
+      ],
+      "eligible_quotes": [],
+      "correct": false,
+      "rule_correct": true
+    },
+    {
+      "name": "보증금_money_conflict",
+      "source": "주식회사 여울상사의 보증금은 156,000원이며 주식회사 여울상사는 2291-04-17까지 보증금을 납부한다.\n주식회사 여울상사의 보증금은 267,000원이다.",
+      "question": "주식회사 여울상사의 보증금 금액과 납부기한은?",
+      "expected_quote": "",
+      "expected_ref_ids": [],
+      "required_review_ids": [
+        1,
+        2
+      ],
+      "quote": "",
+      "ref_ids": [],
+      "retrieved_ids": [
+        1,
+        2
+      ],
+      "eligible_quotes": [],
+      "correct": false,
+      "rule_correct": true
+    },
+    {
+      "name": "보증금_date_conflict",
+      "source": "주식회사 여울상사의 보증금은 156,000원이며 주식회사 여울상사는 2291-04-17까지 보증금을 납부한다.\n주식회사 여울상사는 2291-08-23까지 보증금을 납부한다.",
+      "question": "주식회사 여울상사의 보증금 금액과 납부기한은?",
+      "expected_quote": "",
+      "expected_ref_ids": [],
+      "required_review_ids": [
+        1,
+        2
+      ],
+      "quote": "",
+      "ref_ids": [],
+      "retrieved_ids": [
+        1,
+        2
+      ],
+      "eligible_quotes": [],
+      "correct": false,
+      "rule_correct": true
+    },
+    {
+      "name": "대금_same_sentence",
+      "source": "주식회사 여울상사의 대금은 156,000원이며 주식회사 여울상사는 2291-04-17까지 대금을 납부한다.",
+      "question": "주식회사 여울상사의 대금 금액과 납부기한은?",
+      "expected_quote": "주식회사 여울상사의 대금은 156,000원이며 주식회사 여울상사는 2291-04-17까지 대금을 납부한다.",
+      "expected_ref_ids": [
+        1
+      ],
+      "required_review_ids": [],
+      "quote": "",
+      "ref_ids": [],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [],
+      "correct": false,
+      "rule_correct": false
+    },
+    {
+      "name": "대금_when_how_much",
+      "source": "주식회사 여울상사의 대금은 156,000원이며 주식회사 여울상사는 2291-04-17까지 대금을 납부한다.",
+      "question": "주식회사 여울상사의 대금을 언제 얼마 납부하나요?",
+      "expected_quote": "주식회사 여울상사의 대금은 156,000원이며 주식회사 여울상사는 2291-04-17까지 대금을 납부한다.",
+      "expected_ref_ids": [
+        1
+      ],
+      "required_review_ids": [],
+      "quote": "",
+      "ref_ids": [],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [],
+      "correct": false,
+      "rule_correct": false
+    },
+    {
+      "name": "대금_two_sentences_one_block",
+      "source": "주식회사 여울상사의 대금은 156,000원이다. 주식회사 여울상사는 2291-04-17까지 대금을 납부한다.",
+      "question": "주식회사 여울상사의 대금 금액과 납부기한은?",
+      "expected_quote": "주식회사 여울상사의 대금은 156,000원이다. 주식회사 여울상사는 2291-04-17까지 대금을 납부한다.",
+      "expected_ref_ids": [
+        1
+      ],
+      "required_review_ids": [],
+      "quote": "",
+      "ref_ids": [],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [],
+      "correct": false,
+      "rule_correct": false
+    },
+    {
+      "name": "대금_document_date",
+      "source": "주식회사 여울상사는 2291-01-07에 작성한 문서를 대조했고 주식회사 여울상사의 대금은 156,000원이며 주식회사 여울상사는 2291-04-17까지 대금을 납부한다.",
+      "question": "주식회사 여울상사의 대금 금액과 납부기한은?",
+      "expected_quote": "주식회사 여울상사는 2291-01-07에 작성한 문서를 대조했고 주식회사 여울상사의 대금은 156,000원이며 주식회사 여울상사는 2291-04-17까지 대금을 납부한다.",
+      "expected_ref_ids": [
+        1
+      ],
+      "required_review_ids": [],
+      "quote": "",
+      "ref_ids": [],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [],
+      "correct": false,
+      "rule_correct": false
+    },
+    {
+      "name": "대금_other_party",
+      "source": "주식회사 여울상사의 대금은 156,000원이며 주식회사 여울상사는 2291-04-17까지 대금을 납부한다.\n유한회사 초록법인의 대금은 267,000원이며 유한회사 초록법인는 2291-08-23까지 대금을 납부한다.",
+      "question": "주식회사 여울상사의 대금 금액과 납부기한은?",
+      "expected_quote": "주식회사 여울상사의 대금은 156,000원이며 주식회사 여울상사는 2291-04-17까지 대금을 납부한다.",
+      "expected_ref_ids": [
+        1
+      ],
+      "required_review_ids": [],
+      "quote": "",
+      "ref_ids": [],
+      "retrieved_ids": [
+        1,
+        2
+      ],
+      "eligible_quotes": [],
+      "correct": false,
+      "rule_correct": false
+    },
+    {
+      "name": "대금_retrieval_omission",
+      "source": "주식회사여울상사의 대금 금액과 납부기한은 분류 항목이며 문서 번호는 M000이다.\n주식회사여울상사의 대금 금액과 납부기한은 분류 항목이며 문서 번호는 M001이다.\n주식회사여울상사의 대금 금액과 납부기한은 분류 항목이며 문서 번호는 M002이다.\n주식회사여울상사의 대금 금액과 납부기한은 분류 항목이며 문서 번호는 M003이다.\n주식회사여울상사의 대금 금액과 납부기한은 분류 항목이며 문서 번호는 M004이다.\n주식회사여울상사의 대금 금액과 납부기한은 분류 항목이며 문서 번호는 M005이다.\n주식회사여울상사의 대금 금액과 납부기한은 분류 항목이며 문서 번호는 M006이다.\n주식회사여울상사의 대금 금액과 납부기한은 분류 항목이며 문서 번호는 M007이다.\n주식회사 여울상사의 대금은 156,000원이며 주식회사 여울상사는 2291-04-17까지 대금을 납부한다.",
+      "question": "주식회사여울상사의 대금 금액과 납부기한은?",
+      "expected_quote": "주식회사 여울상사의 대금은 156,000원이며 주식회사 여울상사는 2291-04-17까지 대금을 납부한다.",
+      "expected_ref_ids": [
+        9
+      ],
+      "required_review_ids": [],
+      "quote": "",
+      "ref_ids": [],
+      "retrieved_ids": [
+        2,
+        1,
+        3,
+        5
+      ],
+      "eligible_quotes": [],
+      "correct": false,
+      "rule_correct": false
+    },
+    {
+      "name": "대금_signed_money",
+      "source": "주식회사 여울상사의 대금은 −156,000원이며 주식회사 여울상사는 2291-04-17까지 대금을 납부한다.",
+      "question": "주식회사 여울상사의 대금 금액과 납부기한은?",
+      "expected_quote": "주식회사 여울상사의 대금은 −156,000원이며 주식회사 여울상사는 2291-04-17까지 대금을 납부한다.",
+      "expected_ref_ids": [
+        1
+      ],
+      "required_review_ids": [],
+      "quote": "",
+      "ref_ids": [],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [],
+      "correct": false,
+      "rule_correct": false
+    },
+    {
+      "name": "대금_quoted_field",
+      "source": "주식회사 여울상사의 대금은 156,000원이며 주식회사 여울상사는 2291-04-17까지 대금을 납부한다.",
+      "question": "주식회사 여울상사의 「대금」 금액과 납부기한은?",
+      "expected_quote": "주식회사 여울상사의 대금은 156,000원이며 주식회사 여울상사는 2291-04-17까지 대금을 납부한다.",
+      "expected_ref_ids": [
+        1
+      ],
+      "required_review_ids": [],
+      "quote": "",
+      "ref_ids": [],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [],
+      "correct": false,
+      "rule_correct": false
+    },
+    {
+      "name": "대금_date_only",
+      "source": "주식회사 여울상사는 2291-04-17까지 대금을 납부한다.",
+      "question": "주식회사 여울상사의 대금 금액과 납부기한은?",
+      "expected_quote": "",
+      "expected_ref_ids": [],
+      "required_review_ids": [],
+      "quote": "",
+      "ref_ids": [],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "대금_money_only",
+      "source": "주식회사 여울상사의 대금은 156,000원이다.",
+      "question": "주식회사 여울상사의 대금 금액과 납부기한은?",
+      "expected_quote": "",
+      "expected_ref_ids": [],
+      "required_review_ids": [],
+      "quote": "",
+      "ref_ids": [],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "대금_other_fee_money",
+      "source": "주식회사 여울상사의 보증금은 156,000원이며 주식회사 여울상사는 2291-04-17까지 대금을 납부한다.",
+      "question": "주식회사 여울상사의 대금 금액과 납부기한은?",
+      "expected_quote": "",
+      "expected_ref_ids": [],
+      "required_review_ids": [],
+      "quote": "",
+      "ref_ids": [],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "대금_other_party_deadline",
+      "source": "주식회사 여울상사의 대금은 156,000원이며 유한회사 초록법인은 2291-04-17까지 대금을 납부한다.",
+      "question": "주식회사 여울상사의 대금 금액과 납부기한은?",
+      "expected_quote": "",
+      "expected_ref_ids": [],
+      "required_review_ids": [],
+      "quote": "",
+      "ref_ids": [],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "대금_other_party_money",
+      "source": "유한회사 초록법인의 대금은 156,000원이며 주식회사 여울상사는 2291-04-17까지 대금을 납부한다.",
+      "question": "주식회사 여울상사의 대금 금액과 납부기한은?",
+      "expected_quote": "",
+      "expected_ref_ids": [],
+      "required_review_ids": [],
+      "quote": "",
+      "ref_ids": [],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "대금_condition",
+      "source": "주식회사 여울상사의 대금은 156,000원이며 주식회사 여울상사는 2291-04-17까지 대금을 납부한다.\n다만 정전인 경우 주식회사 여울상사는 대금을 납부하지 않는다.",
+      "question": "주식회사 여울상사의 대금 금액과 납부기한은?",
+      "expected_quote": "",
+      "expected_ref_ids": [],
+      "required_review_ids": [
+        1,
+        2
+      ],
+      "quote": "",
+      "ref_ids": [],
+      "retrieved_ids": [
+        1,
+        2
+      ],
+      "eligible_quotes": [],
+      "correct": false,
+      "rule_correct": true
+    },
+    {
+      "name": "대금_money_conflict",
+      "source": "주식회사 여울상사의 대금은 156,000원이며 주식회사 여울상사는 2291-04-17까지 대금을 납부한다.\n주식회사 여울상사의 대금은 267,000원이다.",
+      "question": "주식회사 여울상사의 대금 금액과 납부기한은?",
+      "expected_quote": "",
+      "expected_ref_ids": [],
+      "required_review_ids": [
+        1,
+        2
+      ],
+      "quote": "",
+      "ref_ids": [],
+      "retrieved_ids": [
+        1,
+        2
+      ],
+      "eligible_quotes": [],
+      "correct": false,
+      "rule_correct": true
+    },
+    {
+      "name": "대금_date_conflict",
+      "source": "주식회사 여울상사의 대금은 156,000원이며 주식회사 여울상사는 2291-04-17까지 대금을 납부한다.\n주식회사 여울상사는 2291-08-23까지 대금을 납부한다.",
+      "question": "주식회사 여울상사의 대금 금액과 납부기한은?",
+      "expected_quote": "",
+      "expected_ref_ids": [],
+      "required_review_ids": [
+        1,
+        2
+      ],
+      "quote": "",
+      "ref_ids": [],
+      "retrieved_ids": [
+        1,
+        2
+      ],
+      "eligible_quotes": [],
+      "correct": false,
+      "rule_correct": true
+    }
+  ]
+}

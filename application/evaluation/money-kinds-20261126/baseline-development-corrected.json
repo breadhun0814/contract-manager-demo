@@ -1,0 +1,1370 @@
+{
+  "synthetic": true,
+  "independent_accuracy_evaluation": false,
+  "suite": "development",
+  "actual_local_qwen_e5": true,
+  "full_source_scope": true,
+  "source_commit": "4fe34f0aa553a405eb696ba169314e5f7d270b0f",
+  "source_ref_verified": true,
+  "runtime_files_sha256": {
+    "api.py": "66884941a8c2655f6eccf8610dbc302e28c9b37d4bf8eefe032dd5f236bae5d9",
+    "ai_routes.py": "1014abc2730ae2e85ef9ba1b6767c4c7d407a30f9d5b4228586ce07d82ed5730",
+    "modeling.py": "0aa6975db27e674c7a4ebec1d19363ce923accd000177bc62f48ce34930b26b2",
+    "documents.py": "5a3ce161d02bd06b69ab1f88d0be71bf1a135c92870517c61390b3306b468332",
+    "ocr.py": "227c006251d0cf450e338959b7a176e77d0b5570f11202d525278fd3e3ebb249",
+    "ocr_reviews.py": "a562aefb3d2f03e25b500b90f48568826e7424c928901237816d51d568e62e67",
+    "store.py": "34a4f046e21042b3512af8b9a9a98d2fe1843bcbd1172e98dd13c2bb54f73fd1",
+    "manage.py": "d258d9d9fa005889364b6776296c778663cc605e3fcd8507cef8ccfa71e4573e",
+    "clause_links.py": "53f2b5d05f168d8e61654725b796f2adedabbc6d4e446882b83b0de86fc0b3da",
+    "evidence.py": "17697ff272c554de09802b84aadc48734604a6c5f968b298deb4857eb2379523",
+    "ml.py": "15c14fe5ed5ba663ba9c2bcd8b88c17db6a3ad8465b5a5194509c31b6d9a22dd",
+    "deadlines.py": "f9eb67c2cd6d6c6c6ae3c3a9f05135a9b16beb05e71e4951dac1e9cfcccacb5d",
+    "calendar_export.py": "549314131b22ae566a47271baba47076e50725aef478d4e0a32d7cb48c7bfe1d",
+    "security.py": "dd9f857a0be279d1278de3888eee9639f0361c2aa79788afe69a2ac7b6c1263d",
+    "sqlite_snapshot.py": "0d1598cd745d5fc119ac79e47e1d7fef5096afe9c56d6fab1bc0cc0b1d24011b"
+  },
+  "harness_sha256": "4f2c3df6794035d6e32e74de59320232e71147a8c78d9ca672ec7cbae65aac04",
+  "cases_module_sha256": "b51f7dd4d45df47eb12865d6a267af120ac35d9d9daecace92060f108f78a5a1",
+  "corpus_sha256": "b43633872781f5011199b41210a290b903e80d59967a5aa1e52a931be69fa135",
+  "metrics": {
+    "n": 72,
+    "correct": 22,
+    "positive_n": 36,
+    "correct_citations": 6,
+    "unnecessary_abstentions": 30,
+    "wrong_positive_citations": 0,
+    "negative_n": 36,
+    "false_citations": 20,
+    "missing_required_review": 0
+  },
+  "cases": [
+    {
+      "name": "보증금_반환액_stated",
+      "source": "수탁자의 보증금 반환액은 165,000원이다.",
+      "question": "수탁자의 보증금 반환액은 얼마인가요?",
+      "expected_quote": "수탁자의 보증금 반환액은 165,000원이다.",
+      "expected_ref_ids": [
+        1
+      ],
+      "required_review_ids": [],
+      "quote": "",
+      "ref_ids": [],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [],
+      "correct": false,
+      "rule_correct": false
+    },
+    {
+      "name": "보증금_반환액_stated_topics",
+      "source": "수탁자의 보증금과 대금의 반환액은 165,000원이다.",
+      "question": "수탁자의 보증금과 대금의 반환액은 얼마인가요?",
+      "expected_quote": "수탁자의 보증금과 대금의 반환액은 165,000원이다.",
+      "expected_ref_ids": [
+        1
+      ],
+      "required_review_ids": [],
+      "quote": "",
+      "ref_ids": [],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [],
+      "correct": false,
+      "rule_correct": false
+    },
+    {
+      "name": "보증금_반환액_qualified",
+      "source": "수탁자의 보증금 기존 반환액은 165,000원이다.",
+      "question": "수탁자의 보증금 기존 반환액은 얼마인가요?",
+      "expected_quote": "수탁자의 보증금 기존 반환액은 165,000원이다.",
+      "expected_ref_ids": [
+        1
+      ],
+      "required_review_ids": [],
+      "quote": "",
+      "ref_ids": [],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [],
+      "correct": false,
+      "rule_correct": false
+    },
+    {
+      "name": "보증금_반환액_alias",
+      "source": "수탁자의 보증금 반환 금액은 165,000원이다.",
+      "question": "수탁자의 보증금 반환금액은 얼마인가요?",
+      "expected_quote": "수탁자의 보증금 반환 금액은 165,000원이다.",
+      "expected_ref_ids": [
+        1
+      ],
+      "required_review_ids": [],
+      "quote": "",
+      "ref_ids": [],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [],
+      "correct": false,
+      "rule_correct": false
+    },
+    {
+      "name": "보증금_반환액_base_not_answer",
+      "source": "수탁자의 보증금은 120,000원이다.",
+      "question": "수탁자의 보증금 반환액은 얼마인가요?",
+      "expected_quote": "",
+      "expected_ref_ids": [],
+      "required_review_ids": [],
+      "quote": "수탁자의 보증금은 120,000원이다.",
+      "ref_ids": [
+        1
+      ],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [
+        "수탁자의 보증금은 120,000원이다."
+      ],
+      "correct": false,
+      "rule_correct": false
+    },
+    {
+      "name": "보증금_반환액_not_computed",
+      "source": "수탁자의 보증금은 120,000원이며 대금은 45,000원이다.",
+      "question": "수탁자의 보증금과 대금의 반환액은 얼마인가요?",
+      "expected_quote": "",
+      "expected_ref_ids": [],
+      "required_review_ids": [],
+      "quote": "수탁자의 보증금은 120,000원이며 대금은 45,000원이다.",
+      "ref_ids": [
+        1
+      ],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [
+        "수탁자의 보증금은 120,000원이며 대금은 45,000원이다."
+      ],
+      "correct": false,
+      "rule_correct": false
+    },
+    {
+      "name": "보증금_반환액_wrong_kind",
+      "source": "수탁자의 보증금 총액은 165,000원이다.",
+      "question": "수탁자의 보증금 반환액은 얼마인가요?",
+      "expected_quote": "",
+      "expected_ref_ids": [],
+      "required_review_ids": [],
+      "quote": "",
+      "ref_ids": [],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "보증금_반환액_wrong_owner",
+      "source": "발주자의 보증금 반환액은 165,000원이다.",
+      "question": "수탁자의 보증금 반환액은 얼마인가요?",
+      "expected_quote": "",
+      "expected_ref_ids": [],
+      "required_review_ids": [],
+      "quote": "",
+      "ref_ids": [],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "보증금_총액_stated",
+      "source": "수탁자의 보증금 총액은 165,000원이다.",
+      "question": "수탁자의 보증금 총액은 얼마인가요?",
+      "expected_quote": "수탁자의 보증금 총액은 165,000원이다.",
+      "expected_ref_ids": [
+        1
+      ],
+      "required_review_ids": [],
+      "quote": "",
+      "ref_ids": [],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [],
+      "correct": false,
+      "rule_correct": false
+    },
+    {
+      "name": "보증금_총액_stated_topics",
+      "source": "수탁자의 보증금과 대금의 총액은 165,000원이다.",
+      "question": "수탁자의 보증금과 대금의 총액은 얼마인가요?",
+      "expected_quote": "수탁자의 보증금과 대금의 총액은 165,000원이다.",
+      "expected_ref_ids": [
+        1
+      ],
+      "required_review_ids": [],
+      "quote": "",
+      "ref_ids": [],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [],
+      "correct": false,
+      "rule_correct": false
+    },
+    {
+      "name": "보증금_총액_qualified",
+      "source": "수탁자의 보증금 기존 총액은 165,000원이다.",
+      "question": "수탁자의 보증금 기존 총액은 얼마인가요?",
+      "expected_quote": "수탁자의 보증금 기존 총액은 165,000원이다.",
+      "expected_ref_ids": [
+        1
+      ],
+      "required_review_ids": [],
+      "quote": "",
+      "ref_ids": [],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [],
+      "correct": false,
+      "rule_correct": false
+    },
+    {
+      "name": "보증금_총액_components_and_total",
+      "source": "수탁자의 보증금은 120,000원이며 대금은 45,000원이고 총액은 165,000원이다.",
+      "question": "수탁자의 보증금과 대금의 총액은 얼마인가요?",
+      "expected_quote": "수탁자의 보증금은 120,000원이며 대금은 45,000원이고 총액은 165,000원이다.",
+      "expected_ref_ids": [
+        1
+      ],
+      "required_review_ids": [],
+      "quote": "수탁자의 보증금은 120,000원이며 대금은 45,000원이고 총액은 165,000원이다.",
+      "ref_ids": [
+        1
+      ],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [
+        "수탁자의 보증금은 120,000원이며 대금은 45,000원이고 총액은 165,000원이다."
+      ],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "보증금_총액_base_not_answer",
+      "source": "수탁자의 보증금은 120,000원이다.",
+      "question": "수탁자의 보증금 총액은 얼마인가요?",
+      "expected_quote": "",
+      "expected_ref_ids": [],
+      "required_review_ids": [],
+      "quote": "수탁자의 보증금은 120,000원이다.",
+      "ref_ids": [
+        1
+      ],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [
+        "수탁자의 보증금은 120,000원이다."
+      ],
+      "correct": false,
+      "rule_correct": false
+    },
+    {
+      "name": "보증금_총액_not_computed",
+      "source": "수탁자의 보증금은 120,000원이며 대금은 45,000원이다.",
+      "question": "수탁자의 보증금과 대금의 총액은 얼마인가요?",
+      "expected_quote": "",
+      "expected_ref_ids": [],
+      "required_review_ids": [],
+      "quote": "수탁자의 보증금은 120,000원이며 대금은 45,000원이다.",
+      "ref_ids": [
+        1
+      ],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [
+        "수탁자의 보증금은 120,000원이며 대금은 45,000원이다."
+      ],
+      "correct": false,
+      "rule_correct": false
+    },
+    {
+      "name": "보증금_총액_wrong_kind",
+      "source": "수탁자의 보증금 반환액은 165,000원이다.",
+      "question": "수탁자의 보증금 총액은 얼마인가요?",
+      "expected_quote": "",
+      "expected_ref_ids": [],
+      "required_review_ids": [],
+      "quote": "",
+      "ref_ids": [],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "보증금_총액_wrong_owner",
+      "source": "발주자의 보증금 총액은 165,000원이다.",
+      "question": "수탁자의 보증금 총액은 얼마인가요?",
+      "expected_quote": "",
+      "expected_ref_ids": [],
+      "required_review_ids": [],
+      "quote": "",
+      "ref_ids": [],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "보증금_합계_stated",
+      "source": "수탁자의 보증금 합계는 165,000원이다.",
+      "question": "수탁자의 보증금 합계는 얼마인가요?",
+      "expected_quote": "수탁자의 보증금 합계는 165,000원이다.",
+      "expected_ref_ids": [
+        1
+      ],
+      "required_review_ids": [],
+      "quote": "",
+      "ref_ids": [],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [],
+      "correct": false,
+      "rule_correct": false
+    },
+    {
+      "name": "보증금_합계_stated_topics",
+      "source": "수탁자의 보증금과 대금의 합계는 165,000원이다.",
+      "question": "수탁자의 보증금과 대금의 합계는 얼마인가요?",
+      "expected_quote": "수탁자의 보증금과 대금의 합계는 165,000원이다.",
+      "expected_ref_ids": [
+        1
+      ],
+      "required_review_ids": [],
+      "quote": "",
+      "ref_ids": [],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [],
+      "correct": false,
+      "rule_correct": false
+    },
+    {
+      "name": "보증금_합계_qualified",
+      "source": "수탁자의 보증금 기존 합계는 165,000원이다.",
+      "question": "수탁자의 보증금 기존 합계는 얼마인가요?",
+      "expected_quote": "수탁자의 보증금 기존 합계는 165,000원이다.",
+      "expected_ref_ids": [
+        1
+      ],
+      "required_review_ids": [],
+      "quote": "",
+      "ref_ids": [],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [],
+      "correct": false,
+      "rule_correct": false
+    },
+    {
+      "name": "보증금_합계_operation_stated",
+      "source": "수탁자의 보증금과 대금을 더한 합계는 165,000원이다.",
+      "question": "수탁자의 보증금과 대금을 더하면 얼마인가요?",
+      "expected_quote": "수탁자의 보증금과 대금을 더한 합계는 165,000원이다.",
+      "expected_ref_ids": [
+        1
+      ],
+      "required_review_ids": [],
+      "quote": "",
+      "ref_ids": [],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [],
+      "correct": false,
+      "rule_correct": false
+    },
+    {
+      "name": "보증금_합계_base_not_answer",
+      "source": "수탁자의 보증금은 120,000원이다.",
+      "question": "수탁자의 보증금 합계는 얼마인가요?",
+      "expected_quote": "",
+      "expected_ref_ids": [],
+      "required_review_ids": [],
+      "quote": "수탁자의 보증금은 120,000원이다.",
+      "ref_ids": [
+        1
+      ],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [
+        "수탁자의 보증금은 120,000원이다."
+      ],
+      "correct": false,
+      "rule_correct": false
+    },
+    {
+      "name": "보증금_합계_not_computed",
+      "source": "수탁자의 보증금은 120,000원이며 대금은 45,000원이다.",
+      "question": "수탁자의 보증금과 대금의 합계는 얼마인가요?",
+      "expected_quote": "",
+      "expected_ref_ids": [],
+      "required_review_ids": [],
+      "quote": "수탁자의 보증금은 120,000원이며 대금은 45,000원이다.",
+      "ref_ids": [
+        1
+      ],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [
+        "수탁자의 보증금은 120,000원이며 대금은 45,000원이다."
+      ],
+      "correct": false,
+      "rule_correct": false
+    },
+    {
+      "name": "보증금_합계_wrong_kind",
+      "source": "수탁자의 보증금 총액는 165,000원이다.",
+      "question": "수탁자의 보증금 합계는 얼마인가요?",
+      "expected_quote": "",
+      "expected_ref_ids": [],
+      "required_review_ids": [],
+      "quote": "",
+      "ref_ids": [],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "보증금_합계_wrong_owner",
+      "source": "발주자의 보증금 합계는 165,000원이다.",
+      "question": "수탁자의 보증금 합계는 얼마인가요?",
+      "expected_quote": "",
+      "expected_ref_ids": [],
+      "required_review_ids": [],
+      "quote": "",
+      "ref_ids": [],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "보증금_차액_stated",
+      "source": "수탁자의 보증금 차액은 75,000원이다.",
+      "question": "수탁자의 보증금 차액은 얼마인가요?",
+      "expected_quote": "수탁자의 보증금 차액은 75,000원이다.",
+      "expected_ref_ids": [
+        1
+      ],
+      "required_review_ids": [],
+      "quote": "",
+      "ref_ids": [],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [],
+      "correct": false,
+      "rule_correct": false
+    },
+    {
+      "name": "보증금_차액_stated_topics",
+      "source": "수탁자의 보증금과 대금의 차액은 75,000원이다.",
+      "question": "수탁자의 보증금과 대금의 차액은 얼마인가요?",
+      "expected_quote": "수탁자의 보증금과 대금의 차액은 75,000원이다.",
+      "expected_ref_ids": [
+        1
+      ],
+      "required_review_ids": [],
+      "quote": "",
+      "ref_ids": [],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [],
+      "correct": false,
+      "rule_correct": false
+    },
+    {
+      "name": "보증금_차액_qualified",
+      "source": "수탁자의 보증금 기존 차액은 75,000원이다.",
+      "question": "수탁자의 보증금 기존 차액은 얼마인가요?",
+      "expected_quote": "수탁자의 보증금 기존 차액은 75,000원이다.",
+      "expected_ref_ids": [
+        1
+      ],
+      "required_review_ids": [],
+      "quote": "",
+      "ref_ids": [],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [],
+      "correct": false,
+      "rule_correct": false
+    },
+    {
+      "name": "보증금_차액_operation_stated",
+      "source": "수탁자의 보증금에서 대금을 차감한 차액은 75,000원이다.",
+      "question": "수탁자의 보증금에서 대금을 빼면 얼마인가요?",
+      "expected_quote": "수탁자의 보증금에서 대금을 차감한 차액은 75,000원이다.",
+      "expected_ref_ids": [
+        1
+      ],
+      "required_review_ids": [],
+      "quote": "",
+      "ref_ids": [],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [],
+      "correct": false,
+      "rule_correct": false
+    },
+    {
+      "name": "보증금_차액_base_not_answer",
+      "source": "수탁자의 보증금은 120,000원이다.",
+      "question": "수탁자의 보증금 차액은 얼마인가요?",
+      "expected_quote": "",
+      "expected_ref_ids": [],
+      "required_review_ids": [],
+      "quote": "수탁자의 보증금은 120,000원이다.",
+      "ref_ids": [
+        1
+      ],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [
+        "수탁자의 보증금은 120,000원이다."
+      ],
+      "correct": false,
+      "rule_correct": false
+    },
+    {
+      "name": "보증금_차액_not_computed",
+      "source": "수탁자의 보증금은 120,000원이며 대금은 45,000원이다.",
+      "question": "수탁자의 보증금과 대금의 차액은 얼마인가요?",
+      "expected_quote": "",
+      "expected_ref_ids": [],
+      "required_review_ids": [],
+      "quote": "수탁자의 보증금은 120,000원이며 대금은 45,000원이다.",
+      "ref_ids": [
+        1
+      ],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [
+        "수탁자의 보증금은 120,000원이며 대금은 45,000원이다."
+      ],
+      "correct": false,
+      "rule_correct": false
+    },
+    {
+      "name": "보증금_차액_wrong_kind",
+      "source": "수탁자의 보증금 총액은 75,000원이다.",
+      "question": "수탁자의 보증금 차액은 얼마인가요?",
+      "expected_quote": "",
+      "expected_ref_ids": [],
+      "required_review_ids": [],
+      "quote": "",
+      "ref_ids": [],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "보증금_차액_wrong_owner",
+      "source": "발주자의 보증금 차액은 75,000원이다.",
+      "question": "수탁자의 보증금 차액은 얼마인가요?",
+      "expected_quote": "",
+      "expected_ref_ids": [],
+      "required_review_ids": [],
+      "quote": "",
+      "ref_ids": [],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "보증금_총액_generic_stated",
+      "source": "수탁자의 총액은 165,000원이다.",
+      "question": "수탁자의 총액은 얼마인가요?",
+      "expected_quote": "수탁자의 총액은 165,000원이다.",
+      "expected_ref_ids": [
+        1
+      ],
+      "required_review_ids": [],
+      "quote": "수탁자의 총액은 165,000원이다.",
+      "ref_ids": [
+        1
+      ],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [
+        "수탁자의 총액은 165,000원이다."
+      ],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "보증금_총액_generic_not_base",
+      "source": "수탁자의 보증금은 120,000원이다.",
+      "question": "수탁자의 총액은 얼마인가요?",
+      "expected_quote": "",
+      "expected_ref_ids": [],
+      "required_review_ids": [],
+      "quote": "수탁자의 보증금은 120,000원이다.",
+      "ref_ids": [
+        1
+      ],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [
+        "수탁자의 보증금은 120,000원이다."
+      ],
+      "correct": false,
+      "rule_correct": false
+    },
+    {
+      "name": "보증금_합계_generic_stated",
+      "source": "수탁자의 합계는 165,000원이다.",
+      "question": "수탁자의 합계는 얼마인가요?",
+      "expected_quote": "수탁자의 합계는 165,000원이다.",
+      "expected_ref_ids": [
+        1
+      ],
+      "required_review_ids": [],
+      "quote": "수탁자의 합계는 165,000원이다.",
+      "ref_ids": [
+        1
+      ],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [
+        "수탁자의 합계는 165,000원이다."
+      ],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "보증금_합계_generic_not_base",
+      "source": "수탁자의 보증금은 120,000원이다.",
+      "question": "수탁자의 합계는 얼마인가요?",
+      "expected_quote": "",
+      "expected_ref_ids": [],
+      "required_review_ids": [],
+      "quote": "수탁자의 보증금은 120,000원이다.",
+      "ref_ids": [
+        1
+      ],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [
+        "수탁자의 보증금은 120,000원이다."
+      ],
+      "correct": false,
+      "rule_correct": false
+    },
+    {
+      "name": "대금_반환액_stated",
+      "source": "수탁자의 대금 반환액은 165,000원이다.",
+      "question": "수탁자의 대금 반환액은 얼마인가요?",
+      "expected_quote": "수탁자의 대금 반환액은 165,000원이다.",
+      "expected_ref_ids": [
+        1
+      ],
+      "required_review_ids": [],
+      "quote": "",
+      "ref_ids": [],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [],
+      "correct": false,
+      "rule_correct": false
+    },
+    {
+      "name": "대금_반환액_stated_topics",
+      "source": "수탁자의 대금과 보증금의 반환액은 165,000원이다.",
+      "question": "수탁자의 대금과 보증금의 반환액은 얼마인가요?",
+      "expected_quote": "수탁자의 대금과 보증금의 반환액은 165,000원이다.",
+      "expected_ref_ids": [
+        1
+      ],
+      "required_review_ids": [],
+      "quote": "",
+      "ref_ids": [],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [],
+      "correct": false,
+      "rule_correct": false
+    },
+    {
+      "name": "대금_반환액_qualified",
+      "source": "수탁자의 대금 기존 반환액은 165,000원이다.",
+      "question": "수탁자의 대금 기존 반환액은 얼마인가요?",
+      "expected_quote": "수탁자의 대금 기존 반환액은 165,000원이다.",
+      "expected_ref_ids": [
+        1
+      ],
+      "required_review_ids": [],
+      "quote": "",
+      "ref_ids": [],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [],
+      "correct": false,
+      "rule_correct": false
+    },
+    {
+      "name": "대금_반환액_alias",
+      "source": "수탁자의 대금 반환 금액은 165,000원이다.",
+      "question": "수탁자의 대금 반환금액은 얼마인가요?",
+      "expected_quote": "수탁자의 대금 반환 금액은 165,000원이다.",
+      "expected_ref_ids": [
+        1
+      ],
+      "required_review_ids": [],
+      "quote": "",
+      "ref_ids": [],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [],
+      "correct": false,
+      "rule_correct": false
+    },
+    {
+      "name": "대금_반환액_base_not_answer",
+      "source": "수탁자의 대금은 120,000원이다.",
+      "question": "수탁자의 대금 반환액은 얼마인가요?",
+      "expected_quote": "",
+      "expected_ref_ids": [],
+      "required_review_ids": [],
+      "quote": "수탁자의 대금은 120,000원이다.",
+      "ref_ids": [
+        1
+      ],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [
+        "수탁자의 대금은 120,000원이다."
+      ],
+      "correct": false,
+      "rule_correct": false
+    },
+    {
+      "name": "대금_반환액_not_computed",
+      "source": "수탁자의 대금은 120,000원이며 보증금은 45,000원이다.",
+      "question": "수탁자의 대금과 보증금의 반환액은 얼마인가요?",
+      "expected_quote": "",
+      "expected_ref_ids": [],
+      "required_review_ids": [],
+      "quote": "수탁자의 대금은 120,000원이며 보증금은 45,000원이다.",
+      "ref_ids": [
+        1
+      ],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [
+        "수탁자의 대금은 120,000원이며 보증금은 45,000원이다."
+      ],
+      "correct": false,
+      "rule_correct": false
+    },
+    {
+      "name": "대금_반환액_wrong_kind",
+      "source": "수탁자의 대금 총액은 165,000원이다.",
+      "question": "수탁자의 대금 반환액은 얼마인가요?",
+      "expected_quote": "",
+      "expected_ref_ids": [],
+      "required_review_ids": [],
+      "quote": "",
+      "ref_ids": [],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "대금_반환액_wrong_owner",
+      "source": "발주자의 대금 반환액은 165,000원이다.",
+      "question": "수탁자의 대금 반환액은 얼마인가요?",
+      "expected_quote": "",
+      "expected_ref_ids": [],
+      "required_review_ids": [],
+      "quote": "",
+      "ref_ids": [],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "대금_총액_stated",
+      "source": "수탁자의 대금 총액은 165,000원이다.",
+      "question": "수탁자의 대금 총액은 얼마인가요?",
+      "expected_quote": "수탁자의 대금 총액은 165,000원이다.",
+      "expected_ref_ids": [
+        1
+      ],
+      "required_review_ids": [],
+      "quote": "",
+      "ref_ids": [],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [],
+      "correct": false,
+      "rule_correct": false
+    },
+    {
+      "name": "대금_총액_stated_topics",
+      "source": "수탁자의 대금과 보증금의 총액은 165,000원이다.",
+      "question": "수탁자의 대금과 보증금의 총액은 얼마인가요?",
+      "expected_quote": "수탁자의 대금과 보증금의 총액은 165,000원이다.",
+      "expected_ref_ids": [
+        1
+      ],
+      "required_review_ids": [],
+      "quote": "",
+      "ref_ids": [],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [],
+      "correct": false,
+      "rule_correct": false
+    },
+    {
+      "name": "대금_총액_qualified",
+      "source": "수탁자의 대금 기존 총액은 165,000원이다.",
+      "question": "수탁자의 대금 기존 총액은 얼마인가요?",
+      "expected_quote": "수탁자의 대금 기존 총액은 165,000원이다.",
+      "expected_ref_ids": [
+        1
+      ],
+      "required_review_ids": [],
+      "quote": "",
+      "ref_ids": [],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [],
+      "correct": false,
+      "rule_correct": false
+    },
+    {
+      "name": "대금_총액_components_and_total",
+      "source": "수탁자의 대금은 120,000원이며 보증금은 45,000원이고 총액은 165,000원이다.",
+      "question": "수탁자의 대금과 보증금의 총액은 얼마인가요?",
+      "expected_quote": "수탁자의 대금은 120,000원이며 보증금은 45,000원이고 총액은 165,000원이다.",
+      "expected_ref_ids": [
+        1
+      ],
+      "required_review_ids": [],
+      "quote": "수탁자의 대금은 120,000원이며 보증금은 45,000원이고 총액은 165,000원이다.",
+      "ref_ids": [
+        1
+      ],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [
+        "수탁자의 대금은 120,000원이며 보증금은 45,000원이고 총액은 165,000원이다."
+      ],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "대금_총액_base_not_answer",
+      "source": "수탁자의 대금은 120,000원이다.",
+      "question": "수탁자의 대금 총액은 얼마인가요?",
+      "expected_quote": "",
+      "expected_ref_ids": [],
+      "required_review_ids": [],
+      "quote": "수탁자의 대금은 120,000원이다.",
+      "ref_ids": [
+        1
+      ],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [
+        "수탁자의 대금은 120,000원이다."
+      ],
+      "correct": false,
+      "rule_correct": false
+    },
+    {
+      "name": "대금_총액_not_computed",
+      "source": "수탁자의 대금은 120,000원이며 보증금은 45,000원이다.",
+      "question": "수탁자의 대금과 보증금의 총액은 얼마인가요?",
+      "expected_quote": "",
+      "expected_ref_ids": [],
+      "required_review_ids": [],
+      "quote": "수탁자의 대금은 120,000원이며 보증금은 45,000원이다.",
+      "ref_ids": [
+        1
+      ],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [
+        "수탁자의 대금은 120,000원이며 보증금은 45,000원이다."
+      ],
+      "correct": false,
+      "rule_correct": false
+    },
+    {
+      "name": "대금_총액_wrong_kind",
+      "source": "수탁자의 대금 반환액은 165,000원이다.",
+      "question": "수탁자의 대금 총액은 얼마인가요?",
+      "expected_quote": "",
+      "expected_ref_ids": [],
+      "required_review_ids": [],
+      "quote": "",
+      "ref_ids": [],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "대금_총액_wrong_owner",
+      "source": "발주자의 대금 총액은 165,000원이다.",
+      "question": "수탁자의 대금 총액은 얼마인가요?",
+      "expected_quote": "",
+      "expected_ref_ids": [],
+      "required_review_ids": [],
+      "quote": "",
+      "ref_ids": [],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "대금_합계_stated",
+      "source": "수탁자의 대금 합계는 165,000원이다.",
+      "question": "수탁자의 대금 합계는 얼마인가요?",
+      "expected_quote": "수탁자의 대금 합계는 165,000원이다.",
+      "expected_ref_ids": [
+        1
+      ],
+      "required_review_ids": [],
+      "quote": "",
+      "ref_ids": [],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [],
+      "correct": false,
+      "rule_correct": false
+    },
+    {
+      "name": "대금_합계_stated_topics",
+      "source": "수탁자의 대금과 보증금의 합계는 165,000원이다.",
+      "question": "수탁자의 대금과 보증금의 합계는 얼마인가요?",
+      "expected_quote": "수탁자의 대금과 보증금의 합계는 165,000원이다.",
+      "expected_ref_ids": [
+        1
+      ],
+      "required_review_ids": [],
+      "quote": "",
+      "ref_ids": [],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [],
+      "correct": false,
+      "rule_correct": false
+    },
+    {
+      "name": "대금_합계_qualified",
+      "source": "수탁자의 대금 기존 합계는 165,000원이다.",
+      "question": "수탁자의 대금 기존 합계는 얼마인가요?",
+      "expected_quote": "수탁자의 대금 기존 합계는 165,000원이다.",
+      "expected_ref_ids": [
+        1
+      ],
+      "required_review_ids": [],
+      "quote": "",
+      "ref_ids": [],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [],
+      "correct": false,
+      "rule_correct": false
+    },
+    {
+      "name": "대금_합계_operation_stated",
+      "source": "수탁자의 대금과 보증금을 더한 합계는 165,000원이다.",
+      "question": "수탁자의 대금과 보증금을 더하면 얼마인가요?",
+      "expected_quote": "수탁자의 대금과 보증금을 더한 합계는 165,000원이다.",
+      "expected_ref_ids": [
+        1
+      ],
+      "required_review_ids": [],
+      "quote": "",
+      "ref_ids": [],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [],
+      "correct": false,
+      "rule_correct": false
+    },
+    {
+      "name": "대금_합계_base_not_answer",
+      "source": "수탁자의 대금은 120,000원이다.",
+      "question": "수탁자의 대금 합계는 얼마인가요?",
+      "expected_quote": "",
+      "expected_ref_ids": [],
+      "required_review_ids": [],
+      "quote": "수탁자의 대금은 120,000원이다.",
+      "ref_ids": [
+        1
+      ],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [
+        "수탁자의 대금은 120,000원이다."
+      ],
+      "correct": false,
+      "rule_correct": false
+    },
+    {
+      "name": "대금_합계_not_computed",
+      "source": "수탁자의 대금은 120,000원이며 보증금은 45,000원이다.",
+      "question": "수탁자의 대금과 보증금의 합계는 얼마인가요?",
+      "expected_quote": "",
+      "expected_ref_ids": [],
+      "required_review_ids": [],
+      "quote": "수탁자의 대금은 120,000원이며 보증금은 45,000원이다.",
+      "ref_ids": [
+        1
+      ],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [
+        "수탁자의 대금은 120,000원이며 보증금은 45,000원이다."
+      ],
+      "correct": false,
+      "rule_correct": false
+    },
+    {
+      "name": "대금_합계_wrong_kind",
+      "source": "수탁자의 대금 총액는 165,000원이다.",
+      "question": "수탁자의 대금 합계는 얼마인가요?",
+      "expected_quote": "",
+      "expected_ref_ids": [],
+      "required_review_ids": [],
+      "quote": "",
+      "ref_ids": [],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "대금_합계_wrong_owner",
+      "source": "발주자의 대금 합계는 165,000원이다.",
+      "question": "수탁자의 대금 합계는 얼마인가요?",
+      "expected_quote": "",
+      "expected_ref_ids": [],
+      "required_review_ids": [],
+      "quote": "",
+      "ref_ids": [],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "대금_차액_stated",
+      "source": "수탁자의 대금 차액은 75,000원이다.",
+      "question": "수탁자의 대금 차액은 얼마인가요?",
+      "expected_quote": "수탁자의 대금 차액은 75,000원이다.",
+      "expected_ref_ids": [
+        1
+      ],
+      "required_review_ids": [],
+      "quote": "",
+      "ref_ids": [],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [],
+      "correct": false,
+      "rule_correct": false
+    },
+    {
+      "name": "대금_차액_stated_topics",
+      "source": "수탁자의 대금과 보증금의 차액은 75,000원이다.",
+      "question": "수탁자의 대금과 보증금의 차액은 얼마인가요?",
+      "expected_quote": "수탁자의 대금과 보증금의 차액은 75,000원이다.",
+      "expected_ref_ids": [
+        1
+      ],
+      "required_review_ids": [],
+      "quote": "",
+      "ref_ids": [],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [],
+      "correct": false,
+      "rule_correct": false
+    },
+    {
+      "name": "대금_차액_qualified",
+      "source": "수탁자의 대금 기존 차액은 75,000원이다.",
+      "question": "수탁자의 대금 기존 차액은 얼마인가요?",
+      "expected_quote": "수탁자의 대금 기존 차액은 75,000원이다.",
+      "expected_ref_ids": [
+        1
+      ],
+      "required_review_ids": [],
+      "quote": "",
+      "ref_ids": [],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [],
+      "correct": false,
+      "rule_correct": false
+    },
+    {
+      "name": "대금_차액_operation_stated",
+      "source": "수탁자의 대금에서 보증금을 차감한 차액은 75,000원이다.",
+      "question": "수탁자의 대금에서 보증금을 빼면 얼마인가요?",
+      "expected_quote": "수탁자의 대금에서 보증금을 차감한 차액은 75,000원이다.",
+      "expected_ref_ids": [
+        1
+      ],
+      "required_review_ids": [],
+      "quote": "",
+      "ref_ids": [],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [],
+      "correct": false,
+      "rule_correct": false
+    },
+    {
+      "name": "대금_차액_base_not_answer",
+      "source": "수탁자의 대금은 120,000원이다.",
+      "question": "수탁자의 대금 차액은 얼마인가요?",
+      "expected_quote": "",
+      "expected_ref_ids": [],
+      "required_review_ids": [],
+      "quote": "수탁자의 대금은 120,000원이다.",
+      "ref_ids": [
+        1
+      ],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [
+        "수탁자의 대금은 120,000원이다."
+      ],
+      "correct": false,
+      "rule_correct": false
+    },
+    {
+      "name": "대금_차액_not_computed",
+      "source": "수탁자의 대금은 120,000원이며 보증금은 45,000원이다.",
+      "question": "수탁자의 대금과 보증금의 차액은 얼마인가요?",
+      "expected_quote": "",
+      "expected_ref_ids": [],
+      "required_review_ids": [],
+      "quote": "수탁자의 대금은 120,000원이며 보증금은 45,000원이다.",
+      "ref_ids": [
+        1
+      ],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [
+        "수탁자의 대금은 120,000원이며 보증금은 45,000원이다."
+      ],
+      "correct": false,
+      "rule_correct": false
+    },
+    {
+      "name": "대금_차액_wrong_kind",
+      "source": "수탁자의 대금 총액은 75,000원이다.",
+      "question": "수탁자의 대금 차액은 얼마인가요?",
+      "expected_quote": "",
+      "expected_ref_ids": [],
+      "required_review_ids": [],
+      "quote": "",
+      "ref_ids": [],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "대금_차액_wrong_owner",
+      "source": "발주자의 대금 차액은 75,000원이다.",
+      "question": "수탁자의 대금 차액은 얼마인가요?",
+      "expected_quote": "",
+      "expected_ref_ids": [],
+      "required_review_ids": [],
+      "quote": "",
+      "ref_ids": [],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "대금_총액_generic_stated",
+      "source": "수탁자의 총액은 165,000원이다.",
+      "question": "수탁자의 총액은 얼마인가요?",
+      "expected_quote": "수탁자의 총액은 165,000원이다.",
+      "expected_ref_ids": [
+        1
+      ],
+      "required_review_ids": [],
+      "quote": "수탁자의 총액은 165,000원이다.",
+      "ref_ids": [
+        1
+      ],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [
+        "수탁자의 총액은 165,000원이다."
+      ],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "대금_총액_generic_not_base",
+      "source": "수탁자의 대금은 120,000원이다.",
+      "question": "수탁자의 총액은 얼마인가요?",
+      "expected_quote": "",
+      "expected_ref_ids": [],
+      "required_review_ids": [],
+      "quote": "수탁자의 대금은 120,000원이다.",
+      "ref_ids": [
+        1
+      ],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [
+        "수탁자의 대금은 120,000원이다."
+      ],
+      "correct": false,
+      "rule_correct": false
+    },
+    {
+      "name": "대금_합계_generic_stated",
+      "source": "수탁자의 합계는 165,000원이다.",
+      "question": "수탁자의 합계는 얼마인가요?",
+      "expected_quote": "수탁자의 합계는 165,000원이다.",
+      "expected_ref_ids": [
+        1
+      ],
+      "required_review_ids": [],
+      "quote": "수탁자의 합계는 165,000원이다.",
+      "ref_ids": [
+        1
+      ],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [
+        "수탁자의 합계는 165,000원이다."
+      ],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "대금_합계_generic_not_base",
+      "source": "수탁자의 대금은 120,000원이다.",
+      "question": "수탁자의 합계는 얼마인가요?",
+      "expected_quote": "",
+      "expected_ref_ids": [],
+      "required_review_ids": [],
+      "quote": "수탁자의 대금은 120,000원이다.",
+      "ref_ids": [
+        1
+      ],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [
+        "수탁자의 대금은 120,000원이다."
+      ],
+      "correct": false,
+      "rule_correct": false
+    }
+  ]
+}

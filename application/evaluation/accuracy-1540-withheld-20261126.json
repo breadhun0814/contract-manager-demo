@@ -1,0 +1,11 @@
+{
+  "candidate_branch": "codex/question-exception-1540-20261126",
+  "candidate_commit": "6aa1c0faf8fae7ac3124624f7aefdb345c0b87bf",
+  "candidate_withheld": true,
+  "new_probe_verified_answer": true,
+  "stable_branch": "codex/money-claims-20261126",
+  "stable_commit": "8f8ccfb55ce8c0a4db34def5d191fc0b23c2bfeb",
+  "github_uploaded": false,
+  "stable_guard_rejected_wrong_action_candidate": true,
+  "deadline_kst": "2026-11-26T15:40:00+09:00"
+}

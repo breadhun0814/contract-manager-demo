@@ -1,0 +1,176 @@
+{
+  "synthetic": true,
+  "evaluation_only_after_code_freeze": true,
+  "tuned_on_these_results": false,
+  "independent_enterprise_accuracy_evaluation": false,
+  "case_rows_not_exposed_to_development_agent": true,
+  "method": "Existing official choice evaluator, same four fixed corpora and E5 retrieval; only v3 LoRA strategy repeated.",
+  "source_blocks_argument": "Existing evaluator passes retrieved hits only; this is not an API full-source-scope evaluation.",
+  "source_commit": "f101dd067c203ef8478493e818f7a5a9e1b5904a",
+  "source_worktree_dirty": false,
+  "runtime_files_sha256": {
+    "api.py": "66884941a8c2655f6eccf8610dbc302e28c9b37d4bf8eefe032dd5f236bae5d9",
+    "ai_routes.py": "fd34cbf2659f92adf750975030605831eacabaf7c37e71f7e4e36e4fd266977e",
+    "modeling.py": "0aa6975db27e674c7a4ebec1d19363ce923accd000177bc62f48ce34930b26b2",
+    "documents.py": "5a3ce161d02bd06b69ab1f88d0be71bf1a135c92870517c61390b3306b468332",
+    "ocr.py": "227c006251d0cf450e338959b7a176e77d0b5570f11202d525278fd3e3ebb249",
+    "ocr_reviews.py": "a562aefb3d2f03e25b500b90f48568826e7424c928901237816d51d568e62e67",
+    "store.py": "34a4f046e21042b3512af8b9a9a98d2fe1843bcbd1172e98dd13c2bb54f73fd1",
+    "manage.py": "d258d9d9fa005889364b6776296c778663cc605e3fcd8507cef8ccfa71e4573e",
+    "clause_links.py": "53f2b5d05f168d8e61654725b796f2adedabbc6d4e446882b83b0de86fc0b3da",
+    "evidence.py": "a62aae4bd0ab4d474110369bfae3d2d96a559044cdaf1c0540fddbd9acf1731e",
+    "ml.py": "15c14fe5ed5ba663ba9c2bcd8b88c17db6a3ad8465b5a5194509c31b6d9a22dd",
+    "deadlines.py": "f9eb67c2cd6d6c6c6ae3c3a9f05135a9b16beb05e71e4951dac1e9cfcccacb5d",
+    "calendar_export.py": "549314131b22ae566a47271baba47076e50725aef478d4e0a32d7cb48c7bfe1d",
+    "security.py": "dd9f857a0be279d1278de3888eee9639f0361c2aa79788afe69a2ac7b6c1263d",
+    "sqlite_snapshot.py": "0d1598cd745d5fc119ac79e47e1d7fef5096afe9c56d6fab1bc0cc0b1d24011b"
+  },
+  "harness_sha256": "7ebb03bbc044c4c1c264f6267fc47d2e7a4d95ef574a79be866197e7384f9c5f",
+  "driver_sha256": "423289d54aa01faa0f984cbe3d9fbd1136481fd4c158b1d0cebc504a339f09a4",
+  "groups": [
+    {
+      "suite": "guard",
+      "n": 20,
+      "correct": 18,
+      "positive_n": 10,
+      "correct_quotes": 8,
+      "abstained_positives": 2,
+      "negative_n": 10,
+      "correct_abstentions": 10,
+      "false_quotes": 0,
+      "corpus_sha256": "a3e6b9fd4c7c5f0cfe4ad4b76a36762fa696e894ebcf7ea4aa796284fc8d1650",
+      "corpus_matches_previous_run": true,
+      "official_evaluator_aggregate": {
+        "n": 20,
+        "answer_accuracy": 0.9,
+        "positive_accuracy": 0.8,
+        "no_answer_accuracy": 1,
+        "invalid_results": 0,
+        "positive_gold_in_choices": 0.8,
+        "median_generation_seconds": 0.0007
+      }
+    },
+    {
+      "suite": "roles",
+      "n": 14,
+      "correct": 10,
+      "positive_n": 7,
+      "correct_quotes": 4,
+      "abstained_positives": 3,
+      "negative_n": 7,
+      "correct_abstentions": 6,
+      "false_quotes": 1,
+      "corpus_sha256": "595120244da8292ab65442693ed5207cc3a8e998b37c8516ec18ac40d9693bc7",
+      "corpus_matches_previous_run": true,
+      "official_evaluator_aggregate": {
+        "n": 14,
+        "answer_accuracy": 0.7142857142857143,
+        "positive_accuracy": 0.5714285714285714,
+        "no_answer_accuracy": 0.8571428571428571,
+        "invalid_results": 0,
+        "positive_gold_in_choices": 0.5714285714285714,
+        "median_generation_seconds": 0.0006
+      }
+    },
+    {
+      "suite": "calendar",
+      "n": 10,
+      "correct": 10,
+      "positive_n": 5,
+      "correct_quotes": 5,
+      "abstained_positives": 0,
+      "negative_n": 5,
+      "correct_abstentions": 5,
+      "false_quotes": 0,
+      "corpus_sha256": "e2c9eef354a2c5b2795c6c21cb331516cbff056e448c0d7340fd0ba02e323662",
+      "corpus_matches_previous_run": true,
+      "official_evaluator_aggregate": {
+        "n": 10,
+        "answer_accuracy": 1,
+        "positive_accuracy": 1,
+        "no_answer_accuracy": 1,
+        "invalid_results": 0,
+        "positive_gold_in_choices": 1,
+        "median_generation_seconds": 0.40465
+      }
+    },
+    {
+      "suite": "parties",
+      "n": 16,
+      "correct": 15,
+      "positive_n": 8,
+      "correct_quotes": 7,
+      "abstained_positives": 1,
+      "negative_n": 8,
+      "correct_abstentions": 8,
+      "false_quotes": 0,
+      "corpus_sha256": "be939900b769999f3a6ef9214a5a3fbd6fb401d77189b017bd0d17e12ee78b62",
+      "corpus_matches_previous_run": true,
+      "official_evaluator_aggregate": {
+        "n": 16,
+        "answer_accuracy": 0.9375,
+        "positive_accuracy": 0.875,
+        "no_answer_accuracy": 1,
+        "invalid_results": 0,
+        "positive_gold_in_choices": 0.875,
+        "median_generation_seconds": 0.0008
+      }
+    }
+  ],
+  "totals": {
+    "n": 60,
+    "correct": 53,
+    "positive_n": 30,
+    "correct_quotes": 24,
+    "abstained_positives": 6,
+    "negative_n": 30,
+    "correct_abstentions": 29,
+    "false_quotes": 1
+  },
+  "historical_20261124_totals": {
+    "baseline": {
+      "n": 60,
+      "correct": 55,
+      "positive_n": 30,
+      "correct_quotes": 28,
+      "abstained_positives": 2,
+      "negative_n": 30,
+      "correct_abstentions": 27,
+      "false_quotes": 3
+    },
+    "duty": {
+      "n": 60,
+      "correct": 53,
+      "positive_n": 30,
+      "correct_quotes": 24,
+      "abstained_positives": 6,
+      "negative_n": 30,
+      "correct_abstentions": 29,
+      "false_quotes": 1
+    }
+  },
+  "baseline_commit": "96ada594d0431a5a5b347c13476fb4e0737d0276",
+  "paired_transitions": {
+    "positive:correct->correct": 24,
+    "positive:abstained->abstained": 6,
+    "negative:correct->correct": 29,
+    "negative:wrong_citation->wrong_citation": 1
+  },
+  "paired_before": {
+    "positive:correct": 24,
+    "positive:abstained": 6,
+    "negative:correct": 29,
+    "negative:wrong_citation": 1
+  },
+  "paired_after": {
+    "positive:correct": 24,
+    "positive:abstained": 6,
+    "negative:correct": 29,
+    "negative:wrong_citation": 1
+  },
+  "paired_same_retrieved_contexts": true,
+  "individual_cases_not_printed_or_saved": true,
+  "other_runtime_differences": [],
+  "elapsed_seconds": 51.183,
+  "completed": true
+}

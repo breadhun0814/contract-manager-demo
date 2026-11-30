@@ -1,0 +1,54 @@
+{
+  "synthetic": true,
+  "purpose": "Page/resource bounds, not OCR accuracy.",
+  "source_commit": "8e3e58dc0477e5e882fa4b7594dc8db637b0255d",
+  "source_worktree_dirty": false,
+  "runtime_files_sha256": {
+    "api.py": "733e4c66718029200a54d6a01e31ec71682c89162121818613f87d48d2608906",
+    "ai_routes.py": "379b65a8d8a1a981ce2bfb92efda6886b2e86f668dc9a1d85bcc423912bbbd79",
+    "modeling.py": "0aa6975db27e674c7a4ebec1d19363ce923accd000177bc62f48ce34930b26b2",
+    "documents.py": "5a3ce161d02bd06b69ab1f88d0be71bf1a135c92870517c61390b3306b468332",
+    "ocr.py": "227c006251d0cf450e338959b7a176e77d0b5570f11202d525278fd3e3ebb249",
+    "ocr_reviews.py": "563baa61e5a185c07d070d64f02bb9e2b3c758831fecd60535dbdca238564104",
+    "store.py": "34a4f046e21042b3512af8b9a9a98d2fe1843bcbd1172e98dd13c2bb54f73fd1",
+    "manage.py": "d258d9d9fa005889364b6776296c778663cc605e3fcd8507cef8ccfa71e4573e",
+    "clause_links.py": "97fad23fe97606c2c77ca78f8d50dcdff2c0d61722a918bf25817c53d8032835",
+    "deadlines.py": "f9eb67c2cd6d6c6c6ae3c3a9f05135a9b16beb05e71e4951dac1e9cfcccacb5d",
+    "calendar_export.py": "549314131b22ae566a47271baba47076e50725aef478d4e0a32d7cb48c7bfe1d",
+    "security.py": "dd9f857a0be279d1278de3888eee9639f0361c2aa79788afe69a2ac7b6c1263d",
+    "sqlite_snapshot.py": "59daae25afd067c4c418bc5b1488b578652395c5fea757ae2e85e007b2359169"
+  },
+  "harness_sha256": "a90237e1b1e10859c7a2741fb485bdab209c13ff580c1254f33ed7b11b83bbc5",
+  "passed": true,
+  "cases": [
+    {
+      "pages": 100,
+      "side_points": 1580,
+      "bytes": 12715,
+      "upload_status": 200,
+      "ocr_status": 422,
+      "detail": "PDF가 흰색 빈 페이지로만 구성되어 있습니다. 읽을 내용이 있는 원본을 확인하세요.",
+      "seconds": 36.666
+    },
+    {
+      "pages": 1,
+      "side_points": 1600,
+      "bytes": 433,
+      "upload_status": 200,
+      "ocr_status": 422,
+      "detail": "OCR 페이지의 크기 한도를 넘었습니다.",
+      "seconds": 0.029
+    },
+    {
+      "pages": 101,
+      "side_points": 300,
+      "bytes": 12639,
+      "upload_status": 422,
+      "seconds": 0.025
+    }
+  ],
+  "temporary_stores_removed": true,
+  "elapsed_seconds": 37.094,
+  "sampled_peak_rss_mib": 473.58,
+  "final_rss_mib": 156.73
+}

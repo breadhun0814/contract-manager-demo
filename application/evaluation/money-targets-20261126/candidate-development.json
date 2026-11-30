@@ -1,0 +1,1262 @@
+{
+  "synthetic": true,
+  "independent_accuracy_evaluation": false,
+  "suite": "development",
+  "actual_local_qwen_e5": true,
+  "full_source_scope": true,
+  "source_commit": "f93a9b585e189dc604f3eec0e11e9760b31a67e8",
+  "source_ref_verified": true,
+  "runtime_files_sha256": {
+    "api.py": "66884941a8c2655f6eccf8610dbc302e28c9b37d4bf8eefe032dd5f236bae5d9",
+    "ai_routes.py": "fd34cbf2659f92adf750975030605831eacabaf7c37e71f7e4e36e4fd266977e",
+    "modeling.py": "0aa6975db27e674c7a4ebec1d19363ce923accd000177bc62f48ce34930b26b2",
+    "documents.py": "5a3ce161d02bd06b69ab1f88d0be71bf1a135c92870517c61390b3306b468332",
+    "ocr.py": "227c006251d0cf450e338959b7a176e77d0b5570f11202d525278fd3e3ebb249",
+    "ocr_reviews.py": "a562aefb3d2f03e25b500b90f48568826e7424c928901237816d51d568e62e67",
+    "store.py": "34a4f046e21042b3512af8b9a9a98d2fe1843bcbd1172e98dd13c2bb54f73fd1",
+    "manage.py": "d258d9d9fa005889364b6776296c778663cc605e3fcd8507cef8ccfa71e4573e",
+    "clause_links.py": "53f2b5d05f168d8e61654725b796f2adedabbc6d4e446882b83b0de86fc0b3da",
+    "evidence.py": "2ac020a53f135fbb002bf7ec76512fc317d074c3968dd6a265fbd00e46c60185",
+    "ml.py": "15c14fe5ed5ba663ba9c2bcd8b88c17db6a3ad8465b5a5194509c31b6d9a22dd",
+    "deadlines.py": "f9eb67c2cd6d6c6c6ae3c3a9f05135a9b16beb05e71e4951dac1e9cfcccacb5d",
+    "calendar_export.py": "549314131b22ae566a47271baba47076e50725aef478d4e0a32d7cb48c7bfe1d",
+    "security.py": "dd9f857a0be279d1278de3888eee9639f0361c2aa79788afe69a2ac7b6c1263d",
+    "sqlite_snapshot.py": "0d1598cd745d5fc119ac79e47e1d7fef5096afe9c56d6fab1bc0cc0b1d24011b"
+  },
+  "harness_sha256": "8b11eb9a26dd69c23cf02cd7ce7e4e60392559f9e47fe39e56ea5ab8b2a8e6ba",
+  "cases_module_sha256": "6c0b145db188db30aea5af52258f2ef2ebab742b558fbbe26cbcb90f1f7f07f7",
+  "corpus_sha256": "582b0c9eefa4037c5a8808e5340484bcfa99c3fec51ced7d9c5e969a547e04f9",
+  "metrics": {
+    "n": 62,
+    "correct": 62,
+    "positive_n": 28,
+    "correct_citations": 28,
+    "unnecessary_abstentions": 0,
+    "wrong_positive_citations": 0,
+    "negative_n": 34,
+    "false_citations": 0,
+    "missing_required_review": 0
+  },
+  "cases": [
+    {
+      "name": "보증금_추가_literal",
+      "source": "위탁자의 추가 보증금은 296,000원이다.",
+      "question": "위탁자의 추가 보증금은 얼마인가요?",
+      "expected_quote": "위탁자의 추가 보증금은 296,000원이다.",
+      "expected_ref_ids": [
+        1
+      ],
+      "required_review_ids": [],
+      "quote": "위탁자의 추가 보증금은 296,000원이다.",
+      "ref_ids": [
+        1
+      ],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [
+        "위탁자의 추가 보증금은 296,000원이다."
+      ],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "보증금_추가_spacing",
+      "source": "위탁자의 추가보증금은 296,000원이다.",
+      "question": "위탁자의 추가 보증금은 얼마인가요?",
+      "expected_quote": "위탁자의 추가보증금은 296,000원이다.",
+      "expected_ref_ids": [
+        1
+      ],
+      "required_review_ids": [],
+      "quote": "위탁자의 추가보증금은 296,000원이다.",
+      "ref_ids": [
+        1
+      ],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [
+        "위탁자의 추가보증금은 296,000원이다."
+      ],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "보증금_추가_base_distractor",
+      "source": "위탁자의 보증금은 183,000원이다.\n위탁자의 추가 보증금은 296,000원이다.",
+      "question": "위탁자의 추가 보증금은 얼마인가요?",
+      "expected_quote": "위탁자의 추가 보증금은 296,000원이다.",
+      "expected_ref_ids": [
+        2
+      ],
+      "required_review_ids": [],
+      "quote": "위탁자의 추가 보증금은 296,000원이다.",
+      "ref_ids": [
+        2
+      ],
+      "retrieved_ids": [
+        2,
+        1
+      ],
+      "eligible_quotes": [
+        "위탁자의 추가 보증금은 296,000원이다."
+      ],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "보증금_추가_other_qualifier_distractor",
+      "source": "위탁자의 추가 보증금은 296,000원이다.\n위탁자의 잔여 보증금은 183,000원이다.",
+      "question": "위탁자의 추가 보증금은 얼마인가요?",
+      "expected_quote": "위탁자의 추가 보증금은 296,000원이다.",
+      "expected_ref_ids": [
+        1
+      ],
+      "required_review_ids": [],
+      "quote": "위탁자의 추가 보증금은 296,000원이다.",
+      "ref_ids": [
+        1
+      ],
+      "retrieved_ids": [
+        1,
+        2
+      ],
+      "eligible_quotes": [
+        "위탁자의 추가 보증금은 296,000원이다."
+      ],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "보증금_추가_base_is_not_qualified",
+      "source": "위탁자의 보증금은 183,000원이다.",
+      "question": "위탁자의 추가 보증금은 얼마인가요?",
+      "expected_quote": "",
+      "expected_ref_ids": [],
+      "required_review_ids": [],
+      "quote": "",
+      "ref_ids": [],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "보증금_추가_qualified_is_not_base",
+      "source": "위탁자의 추가 보증금은 296,000원이다.",
+      "question": "위탁자의 보증금은 얼마인가요?",
+      "expected_quote": "",
+      "expected_ref_ids": [],
+      "required_review_ids": [],
+      "quote": "",
+      "ref_ids": [
+        1
+      ],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "보증금_추가_different_qualifier",
+      "source": "위탁자의 잔여 보증금은 183,000원이다.",
+      "question": "위탁자의 추가 보증금은 얼마인가요?",
+      "expected_quote": "",
+      "expected_ref_ids": [],
+      "required_review_ids": [],
+      "quote": "",
+      "ref_ids": [],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "보증금_추가_unpriced",
+      "source": "위탁자의 추가 보증금은 별도로 정하며 수리비는 183,000원이다.",
+      "question": "위탁자의 추가 보증금은 얼마인가요?",
+      "expected_quote": "",
+      "expected_ref_ids": [],
+      "required_review_ids": [],
+      "quote": "",
+      "ref_ids": [
+        1
+      ],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "보증금_추가_unqualified_multiple_scopes",
+      "source": "위탁자의 보증금은 183,000원이다.\n위탁자의 추가 보증금은 296,000원이다.",
+      "question": "위탁자의 보증금은 얼마인가요?",
+      "expected_quote": "",
+      "expected_ref_ids": [],
+      "required_review_ids": [],
+      "quote": "",
+      "ref_ids": [
+        1,
+        2
+      ],
+      "retrieved_ids": [
+        1,
+        2
+      ],
+      "eligible_quotes": [],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "보증금_잔여_literal",
+      "source": "위탁자의 잔여 보증금은 296,000원이다.",
+      "question": "위탁자의 잔여 보증금은 얼마인가요?",
+      "expected_quote": "위탁자의 잔여 보증금은 296,000원이다.",
+      "expected_ref_ids": [
+        1
+      ],
+      "required_review_ids": [],
+      "quote": "위탁자의 잔여 보증금은 296,000원이다.",
+      "ref_ids": [
+        1
+      ],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [
+        "위탁자의 잔여 보증금은 296,000원이다."
+      ],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "보증금_잔여_spacing",
+      "source": "위탁자의 잔여보증금은 296,000원이다.",
+      "question": "위탁자의 잔여 보증금은 얼마인가요?",
+      "expected_quote": "위탁자의 잔여보증금은 296,000원이다.",
+      "expected_ref_ids": [
+        1
+      ],
+      "required_review_ids": [],
+      "quote": "위탁자의 잔여보증금은 296,000원이다.",
+      "ref_ids": [
+        1
+      ],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [
+        "위탁자의 잔여보증금은 296,000원이다."
+      ],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "보증금_잔여_base_distractor",
+      "source": "위탁자의 보증금은 183,000원이다.\n위탁자의 잔여 보증금은 296,000원이다.",
+      "question": "위탁자의 잔여 보증금은 얼마인가요?",
+      "expected_quote": "위탁자의 잔여 보증금은 296,000원이다.",
+      "expected_ref_ids": [
+        2
+      ],
+      "required_review_ids": [],
+      "quote": "위탁자의 잔여 보증금은 296,000원이다.",
+      "ref_ids": [
+        2
+      ],
+      "retrieved_ids": [
+        2,
+        1
+      ],
+      "eligible_quotes": [
+        "위탁자의 잔여 보증금은 296,000원이다."
+      ],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "보증금_잔여_other_qualifier_distractor",
+      "source": "위탁자의 잔여 보증금은 296,000원이다.\n위탁자의 기존 보증금은 183,000원이다.",
+      "question": "위탁자의 잔여 보증금은 얼마인가요?",
+      "expected_quote": "위탁자의 잔여 보증금은 296,000원이다.",
+      "expected_ref_ids": [
+        1
+      ],
+      "required_review_ids": [],
+      "quote": "위탁자의 잔여 보증금은 296,000원이다.",
+      "ref_ids": [
+        1
+      ],
+      "retrieved_ids": [
+        1,
+        2
+      ],
+      "eligible_quotes": [
+        "위탁자의 잔여 보증금은 296,000원이다."
+      ],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "보증금_잔여_base_is_not_qualified",
+      "source": "위탁자의 보증금은 183,000원이다.",
+      "question": "위탁자의 잔여 보증금은 얼마인가요?",
+      "expected_quote": "",
+      "expected_ref_ids": [],
+      "required_review_ids": [],
+      "quote": "",
+      "ref_ids": [],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "보증금_잔여_qualified_is_not_base",
+      "source": "위탁자의 잔여 보증금은 296,000원이다.",
+      "question": "위탁자의 보증금은 얼마인가요?",
+      "expected_quote": "",
+      "expected_ref_ids": [],
+      "required_review_ids": [],
+      "quote": "",
+      "ref_ids": [
+        1
+      ],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "보증금_잔여_different_qualifier",
+      "source": "위탁자의 기존 보증금은 183,000원이다.",
+      "question": "위탁자의 잔여 보증금은 얼마인가요?",
+      "expected_quote": "",
+      "expected_ref_ids": [],
+      "required_review_ids": [],
+      "quote": "",
+      "ref_ids": [],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "보증금_잔여_unpriced",
+      "source": "위탁자의 잔여 보증금은 별도로 정하며 수리비는 183,000원이다.",
+      "question": "위탁자의 잔여 보증금은 얼마인가요?",
+      "expected_quote": "",
+      "expected_ref_ids": [],
+      "required_review_ids": [],
+      "quote": "",
+      "ref_ids": [
+        1
+      ],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "보증금_잔여_unqualified_multiple_scopes",
+      "source": "위탁자의 보증금은 183,000원이다.\n위탁자의 잔여 보증금은 296,000원이다.",
+      "question": "위탁자의 보증금은 얼마인가요?",
+      "expected_quote": "",
+      "expected_ref_ids": [],
+      "required_review_ids": [],
+      "quote": "",
+      "ref_ids": [
+        1,
+        2
+      ],
+      "retrieved_ids": [
+        1,
+        2
+      ],
+      "eligible_quotes": [],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "보증금_기존_literal",
+      "source": "위탁자의 기존 보증금은 296,000원이다.",
+      "question": "위탁자의 기존 보증금은 얼마인가요?",
+      "expected_quote": "위탁자의 기존 보증금은 296,000원이다.",
+      "expected_ref_ids": [
+        1
+      ],
+      "required_review_ids": [],
+      "quote": "위탁자의 기존 보증금은 296,000원이다.",
+      "ref_ids": [
+        1
+      ],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [
+        "위탁자의 기존 보증금은 296,000원이다."
+      ],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "보증금_기존_spacing",
+      "source": "위탁자의 기존보증금은 296,000원이다.",
+      "question": "위탁자의 기존 보증금은 얼마인가요?",
+      "expected_quote": "위탁자의 기존보증금은 296,000원이다.",
+      "expected_ref_ids": [
+        1
+      ],
+      "required_review_ids": [],
+      "quote": "위탁자의 기존보증금은 296,000원이다.",
+      "ref_ids": [
+        1
+      ],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [
+        "위탁자의 기존보증금은 296,000원이다."
+      ],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "보증금_기존_base_distractor",
+      "source": "위탁자의 보증금은 183,000원이다.\n위탁자의 기존 보증금은 296,000원이다.",
+      "question": "위탁자의 기존 보증금은 얼마인가요?",
+      "expected_quote": "위탁자의 기존 보증금은 296,000원이다.",
+      "expected_ref_ids": [
+        2
+      ],
+      "required_review_ids": [],
+      "quote": "위탁자의 기존 보증금은 296,000원이다.",
+      "ref_ids": [
+        2
+      ],
+      "retrieved_ids": [
+        2,
+        1
+      ],
+      "eligible_quotes": [
+        "위탁자의 기존 보증금은 296,000원이다."
+      ],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "보증금_기존_other_qualifier_distractor",
+      "source": "위탁자의 기존 보증금은 296,000원이다.\n위탁자의 추가 보증금은 183,000원이다.",
+      "question": "위탁자의 기존 보증금은 얼마인가요?",
+      "expected_quote": "위탁자의 기존 보증금은 296,000원이다.",
+      "expected_ref_ids": [
+        1
+      ],
+      "required_review_ids": [],
+      "quote": "위탁자의 기존 보증금은 296,000원이다.",
+      "ref_ids": [
+        1
+      ],
+      "retrieved_ids": [
+        1,
+        2
+      ],
+      "eligible_quotes": [
+        "위탁자의 기존 보증금은 296,000원이다."
+      ],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "보증금_기존_base_is_not_qualified",
+      "source": "위탁자의 보증금은 183,000원이다.",
+      "question": "위탁자의 기존 보증금은 얼마인가요?",
+      "expected_quote": "",
+      "expected_ref_ids": [],
+      "required_review_ids": [],
+      "quote": "",
+      "ref_ids": [],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "보증금_기존_qualified_is_not_base",
+      "source": "위탁자의 기존 보증금은 296,000원이다.",
+      "question": "위탁자의 보증금은 얼마인가요?",
+      "expected_quote": "",
+      "expected_ref_ids": [],
+      "required_review_ids": [],
+      "quote": "",
+      "ref_ids": [
+        1
+      ],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "보증금_기존_different_qualifier",
+      "source": "위탁자의 추가 보증금은 183,000원이다.",
+      "question": "위탁자의 기존 보증금은 얼마인가요?",
+      "expected_quote": "",
+      "expected_ref_ids": [],
+      "required_review_ids": [],
+      "quote": "",
+      "ref_ids": [],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "보증금_기존_unpriced",
+      "source": "위탁자의 기존 보증금은 별도로 정하며 수리비는 183,000원이다.",
+      "question": "위탁자의 기존 보증금은 얼마인가요?",
+      "expected_quote": "",
+      "expected_ref_ids": [],
+      "required_review_ids": [],
+      "quote": "",
+      "ref_ids": [
+        1
+      ],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "보증금_기존_unqualified_multiple_scopes",
+      "source": "위탁자의 보증금은 183,000원이다.\n위탁자의 기존 보증금은 296,000원이다.",
+      "question": "위탁자의 보증금은 얼마인가요?",
+      "expected_quote": "",
+      "expected_ref_ids": [],
+      "required_review_ids": [],
+      "quote": "",
+      "ref_ids": [
+        1,
+        2
+      ],
+      "retrieved_ids": [
+        1,
+        2
+      ],
+      "eligible_quotes": [],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "보증금_contrast_word",
+      "source": "위탁자의 보증금은 183,000원이다.",
+      "question": "위탁자의 수리비 말고 보증금은 얼마인가요?",
+      "expected_quote": "위탁자의 보증금은 183,000원이다.",
+      "expected_ref_ids": [
+        1
+      ],
+      "required_review_ids": [],
+      "quote": "위탁자의 보증금은 183,000원이다.",
+      "ref_ids": [
+        1
+      ],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [
+        "위탁자의 보증금은 183,000원이다."
+      ],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "보증금_contrast_negated",
+      "source": "위탁자의 보증금은 183,000원이다.",
+      "question": "위탁자의 수리비가 아닌 보증금은 얼마인가요?",
+      "expected_quote": "위탁자의 보증금은 183,000원이다.",
+      "expected_ref_ids": [
+        1
+      ],
+      "required_review_ids": [],
+      "quote": "위탁자의 보증금은 183,000원이다.",
+      "ref_ids": [
+        1
+      ],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [
+        "위탁자의 보증금은 183,000원이다."
+      ],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "보증금_contrast_missing_target",
+      "source": "위탁자의 수리비은 183,000원이다.",
+      "question": "위탁자의 수리비 말고 보증금은 얼마인가요?",
+      "expected_quote": "",
+      "expected_ref_ids": [],
+      "required_review_ids": [],
+      "quote": "",
+      "ref_ids": [],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "보증금_multiple_fields_still_require_both",
+      "source": "위탁자의 보증금은 183,000원이다.",
+      "question": "위탁자의 수리비와 보증금은 얼마인가요?",
+      "expected_quote": "",
+      "expected_ref_ids": [],
+      "required_review_ids": [],
+      "quote": "",
+      "ref_ids": [],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "수리비_추가_literal",
+      "source": "위탁자의 추가 수리비는 296,000원이다.",
+      "question": "위탁자의 추가 수리비는 얼마인가요?",
+      "expected_quote": "위탁자의 추가 수리비는 296,000원이다.",
+      "expected_ref_ids": [
+        1
+      ],
+      "required_review_ids": [],
+      "quote": "위탁자의 추가 수리비는 296,000원이다.",
+      "ref_ids": [
+        1
+      ],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [
+        "위탁자의 추가 수리비는 296,000원이다."
+      ],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "수리비_추가_spacing",
+      "source": "위탁자의 추가수리비는 296,000원이다.",
+      "question": "위탁자의 추가 수리비는 얼마인가요?",
+      "expected_quote": "위탁자의 추가수리비는 296,000원이다.",
+      "expected_ref_ids": [
+        1
+      ],
+      "required_review_ids": [],
+      "quote": "위탁자의 추가수리비는 296,000원이다.",
+      "ref_ids": [
+        1
+      ],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [
+        "위탁자의 추가수리비는 296,000원이다."
+      ],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "수리비_추가_base_distractor",
+      "source": "위탁자의 수리비는 183,000원이다.\n위탁자의 추가 수리비는 296,000원이다.",
+      "question": "위탁자의 추가 수리비는 얼마인가요?",
+      "expected_quote": "위탁자의 추가 수리비는 296,000원이다.",
+      "expected_ref_ids": [
+        2
+      ],
+      "required_review_ids": [],
+      "quote": "위탁자의 추가 수리비는 296,000원이다.",
+      "ref_ids": [
+        2
+      ],
+      "retrieved_ids": [
+        2,
+        1
+      ],
+      "eligible_quotes": [
+        "위탁자의 추가 수리비는 296,000원이다."
+      ],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "수리비_추가_other_qualifier_distractor",
+      "source": "위탁자의 추가 수리비는 296,000원이다.\n위탁자의 잔여 수리비는 183,000원이다.",
+      "question": "위탁자의 추가 수리비는 얼마인가요?",
+      "expected_quote": "위탁자의 추가 수리비는 296,000원이다.",
+      "expected_ref_ids": [
+        1
+      ],
+      "required_review_ids": [],
+      "quote": "위탁자의 추가 수리비는 296,000원이다.",
+      "ref_ids": [
+        1
+      ],
+      "retrieved_ids": [
+        1,
+        2
+      ],
+      "eligible_quotes": [
+        "위탁자의 추가 수리비는 296,000원이다."
+      ],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "수리비_추가_base_is_not_qualified",
+      "source": "위탁자의 수리비는 183,000원이다.",
+      "question": "위탁자의 추가 수리비는 얼마인가요?",
+      "expected_quote": "",
+      "expected_ref_ids": [],
+      "required_review_ids": [],
+      "quote": "",
+      "ref_ids": [],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "수리비_추가_qualified_is_not_base",
+      "source": "위탁자의 추가 수리비는 296,000원이다.",
+      "question": "위탁자의 수리비는 얼마인가요?",
+      "expected_quote": "",
+      "expected_ref_ids": [],
+      "required_review_ids": [],
+      "quote": "",
+      "ref_ids": [
+        1
+      ],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "수리비_추가_different_qualifier",
+      "source": "위탁자의 잔여 수리비는 183,000원이다.",
+      "question": "위탁자의 추가 수리비는 얼마인가요?",
+      "expected_quote": "",
+      "expected_ref_ids": [],
+      "required_review_ids": [],
+      "quote": "",
+      "ref_ids": [],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "수리비_추가_unpriced",
+      "source": "위탁자의 추가 수리비는 별도로 정하며 보증금은 183,000원이다.",
+      "question": "위탁자의 추가 수리비는 얼마인가요?",
+      "expected_quote": "",
+      "expected_ref_ids": [],
+      "required_review_ids": [],
+      "quote": "",
+      "ref_ids": [
+        1
+      ],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "수리비_추가_unqualified_multiple_scopes",
+      "source": "위탁자의 수리비는 183,000원이다.\n위탁자의 추가 수리비는 296,000원이다.",
+      "question": "위탁자의 수리비는 얼마인가요?",
+      "expected_quote": "",
+      "expected_ref_ids": [],
+      "required_review_ids": [],
+      "quote": "",
+      "ref_ids": [
+        1,
+        2
+      ],
+      "retrieved_ids": [
+        1,
+        2
+      ],
+      "eligible_quotes": [],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "수리비_잔여_literal",
+      "source": "위탁자의 잔여 수리비는 296,000원이다.",
+      "question": "위탁자의 잔여 수리비는 얼마인가요?",
+      "expected_quote": "위탁자의 잔여 수리비는 296,000원이다.",
+      "expected_ref_ids": [
+        1
+      ],
+      "required_review_ids": [],
+      "quote": "위탁자의 잔여 수리비는 296,000원이다.",
+      "ref_ids": [
+        1
+      ],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [
+        "위탁자의 잔여 수리비는 296,000원이다."
+      ],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "수리비_잔여_spacing",
+      "source": "위탁자의 잔여수리비는 296,000원이다.",
+      "question": "위탁자의 잔여 수리비는 얼마인가요?",
+      "expected_quote": "위탁자의 잔여수리비는 296,000원이다.",
+      "expected_ref_ids": [
+        1
+      ],
+      "required_review_ids": [],
+      "quote": "위탁자의 잔여수리비는 296,000원이다.",
+      "ref_ids": [
+        1
+      ],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [
+        "위탁자의 잔여수리비는 296,000원이다."
+      ],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "수리비_잔여_base_distractor",
+      "source": "위탁자의 수리비는 183,000원이다.\n위탁자의 잔여 수리비는 296,000원이다.",
+      "question": "위탁자의 잔여 수리비는 얼마인가요?",
+      "expected_quote": "위탁자의 잔여 수리비는 296,000원이다.",
+      "expected_ref_ids": [
+        2
+      ],
+      "required_review_ids": [],
+      "quote": "위탁자의 잔여 수리비는 296,000원이다.",
+      "ref_ids": [
+        2
+      ],
+      "retrieved_ids": [
+        2,
+        1
+      ],
+      "eligible_quotes": [
+        "위탁자의 잔여 수리비는 296,000원이다."
+      ],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "수리비_잔여_other_qualifier_distractor",
+      "source": "위탁자의 잔여 수리비는 296,000원이다.\n위탁자의 기존 수리비는 183,000원이다.",
+      "question": "위탁자의 잔여 수리비는 얼마인가요?",
+      "expected_quote": "위탁자의 잔여 수리비는 296,000원이다.",
+      "expected_ref_ids": [
+        1
+      ],
+      "required_review_ids": [],
+      "quote": "위탁자의 잔여 수리비는 296,000원이다.",
+      "ref_ids": [
+        1
+      ],
+      "retrieved_ids": [
+        1,
+        2
+      ],
+      "eligible_quotes": [
+        "위탁자의 잔여 수리비는 296,000원이다."
+      ],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "수리비_잔여_base_is_not_qualified",
+      "source": "위탁자의 수리비는 183,000원이다.",
+      "question": "위탁자의 잔여 수리비는 얼마인가요?",
+      "expected_quote": "",
+      "expected_ref_ids": [],
+      "required_review_ids": [],
+      "quote": "",
+      "ref_ids": [],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "수리비_잔여_qualified_is_not_base",
+      "source": "위탁자의 잔여 수리비는 296,000원이다.",
+      "question": "위탁자의 수리비는 얼마인가요?",
+      "expected_quote": "",
+      "expected_ref_ids": [],
+      "required_review_ids": [],
+      "quote": "",
+      "ref_ids": [
+        1
+      ],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "수리비_잔여_different_qualifier",
+      "source": "위탁자의 기존 수리비는 183,000원이다.",
+      "question": "위탁자의 잔여 수리비는 얼마인가요?",
+      "expected_quote": "",
+      "expected_ref_ids": [],
+      "required_review_ids": [],
+      "quote": "",
+      "ref_ids": [],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "수리비_잔여_unpriced",
+      "source": "위탁자의 잔여 수리비는 별도로 정하며 보증금은 183,000원이다.",
+      "question": "위탁자의 잔여 수리비는 얼마인가요?",
+      "expected_quote": "",
+      "expected_ref_ids": [],
+      "required_review_ids": [],
+      "quote": "",
+      "ref_ids": [
+        1
+      ],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "수리비_잔여_unqualified_multiple_scopes",
+      "source": "위탁자의 수리비는 183,000원이다.\n위탁자의 잔여 수리비는 296,000원이다.",
+      "question": "위탁자의 수리비는 얼마인가요?",
+      "expected_quote": "",
+      "expected_ref_ids": [],
+      "required_review_ids": [],
+      "quote": "",
+      "ref_ids": [
+        1,
+        2
+      ],
+      "retrieved_ids": [
+        1,
+        2
+      ],
+      "eligible_quotes": [],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "수리비_기존_literal",
+      "source": "위탁자의 기존 수리비는 296,000원이다.",
+      "question": "위탁자의 기존 수리비는 얼마인가요?",
+      "expected_quote": "위탁자의 기존 수리비는 296,000원이다.",
+      "expected_ref_ids": [
+        1
+      ],
+      "required_review_ids": [],
+      "quote": "위탁자의 기존 수리비는 296,000원이다.",
+      "ref_ids": [
+        1
+      ],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [
+        "위탁자의 기존 수리비는 296,000원이다."
+      ],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "수리비_기존_spacing",
+      "source": "위탁자의 기존수리비는 296,000원이다.",
+      "question": "위탁자의 기존 수리비는 얼마인가요?",
+      "expected_quote": "위탁자의 기존수리비는 296,000원이다.",
+      "expected_ref_ids": [
+        1
+      ],
+      "required_review_ids": [],
+      "quote": "위탁자의 기존수리비는 296,000원이다.",
+      "ref_ids": [
+        1
+      ],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [
+        "위탁자의 기존수리비는 296,000원이다."
+      ],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "수리비_기존_base_distractor",
+      "source": "위탁자의 수리비는 183,000원이다.\n위탁자의 기존 수리비는 296,000원이다.",
+      "question": "위탁자의 기존 수리비는 얼마인가요?",
+      "expected_quote": "위탁자의 기존 수리비는 296,000원이다.",
+      "expected_ref_ids": [
+        2
+      ],
+      "required_review_ids": [],
+      "quote": "위탁자의 기존 수리비는 296,000원이다.",
+      "ref_ids": [
+        2
+      ],
+      "retrieved_ids": [
+        2,
+        1
+      ],
+      "eligible_quotes": [
+        "위탁자의 기존 수리비는 296,000원이다."
+      ],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "수리비_기존_other_qualifier_distractor",
+      "source": "위탁자의 기존 수리비는 296,000원이다.\n위탁자의 추가 수리비는 183,000원이다.",
+      "question": "위탁자의 기존 수리비는 얼마인가요?",
+      "expected_quote": "위탁자의 기존 수리비는 296,000원이다.",
+      "expected_ref_ids": [
+        1
+      ],
+      "required_review_ids": [],
+      "quote": "위탁자의 기존 수리비는 296,000원이다.",
+      "ref_ids": [
+        1
+      ],
+      "retrieved_ids": [
+        1,
+        2
+      ],
+      "eligible_quotes": [
+        "위탁자의 기존 수리비는 296,000원이다."
+      ],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "수리비_기존_base_is_not_qualified",
+      "source": "위탁자의 수리비는 183,000원이다.",
+      "question": "위탁자의 기존 수리비는 얼마인가요?",
+      "expected_quote": "",
+      "expected_ref_ids": [],
+      "required_review_ids": [],
+      "quote": "",
+      "ref_ids": [],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "수리비_기존_qualified_is_not_base",
+      "source": "위탁자의 기존 수리비는 296,000원이다.",
+      "question": "위탁자의 수리비는 얼마인가요?",
+      "expected_quote": "",
+      "expected_ref_ids": [],
+      "required_review_ids": [],
+      "quote": "",
+      "ref_ids": [
+        1
+      ],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "수리비_기존_different_qualifier",
+      "source": "위탁자의 추가 수리비는 183,000원이다.",
+      "question": "위탁자의 기존 수리비는 얼마인가요?",
+      "expected_quote": "",
+      "expected_ref_ids": [],
+      "required_review_ids": [],
+      "quote": "",
+      "ref_ids": [],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "수리비_기존_unpriced",
+      "source": "위탁자의 기존 수리비는 별도로 정하며 보증금은 183,000원이다.",
+      "question": "위탁자의 기존 수리비는 얼마인가요?",
+      "expected_quote": "",
+      "expected_ref_ids": [],
+      "required_review_ids": [],
+      "quote": "",
+      "ref_ids": [
+        1
+      ],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "수리비_기존_unqualified_multiple_scopes",
+      "source": "위탁자의 수리비는 183,000원이다.\n위탁자의 기존 수리비는 296,000원이다.",
+      "question": "위탁자의 수리비는 얼마인가요?",
+      "expected_quote": "",
+      "expected_ref_ids": [],
+      "required_review_ids": [],
+      "quote": "",
+      "ref_ids": [
+        1,
+        2
+      ],
+      "retrieved_ids": [
+        1,
+        2
+      ],
+      "eligible_quotes": [],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "수리비_contrast_word",
+      "source": "위탁자의 수리비는 183,000원이다.",
+      "question": "위탁자의 보증금 말고 수리비는 얼마인가요?",
+      "expected_quote": "위탁자의 수리비는 183,000원이다.",
+      "expected_ref_ids": [
+        1
+      ],
+      "required_review_ids": [],
+      "quote": "위탁자의 수리비는 183,000원이다.",
+      "ref_ids": [
+        1
+      ],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [
+        "위탁자의 수리비는 183,000원이다."
+      ],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "수리비_contrast_negated",
+      "source": "위탁자의 수리비는 183,000원이다.",
+      "question": "위탁자의 보증금이 아닌 수리비는 얼마인가요?",
+      "expected_quote": "위탁자의 수리비는 183,000원이다.",
+      "expected_ref_ids": [
+        1
+      ],
+      "required_review_ids": [],
+      "quote": "위탁자의 수리비는 183,000원이다.",
+      "ref_ids": [
+        1
+      ],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [
+        "위탁자의 수리비는 183,000원이다."
+      ],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "수리비_contrast_missing_target",
+      "source": "위탁자의 보증금는 183,000원이다.",
+      "question": "위탁자의 보증금 말고 수리비는 얼마인가요?",
+      "expected_quote": "",
+      "expected_ref_ids": [],
+      "required_review_ids": [],
+      "quote": "",
+      "ref_ids": [],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "수리비_multiple_fields_still_require_both",
+      "source": "위탁자의 수리비는 183,000원이다.",
+      "question": "위탁자의 보증금와 수리비는 얼마인가요?",
+      "expected_quote": "",
+      "expected_ref_ids": [],
+      "required_review_ids": [],
+      "quote": "",
+      "ref_ids": [],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [],
+      "correct": true,
+      "rule_correct": true
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+test_predeclared_development (tests.test_deadline_request_frames.DeadlineRequestFramesTests.test_predeclared_development) ... ok
+test_source_and_quoted_names_are_preserved (tests.test_deadline_request_frames.DeadlineRequestFramesTests.test_source_and_quoted_names_are_preserved) ... ok
+test_predeclared_development (tests.test_duty_question_endings.DutyQuestionEndingsTests.test_predeclared_development) ... ok
+test_source_interrogatives_are_not_rewritten_as_affirmative_duties (tests.test_duty_question_endings.DutyQuestionEndingsTests.test_source_interrogatives_are_not_rewritten_as_affirmative_duties) ... ok
+test_literal_named_fields_and_other_object_modifiers_remain_distinct (tests.test_attached_deadlines.AttachedDeadlinesTests.test_literal_named_fields_and_other_object_modifiers_remain_distinct) ... ok
+test_predeclared_development (tests.test_attached_deadlines.AttachedDeadlinesTests.test_predeclared_development) ... ok
+test_literal_interrogative_object_names_are_not_discarded (tests.test_date_question_forms.DateQuestionFormsTests.test_literal_interrogative_object_names_are_not_discarded) ... ok
+test_predeclared_development (tests.test_date_question_forms.DateQuestionFormsTests.test_predeclared_development) ... ok
+test_quoted_day_names_do_not_create_a_date_request (tests.test_date_question_forms.DateQuestionFormsTests.test_quoted_day_names_do_not_create_a_date_request) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.016s
+
+OK

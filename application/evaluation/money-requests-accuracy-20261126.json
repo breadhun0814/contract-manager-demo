@@ -1,0 +1,354 @@
+{
+  "date": "2026-11-26",
+  "synthetic": true,
+  "independent_accuracy_evaluation": false,
+  "github_uploaded": false,
+  "app_commit": "5baeb9aaac5f931f1abfefa5ba1d28b0272841af",
+  "baseline_commit": "df1bd1fb20e78144367e15df2003bee579b4b394",
+  "execution_checkpoint": "2b13815a7088a700b2a4579b94d9c0fbb2fc85fa",
+  "runtime_files_sha256_lf": {
+    "api.py": "ea64ecc8921910b7d32efefb53214692be7f0f0ebedc450b749dc5e49b575380",
+    "ai_routes.py": "dd8b0948d18986adc49ccf36cfd21c3cbf6cc47c8253335420b4541d3a6b2330",
+    "modeling.py": "ea7517bf2625d62ab8aaf8f0ba60369b74a0199c4e300e160ab34ecd869a3457",
+    "documents.py": "c6687223984ec497933b056d18852fd5f5d7b265c54433a8d783b5fd7e7ab26b",
+    "ocr.py": "14a97cf888575f1101c99b945abe64533353915806790de1c4b11d4fa35e7d0f",
+    "ocr_reviews.py": "563baa61e5a185c07d070d64f02bb9e2b3c758831fecd60535dbdca238564104",
+    "store.py": "a6b2b835e0425fadd5e22e972ded6c8a89fecfe8e0a21453413e5d8804c6a169",
+    "manage.py": "ec5d3ab6f8b72778420749f276c3ef7dabfa469a54e590e673acbe05b3eed692",
+    "clause_links.py": "e7f741b645fae153fa6c4ffdadbcdf89c6535ef70d1fcec7398756c51a4d1c63",
+    "evidence.py": "315403aa123d7bb41fba89c141e846cb8854c2c111a39dffd6410f7a2ae85cb9",
+    "ml.py": "2355a0e69bbd805f6fd6dfe608bdec39ba584a6224406a3803c134b080cc32f3",
+    "deadlines.py": "7f98011440e483fd4d25e0eca4880ee1ca18e6fc4d5674fead0a90d7a50431d0",
+    "calendar_export.py": "4178b6044fd3d0abf6fe88bacd7d61b3998b3e4353c6e7acce807ffe5e69e991",
+    "security.py": "7dc572de85779a8f43dcb2bef167cec3ce3dd7000cb20bec280179bfb0fbc6d8",
+    "sqlite_snapshot.py": "7177950d83ac6701c990fe0ba55244fcfe5da53eb5d56afbcc323e5a15317a7c"
+  },
+  "stage_metrics": {
+    "development": {
+      "before": {
+        "n": 24,
+        "correct": 11,
+        "positive_n": 14,
+        "correct_citations": 8,
+        "unnecessary_abstentions": 6,
+        "wrong_positive_citations": 0,
+        "negative_n": 10,
+        "false_citations": 7,
+        "missing_required_review": 0
+      },
+      "after": {
+        "n": 24,
+        "correct": 24,
+        "positive_n": 14,
+        "correct_citations": 14,
+        "unnecessary_abstentions": 0,
+        "wrong_positive_citations": 0,
+        "negative_n": 10,
+        "false_citations": 0,
+        "missing_required_review": 0
+      },
+      "corpus_sha256": "372c2152f948b4302822681814c8a8895a6eb9268ae9cc4fad1d4f5a5691c6af"
+    },
+    "confirmation": {
+      "before": {
+        "n": 24,
+        "correct": 12,
+        "positive_n": 14,
+        "correct_citations": 8,
+        "unnecessary_abstentions": 6,
+        "wrong_positive_citations": 0,
+        "negative_n": 10,
+        "false_citations": 6,
+        "missing_required_review": 0
+      },
+      "after": {
+        "n": 24,
+        "correct": 24,
+        "positive_n": 14,
+        "correct_citations": 14,
+        "unnecessary_abstentions": 0,
+        "wrong_positive_citations": 0,
+        "negative_n": 10,
+        "false_citations": 0,
+        "missing_required_review": 0
+      },
+      "corpus_sha256": "f7bd194ecdf55761ef2e84b085935f3d81ec2b7894710f0c6513c69f2add04ae"
+    }
+  },
+  "sqlite": {
+    "discovered": 295,
+    "passed": 293,
+    "skipped_postgres_only": 2
+  },
+  "postgres": {
+    "synthetic": true,
+    "server": "postgres (PostgreSQL) 17.12",
+    "authentication": "scram-sha-256",
+    "host": "127.0.0.1",
+    "tests": 295,
+    "returncode": 0,
+    "server_stopped": true,
+    "real_ocr_enabled": true
+  },
+  "confirmation_matrix": {
+    "n": 370,
+    "correct": 370,
+    "positive_n": 185,
+    "correct_citations": 185,
+    "unnecessary_abstentions": 0,
+    "wrong_positive_citations": 0,
+    "negative_n": 185,
+    "false_citations": 0,
+    "missing_required_review": 0
+  },
+  "fixed60_paired": {
+    "synthetic": true,
+    "evaluation_only_after_code_freeze": true,
+    "tuned_on_these_results": false,
+    "independent_enterprise_accuracy_evaluation": false,
+    "case_rows_not_exposed_to_development_agent": true,
+    "method": "Existing official choice evaluator, same four fixed corpora and E5 retrieval; only v3 LoRA strategy repeated.",
+    "source_blocks_argument": "Existing evaluator passes retrieved hits only; this is not an API full-source-scope evaluation.",
+    "source_commit": "5baeb9aaac5f931f1abfefa5ba1d28b0272841af",
+    "source_worktree_dirty": false,
+    "runtime_files_sha256": {
+      "api.py": "66884941a8c2655f6eccf8610dbc302e28c9b37d4bf8eefe032dd5f236bae5d9",
+      "ai_routes.py": "1014abc2730ae2e85ef9ba1b6767c4c7d407a30f9d5b4228586ce07d82ed5730",
+      "modeling.py": "0aa6975db27e674c7a4ebec1d19363ce923accd000177bc62f48ce34930b26b2",
+      "documents.py": "5a3ce161d02bd06b69ab1f88d0be71bf1a135c92870517c61390b3306b468332",
+      "ocr.py": "227c006251d0cf450e338959b7a176e77d0b5570f11202d525278fd3e3ebb249",
+      "ocr_reviews.py": "a562aefb3d2f03e25b500b90f48568826e7424c928901237816d51d568e62e67",
+      "store.py": "34a4f046e21042b3512af8b9a9a98d2fe1843bcbd1172e98dd13c2bb54f73fd1",
+      "manage.py": "d258d9d9fa005889364b6776296c778663cc605e3fcd8507cef8ccfa71e4573e",
+      "clause_links.py": "3bc44d68991b99be649b5f94d002d4a3d4c59a438bc5d991e6139270ccd45678",
+      "evidence.py": "59fb65b29cf8effae6da1f106963f5ee0b7cad35df8b4d8408dce35b41a302bf",
+      "ml.py": "15c14fe5ed5ba663ba9c2bcd8b88c17db6a3ad8465b5a5194509c31b6d9a22dd",
+      "deadlines.py": "f9eb67c2cd6d6c6c6ae3c3a9f05135a9b16beb05e71e4951dac1e9cfcccacb5d",
+      "calendar_export.py": "549314131b22ae566a47271baba47076e50725aef478d4e0a32d7cb48c7bfe1d",
+      "security.py": "dd9f857a0be279d1278de3888eee9639f0361c2aa79788afe69a2ac7b6c1263d",
+      "sqlite_snapshot.py": "0d1598cd745d5fc119ac79e47e1d7fef5096afe9c56d6fab1bc0cc0b1d24011b"
+    },
+    "harness_sha256": "7ebb03bbc044c4c1c264f6267fc47d2e7a4d95ef574a79be866197e7384f9c5f",
+    "driver_sha256": "b514e26a9f93e82810d5af59f156b8f6c6225db4d8b953785bcf085d68477ee7",
+    "groups": [
+      {
+        "suite": "guard",
+        "n": 20,
+        "correct": 18,
+        "positive_n": 10,
+        "correct_quotes": 8,
+        "abstained_positives": 2,
+        "negative_n": 10,
+        "correct_abstentions": 10,
+        "false_quotes": 0,
+        "corpus_sha256": "a3e6b9fd4c7c5f0cfe4ad4b76a36762fa696e894ebcf7ea4aa796284fc8d1650",
+        "corpus_matches_previous_run": true,
+        "official_evaluator_aggregate": {
+          "n": 20,
+          "answer_accuracy": 0.9,
+          "positive_accuracy": 0.8,
+          "no_answer_accuracy": 1,
+          "invalid_results": 0,
+          "positive_gold_in_choices": 0.8,
+          "median_generation_seconds": 0.00035
+        }
+      },
+      {
+        "suite": "roles",
+        "n": 14,
+        "correct": 10,
+        "positive_n": 7,
+        "correct_quotes": 4,
+        "abstained_positives": 3,
+        "negative_n": 7,
+        "correct_abstentions": 6,
+        "false_quotes": 1,
+        "corpus_sha256": "595120244da8292ab65442693ed5207cc3a8e998b37c8516ec18ac40d9693bc7",
+        "corpus_matches_previous_run": true,
+        "official_evaluator_aggregate": {
+          "n": 14,
+          "answer_accuracy": 0.7142857142857143,
+          "positive_accuracy": 0.5714285714285714,
+          "no_answer_accuracy": 0.8571428571428571,
+          "invalid_results": 0,
+          "positive_gold_in_choices": 0.5714285714285714,
+          "median_generation_seconds": 0.0004
+        }
+      },
+      {
+        "suite": "calendar",
+        "n": 10,
+        "correct": 10,
+        "positive_n": 5,
+        "correct_quotes": 5,
+        "abstained_positives": 0,
+        "negative_n": 5,
+        "correct_abstentions": 5,
+        "false_quotes": 0,
+        "corpus_sha256": "e2c9eef354a2c5b2795c6c21cb331516cbff056e448c0d7340fd0ba02e323662",
+        "corpus_matches_previous_run": true,
+        "official_evaluator_aggregate": {
+          "n": 10,
+          "answer_accuracy": 1,
+          "positive_accuracy": 1,
+          "no_answer_accuracy": 1,
+          "invalid_results": 0,
+          "positive_gold_in_choices": 1,
+          "median_generation_seconds": 0.1512
+        }
+      },
+      {
+        "suite": "parties",
+        "n": 16,
+        "correct": 15,
+        "positive_n": 8,
+        "correct_quotes": 7,
+        "abstained_positives": 1,
+        "negative_n": 8,
+        "correct_abstentions": 8,
+        "false_quotes": 0,
+        "corpus_sha256": "be939900b769999f3a6ef9214a5a3fbd6fb401d77189b017bd0d17e12ee78b62",
+        "corpus_matches_previous_run": true,
+        "official_evaluator_aggregate": {
+          "n": 16,
+          "answer_accuracy": 0.9375,
+          "positive_accuracy": 0.875,
+          "no_answer_accuracy": 1,
+          "invalid_results": 0,
+          "positive_gold_in_choices": 0.875,
+          "median_generation_seconds": 0.0005
+        }
+      }
+    ],
+    "totals": {
+      "n": 60,
+      "correct": 53,
+      "positive_n": 30,
+      "correct_quotes": 24,
+      "abstained_positives": 6,
+      "negative_n": 30,
+      "correct_abstentions": 29,
+      "false_quotes": 1
+    },
+    "historical_20261124_totals": {
+      "baseline": {
+        "n": 60,
+        "correct": 55,
+        "positive_n": 30,
+        "correct_quotes": 28,
+        "abstained_positives": 2,
+        "negative_n": 30,
+        "correct_abstentions": 27,
+        "false_quotes": 3
+      },
+      "duty": {
+        "n": 60,
+        "correct": 53,
+        "positive_n": 30,
+        "correct_quotes": 24,
+        "abstained_positives": 6,
+        "negative_n": 30,
+        "correct_abstentions": 29,
+        "false_quotes": 1
+      }
+    },
+    "baseline_commit": "ce4b0d822fd4609531cb42ad644b263d7035479c",
+    "paired_transitions": {
+      "positive:correct->correct": 24,
+      "positive:abstained->abstained": 6,
+      "negative:correct->correct": 29,
+      "negative:wrong_citation->wrong_citation": 1
+    },
+    "paired_before": {
+      "positive:correct": 24,
+      "positive:abstained": 6,
+      "negative:correct": 29,
+      "negative:wrong_citation": 1
+    },
+    "paired_after": {
+      "positive:correct": 24,
+      "positive:abstained": 6,
+      "negative:correct": 29,
+      "negative:wrong_citation": 1
+    },
+    "paired_same_retrieved_contexts": true,
+    "individual_cases_not_printed_or_saved": true,
+    "other_runtime_differences": [
+      "ai_routes.py",
+      "clause_links.py"
+    ],
+    "elapsed_seconds": 20.879,
+    "completed": true
+  },
+  "integrations": {
+    "synthetic": true,
+    "source_commit": "2b13815a7088a700b2a4579b94d9c0fbb2fc85fa",
+    "source_worktree_dirty": false,
+    "runtime_files_sha256": {
+      "api.py": "66884941a8c2655f6eccf8610dbc302e28c9b37d4bf8eefe032dd5f236bae5d9",
+      "ai_routes.py": "1014abc2730ae2e85ef9ba1b6767c4c7d407a30f9d5b4228586ce07d82ed5730",
+      "modeling.py": "0aa6975db27e674c7a4ebec1d19363ce923accd000177bc62f48ce34930b26b2",
+      "documents.py": "5a3ce161d02bd06b69ab1f88d0be71bf1a135c92870517c61390b3306b468332",
+      "ocr.py": "227c006251d0cf450e338959b7a176e77d0b5570f11202d525278fd3e3ebb249",
+      "ocr_reviews.py": "a562aefb3d2f03e25b500b90f48568826e7424c928901237816d51d568e62e67",
+      "store.py": "34a4f046e21042b3512af8b9a9a98d2fe1843bcbd1172e98dd13c2bb54f73fd1",
+      "manage.py": "d258d9d9fa005889364b6776296c778663cc605e3fcd8507cef8ccfa71e4573e",
+      "clause_links.py": "3bc44d68991b99be649b5f94d002d4a3d4c59a438bc5d991e6139270ccd45678",
+      "evidence.py": "59fb65b29cf8effae6da1f106963f5ee0b7cad35df8b4d8408dce35b41a302bf",
+      "ml.py": "15c14fe5ed5ba663ba9c2bcd8b88c17db6a3ad8465b5a5194509c31b6d9a22dd",
+      "deadlines.py": "f9eb67c2cd6d6c6c6ae3c3a9f05135a9b16beb05e71e4951dac1e9cfcccacb5d",
+      "calendar_export.py": "549314131b22ae566a47271baba47076e50725aef478d4e0a32d7cb48c7bfe1d",
+      "security.py": "dd9f857a0be279d1278de3888eee9639f0361c2aa79788afe69a2ac7b6c1263d",
+      "sqlite_snapshot.py": "0d1598cd745d5fc119ac79e47e1d7fef5096afe9c56d6fab1bc0cc0b1d24011b"
+    },
+    "harness_sha256": "69f639b65bedc5bfd39044dbba6fe1aefd8790f7b1584d0203d36b482e542f3b",
+    "passed": true,
+    "stages": {
+      "browser": {
+        "returncode": 0
+      },
+      "restore": {
+        "returncode": 0
+      },
+      "natural-lifecycle": {
+        "returncode": 0
+      },
+      "condition-lifecycle": {
+        "returncode": 0
+      },
+      "joint-lifecycle": {
+        "returncode": 0
+      },
+      "bounded-source": {
+        "returncode": 0
+      }
+    }
+  },
+  "artifacts_sha256": {
+    "api-targeted.log": "450603e94df50f867ef47dcbfca9aa54a1404812c6e791413f72253d30e85068",
+    "baseline-confirmation.json": "53ca70cd4bf16e335d2cf0511cd383584b3f9cd0a39a5c9c15fdfa0b2d5be229",
+    "baseline-development-corrected.json": "2c2a9b520c42da98e9f8938308d05a02c69ccd69c36bd7771288de868c74292a",
+    "baseline-development.json": "3d274dcacc2eb8a5ca9805a0bd04487eb5e58833e21c14189df19605609f5c6b",
+    "baseline-development.log": "fdc2e6af922da717f334d1879c2d549f05c8fe5ffafc539a222600465cd89df3",
+    "build.log": "324eacb4f03c9968d25766d91c20a19179184329402e71e3891bc49b64708765",
+    "candidate-confirmation.json": "2fc6024fc8bb82c9946cc397055465e111cea3557fcf1bec6b8d42d40d14213f",
+    "candidate-development.json": "63e41b3946dc52842b40b1046b19e61b54312d35379d4ef485a6373aed4bf135",
+    "confirmation-matrix.json": "7f695c8ebf81d360f389719224700c6aacd13c7aed31bdf90dbb3d01a597f348",
+    "fixed60-paired-published.json": "f55469d0bbbf4e61a3a80317d193ca2729c5ab7af0e7f5f1ae082348372d4fd5",
+    "postgres.json": "e2adee5e1f986a9772e5978fe3c44c8fedf322f131302a63a4a7b0be12025044",
+    "sqlite.log": "4e8fbb886605c746c9b5ab1ac52582790a78151543b04f0191576ce4a056a308",
+    "targeted-first.log": "63789648b6f9844f85bbbbf90ee013445c278da775a526a1692fe5f7696a3996",
+    "integrations/bounded-source.json": "928c68f3727c0a09fe3e68efefd0af75fbe3d0f25d6dfcd98acf932ffbfda123",
+    "integrations/bounded-source.log": "b485e2789d1f043e939ddf9cb2d247d79cc43a047cbbb94332c686aaa41dbd57",
+    "integrations/bounded-source.progress.jsonl": "8f9e31d1a47a788366fc0f943b09f2e996003346ee469c0802ee2f03a66f8419",
+    "integrations/browser.log": "26a0f24083c9c295d2b3eb2dfc455f384b56d882dcc33a501ca004e99f9057da",
+    "integrations/condition-lifecycle.json": "3888fb4a536a13a93dd6ffb547a0e3438c8a95eb3925d0419e0e0f4805bd9582",
+    "integrations/condition-lifecycle.log": "5adcd8399173d3e0ec80cfdef1259ecdb1e82d5471dbe4a47833f1d7ac8027ed",
+    "integrations/integrations.json": "5510e6cffdff66507e7bf66ef02120db0b67e928ce3390df036eb3ca3c49336e",
+    "integrations/joint-lifecycle.json": "707d904dc3510c614dd77084aeaa9cb4fcb5066644b05af5efd6b491850d0d0b",
+    "integrations/joint-lifecycle.log": "9e29947d9c830b08f4530973823477c6eb85f81f640bcc8b9674cb5171480d13",
+    "integrations/natural-lifecycle.json": "992b2c277369eee091361f0da0398f724946be185f5b26b78cd27982f3e12267",
+    "integrations/natural-lifecycle.log": "260fd8f202e956557535384129dba3aec314db5606ce09cf32f0ca9a78f09ae1",
+    "integrations/restore.log": "7103c0a7f9dfbb9613b04ea9be04e3145da75c9e0818ad6b05d9d8d9671e3d02"
+  }
+}

@@ -1,0 +1,720 @@
+{
+  "synthetic": true,
+  "independent_accuracy_evaluation": false,
+  "suite": "confirmation",
+  "actual_local_qwen_e5": true,
+  "full_source_scope": true,
+  "source_commit": "b88e9c20d2f7d9e1337341542b605157e81faa18",
+  "source_ref_verified": true,
+  "runtime_files_sha256": {
+    "api.py": "66884941a8c2655f6eccf8610dbc302e28c9b37d4bf8eefe032dd5f236bae5d9",
+    "ai_routes.py": "1014abc2730ae2e85ef9ba1b6767c4c7d407a30f9d5b4228586ce07d82ed5730",
+    "modeling.py": "0aa6975db27e674c7a4ebec1d19363ce923accd000177bc62f48ce34930b26b2",
+    "documents.py": "5a3ce161d02bd06b69ab1f88d0be71bf1a135c92870517c61390b3306b468332",
+    "ocr.py": "227c006251d0cf450e338959b7a176e77d0b5570f11202d525278fd3e3ebb249",
+    "ocr_reviews.py": "a562aefb3d2f03e25b500b90f48568826e7424c928901237816d51d568e62e67",
+    "store.py": "34a4f046e21042b3512af8b9a9a98d2fe1843bcbd1172e98dd13c2bb54f73fd1",
+    "manage.py": "d258d9d9fa005889364b6776296c778663cc605e3fcd8507cef8ccfa71e4573e",
+    "clause_links.py": "53f2b5d05f168d8e61654725b796f2adedabbc6d4e446882b83b0de86fc0b3da",
+    "evidence.py": "fba50c0d074788ae557e309ccbf81b381ab1f82b66f615a972c10b76a9b55111",
+    "ml.py": "15c14fe5ed5ba663ba9c2bcd8b88c17db6a3ad8465b5a5194509c31b6d9a22dd",
+    "deadlines.py": "f9eb67c2cd6d6c6c6ae3c3a9f05135a9b16beb05e71e4951dac1e9cfcccacb5d",
+    "calendar_export.py": "549314131b22ae566a47271baba47076e50725aef478d4e0a32d7cb48c7bfe1d",
+    "security.py": "dd9f857a0be279d1278de3888eee9639f0361c2aa79788afe69a2ac7b6c1263d",
+    "sqlite_snapshot.py": "0d1598cd745d5fc119ac79e47e1d7fef5096afe9c56d6fab1bc0cc0b1d24011b"
+  },
+  "harness_sha256": "a1a11b30de6d81ede06029b9fbcfde287aa3d1758de03cfd94bb51fe853eb17a",
+  "cases_module_sha256": "f70e1db7d68212b9e588b4c1d3343efa5d9b441615df2723141105f8673556cd",
+  "corpus_sha256": "a2385a22d829ad0bf1d253e8b3a98c9face7ea02353255047cb07d1fa828564e",
+  "metrics": {
+    "n": 32,
+    "correct": 32,
+    "positive_n": 16,
+    "correct_citations": 16,
+    "unnecessary_abstentions": 0,
+    "wrong_positive_citations": 0,
+    "negative_n": 16,
+    "false_citations": 0,
+    "missing_required_review": 0
+  },
+  "cases": [
+    {
+      "name": "임대료_same_sentence",
+      "source": "유한회사 햇살기술의 임대료는 378,000원이며 유한회사 햇살기술은 2297-05-19까지 임대료를 납부한다.",
+      "question": "유한회사 햇살기술의 임대료 금액과 납부기한은?",
+      "expected_quote": "유한회사 햇살기술의 임대료는 378,000원이며 유한회사 햇살기술은 2297-05-19까지 임대료를 납부한다.",
+      "expected_ref_ids": [
+        1
+      ],
+      "required_review_ids": [],
+      "quote": "유한회사 햇살기술의 임대료는 378,000원이며 유한회사 햇살기술은 2297-05-19까지 임대료를 납부한다.",
+      "ref_ids": [
+        1
+      ],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [
+        "유한회사 햇살기술의 임대료는 378,000원이며 유한회사 햇살기술은 2297-05-19까지 임대료를 납부한다."
+      ],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "임대료_when_how_much",
+      "source": "유한회사 햇살기술의 임대료는 378,000원이며 유한회사 햇살기술은 2297-05-19까지 임대료를 납부한다.",
+      "question": "유한회사 햇살기술의 임대료를 언제 얼마 납부하나요?",
+      "expected_quote": "유한회사 햇살기술의 임대료는 378,000원이며 유한회사 햇살기술은 2297-05-19까지 임대료를 납부한다.",
+      "expected_ref_ids": [
+        1
+      ],
+      "required_review_ids": [],
+      "quote": "유한회사 햇살기술의 임대료는 378,000원이며 유한회사 햇살기술은 2297-05-19까지 임대료를 납부한다.",
+      "ref_ids": [
+        1
+      ],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [
+        "유한회사 햇살기술의 임대료는 378,000원이며 유한회사 햇살기술은 2297-05-19까지 임대료를 납부한다."
+      ],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "임대료_two_sentences_one_block",
+      "source": "유한회사 햇살기술의 임대료는 378,000원이다. 유한회사 햇살기술은 2297-05-19까지 임대료를 납부한다.",
+      "question": "유한회사 햇살기술의 임대료 금액과 납부기한은?",
+      "expected_quote": "유한회사 햇살기술의 임대료는 378,000원이다. 유한회사 햇살기술은 2297-05-19까지 임대료를 납부한다.",
+      "expected_ref_ids": [
+        1
+      ],
+      "required_review_ids": [],
+      "quote": "유한회사 햇살기술의 임대료는 378,000원이다. 유한회사 햇살기술은 2297-05-19까지 임대료를 납부한다.",
+      "ref_ids": [
+        1
+      ],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [
+        "유한회사 햇살기술의 임대료는 378,000원이다. 유한회사 햇살기술은 2297-05-19까지 임대료를 납부한다."
+      ],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "임대료_document_date",
+      "source": "유한회사 햇살기술은 2297-02-09에 작성한 문서를 대조했고 유한회사 햇살기술의 임대료는 378,000원이며 유한회사 햇살기술은 2297-05-19까지 임대료를 납부한다.",
+      "question": "유한회사 햇살기술의 임대료 금액과 납부기한은?",
+      "expected_quote": "유한회사 햇살기술은 2297-02-09에 작성한 문서를 대조했고 유한회사 햇살기술의 임대료는 378,000원이며 유한회사 햇살기술은 2297-05-19까지 임대료를 납부한다.",
+      "expected_ref_ids": [
+        1
+      ],
+      "required_review_ids": [],
+      "quote": "유한회사 햇살기술은 2297-02-09에 작성한 문서를 대조했고 유한회사 햇살기술의 임대료는 378,000원이며 유한회사 햇살기술은 2297-05-19까지 임대료를 납부한다.",
+      "ref_ids": [
+        1
+      ],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [
+        "유한회사 햇살기술은 2297-02-09에 작성한 문서를 대조했고 유한회사 햇살기술의 임대료는 378,000원이며 유한회사 햇살기술은 2297-05-19까지 임대료를 납부한다."
+      ],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "임대료_other_party",
+      "source": "유한회사 햇살기술의 임대료는 378,000원이며 유한회사 햇살기술은 2297-05-19까지 임대료를 납부한다.\n주식회사 바른물류의 임대료는 489,000원이며 주식회사 바른물류은 2297-09-25까지 임대료를 납부한다.",
+      "question": "유한회사 햇살기술의 임대료 금액과 납부기한은?",
+      "expected_quote": "유한회사 햇살기술의 임대료는 378,000원이며 유한회사 햇살기술은 2297-05-19까지 임대료를 납부한다.",
+      "expected_ref_ids": [
+        1
+      ],
+      "required_review_ids": [],
+      "quote": "유한회사 햇살기술의 임대료는 378,000원이며 유한회사 햇살기술은 2297-05-19까지 임대료를 납부한다.",
+      "ref_ids": [
+        1
+      ],
+      "retrieved_ids": [
+        1,
+        2
+      ],
+      "eligible_quotes": [
+        "유한회사 햇살기술의 임대료는 378,000원이며 유한회사 햇살기술은 2297-05-19까지 임대료를 납부한다."
+      ],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "임대료_retrieval_omission",
+      "source": "유한회사햇살기술의 임대료 금액과 납부기한은 분류 항목이며 문서 번호는 M000이다.\n유한회사햇살기술의 임대료 금액과 납부기한은 분류 항목이며 문서 번호는 M001이다.\n유한회사햇살기술의 임대료 금액과 납부기한은 분류 항목이며 문서 번호는 M002이다.\n유한회사햇살기술의 임대료 금액과 납부기한은 분류 항목이며 문서 번호는 M003이다.\n유한회사햇살기술의 임대료 금액과 납부기한은 분류 항목이며 문서 번호는 M004이다.\n유한회사햇살기술의 임대료 금액과 납부기한은 분류 항목이며 문서 번호는 M005이다.\n유한회사햇살기술의 임대료 금액과 납부기한은 분류 항목이며 문서 번호는 M006이다.\n유한회사햇살기술의 임대료 금액과 납부기한은 분류 항목이며 문서 번호는 M007이다.\n유한회사 햇살기술의 임대료는 378,000원이며 유한회사 햇살기술은 2297-05-19까지 임대료를 납부한다.",
+      "question": "유한회사햇살기술의 임대료 금액과 납부기한은?",
+      "expected_quote": "유한회사 햇살기술의 임대료는 378,000원이며 유한회사 햇살기술은 2297-05-19까지 임대료를 납부한다.",
+      "expected_ref_ids": [
+        9
+      ],
+      "required_review_ids": [],
+      "quote": "유한회사 햇살기술의 임대료는 378,000원이며 유한회사 햇살기술은 2297-05-19까지 임대료를 납부한다.",
+      "ref_ids": [
+        9
+      ],
+      "retrieved_ids": [
+        2,
+        1,
+        3,
+        7
+      ],
+      "eligible_quotes": [
+        "유한회사 햇살기술의 임대료는 378,000원이며 유한회사 햇살기술은 2297-05-19까지 임대료를 납부한다."
+      ],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "임대료_signed_money",
+      "source": "유한회사 햇살기술의 임대료는 −378,000원이며 유한회사 햇살기술은 2297-05-19까지 임대료를 납부한다.",
+      "question": "유한회사 햇살기술의 임대료 금액과 납부기한은?",
+      "expected_quote": "유한회사 햇살기술의 임대료는 −378,000원이며 유한회사 햇살기술은 2297-05-19까지 임대료를 납부한다.",
+      "expected_ref_ids": [
+        1
+      ],
+      "required_review_ids": [],
+      "quote": "유한회사 햇살기술의 임대료는 −378,000원이며 유한회사 햇살기술은 2297-05-19까지 임대료를 납부한다.",
+      "ref_ids": [
+        1
+      ],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [
+        "유한회사 햇살기술의 임대료는 −378,000원이며 유한회사 햇살기술은 2297-05-19까지 임대료를 납부한다."
+      ],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "임대료_quoted_field",
+      "source": "유한회사 햇살기술의 임대료는 378,000원이며 유한회사 햇살기술은 2297-05-19까지 임대료를 납부한다.",
+      "question": "유한회사 햇살기술의 「임대료」 금액과 납부기한은?",
+      "expected_quote": "유한회사 햇살기술의 임대료는 378,000원이며 유한회사 햇살기술은 2297-05-19까지 임대료를 납부한다.",
+      "expected_ref_ids": [
+        1
+      ],
+      "required_review_ids": [],
+      "quote": "유한회사 햇살기술의 임대료는 378,000원이며 유한회사 햇살기술은 2297-05-19까지 임대료를 납부한다.",
+      "ref_ids": [
+        1
+      ],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [
+        "유한회사 햇살기술의 임대료는 378,000원이며 유한회사 햇살기술은 2297-05-19까지 임대료를 납부한다."
+      ],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "임대료_date_only",
+      "source": "유한회사 햇살기술은 2297-05-19까지 임대료를 납부한다.",
+      "question": "유한회사 햇살기술의 임대료 금액과 납부기한은?",
+      "expected_quote": "",
+      "expected_ref_ids": [],
+      "required_review_ids": [],
+      "quote": "",
+      "ref_ids": [
+        1
+      ],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "임대료_money_only",
+      "source": "유한회사 햇살기술의 임대료는 378,000원이다.",
+      "question": "유한회사 햇살기술의 임대료 금액과 납부기한은?",
+      "expected_quote": "",
+      "expected_ref_ids": [],
+      "required_review_ids": [],
+      "quote": "",
+      "ref_ids": [
+        1
+      ],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "임대료_other_fee_money",
+      "source": "유한회사 햇살기술의 사용료는 378,000원이며 유한회사 햇살기술은 2297-05-19까지 임대료를 납부한다.",
+      "question": "유한회사 햇살기술의 임대료 금액과 납부기한은?",
+      "expected_quote": "",
+      "expected_ref_ids": [],
+      "required_review_ids": [],
+      "quote": "",
+      "ref_ids": [
+        1
+      ],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "임대료_other_party_deadline",
+      "source": "유한회사 햇살기술의 임대료는 378,000원이며 주식회사 바른물류는 2297-05-19까지 임대료를 납부한다.",
+      "question": "유한회사 햇살기술의 임대료 금액과 납부기한은?",
+      "expected_quote": "",
+      "expected_ref_ids": [],
+      "required_review_ids": [],
+      "quote": "",
+      "ref_ids": [
+        1
+      ],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "임대료_other_party_money",
+      "source": "주식회사 바른물류의 임대료는 378,000원이며 유한회사 햇살기술은 2297-05-19까지 임대료를 납부한다.",
+      "question": "유한회사 햇살기술의 임대료 금액과 납부기한은?",
+      "expected_quote": "",
+      "expected_ref_ids": [],
+      "required_review_ids": [],
+      "quote": "",
+      "ref_ids": [
+        1
+      ],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "임대료_condition",
+      "source": "유한회사 햇살기술의 임대료는 378,000원이며 유한회사 햇살기술은 2297-05-19까지 임대료를 납부한다.\n다만 정전인 경우 유한회사 햇살기술은 임대료를 납부하지 않는다.",
+      "question": "유한회사 햇살기술의 임대료 금액과 납부기한은?",
+      "expected_quote": "",
+      "expected_ref_ids": [],
+      "required_review_ids": [
+        1,
+        2
+      ],
+      "quote": "",
+      "ref_ids": [
+        1,
+        2
+      ],
+      "retrieved_ids": [
+        1,
+        2
+      ],
+      "eligible_quotes": [],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "임대료_money_conflict",
+      "source": "유한회사 햇살기술의 임대료는 378,000원이며 유한회사 햇살기술은 2297-05-19까지 임대료를 납부한다.\n유한회사 햇살기술의 임대료는 489,000원이다.",
+      "question": "유한회사 햇살기술의 임대료 금액과 납부기한은?",
+      "expected_quote": "",
+      "expected_ref_ids": [],
+      "required_review_ids": [
+        1,
+        2
+      ],
+      "quote": "",
+      "ref_ids": [
+        1,
+        2
+      ],
+      "retrieved_ids": [
+        1,
+        2
+      ],
+      "eligible_quotes": [],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "임대료_date_conflict",
+      "source": "유한회사 햇살기술의 임대료는 378,000원이며 유한회사 햇살기술은 2297-05-19까지 임대료를 납부한다.\n유한회사 햇살기술은 2297-09-25까지 임대료를 납부한다.",
+      "question": "유한회사 햇살기술의 임대료 금액과 납부기한은?",
+      "expected_quote": "",
+      "expected_ref_ids": [],
+      "required_review_ids": [
+        1,
+        2
+      ],
+      "quote": "",
+      "ref_ids": [
+        1,
+        2
+      ],
+      "retrieved_ids": [
+        1,
+        2
+      ],
+      "eligible_quotes": [],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "사용료_same_sentence",
+      "source": "유한회사 햇살기술의 사용료는 378,000원이며 유한회사 햇살기술은 2297-05-19까지 사용료를 납부한다.",
+      "question": "유한회사 햇살기술의 사용료 금액과 납부기한은?",
+      "expected_quote": "유한회사 햇살기술의 사용료는 378,000원이며 유한회사 햇살기술은 2297-05-19까지 사용료를 납부한다.",
+      "expected_ref_ids": [
+        1
+      ],
+      "required_review_ids": [],
+      "quote": "유한회사 햇살기술의 사용료는 378,000원이며 유한회사 햇살기술은 2297-05-19까지 사용료를 납부한다.",
+      "ref_ids": [
+        1
+      ],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [
+        "유한회사 햇살기술의 사용료는 378,000원이며 유한회사 햇살기술은 2297-05-19까지 사용료를 납부한다."
+      ],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "사용료_when_how_much",
+      "source": "유한회사 햇살기술의 사용료는 378,000원이며 유한회사 햇살기술은 2297-05-19까지 사용료를 납부한다.",
+      "question": "유한회사 햇살기술의 사용료를 언제 얼마 납부하나요?",
+      "expected_quote": "유한회사 햇살기술의 사용료는 378,000원이며 유한회사 햇살기술은 2297-05-19까지 사용료를 납부한다.",
+      "expected_ref_ids": [
+        1
+      ],
+      "required_review_ids": [],
+      "quote": "유한회사 햇살기술의 사용료는 378,000원이며 유한회사 햇살기술은 2297-05-19까지 사용료를 납부한다.",
+      "ref_ids": [
+        1
+      ],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [
+        "유한회사 햇살기술의 사용료는 378,000원이며 유한회사 햇살기술은 2297-05-19까지 사용료를 납부한다."
+      ],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "사용료_two_sentences_one_block",
+      "source": "유한회사 햇살기술의 사용료는 378,000원이다. 유한회사 햇살기술은 2297-05-19까지 사용료를 납부한다.",
+      "question": "유한회사 햇살기술의 사용료 금액과 납부기한은?",
+      "expected_quote": "유한회사 햇살기술의 사용료는 378,000원이다. 유한회사 햇살기술은 2297-05-19까지 사용료를 납부한다.",
+      "expected_ref_ids": [
+        1
+      ],
+      "required_review_ids": [],
+      "quote": "유한회사 햇살기술의 사용료는 378,000원이다. 유한회사 햇살기술은 2297-05-19까지 사용료를 납부한다.",
+      "ref_ids": [
+        1
+      ],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [
+        "유한회사 햇살기술의 사용료는 378,000원이다. 유한회사 햇살기술은 2297-05-19까지 사용료를 납부한다."
+      ],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "사용료_document_date",
+      "source": "유한회사 햇살기술은 2297-02-09에 작성한 문서를 대조했고 유한회사 햇살기술의 사용료는 378,000원이며 유한회사 햇살기술은 2297-05-19까지 사용료를 납부한다.",
+      "question": "유한회사 햇살기술의 사용료 금액과 납부기한은?",
+      "expected_quote": "유한회사 햇살기술은 2297-02-09에 작성한 문서를 대조했고 유한회사 햇살기술의 사용료는 378,000원이며 유한회사 햇살기술은 2297-05-19까지 사용료를 납부한다.",
+      "expected_ref_ids": [
+        1
+      ],
+      "required_review_ids": [],
+      "quote": "유한회사 햇살기술은 2297-02-09에 작성한 문서를 대조했고 유한회사 햇살기술의 사용료는 378,000원이며 유한회사 햇살기술은 2297-05-19까지 사용료를 납부한다.",
+      "ref_ids": [
+        1
+      ],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [
+        "유한회사 햇살기술은 2297-02-09에 작성한 문서를 대조했고 유한회사 햇살기술의 사용료는 378,000원이며 유한회사 햇살기술은 2297-05-19까지 사용료를 납부한다."
+      ],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "사용료_other_party",
+      "source": "유한회사 햇살기술의 사용료는 378,000원이며 유한회사 햇살기술은 2297-05-19까지 사용료를 납부한다.\n주식회사 바른물류의 사용료는 489,000원이며 주식회사 바른물류은 2297-09-25까지 사용료를 납부한다.",
+      "question": "유한회사 햇살기술의 사용료 금액과 납부기한은?",
+      "expected_quote": "유한회사 햇살기술의 사용료는 378,000원이며 유한회사 햇살기술은 2297-05-19까지 사용료를 납부한다.",
+      "expected_ref_ids": [
+        1
+      ],
+      "required_review_ids": [],
+      "quote": "유한회사 햇살기술의 사용료는 378,000원이며 유한회사 햇살기술은 2297-05-19까지 사용료를 납부한다.",
+      "ref_ids": [
+        1
+      ],
+      "retrieved_ids": [
+        1,
+        2
+      ],
+      "eligible_quotes": [
+        "유한회사 햇살기술의 사용료는 378,000원이며 유한회사 햇살기술은 2297-05-19까지 사용료를 납부한다."
+      ],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "사용료_retrieval_omission",
+      "source": "유한회사햇살기술의 사용료 금액과 납부기한은 분류 항목이며 문서 번호는 M000이다.\n유한회사햇살기술의 사용료 금액과 납부기한은 분류 항목이며 문서 번호는 M001이다.\n유한회사햇살기술의 사용료 금액과 납부기한은 분류 항목이며 문서 번호는 M002이다.\n유한회사햇살기술의 사용료 금액과 납부기한은 분류 항목이며 문서 번호는 M003이다.\n유한회사햇살기술의 사용료 금액과 납부기한은 분류 항목이며 문서 번호는 M004이다.\n유한회사햇살기술의 사용료 금액과 납부기한은 분류 항목이며 문서 번호는 M005이다.\n유한회사햇살기술의 사용료 금액과 납부기한은 분류 항목이며 문서 번호는 M006이다.\n유한회사햇살기술의 사용료 금액과 납부기한은 분류 항목이며 문서 번호는 M007이다.\n유한회사 햇살기술의 사용료는 378,000원이며 유한회사 햇살기술은 2297-05-19까지 사용료를 납부한다.",
+      "question": "유한회사햇살기술의 사용료 금액과 납부기한은?",
+      "expected_quote": "유한회사 햇살기술의 사용료는 378,000원이며 유한회사 햇살기술은 2297-05-19까지 사용료를 납부한다.",
+      "expected_ref_ids": [
+        9
+      ],
+      "required_review_ids": [],
+      "quote": "유한회사 햇살기술의 사용료는 378,000원이며 유한회사 햇살기술은 2297-05-19까지 사용료를 납부한다.",
+      "ref_ids": [
+        9
+      ],
+      "retrieved_ids": [
+        2,
+        3,
+        1,
+        4
+      ],
+      "eligible_quotes": [
+        "유한회사 햇살기술의 사용료는 378,000원이며 유한회사 햇살기술은 2297-05-19까지 사용료를 납부한다."
+      ],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "사용료_signed_money",
+      "source": "유한회사 햇살기술의 사용료는 −378,000원이며 유한회사 햇살기술은 2297-05-19까지 사용료를 납부한다.",
+      "question": "유한회사 햇살기술의 사용료 금액과 납부기한은?",
+      "expected_quote": "유한회사 햇살기술의 사용료는 −378,000원이며 유한회사 햇살기술은 2297-05-19까지 사용료를 납부한다.",
+      "expected_ref_ids": [
+        1
+      ],
+      "required_review_ids": [],
+      "quote": "유한회사 햇살기술의 사용료는 −378,000원이며 유한회사 햇살기술은 2297-05-19까지 사용료를 납부한다.",
+      "ref_ids": [
+        1
+      ],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [
+        "유한회사 햇살기술의 사용료는 −378,000원이며 유한회사 햇살기술은 2297-05-19까지 사용료를 납부한다."
+      ],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "사용료_quoted_field",
+      "source": "유한회사 햇살기술의 사용료는 378,000원이며 유한회사 햇살기술은 2297-05-19까지 사용료를 납부한다.",
+      "question": "유한회사 햇살기술의 「사용료」 금액과 납부기한은?",
+      "expected_quote": "유한회사 햇살기술의 사용료는 378,000원이며 유한회사 햇살기술은 2297-05-19까지 사용료를 납부한다.",
+      "expected_ref_ids": [
+        1
+      ],
+      "required_review_ids": [],
+      "quote": "유한회사 햇살기술의 사용료는 378,000원이며 유한회사 햇살기술은 2297-05-19까지 사용료를 납부한다.",
+      "ref_ids": [
+        1
+      ],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [
+        "유한회사 햇살기술의 사용료는 378,000원이며 유한회사 햇살기술은 2297-05-19까지 사용료를 납부한다."
+      ],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "사용료_date_only",
+      "source": "유한회사 햇살기술은 2297-05-19까지 사용료를 납부한다.",
+      "question": "유한회사 햇살기술의 사용료 금액과 납부기한은?",
+      "expected_quote": "",
+      "expected_ref_ids": [],
+      "required_review_ids": [],
+      "quote": "",
+      "ref_ids": [
+        1
+      ],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "사용료_money_only",
+      "source": "유한회사 햇살기술의 사용료는 378,000원이다.",
+      "question": "유한회사 햇살기술의 사용료 금액과 납부기한은?",
+      "expected_quote": "",
+      "expected_ref_ids": [],
+      "required_review_ids": [],
+      "quote": "",
+      "ref_ids": [
+        1
+      ],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "사용료_other_fee_money",
+      "source": "유한회사 햇살기술의 임대료는 378,000원이며 유한회사 햇살기술은 2297-05-19까지 사용료를 납부한다.",
+      "question": "유한회사 햇살기술의 사용료 금액과 납부기한은?",
+      "expected_quote": "",
+      "expected_ref_ids": [],
+      "required_review_ids": [],
+      "quote": "",
+      "ref_ids": [
+        1
+      ],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "사용료_other_party_deadline",
+      "source": "유한회사 햇살기술의 사용료는 378,000원이며 주식회사 바른물류는 2297-05-19까지 사용료를 납부한다.",
+      "question": "유한회사 햇살기술의 사용료 금액과 납부기한은?",
+      "expected_quote": "",
+      "expected_ref_ids": [],
+      "required_review_ids": [],
+      "quote": "",
+      "ref_ids": [
+        1
+      ],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "사용료_other_party_money",
+      "source": "주식회사 바른물류의 사용료는 378,000원이며 유한회사 햇살기술은 2297-05-19까지 사용료를 납부한다.",
+      "question": "유한회사 햇살기술의 사용료 금액과 납부기한은?",
+      "expected_quote": "",
+      "expected_ref_ids": [],
+      "required_review_ids": [],
+      "quote": "",
+      "ref_ids": [
+        1
+      ],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "사용료_condition",
+      "source": "유한회사 햇살기술의 사용료는 378,000원이며 유한회사 햇살기술은 2297-05-19까지 사용료를 납부한다.\n다만 정전인 경우 유한회사 햇살기술은 사용료를 납부하지 않는다.",
+      "question": "유한회사 햇살기술의 사용료 금액과 납부기한은?",
+      "expected_quote": "",
+      "expected_ref_ids": [],
+      "required_review_ids": [
+        1,
+        2
+      ],
+      "quote": "",
+      "ref_ids": [
+        1,
+        2
+      ],
+      "retrieved_ids": [
+        1,
+        2
+      ],
+      "eligible_quotes": [],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "사용료_money_conflict",
+      "source": "유한회사 햇살기술의 사용료는 378,000원이며 유한회사 햇살기술은 2297-05-19까지 사용료를 납부한다.\n유한회사 햇살기술의 사용료는 489,000원이다.",
+      "question": "유한회사 햇살기술의 사용료 금액과 납부기한은?",
+      "expected_quote": "",
+      "expected_ref_ids": [],
+      "required_review_ids": [
+        1,
+        2
+      ],
+      "quote": "",
+      "ref_ids": [
+        1,
+        2
+      ],
+      "retrieved_ids": [
+        1,
+        2
+      ],
+      "eligible_quotes": [],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "사용료_date_conflict",
+      "source": "유한회사 햇살기술의 사용료는 378,000원이며 유한회사 햇살기술은 2297-05-19까지 사용료를 납부한다.\n유한회사 햇살기술은 2297-09-25까지 사용료를 납부한다.",
+      "question": "유한회사 햇살기술의 사용료 금액과 납부기한은?",
+      "expected_quote": "",
+      "expected_ref_ids": [],
+      "required_review_ids": [
+        1,
+        2
+      ],
+      "quote": "",
+      "ref_ids": [
+        1,
+        2
+      ],
+      "retrieved_ids": [
+        1,
+        2
+      ],
+      "eligible_quotes": [],
+      "correct": true,
+      "rule_correct": true
+    }
+  ]
+}

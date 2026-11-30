@@ -1,0 +1,160 @@
+{
+  "synthetic": true,
+  "suite": "independent",
+  "device": "cuda",
+  "model": "qwen",
+  "adapter": "adapter-qwen-ko-v3",
+  "embedding": "e5",
+  "cases": [
+    {
+      "case": "invoice",
+      "document_sha256": "662c7b83f491a8bea3ab2fa67a8befdd5cd34f7bc644b4144c9b1b993fe365b3",
+      "expected": [
+        2
+      ],
+      "observed": [
+        2
+      ],
+      "expected_title_ambiguity": false,
+      "observed_title_ambiguity": false,
+      "analysis_http": 200,
+      "model_anchored_candidates": 1,
+      "model_anchored_any_link_match": true,
+      "analysis_seconds": 11.821
+    },
+    {
+      "case": "fixture",
+      "document_sha256": "ac27785dd48ad8909f4f1a6c6833787dc3e602713f2c592204a9ecb7168b393a",
+      "expected": [
+        3
+      ],
+      "observed": [
+        3
+      ],
+      "expected_title_ambiguity": false,
+      "observed_title_ambiguity": false,
+      "analysis_http": 200,
+      "model_anchored_candidates": 1,
+      "model_anchored_any_link_match": true,
+      "analysis_seconds": 14.872
+    },
+    {
+      "case": "badge",
+      "document_sha256": "7ef7317f93eec4e1ba1ffc27dfa1082dbe8dc48a05394a9177544178da4681fa",
+      "expected": [
+        3
+      ],
+      "observed": [
+        3
+      ],
+      "expected_title_ambiguity": false,
+      "observed_title_ambiguity": false,
+      "analysis_http": 200,
+      "model_anchored_candidates": 2,
+      "model_anchored_any_link_match": true,
+      "analysis_seconds": 14.395
+    },
+    {
+      "case": "notification",
+      "document_sha256": "30b4f1253f0cfe2ab6977a76edb9a372f8b5ade0afa3c597524aa1b2a638d66e",
+      "expected": [
+        2
+      ],
+      "observed": [
+        2
+      ],
+      "expected_title_ambiguity": false,
+      "observed_title_ambiguity": false,
+      "analysis_http": 200,
+      "model_anchored_candidates": 1,
+      "model_anchored_any_link_match": true,
+      "analysis_seconds": 5.84
+    },
+    {
+      "case": "duplicate-label",
+      "document_sha256": "7d079d5d9c2e1c796bcfaefa81e6eee841f64d71c4bf439f2dec77a0308d4f4c",
+      "expected": [],
+      "observed": [],
+      "expected_title_ambiguity": true,
+      "observed_title_ambiguity": true,
+      "analysis_http": 200,
+      "model_anchored_candidates": 1,
+      "model_anchored_any_link_match": true,
+      "analysis_seconds": 10.274
+    },
+    {
+      "case": "duplicate-number",
+      "document_sha256": "d4e481c4fc193a11f844743533402dae5407f70766588766c807fed13250e92f",
+      "expected": [],
+      "observed": [],
+      "expected_title_ambiguity": false,
+      "observed_title_ambiguity": false,
+      "analysis_http": 200,
+      "model_anchored_candidates": 1,
+      "model_anchored_any_link_match": true,
+      "analysis_seconds": 18.938
+    },
+    {
+      "case": "unrelated-deposit",
+      "document_sha256": "f50fb1d41a5e985aa8065d91349f18371af0d4395db4c2d2ec7ec4672cc82d82",
+      "expected": [],
+      "observed": [],
+      "expected_title_ambiguity": false,
+      "observed_title_ambiguity": false,
+      "analysis_http": 200,
+      "model_anchored_candidates": 2,
+      "model_anchored_any_link_match": true,
+      "analysis_seconds": 18.403
+    },
+    {
+      "case": "defined-string",
+      "document_sha256": "3b74b84ebe2563e1514cb4af33a944130a55f0ed296e94b9fb56f757c9514e1e",
+      "expected": [],
+      "observed": [],
+      "expected_title_ambiguity": false,
+      "observed_title_ambiguity": false,
+      "analysis_http": 200,
+      "model_anchored_candidates": 1,
+      "model_anchored_any_link_match": true,
+      "analysis_seconds": 12.276
+    },
+    {
+      "case": "forward-korean-width",
+      "document_sha256": "45f9967f2540ccbfbf4ebf3a08564de98c807d484c78e5c47f98a4a5cd69f98c",
+      "expected": [
+        3
+      ],
+      "observed": [
+        3
+      ],
+      "expected_title_ambiguity": false,
+      "observed_title_ambiguity": false,
+      "analysis_http": 502,
+      "model_anchored_candidates": 0,
+      "model_anchored_any_link_match": false,
+      "analysis_seconds": 20.47
+    },
+    {
+      "case": "dual-alias",
+      "document_sha256": "1cab3b09e403b5796bad58743352de0098f35af454d2a5f7b025d184db23e58a",
+      "expected": [
+        2,
+        3
+      ],
+      "observed": [
+        2,
+        3
+      ],
+      "expected_title_ambiguity": false,
+      "observed_title_ambiguity": false,
+      "analysis_http": 200,
+      "model_anchored_candidates": 1,
+      "model_anchored_any_link_match": true,
+      "analysis_seconds": 6.992
+    }
+  ],
+  "case_count": 10,
+  "manual_link_correct": 10,
+  "model_with_anchor": 9,
+  "model_with_any_anchored_link_match": 9
+}

@@ -1,0 +1,27 @@
+{
+  "synthetic": true,
+  "role": "evaluation-only",
+  "annotation": "별도 합성 자료. 동일 작성자가 작성했으며 독립적인 기업 계약 또는 사람 간 일치도 평가가 아니다. 결과로 후보 규칙을 재조정하지 않는다.",
+  "cases": [
+    {"name":"machine-access", "texts":["제2조 (반입) 발주자는 2075-01-18까지 점검기를 반입한다.","다만 안전 점검이 완료된 경우에만 이 의무를 이행한다."],"reference_ids":[1],"expected_ids":[2]},
+    {"name":"preceding-permission", "texts":["제6조 (공구 인수)","승인서가 접수되면 아래 의무를 이행한다.","운영자는 2075-02-19까지 공구를 인수한다."],"reference_ids":[3],"expected_ids":[2]},
+    {"name":"unheaded-after", "texts":["청명센터는 2075-03-21까지 출입 카드를 교부한다.","다만 등록이 확인된 경우에만 처리한다."],"reference_ids":[1],"expected_ids":[2]},
+    {"name":"training-sheet", "texts":["제4조 (훈련표) 보수팀은 2075-04-22까지 훈련표를 제출한다.","제5조 (보관) 지원자는 장부를 보관한다.","제8조 (중단) 보수팀은 전산 중단 시 훈련표 제출을 유예한다."],"reference_ids":[1],"expected_ids":[3]},
+    {"name":"deposit-refund", "texts":["제11조 (예치금) 임대인은 2075-05-23까지 예치금을 반환한다.","제12조 (자료) 사본은 기록실에 둔다.","제15조 (연체) 임대인은 연체 기록이 있는 경우 예치금 반환을 보류한다."],"reference_ids":[1],"expected_ids":[3]},
+    {"name":"pdf-order", "texts":["제21조 (기록 전송) 수탁자는 2075-06-24까지 기록을 전송한다.","자료는 다른 곳에 보관한다.","다만 수신 확인이 완료된 경우에만 이행한다."],"layout":{"1":{"page":1,"box":[0,10,100,20]},"2":{"page":2,"box":[0,10,100,20]},"3":{"page":1,"box":[0,30,100,40]}},"reference_ids":[1],"expected_ids":[3]},
+    {"name":"dispatch-delay", "texts":["제31조 (자재 발송) 공급자는 2075-07-25까지 자재를 발송한다.","제32조 (정보) 담당 정보는 대장에 기록한다.","제39조 (지연) 공급자는 폭우 시 자재 발송을 유예한다."],"reference_ids":[1],"expected_ids":[3]},
+    {"name":"explicit-retained", "texts":["제41조 (교환) 매도인은 부품을 교환한다. 제49조를 따른다.","제49조 (제한) 입회가 확인된 경우에만 이행한다."],"reference_ids":[1],"expected_ids":[2]},
+    {"name":"synonym-unlinked", "texts":["제51조 (문서 발송) 남빛센터는 2075-08-26까지 문서를 발송한다.","제52조 (보관) 주소는 접수대에 보관한다.","제59조 (통신 장애) 남빛센터는 회선 장애 시 문서 송부를 유예한다."],"reference_ids":[1],"expected_ids":[3]},
+    {"name":"unrecognized-role", "texts":["제61조 (기재) 현장조정관은 2075-09-27까지 점검 내역을 등록한다.","제62조 (설명) 안내는 별지에 적는다.","제69조 (마감 중단) 현장조정관은 장비 중단 시 점검 내역 등록을 보류한다."],"reference_ids":[1],"expected_ids":[3]},
+    {"name":"different-party", "texts":["제71조 (정산) 회계팀은 운임을 정산한다.","제79조 (별도 정산) 기획팀은 반송 시 운임 정산을 보류한다."],"reference_ids":[1],"expected_ids":[]},
+    {"name":"different-object", "texts":["제81조 (반납) 위탁자는 시험기를 반납한다.","제89조 (차고) 위탁자는 점검 중인 경우 차고 반납을 유예한다."],"reference_ids":[1],"expected_ids":[]},
+    {"name":"date-only-overlap", "texts":["제91조 (정리) 운영자는 2075-10-28까지 자재를 정리한다.","제99조 (장부) 운영자는 2075-10-28까지 예외 장부를 보관한다."],"reference_ids":[1],"expected_ids":[]},
+    {"name":"explicit-other-target", "texts":["제101조 (반환) 임차인은 보증금을 반환한다.","제109조 (특칙) 제177조에도 불구하고 임차인은 보증금 반환을 보류한다."],"reference_ids":[1],"expected_ids":[]},
+    {"name":"duplicate-number", "texts":["제111조 (보관) 수급인은 검사표를 보관한다.","제111조 (다른 보관) 수급인은 분쟁 시 검사표 보관에서 제외된다."],"reference_ids":[1],"expected_ids":[]},
+    {"name":"subjectless-distant", "texts":["제121조 (재료) 구매자는 시료를 인도한다.","제122조 (설명) 연락처는 명부에 둔다.","제129조 (지연) 통제 시 장부 처리를 보류한다."],"reference_ids":[1],"expected_ids":[]},
+    {"name":"adjacent-other-duty", "texts":["제131조 (작업) 공급자는 포장재를 회수한다.","장비 수리의 경우 교체품을 별도로 준비한다."],"reference_ids":[1],"expected_ids":[]},
+    {"name":"heading-only", "texts":["제141조 (반입 예외)","발주자는 장비를 반입한다."],"reference_ids":[2],"expected_ids":[]},
+    {"name":"plain-repeat", "texts":["제151조 (발급) 경비팀은 방문증을 발급한다.","제159조 (추가 발급) 경비팀은 방문증을 추가로 발급한다."],"reference_ids":[1],"expected_ids":[]},
+    {"name":"already-linked", "texts":["제161조 (사본) 채무자는 계약 사본을 전달한다.","다만 본인 확인이 완료된 경우에만 이행한다."],"reference_ids":[1,2],"expected_ids":[]}
+  ]
+}

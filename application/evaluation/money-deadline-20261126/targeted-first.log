@@ -1,0 +1,329 @@
+test_a_long_composite_paragraph_cannot_hide_a_date_outside_the_quote (tests.test_money_deadline.MoneyDeadlineTests.test_a_long_composite_paragraph_cannot_hide_a_date_outside_the_quote) ... ok
+test_predeclared_development_joint_answers (tests.test_money_deadline.MoneyDeadlineTests.test_predeclared_development_joint_answers) ... 
+  test_predeclared_development_joint_answers (tests.test_money_deadline.MoneyDeadlineTests.test_predeclared_development_joint_answers) (case='보증금_same_sentence') ... FAIL
+  test_predeclared_development_joint_answers (tests.test_money_deadline.MoneyDeadlineTests.test_predeclared_development_joint_answers) (case='보증금_when_how_much') ... FAIL
+  test_predeclared_development_joint_answers (tests.test_money_deadline.MoneyDeadlineTests.test_predeclared_development_joint_answers) (case='보증금_two_sentences_one_block') ... FAIL
+  test_predeclared_development_joint_answers (tests.test_money_deadline.MoneyDeadlineTests.test_predeclared_development_joint_answers) (case='보증금_document_date') ... FAIL
+  test_predeclared_development_joint_answers (tests.test_money_deadline.MoneyDeadlineTests.test_predeclared_development_joint_answers) (case='보증금_other_party') ... FAIL
+  test_predeclared_development_joint_answers (tests.test_money_deadline.MoneyDeadlineTests.test_predeclared_development_joint_answers) (case='보증금_retrieval_omission') ... FAIL
+  test_predeclared_development_joint_answers (tests.test_money_deadline.MoneyDeadlineTests.test_predeclared_development_joint_answers) (case='보증금_signed_money') ... FAIL
+  test_predeclared_development_joint_answers (tests.test_money_deadline.MoneyDeadlineTests.test_predeclared_development_joint_answers) (case='보증금_quoted_field') ... FAIL
+  test_predeclared_development_joint_answers (tests.test_money_deadline.MoneyDeadlineTests.test_predeclared_development_joint_answers) (case='보증금_condition') ... FAIL
+  test_predeclared_development_joint_answers (tests.test_money_deadline.MoneyDeadlineTests.test_predeclared_development_joint_answers) (case='대금_same_sentence') ... FAIL
+  test_predeclared_development_joint_answers (tests.test_money_deadline.MoneyDeadlineTests.test_predeclared_development_joint_answers) (case='대금_when_how_much') ... FAIL
+  test_predeclared_development_joint_answers (tests.test_money_deadline.MoneyDeadlineTests.test_predeclared_development_joint_answers) (case='대금_two_sentences_one_block') ... FAIL
+  test_predeclared_development_joint_answers (tests.test_money_deadline.MoneyDeadlineTests.test_predeclared_development_joint_answers) (case='대금_document_date') ... FAIL
+  test_predeclared_development_joint_answers (tests.test_money_deadline.MoneyDeadlineTests.test_predeclared_development_joint_answers) (case='대금_other_party') ... FAIL
+  test_predeclared_development_joint_answers (tests.test_money_deadline.MoneyDeadlineTests.test_predeclared_development_joint_answers) (case='대금_retrieval_omission') ... FAIL
+  test_predeclared_development_joint_answers (tests.test_money_deadline.MoneyDeadlineTests.test_predeclared_development_joint_answers) (case='대금_signed_money') ... FAIL
+  test_predeclared_development_joint_answers (tests.test_money_deadline.MoneyDeadlineTests.test_predeclared_development_joint_answers) (case='대금_quoted_field') ... FAIL
+  test_predeclared_development_joint_answers (tests.test_money_deadline.MoneyDeadlineTests.test_predeclared_development_joint_answers) (case='대금_condition') ... FAIL
+test_separate_paragraphs_are_not_concatenated_into_an_invented_quote (tests.test_money_deadline.MoneyDeadlineTests.test_separate_paragraphs_are_not_concatenated_into_an_invented_quote) ... ok
+test_time_windows_do_not_become_monetary_how_much_requests (tests.test_money_deadline.MoneyDeadlineTests.test_time_windows_do_not_become_monetary_how_much_requests) ... ok
+test_conflicts_remain_scoped_to_the_same_literal_qualified_field (tests.test_money_targets.MoneyTargetTests.test_conflicts_remain_scoped_to_the_same_literal_qualified_field) ... ok
+test_contrast_preserves_the_selected_owner_and_quoted_field (tests.test_money_targets.MoneyTargetTests.test_contrast_preserves_the_selected_owner_and_quoted_field) ... ok
+test_predeclared_development_targets (tests.test_money_targets.MoneyTargetTests.test_predeclared_development_targets) ... ok
+test_qualified_questions_do_not_use_generic_conditions_as_evidence (tests.test_money_targets.MoneyTargetTests.test_qualified_questions_do_not_use_generic_conditions_as_evidence) ... ok
+test_unknown_compound_fields_do_not_become_generic_amount_questions (tests.test_money_targets.MoneyTargetTests.test_unknown_compound_fields_do_not_become_generic_amount_questions) ... ok
+test_a_quote_cannot_shrink_a_long_currency_value (tests.test_money_tokens.MoneyTokenTests.test_a_quote_cannot_shrink_a_long_currency_value) ... ok
+test_complete_values_before_the_quote_limit_remain_verbatim (tests.test_money_tokens.MoneyTokenTests.test_complete_values_before_the_quote_limit_remain_verbatim) ... ok
+test_currency_prefixes_do_not_hide_bad_grouping_or_identifier_suffixes (tests.test_money_tokens.MoneyTokenTests.test_currency_prefixes_do_not_hide_bad_grouping_or_identifier_suffixes) ... ok
+test_original_currency_particle_and_formula_forms_remain_available (tests.test_money_tokens.MoneyTokenTests.test_original_currency_particle_and_formula_forms_remain_available) ... ok
+test_predeclared_development_tokens (tests.test_money_tokens.MoneyTokenTests.test_predeclared_development_tokens) ... ok
+test_a_supplemented_quote_keeps_its_source_metadata (tests.test_money_retrieval.MoneyRetrievalTests.test_a_supplemented_quote_keeps_its_source_metadata) ... ok
+test_generic_or_ownerless_questions_do_not_expand_retrieval (tests.test_money_retrieval.MoneyRetrievalTests.test_generic_or_ownerless_questions_do_not_expand_retrieval) ... ok
+test_predeclared_development_quotes_survive_retrieval_omission (tests.test_money_retrieval.MoneyRetrievalTests.test_predeclared_development_quotes_survive_retrieval_omission) ... ok
+test_supplementation_keeps_owner_condition_and_conflict_guards (tests.test_money_retrieval.MoneyRetrievalTests.test_supplementation_keeps_owner_condition_and_conflict_guards) ... ok
+test_time_and_literal_inspection_queries_do_not_gain_a_money_fallback (tests.test_money_retrieval.MoneyRetrievalTests.test_time_and_literal_inspection_queries_do_not_gain_a_money_fallback) ... ok
+test_conditions_and_conflicts_of_other_subjects_do_not_block_the_owner (tests.test_money_claims.MoneyClaimTests.test_conditions_and_conflicts_of_other_subjects_do_not_block_the_owner) ... ok
+test_joint_and_multiple_subject_questions_are_not_allocated_implicitly (tests.test_money_claims.MoneyClaimTests.test_joint_and_multiple_subject_questions_are_not_allocated_implicitly) ... ok
+test_only_an_explicitly_bound_value_satisfies_a_field (tests.test_money_claims.MoneyClaimTests.test_only_an_explicitly_bound_value_satisfies_a_field) ... ok
+test_ownerless_conditions_remain_conservative (tests.test_money_claims.MoneyClaimTests.test_ownerless_conditions_remain_conservative) ... ok
+test_predeclared_development_bindings (tests.test_money_claims.MoneyClaimTests.test_predeclared_development_bindings) ... ok
+test_quoted_names_and_fields_preserve_the_owning_relation (tests.test_money_claims.MoneyClaimTests.test_quoted_names_and_fields_preserve_the_owning_relation) ... ok
+test_reverse_payment_carries_its_named_subject (tests.test_money_claims.MoneyClaimTests.test_reverse_payment_carries_its_named_subject) ... ok
+test_subject_is_carried_only_inside_the_same_sentence (tests.test_money_claims.MoneyClaimTests.test_subject_is_carried_only_inside_the_same_sentence) ... ok
+test_unpriced_field_does_not_inherit_a_later_fee_value (tests.test_money_claims.MoneyClaimTests.test_unpriced_field_does_not_inherit_a_later_fee_value) ... ok
+test_wrong_owner_never_reaches_model_selection (tests.test_money_claims.MoneyClaimTests.test_wrong_owner_never_reaches_model_selection) ... ok
+test_a_fee_formula_does_not_establish_its_base_amount (tests.test_amount_evidence.AmountEvidenceTests.test_a_fee_formula_does_not_establish_its_base_amount) ... ok
+test_a_value_outside_the_truncated_quote_is_not_verified (tests.test_amount_evidence.AmountEvidenceTests.test_a_value_outside_the_truncated_quote_is_not_verified) ... ok
+test_an_unlabeled_payment_is_not_assumed_to_be_a_deposit (tests.test_amount_evidence.AmountEvidenceTests.test_an_unlabeled_payment_is_not_assumed_to_be_a_deposit) ... ok
+test_an_unretrieved_different_amount_for_the_same_field_is_reviewed (tests.test_amount_evidence.AmountEvidenceTests.test_an_unretrieved_different_amount_for_the_same_field_is_reviewed) ... ok
+test_different_formula_bases_are_not_equated_by_percent_alone (tests.test_amount_evidence.AmountEvidenceTests.test_different_formula_bases_are_not_equated_by_percent_alone) ... ok
+test_invalid_grouping_is_not_used_as_a_partial_value (tests.test_amount_evidence.AmountEvidenceTests.test_invalid_grouping_is_not_used_as_a_partial_value) ... ok
+test_missing_value_never_reaches_model_selection (tests.test_amount_evidence.AmountEvidenceTests.test_missing_value_never_reaches_model_selection) ... ok
+test_other_fees_and_duplicate_formatting_do_not_create_false_conflicts (tests.test_amount_evidence.AmountEvidenceTests.test_other_fees_and_duplicate_formatting_do_not_create_false_conflicts) ... ok
+test_partial_multi_field_answers_are_not_verified (tests.test_amount_evidence.AmountEvidenceTests.test_partial_multi_field_answers_are_not_verified) ... ok
+test_phone_identifiers_and_membership_words_are_not_values (tests.test_amount_evidence.AmountEvidenceTests.test_phone_identifiers_and_membership_words_are_not_values) ... ok
+test_predeclared_development_cases (tests.test_amount_evidence.AmountEvidenceTests.test_predeclared_development_cases) ... ok
+test_progress_percent_does_not_define_a_missing_amount (tests.test_amount_evidence.AmountEvidenceTests.test_progress_percent_does_not_define_a_missing_amount) ... ok
+test_quoted_monetary_field_names_still_require_values (tests.test_amount_evidence.AmountEvidenceTests.test_quoted_monetary_field_names_still_require_values) ... ok
+test_signs_currency_and_korean_financial_numerals_stay_verbatim (tests.test_amount_evidence.AmountEvidenceTests.test_signs_currency_and_korean_financial_numerals_stay_verbatim) ... ok
+test_source_and_literal_field_inspection_remain_available (tests.test_amount_evidence.AmountEvidenceTests.test_source_and_literal_field_inspection_remain_available) ... ok
+test_time_and_nonmonetary_quantity_questions_keep_their_original_kind (tests.test_amount_evidence.AmountEvidenceTests.test_time_and_nonmonetary_quantity_questions_keep_their_original_kind) ... ok
+test_unretrieved_related_conditions_and_uncertain_amounts_require_review (tests.test_amount_evidence.AmountEvidenceTests.test_unretrieved_related_conditions_and_uncertain_amounts_require_review) ... ok
+
+======================================================================
+FAIL: test_predeclared_development_joint_answers (tests.test_money_deadline.MoneyDeadlineTests.test_predeclared_development_joint_answers) (case='보증금_same_sentence')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\Student\Documents\Codex\2026-11-24\github-main-handoff-md-sqlite-https\work\contract-manager\tests\test_money_deadline.py", line 18, in test_predeclared_development_joint_answers
+    self.assertEqual([(offer["quote"], offer["id"]) for offer in offers],
+AssertionError: Lists differ: [] != [('주식회사 여울상사의 보증금은 156,000원이며 주식회사 여울상사는 2291-04-17까지 보증금을 납부한다.', 1)]
+
+Second list contains 1 additional elements.
+First extra element 0:
+('주식회사 여울상사의 보증금은 156,000원이며 주식회사 여울상사는 2291-04-17까지 보증금을 납부한다.', 1)
+
+- []
++ [('주식회사 여울상사의 보증금은 156,000원이며 주식회사 여울상사는 2291-04-17까지 보증금을 납부한다.', 1)]
+
+======================================================================
+FAIL: test_predeclared_development_joint_answers (tests.test_money_deadline.MoneyDeadlineTests.test_predeclared_development_joint_answers) (case='보증금_when_how_much')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\Student\Documents\Codex\2026-11-24\github-main-handoff-md-sqlite-https\work\contract-manager\tests\test_money_deadline.py", line 18, in test_predeclared_development_joint_answers
+    self.assertEqual([(offer["quote"], offer["id"]) for offer in offers],
+AssertionError: Lists differ: [] != [('주식회사 여울상사의 보증금은 156,000원이며 주식회사 여울상사는 2291-04-17까지 보증금을 납부한다.', 1)]
+
+Second list contains 1 additional elements.
+First extra element 0:
+('주식회사 여울상사의 보증금은 156,000원이며 주식회사 여울상사는 2291-04-17까지 보증금을 납부한다.', 1)
+
+- []
++ [('주식회사 여울상사의 보증금은 156,000원이며 주식회사 여울상사는 2291-04-17까지 보증금을 납부한다.', 1)]
+
+======================================================================
+FAIL: test_predeclared_development_joint_answers (tests.test_money_deadline.MoneyDeadlineTests.test_predeclared_development_joint_answers) (case='보증금_two_sentences_one_block')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\Student\Documents\Codex\2026-11-24\github-main-handoff-md-sqlite-https\work\contract-manager\tests\test_money_deadline.py", line 18, in test_predeclared_development_joint_answers
+    self.assertEqual([(offer["quote"], offer["id"]) for offer in offers],
+AssertionError: Lists differ: [] != [('주식회사 여울상사의 보증금은 156,000원이다. 주식회사 여울상사는 2291-04-17까지 보증금을 납부한다.', 1)]
+
+Second list contains 1 additional elements.
+First extra element 0:
+('주식회사 여울상사의 보증금은 156,000원이다. 주식회사 여울상사는 2291-04-17까지 보증금을 납부한다.', 1)
+
+- []
++ [('주식회사 여울상사의 보증금은 156,000원이다. 주식회사 여울상사는 2291-04-17까지 보증금을 납부한다.', 1)]
+
+======================================================================
+FAIL: test_predeclared_development_joint_answers (tests.test_money_deadline.MoneyDeadlineTests.test_predeclared_development_joint_answers) (case='보증금_document_date')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\Student\Documents\Codex\2026-11-24\github-main-handoff-md-sqlite-https\work\contract-manager\tests\test_money_deadline.py", line 18, in test_predeclared_development_joint_answers
+    self.assertEqual([(offer["quote"], offer["id"]) for offer in offers],
+AssertionError: Lists differ: [] != [('주식회사 여울상사는 2291-01-07에 작성한 문서를 대조했고 주식회[59 chars], 1)]
+
+Second list contains 1 additional elements.
+First extra element 0:
+('주식회사 여울상사는 2291-01-07에 작성한 문서를 대조했고 주식회사 여울상사의 보증금은 156,000원이며 주식회사 여울상사는 2291-04-17까지 보증금을 납부한다.', 1)
+
+- []
++ [('주식회사 여울상사는 2291-01-07에 작성한 문서를 대조했고 주식회사 여울상사의 보증금은 156,000원이며 주식회사 여울상사는 '
++   '2291-04-17까지 보증금을 납부한다.',
++   1)]
+
+======================================================================
+FAIL: test_predeclared_development_joint_answers (tests.test_money_deadline.MoneyDeadlineTests.test_predeclared_development_joint_answers) (case='보증금_other_party')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\Student\Documents\Codex\2026-11-24\github-main-handoff-md-sqlite-https\work\contract-manager\tests\test_money_deadline.py", line 18, in test_predeclared_development_joint_answers
+    self.assertEqual([(offer["quote"], offer["id"]) for offer in offers],
+AssertionError: Lists differ: [] != [('주식회사 여울상사의 보증금은 156,000원이며 주식회사 여울상사는 2291-04-17까지 보증금을 납부한다.', 1)]
+
+Second list contains 1 additional elements.
+First extra element 0:
+('주식회사 여울상사의 보증금은 156,000원이며 주식회사 여울상사는 2291-04-17까지 보증금을 납부한다.', 1)
+
+- []
++ [('주식회사 여울상사의 보증금은 156,000원이며 주식회사 여울상사는 2291-04-17까지 보증금을 납부한다.', 1)]
+
+======================================================================
+FAIL: test_predeclared_development_joint_answers (tests.test_money_deadline.MoneyDeadlineTests.test_predeclared_development_joint_answers) (case='보증금_retrieval_omission')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\Student\Documents\Codex\2026-11-24\github-main-handoff-md-sqlite-https\work\contract-manager\tests\test_money_deadline.py", line 18, in test_predeclared_development_joint_answers
+    self.assertEqual([(offer["quote"], offer["id"]) for offer in offers],
+AssertionError: Lists differ: [] != [('주식회사 여울상사의 보증금은 156,000원이며 주식회사 여울상사는 2291-04-17까지 보증금을 납부한다.', 9)]
+
+Second list contains 1 additional elements.
+First extra element 0:
+('주식회사 여울상사의 보증금은 156,000원이며 주식회사 여울상사는 2291-04-17까지 보증금을 납부한다.', 9)
+
+- []
++ [('주식회사 여울상사의 보증금은 156,000원이며 주식회사 여울상사는 2291-04-17까지 보증금을 납부한다.', 9)]
+
+======================================================================
+FAIL: test_predeclared_development_joint_answers (tests.test_money_deadline.MoneyDeadlineTests.test_predeclared_development_joint_answers) (case='보증금_signed_money')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\Student\Documents\Codex\2026-11-24\github-main-handoff-md-sqlite-https\work\contract-manager\tests\test_money_deadline.py", line 18, in test_predeclared_development_joint_answers
+    self.assertEqual([(offer["quote"], offer["id"]) for offer in offers],
+AssertionError: Lists differ: [] != [('주식회사 여울상사의 보증금은 −156,000원이며 주식회사 여울상사는 2291-04-17까지 보증금을 납부한다.', 1)]
+
+Second list contains 1 additional elements.
+First extra element 0:
+('주식회사 여울상사의 보증금은 −156,000원이며 주식회사 여울상사는 2291-04-17까지 보증금을 납부한다.', 1)
+
+- []
++ [('주식회사 여울상사의 보증금은 −156,000원이며 주식회사 여울상사는 2291-04-17까지 보증금을 납부한다.', 1)]
+
+======================================================================
+FAIL: test_predeclared_development_joint_answers (tests.test_money_deadline.MoneyDeadlineTests.test_predeclared_development_joint_answers) (case='보증금_quoted_field')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\Student\Documents\Codex\2026-11-24\github-main-handoff-md-sqlite-https\work\contract-manager\tests\test_money_deadline.py", line 18, in test_predeclared_development_joint_answers
+    self.assertEqual([(offer["quote"], offer["id"]) for offer in offers],
+AssertionError: Lists differ: [] != [('주식회사 여울상사의 보증금은 156,000원이며 주식회사 여울상사는 2291-04-17까지 보증금을 납부한다.', 1)]
+
+Second list contains 1 additional elements.
+First extra element 0:
+('주식회사 여울상사의 보증금은 156,000원이며 주식회사 여울상사는 2291-04-17까지 보증금을 납부한다.', 1)
+
+- []
++ [('주식회사 여울상사의 보증금은 156,000원이며 주식회사 여울상사는 2291-04-17까지 보증금을 납부한다.', 1)]
+
+======================================================================
+FAIL: test_predeclared_development_joint_answers (tests.test_money_deadline.MoneyDeadlineTests.test_predeclared_development_joint_answers) (case='보증금_condition')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\Student\Documents\Codex\2026-11-24\github-main-handoff-md-sqlite-https\work\contract-manager\tests\test_money_deadline.py", line 20, in test_predeclared_development_joint_answers
+    self.assertTrue(set(row["required_review_ids"]).issubset({ref["id"] for ref in refs}))
+AssertionError: False is not true
+
+======================================================================
+FAIL: test_predeclared_development_joint_answers (tests.test_money_deadline.MoneyDeadlineTests.test_predeclared_development_joint_answers) (case='대금_same_sentence')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\Student\Documents\Codex\2026-11-24\github-main-handoff-md-sqlite-https\work\contract-manager\tests\test_money_deadline.py", line 18, in test_predeclared_development_joint_answers
+    self.assertEqual([(offer["quote"], offer["id"]) for offer in offers],
+AssertionError: Lists differ: [] != [('주식회사 여울상사의 대금은 156,000원이며 주식회사 여울상사는 2291-04-17까지 대금을 납부한다.', 1)]
+
+Second list contains 1 additional elements.
+First extra element 0:
+('주식회사 여울상사의 대금은 156,000원이며 주식회사 여울상사는 2291-04-17까지 대금을 납부한다.', 1)
+
+- []
++ [('주식회사 여울상사의 대금은 156,000원이며 주식회사 여울상사는 2291-04-17까지 대금을 납부한다.', 1)]
+
+======================================================================
+FAIL: test_predeclared_development_joint_answers (tests.test_money_deadline.MoneyDeadlineTests.test_predeclared_development_joint_answers) (case='대금_when_how_much')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\Student\Documents\Codex\2026-11-24\github-main-handoff-md-sqlite-https\work\contract-manager\tests\test_money_deadline.py", line 18, in test_predeclared_development_joint_answers
+    self.assertEqual([(offer["quote"], offer["id"]) for offer in offers],
+AssertionError: Lists differ: [] != [('주식회사 여울상사의 대금은 156,000원이며 주식회사 여울상사는 2291-04-17까지 대금을 납부한다.', 1)]
+
+Second list contains 1 additional elements.
+First extra element 0:
+('주식회사 여울상사의 대금은 156,000원이며 주식회사 여울상사는 2291-04-17까지 대금을 납부한다.', 1)
+
+- []
++ [('주식회사 여울상사의 대금은 156,000원이며 주식회사 여울상사는 2291-04-17까지 대금을 납부한다.', 1)]
+
+======================================================================
+FAIL: test_predeclared_development_joint_answers (tests.test_money_deadline.MoneyDeadlineTests.test_predeclared_development_joint_answers) (case='대금_two_sentences_one_block')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\Student\Documents\Codex\2026-11-24\github-main-handoff-md-sqlite-https\work\contract-manager\tests\test_money_deadline.py", line 18, in test_predeclared_development_joint_answers
+    self.assertEqual([(offer["quote"], offer["id"]) for offer in offers],
+AssertionError: Lists differ: [] != [('주식회사 여울상사의 대금은 156,000원이다. 주식회사 여울상사는 2291-04-17까지 대금을 납부한다.', 1)]
+
+Second list contains 1 additional elements.
+First extra element 0:
+('주식회사 여울상사의 대금은 156,000원이다. 주식회사 여울상사는 2291-04-17까지 대금을 납부한다.', 1)
+
+- []
++ [('주식회사 여울상사의 대금은 156,000원이다. 주식회사 여울상사는 2291-04-17까지 대금을 납부한다.', 1)]
+
+======================================================================
+FAIL: test_predeclared_development_joint_answers (tests.test_money_deadline.MoneyDeadlineTests.test_predeclared_development_joint_answers) (case='대금_document_date')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\Student\Documents\Codex\2026-11-24\github-main-handoff-md-sqlite-https\work\contract-manager\tests\test_money_deadline.py", line 18, in test_predeclared_development_joint_answers
+    self.assertEqual([(offer["quote"], offer["id"]) for offer in offers],
+AssertionError: Lists differ: [] != [('주식회사 여울상사는 2291-01-07에 작성한 문서를 대조했고 주식회[57 chars], 1)]
+
+Second list contains 1 additional elements.
+First extra element 0:
+('주식회사 여울상사는 2291-01-07에 작성한 문서를 대조했고 주식회사 여울상사의 대금은 156,000원이며 주식회사 여울상사는 2291-04-17까지 대금을 납부한다.', 1)
+
+- []
++ [('주식회사 여울상사는 2291-01-07에 작성한 문서를 대조했고 주식회사 여울상사의 대금은 156,000원이며 주식회사 여울상사는 '
++   '2291-04-17까지 대금을 납부한다.',
++   1)]
+
+======================================================================
+FAIL: test_predeclared_development_joint_answers (tests.test_money_deadline.MoneyDeadlineTests.test_predeclared_development_joint_answers) (case='대금_other_party')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\Student\Documents\Codex\2026-11-24\github-main-handoff-md-sqlite-https\work\contract-manager\tests\test_money_deadline.py", line 18, in test_predeclared_development_joint_answers
+    self.assertEqual([(offer["quote"], offer["id"]) for offer in offers],
+AssertionError: Lists differ: [] != [('주식회사 여울상사의 대금은 156,000원이며 주식회사 여울상사는 2291-04-17까지 대금을 납부한다.', 1)]
+
+Second list contains 1 additional elements.
+First extra element 0:
+('주식회사 여울상사의 대금은 156,000원이며 주식회사 여울상사는 2291-04-17까지 대금을 납부한다.', 1)
+
+- []
++ [('주식회사 여울상사의 대금은 156,000원이며 주식회사 여울상사는 2291-04-17까지 대금을 납부한다.', 1)]
+
+======================================================================
+FAIL: test_predeclared_development_joint_answers (tests.test_money_deadline.MoneyDeadlineTests.test_predeclared_development_joint_answers) (case='대금_retrieval_omission')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\Student\Documents\Codex\2026-11-24\github-main-handoff-md-sqlite-https\work\contract-manager\tests\test_money_deadline.py", line 18, in test_predeclared_development_joint_answers
+    self.assertEqual([(offer["quote"], offer["id"]) for offer in offers],
+AssertionError: Lists differ: [] != [('주식회사 여울상사의 대금은 156,000원이며 주식회사 여울상사는 2291-04-17까지 대금을 납부한다.', 9)]
+
+Second list contains 1 additional elements.
+First extra element 0:
+('주식회사 여울상사의 대금은 156,000원이며 주식회사 여울상사는 2291-04-17까지 대금을 납부한다.', 9)
+
+- []
++ [('주식회사 여울상사의 대금은 156,000원이며 주식회사 여울상사는 2291-04-17까지 대금을 납부한다.', 9)]
+
+======================================================================
+FAIL: test_predeclared_development_joint_answers (tests.test_money_deadline.MoneyDeadlineTests.test_predeclared_development_joint_answers) (case='대금_signed_money')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\Student\Documents\Codex\2026-11-24\github-main-handoff-md-sqlite-https\work\contract-manager\tests\test_money_deadline.py", line 18, in test_predeclared_development_joint_answers
+    self.assertEqual([(offer["quote"], offer["id"]) for offer in offers],
+AssertionError: Lists differ: [] != [('주식회사 여울상사의 대금은 −156,000원이며 주식회사 여울상사는 2291-04-17까지 대금을 납부한다.', 1)]
+
+Second list contains 1 additional elements.
+First extra element 0:
+('주식회사 여울상사의 대금은 −156,000원이며 주식회사 여울상사는 2291-04-17까지 대금을 납부한다.', 1)
+
+- []
++ [('주식회사 여울상사의 대금은 −156,000원이며 주식회사 여울상사는 2291-04-17까지 대금을 납부한다.', 1)]
+
+======================================================================
+FAIL: test_predeclared_development_joint_answers (tests.test_money_deadline.MoneyDeadlineTests.test_predeclared_development_joint_answers) (case='대금_quoted_field')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\Student\Documents\Codex\2026-11-24\github-main-handoff-md-sqlite-https\work\contract-manager\tests\test_money_deadline.py", line 18, in test_predeclared_development_joint_answers
+    self.assertEqual([(offer["quote"], offer["id"]) for offer in offers],
+AssertionError: Lists differ: [] != [('주식회사 여울상사의 대금은 156,000원이며 주식회사 여울상사는 2291-04-17까지 대금을 납부한다.', 1)]
+
+Second list contains 1 additional elements.
+First extra element 0:
+('주식회사 여울상사의 대금은 156,000원이며 주식회사 여울상사는 2291-04-17까지 대금을 납부한다.', 1)
+
+- []
++ [('주식회사 여울상사의 대금은 156,000원이며 주식회사 여울상사는 2291-04-17까지 대금을 납부한다.', 1)]
+
+======================================================================
+FAIL: test_predeclared_development_joint_answers (tests.test_money_deadline.MoneyDeadlineTests.test_predeclared_development_joint_answers) (case='대금_condition')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\Student\Documents\Codex\2026-11-24\github-main-handoff-md-sqlite-https\work\contract-manager\tests\test_money_deadline.py", line 20, in test_predeclared_development_joint_answers
+    self.assertTrue(set(row["required_review_ids"]).issubset({ref["id"] for ref in refs}))
+AssertionError: False is not true
+
+----------------------------------------------------------------------
+Ran 46 tests in 0.110s
+
+FAILED (failures=18)

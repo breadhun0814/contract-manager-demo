@@ -1,0 +1,40 @@
+{
+  "synthetic": true,
+  "source_archive_commit": "10af05531ce7d781bcf34922afbd0113f37efcec",
+  "source_archive_sha256": "6061196d707284a886899e3b75f87ccaad89d93052af6794af2fb8443f5a832c",
+  "source_git_metadata_present": false,
+  "windows_powershell": "5.1",
+  "fresh_venv": true,
+  "frontend_rebuilt": true,
+  "system_npm_available": false,
+  "npm_task_local_wrapper": true,
+  "passed": true,
+  "documented_demo_launcher": true,
+  "chrome_with_real_tesseract": true,
+  "originals_checked": 15,
+  "evidence_files_checked": 1,
+  "stopped_backup_restore": true,
+  "restored_snapshot_identical": true,
+  "servers_stopped": true,
+  "synthetic_contracts": 13,
+  "synthetic_agenda_rows": 10,
+  "source_non_build_files_match_archive": true,
+  "source_files_checked": 180,
+  "rebuilt_frontend_matches_after_lf_normalization": true,
+  "rebuilt_frontend_exact_bytes": false,
+  "frontend_lineending_differences": [
+    "dist/assets/index-CDxsenb5.css",
+    "dist/assets/index-D7PBntvu.js",
+    "dist/index.html"
+  ],
+  "real_model_cycles": 3,
+  "real_model_source_hashes_match_archive": true,
+  "real_model_backup_restore_and_resume": true,
+  "model_stores_removed": true,
+  "fresh_venv_sqlite_suite": {
+    "tests": 93,
+    "passed": 92,
+    "skipped": 1
+  },
+  "lf_frontend_chrome_real_models_and_ocr": true
+}

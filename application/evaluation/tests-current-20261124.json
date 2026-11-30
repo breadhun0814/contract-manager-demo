@@ -1,0 +1,31 @@
+{
+  "synthetic": true,
+  "source_archive_commit": "6e7fa6bc24a6256e7ff3a491555a9faaef37313e",
+  "sqlite": {
+    "tests": 113,
+    "passed": 111,
+    "skipped": 2,
+    "real_ocr": true,
+    "environment": "locked core virtualenv first installed from archive 2898789; reused for this source snapshot"
+  },
+  "postgresql": {
+    "tests": 113,
+    "passed": 113,
+    "skipped": 0,
+    "server": "postgres (PostgreSQL) 17.12",
+    "real_ocr": true,
+    "server_stopped": true
+  },
+  "test_files_sha256": {
+    "tests/test_clause_links.py": "9863f1fe5a0ceaf835bf9c9aff8d797517de51f9e7e96cb625c1df7232a803e5",
+    "tests/test_doctor.py": "849654d1d78288b3767660473139baf452f26d97029fd2d4ff3f4c68c71214dc",
+    "tests/test_evidence.py": "6113b0f28531733f66ea1324a601255bd4fc393811007b95299f9186e5109247",
+    "tests/test_ocr_reviews.py": "557e8511f70ff1ff56649b51194582eec5479082f3c833c3ea3a24ab5f84e465",
+    "tests/test_sqlite_snapshot.py": "935155aa9c0165d1915f0fe83a09bdf9d1a9fef8f1aed77cc05fe1170ad3a7a9",
+    "tests/test_workflow.py": "802d0bf9accab84a9ddbca31ab4c160cb9d0e0a9348b80f9d163f7b75e3f1e75"
+  },
+  "unit_model_fixtures": "simulated; actual local model integration and soak are recorded separately",
+  "frontend_rebuilt_exact_files": 3,
+  "passed": true,
+  "runtime_and_all_unit_sources_match_postgresql_run_after_lf_normalization": true
+}

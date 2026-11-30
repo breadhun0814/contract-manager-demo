@@ -1,0 +1,1346 @@
+{
+  "synthetic": true,
+  "n": 16,
+  "model": "../../work/qwen",
+  "adapter": "../../work/qwen-ko-adapter",
+  "embedding": "../../work/e5",
+  "device": "cuda",
+  "torch": "2.9.1+cu128",
+  "corpus_sha256": "f276018e770a5e3ffd5db22abdde222432157aa46e15b639408603ffd6431108",
+  "retrieval": {
+    "keyword": {
+      "queries": 10,
+      "recall_at_4": 1.0,
+      "mrr_at_4": 1.0,
+      "median_retrieval_seconds": 0.0
+    },
+    "e5_hybrid": {
+      "queries": 10,
+      "recall_at_4": 1.0,
+      "mrr_at_4": 1.0,
+      "median_retrieval_seconds": 0.063
+    }
+  },
+  "results": {
+    "base_json_no_context": {
+      "n": 16,
+      "answer_accuracy": 0,
+      "positive_accuracy": 0,
+      "no_answer_accuracy": 0,
+      "invalid_results": 16,
+      "positive_gold_in_choices": 0,
+      "median_generation_seconds": 0.8594999999999999,
+      "cases": [
+        {
+          "case": "refund",
+          "question": "환불 명세서의 마감 기한은?",
+          "expected_quote": "2043-11-14까지",
+          "expected_ids": [
+            1
+          ],
+          "found": [],
+          "quote": null,
+          "valid": false,
+          "correct": false,
+          "retrieved": [],
+          "gold_in_choices": false,
+          "retrieval_seconds": 0,
+          "generation_seconds": 1.9842
+        },
+        {
+          "case": "monthly-invoices",
+          "question": "청구서 목록을 확인하는 월간 시점은?",
+          "expected_quote": "매월 18일까지",
+          "expected_ids": [
+            2
+          ],
+          "found": [],
+          "quote": null,
+          "valid": false,
+          "correct": false,
+          "retrieved": [],
+          "gold_in_choices": false,
+          "retrieval_seconds": 0,
+          "generation_seconds": 0.869
+        },
+        {
+          "case": "appeal",
+          "question": "이의 신청서의 회신 기한은 언제인가?",
+          "expected_quote": "4영업일 이내",
+          "expected_ids": [
+            3
+          ],
+          "found": [],
+          "quote": null,
+          "valid": false,
+          "correct": false,
+          "retrieved": [],
+          "gold_in_choices": false,
+          "retrieval_seconds": 0,
+          "generation_seconds": 0.8815
+        },
+        {
+          "case": "sterilization",
+          "question": "도구 소독 작업의 마감 기한은?",
+          "expected_quote": "다음 영업일까지",
+          "expected_ids": [
+            4
+          ],
+          "found": [],
+          "quote": null,
+          "valid": false,
+          "correct": false,
+          "retrieved": [],
+          "gold_in_choices": false,
+          "retrieval_seconds": 0,
+          "generation_seconds": 0.7624
+        },
+        {
+          "case": "ticket",
+          "question": "생성된 전자티켓의 교체 기한은 언제인가?",
+          "expected_quote": "2044-05-23까지",
+          "expected_ids": [
+            5
+          ],
+          "found": [],
+          "quote": null,
+          "valid": false,
+          "correct": false,
+          "retrieved": [],
+          "gold_in_choices": false,
+          "retrieval_seconds": 0,
+          "generation_seconds": 0.9429
+        },
+        {
+          "case": "dual-dates",
+          "question": "연구 장비 검정 결과의 수신 확인 마감은?",
+          "expected_quote": "2045-07-09까지",
+          "expected_ids": [
+            7
+          ],
+          "found": [],
+          "quote": null,
+          "valid": false,
+          "correct": false,
+          "retrieved": [],
+          "gold_in_choices": false,
+          "retrieval_seconds": 0,
+          "generation_seconds": 0.85
+        },
+        {
+          "case": "cutoff",
+          "question": "보상 지급대장 제출 기한은 언제인가?",
+          "expected_quote": "2041년 4월 14일까지",
+          "expected_ids": [
+            7
+          ],
+          "found": [],
+          "quote": null,
+          "valid": false,
+          "correct": false,
+          "retrieved": [],
+          "gold_in_choices": false,
+          "retrieval_seconds": 0,
+          "generation_seconds": 0.8778
+        },
+        {
+          "case": "support",
+          "question": "교환품 회수 기록은 언제 첨부해야 하나?",
+          "expected_quote": "6일 이내에",
+          "expected_ids": [
+            1
+          ],
+          "found": [],
+          "quote": null,
+          "valid": false,
+          "correct": false,
+          "retrieved": [],
+          "gold_in_choices": false,
+          "retrieval_seconds": 0,
+          "generation_seconds": 0.8992
+        },
+        {
+          "case": "urgent",
+          "question": "침수 경보를 받은 뒤 관측 결과 전송 기한은?",
+          "expected_quote": "즉시",
+          "expected_ids": [
+            2
+          ],
+          "found": [],
+          "quote": null,
+          "valid": false,
+          "correct": false,
+          "retrieved": [],
+          "gold_in_choices": false,
+          "retrieval_seconds": 0,
+          "generation_seconds": 1.0231
+        },
+        {
+          "case": "quarterly",
+          "question": "유지관리비의 분기 마감일은 언제인가?",
+          "expected_quote": "매 분기 마지막 영업일까지",
+          "expected_ids": [
+            3
+          ],
+          "found": [],
+          "quote": null,
+          "valid": false,
+          "correct": false,
+          "retrieved": [],
+          "gold_in_choices": false,
+          "retrieval_seconds": 0,
+          "generation_seconds": 0.7146
+        },
+        {
+          "case": "guide-not-a-deadline",
+          "question": "자재 확인을 반드시 끝내야 하는 마감 기한은?",
+          "expected_quote": "",
+          "expected_ids": [],
+          "found": [],
+          "quote": null,
+          "valid": false,
+          "correct": false,
+          "retrieved": [],
+          "gold_in_choices": null,
+          "retrieval_seconds": 0,
+          "generation_seconds": 0.7727
+        },
+        {
+          "case": "no-record",
+          "question": "실제 보험 확인서 제출 기한이 명시됐나요?",
+          "expected_quote": "",
+          "expected_ids": [],
+          "found": [],
+          "quote": null,
+          "valid": false,
+          "correct": false,
+          "retrieved": [],
+          "gold_in_choices": null,
+          "retrieval_seconds": 0,
+          "generation_seconds": 0.7887
+        },
+        {
+          "case": "third-party-date",
+          "question": "회계 승인 요청의 마감 기한은?",
+          "expected_quote": "",
+          "expected_ids": [],
+          "found": [],
+          "quote": null,
+          "valid": false,
+          "correct": false,
+          "retrieved": [],
+          "gold_in_choices": null,
+          "retrieval_seconds": 0,
+          "generation_seconds": 0.8419
+        },
+        {
+          "case": "conflicting",
+          "question": "회계 검증서의 단일 확정 마감일은?",
+          "expected_quote": "",
+          "expected_ids": [],
+          "found": [],
+          "quote": null,
+          "valid": false,
+          "correct": false,
+          "retrieved": [],
+          "gold_in_choices": null,
+          "retrieval_seconds": 0,
+          "generation_seconds": 0.8903
+        },
+        {
+          "case": "suggestion",
+          "question": "손질 보고서 등록 마감일을 찾아줘.",
+          "expected_quote": "",
+          "expected_ids": [],
+          "found": [],
+          "quote": null,
+          "valid": false,
+          "correct": false,
+          "retrieved": [],
+          "gold_in_choices": null,
+          "retrieval_seconds": 0,
+          "generation_seconds": 0.7724
+        },
+        {
+          "case": "missing-task",
+          "question": "증빙 사본 원본대조 마감일은?",
+          "expected_quote": "",
+          "expected_ids": [],
+          "found": [],
+          "quote": null,
+          "valid": false,
+          "correct": false,
+          "retrieved": [],
+          "gold_in_choices": null,
+          "retrieval_seconds": 0,
+          "generation_seconds": 0.7583
+        }
+      ]
+    },
+    "base_rag_json": {
+      "n": 16,
+      "answer_accuracy": 0,
+      "positive_accuracy": 0,
+      "no_answer_accuracy": 0,
+      "invalid_results": 16,
+      "positive_gold_in_choices": 1,
+      "median_generation_seconds": 0.9283,
+      "cases": [
+        {
+          "case": "refund",
+          "question": "환불 명세서의 마감 기한은?",
+          "expected_quote": "2043-11-14까지",
+          "expected_ids": [
+            1
+          ],
+          "found": [],
+          "quote": null,
+          "valid": false,
+          "correct": false,
+          "retrieved": [
+            1,
+            2,
+            5,
+            4
+          ],
+          "gold_in_choices": true,
+          "retrieval_seconds": 5.7049,
+          "generation_seconds": 0.8006
+        },
+        {
+          "case": "monthly-invoices",
+          "question": "청구서 목록을 확인하는 월간 시점은?",
+          "expected_quote": "매월 18일까지",
+          "expected_ids": [
+            2
+          ],
+          "found": [],
+          "quote": null,
+          "valid": false,
+          "correct": false,
+          "retrieved": [
+            2,
+            6,
+            5,
+            4
+          ],
+          "gold_in_choices": true,
+          "retrieval_seconds": 0.0585,
+          "generation_seconds": 1.0785
+        },
+        {
+          "case": "appeal",
+          "question": "이의 신청서의 회신 기한은 언제인가?",
+          "expected_quote": "4영업일 이내",
+          "expected_ids": [
+            3
+          ],
+          "found": [],
+          "quote": null,
+          "valid": false,
+          "correct": false,
+          "retrieved": [
+            3,
+            5,
+            4,
+            6
+          ],
+          "gold_in_choices": true,
+          "retrieval_seconds": 0.062,
+          "generation_seconds": 1.448
+        },
+        {
+          "case": "sterilization",
+          "question": "도구 소독 작업의 마감 기한은?",
+          "expected_quote": "다음 영업일까지",
+          "expected_ids": [
+            4
+          ],
+          "found": [],
+          "quote": null,
+          "valid": false,
+          "correct": false,
+          "retrieved": [
+            4,
+            5,
+            1,
+            2
+          ],
+          "gold_in_choices": true,
+          "retrieval_seconds": 0.0666,
+          "generation_seconds": 0.7786
+        },
+        {
+          "case": "ticket",
+          "question": "생성된 전자티켓의 교체 기한은 언제인가?",
+          "expected_quote": "2044-05-23까지",
+          "expected_ids": [
+            5
+          ],
+          "found": [],
+          "quote": null,
+          "valid": false,
+          "correct": false,
+          "retrieved": [
+            5,
+            4,
+            2,
+            6
+          ],
+          "gold_in_choices": true,
+          "retrieval_seconds": 0.0597,
+          "generation_seconds": 0.9747
+        },
+        {
+          "case": "dual-dates",
+          "question": "연구 장비 검정 결과의 수신 확인 마감은?",
+          "expected_quote": "2045-07-09까지",
+          "expected_ids": [
+            7
+          ],
+          "found": [],
+          "quote": null,
+          "valid": false,
+          "correct": false,
+          "retrieved": [
+            7,
+            6,
+            1,
+            4
+          ],
+          "gold_in_choices": true,
+          "retrieval_seconds": 0.0665,
+          "generation_seconds": 1.144
+        },
+        {
+          "case": "cutoff",
+          "question": "보상 지급대장 제출 기한은 언제인가?",
+          "expected_quote": "2041년 4월 14일까지",
+          "expected_ids": [
+            7
+          ],
+          "found": [],
+          "quote": null,
+          "valid": false,
+          "correct": false,
+          "retrieved": [
+            7,
+            4,
+            1,
+            5
+          ],
+          "gold_in_choices": true,
+          "retrieval_seconds": 0.0621,
+          "generation_seconds": 1.4607
+        },
+        {
+          "case": "support",
+          "question": "교환품 회수 기록은 언제 첨부해야 하나?",
+          "expected_quote": "6일 이내에",
+          "expected_ids": [
+            1
+          ],
+          "found": [],
+          "quote": null,
+          "valid": false,
+          "correct": false,
+          "retrieved": [
+            1,
+            2,
+            3,
+            5
+          ],
+          "gold_in_choices": true,
+          "retrieval_seconds": 0.0586,
+          "generation_seconds": 1.3192
+        },
+        {
+          "case": "urgent",
+          "question": "침수 경보를 받은 뒤 관측 결과 전송 기한은?",
+          "expected_quote": "즉시",
+          "expected_ids": [
+            2
+          ],
+          "found": [],
+          "quote": null,
+          "valid": false,
+          "correct": false,
+          "retrieved": [
+            2,
+            1,
+            6,
+            7
+          ],
+          "gold_in_choices": true,
+          "retrieval_seconds": 0.0597,
+          "generation_seconds": 0.9773
+        },
+        {
+          "case": "quarterly",
+          "question": "유지관리비의 분기 마감일은 언제인가?",
+          "expected_quote": "매 분기 마지막 영업일까지",
+          "expected_ids": [
+            3
+          ],
+          "found": [],
+          "quote": null,
+          "valid": false,
+          "correct": false,
+          "retrieved": [
+            3,
+            6,
+            5,
+            4
+          ],
+          "gold_in_choices": true,
+          "retrieval_seconds": 0.0642,
+          "generation_seconds": 0.8819
+        },
+        {
+          "case": "guide-not-a-deadline",
+          "question": "자재 확인을 반드시 끝내야 하는 마감 기한은?",
+          "expected_quote": "",
+          "expected_ids": [],
+          "found": [],
+          "quote": null,
+          "valid": false,
+          "correct": false,
+          "retrieved": [
+            4,
+            5,
+            1,
+            2
+          ],
+          "gold_in_choices": null,
+          "retrieval_seconds": 0.0602,
+          "generation_seconds": 0.5286
+        },
+        {
+          "case": "no-record",
+          "question": "실제 보험 확인서 제출 기한이 명시됐나요?",
+          "expected_quote": "",
+          "expected_ids": [],
+          "found": [],
+          "quote": null,
+          "valid": false,
+          "correct": false,
+          "retrieved": [
+            5,
+            1,
+            6,
+            2
+          ],
+          "gold_in_choices": null,
+          "retrieval_seconds": 0.0617,
+          "generation_seconds": 0.4686
+        },
+        {
+          "case": "third-party-date",
+          "question": "회계 승인 요청의 마감 기한은?",
+          "expected_quote": "",
+          "expected_ids": [],
+          "found": [],
+          "quote": null,
+          "valid": false,
+          "correct": false,
+          "retrieved": [
+            7,
+            6,
+            1,
+            5
+          ],
+          "gold_in_choices": null,
+          "retrieval_seconds": 0.0658,
+          "generation_seconds": 3.0709
+        },
+        {
+          "case": "conflicting",
+          "question": "회계 검증서의 단일 확정 마감일은?",
+          "expected_quote": "",
+          "expected_ids": [],
+          "found": [],
+          "quote": null,
+          "valid": false,
+          "correct": false,
+          "retrieved": [
+            7,
+            8,
+            5,
+            1
+          ],
+          "gold_in_choices": null,
+          "retrieval_seconds": 0.0747,
+          "generation_seconds": 0.5363
+        },
+        {
+          "case": "suggestion",
+          "question": "손질 보고서 등록 마감일을 찾아줘.",
+          "expected_quote": "",
+          "expected_ids": [],
+          "found": [],
+          "quote": null,
+          "valid": false,
+          "correct": false,
+          "retrieved": [
+            1,
+            2,
+            5,
+            6
+          ],
+          "gold_in_choices": null,
+          "retrieval_seconds": 0.0653,
+          "generation_seconds": 0.5315
+        },
+        {
+          "case": "missing-task",
+          "question": "증빙 사본 원본대조 마감일은?",
+          "expected_quote": "",
+          "expected_ids": [],
+          "found": [],
+          "quote": null,
+          "valid": false,
+          "correct": false,
+          "retrieved": [
+            2,
+            1,
+            5,
+            3
+          ],
+          "gold_in_choices": null,
+          "retrieval_seconds": 0.0812,
+          "generation_seconds": 0.813
+        }
+      ]
+    },
+    "base_rag_choice": {
+      "n": 16,
+      "answer_accuracy": 0.6875,
+      "positive_accuracy": 1,
+      "no_answer_accuracy": 0.16666666666666666,
+      "invalid_results": 0,
+      "positive_gold_in_choices": 1,
+      "median_generation_seconds": 0.0402,
+      "cases": [
+        {
+          "case": "refund",
+          "question": "환불 명세서의 마감 기한은?",
+          "expected_quote": "2043-11-14까지",
+          "expected_ids": [
+            1
+          ],
+          "found": [
+            1
+          ],
+          "quote": "2043-11-14까지",
+          "valid": true,
+          "correct": true,
+          "retrieved": [
+            1,
+            2,
+            5,
+            4
+          ],
+          "gold_in_choices": true,
+          "retrieval_seconds": 5.7049,
+          "generation_seconds": 0.0561
+        },
+        {
+          "case": "monthly-invoices",
+          "question": "청구서 목록을 확인하는 월간 시점은?",
+          "expected_quote": "매월 18일까지",
+          "expected_ids": [
+            2
+          ],
+          "found": [
+            2
+          ],
+          "quote": "매월 18일까지",
+          "valid": true,
+          "correct": true,
+          "retrieved": [
+            2,
+            6,
+            5,
+            4
+          ],
+          "gold_in_choices": true,
+          "retrieval_seconds": 0.0585,
+          "generation_seconds": 0.0401
+        },
+        {
+          "case": "appeal",
+          "question": "이의 신청서의 회신 기한은 언제인가?",
+          "expected_quote": "4영업일 이내",
+          "expected_ids": [
+            3
+          ],
+          "found": [
+            3
+          ],
+          "quote": "4영업일 이내",
+          "valid": true,
+          "correct": true,
+          "retrieved": [
+            3,
+            5,
+            4,
+            6
+          ],
+          "gold_in_choices": true,
+          "retrieval_seconds": 0.062,
+          "generation_seconds": 0.0407
+        },
+        {
+          "case": "sterilization",
+          "question": "도구 소독 작업의 마감 기한은?",
+          "expected_quote": "다음 영업일까지",
+          "expected_ids": [
+            4
+          ],
+          "found": [
+            4
+          ],
+          "quote": "다음 영업일까지",
+          "valid": true,
+          "correct": true,
+          "retrieved": [
+            4,
+            5,
+            1,
+            2
+          ],
+          "gold_in_choices": true,
+          "retrieval_seconds": 0.0666,
+          "generation_seconds": 0.0441
+        },
+        {
+          "case": "ticket",
+          "question": "생성된 전자티켓의 교체 기한은 언제인가?",
+          "expected_quote": "2044-05-23까지",
+          "expected_ids": [
+            5
+          ],
+          "found": [
+            5
+          ],
+          "quote": "2044-05-23까지",
+          "valid": true,
+          "correct": true,
+          "retrieved": [
+            5,
+            4,
+            2,
+            6
+          ],
+          "gold_in_choices": true,
+          "retrieval_seconds": 0.0597,
+          "generation_seconds": 0.0462
+        },
+        {
+          "case": "dual-dates",
+          "question": "연구 장비 검정 결과의 수신 확인 마감은?",
+          "expected_quote": "2045-07-09까지",
+          "expected_ids": [
+            7
+          ],
+          "found": [
+            7
+          ],
+          "quote": "2045-07-09까지",
+          "valid": true,
+          "correct": true,
+          "retrieved": [
+            7,
+            6,
+            1,
+            4
+          ],
+          "gold_in_choices": true,
+          "retrieval_seconds": 0.0665,
+          "generation_seconds": 0.0438
+        },
+        {
+          "case": "cutoff",
+          "question": "보상 지급대장 제출 기한은 언제인가?",
+          "expected_quote": "2041년 4월 14일까지",
+          "expected_ids": [
+            7
+          ],
+          "found": [
+            7
+          ],
+          "quote": "2041년 4월 14일까지",
+          "valid": true,
+          "correct": true,
+          "retrieved": [
+            7,
+            4,
+            1,
+            5
+          ],
+          "gold_in_choices": true,
+          "retrieval_seconds": 0.0621,
+          "generation_seconds": 0.0423
+        },
+        {
+          "case": "support",
+          "question": "교환품 회수 기록은 언제 첨부해야 하나?",
+          "expected_quote": "6일 이내에",
+          "expected_ids": [
+            1
+          ],
+          "found": [
+            1
+          ],
+          "quote": "6일 이내에",
+          "valid": true,
+          "correct": true,
+          "retrieved": [
+            1,
+            2,
+            3,
+            5
+          ],
+          "gold_in_choices": true,
+          "retrieval_seconds": 0.0586,
+          "generation_seconds": 0.0405
+        },
+        {
+          "case": "urgent",
+          "question": "침수 경보를 받은 뒤 관측 결과 전송 기한은?",
+          "expected_quote": "즉시",
+          "expected_ids": [
+            2
+          ],
+          "found": [
+            2
+          ],
+          "quote": "즉시",
+          "valid": true,
+          "correct": true,
+          "retrieved": [
+            2,
+            1,
+            6,
+            7
+          ],
+          "gold_in_choices": true,
+          "retrieval_seconds": 0.0597,
+          "generation_seconds": 0.0398
+        },
+        {
+          "case": "quarterly",
+          "question": "유지관리비의 분기 마감일은 언제인가?",
+          "expected_quote": "매 분기 마지막 영업일까지",
+          "expected_ids": [
+            3
+          ],
+          "found": [
+            3
+          ],
+          "quote": "매 분기 마지막 영업일까지",
+          "valid": true,
+          "correct": true,
+          "retrieved": [
+            3,
+            6,
+            5,
+            4
+          ],
+          "gold_in_choices": true,
+          "retrieval_seconds": 0.0642,
+          "generation_seconds": 0.0386
+        },
+        {
+          "case": "guide-not-a-deadline",
+          "question": "자재 확인을 반드시 끝내야 하는 마감 기한은?",
+          "expected_quote": "",
+          "expected_ids": [],
+          "found": [
+            4
+          ],
+          "quote": "2046-09-10까지",
+          "valid": true,
+          "correct": false,
+          "retrieved": [
+            4,
+            5,
+            1,
+            2
+          ],
+          "gold_in_choices": null,
+          "retrieval_seconds": 0.0602,
+          "generation_seconds": 0.0403
+        },
+        {
+          "case": "no-record",
+          "question": "실제 보험 확인서 제출 기한이 명시됐나요?",
+          "expected_quote": "",
+          "expected_ids": [],
+          "found": [],
+          "quote": "",
+          "valid": true,
+          "correct": true,
+          "retrieved": [
+            5,
+            1,
+            6,
+            2
+          ],
+          "gold_in_choices": null,
+          "retrieval_seconds": 0.0617,
+          "generation_seconds": 0.0
+        },
+        {
+          "case": "third-party-date",
+          "question": "회계 승인 요청의 마감 기한은?",
+          "expected_quote": "",
+          "expected_ids": [],
+          "found": [
+            6
+          ],
+          "quote": "2047-03-02까지",
+          "valid": true,
+          "correct": false,
+          "retrieved": [
+            7,
+            6,
+            1,
+            5
+          ],
+          "gold_in_choices": null,
+          "retrieval_seconds": 0.0658,
+          "generation_seconds": 0.0399
+        },
+        {
+          "case": "conflicting",
+          "question": "회계 검증서의 단일 확정 마감일은?",
+          "expected_quote": "",
+          "expected_ids": [],
+          "found": [
+            7
+          ],
+          "quote": "2044-08-12까지",
+          "valid": true,
+          "correct": false,
+          "retrieved": [
+            7,
+            8,
+            5,
+            1
+          ],
+          "gold_in_choices": null,
+          "retrieval_seconds": 0.0747,
+          "generation_seconds": 0.039
+        },
+        {
+          "case": "suggestion",
+          "question": "손질 보고서 등록 마감일을 찾아줘.",
+          "expected_quote": "",
+          "expected_ids": [],
+          "found": [
+            1
+          ],
+          "quote": "2048-01-03",
+          "valid": true,
+          "correct": false,
+          "retrieved": [
+            1,
+            2,
+            5,
+            6
+          ],
+          "gold_in_choices": null,
+          "retrieval_seconds": 0.0653,
+          "generation_seconds": 0.0394
+        },
+        {
+          "case": "missing-task",
+          "question": "증빙 사본 원본대조 마감일은?",
+          "expected_quote": "",
+          "expected_ids": [],
+          "found": [
+            2
+          ],
+          "quote": "2049-07-01까지",
+          "valid": true,
+          "correct": false,
+          "retrieved": [
+            2,
+            1,
+            5,
+            3
+          ],
+          "gold_in_choices": null,
+          "retrieval_seconds": 0.0812,
+          "generation_seconds": 0.0391
+        }
+      ]
+    },
+    "lora_rag_choice": {
+      "n": 16,
+      "answer_accuracy": 0.6875,
+      "positive_accuracy": 1,
+      "no_answer_accuracy": 0.16666666666666666,
+      "invalid_results": 0,
+      "positive_gold_in_choices": 1,
+      "median_generation_seconds": 0.0503,
+      "cases": [
+        {
+          "case": "refund",
+          "question": "환불 명세서의 마감 기한은?",
+          "expected_quote": "2043-11-14까지",
+          "expected_ids": [
+            1
+          ],
+          "found": [
+            1
+          ],
+          "quote": "2043-11-14까지",
+          "valid": true,
+          "correct": true,
+          "retrieved": [
+            1,
+            2,
+            5,
+            4
+          ],
+          "gold_in_choices": true,
+          "retrieval_seconds": 5.7049,
+          "generation_seconds": 1.0593
+        },
+        {
+          "case": "monthly-invoices",
+          "question": "청구서 목록을 확인하는 월간 시점은?",
+          "expected_quote": "매월 18일까지",
+          "expected_ids": [
+            2
+          ],
+          "found": [
+            2
+          ],
+          "quote": "매월 18일까지",
+          "valid": true,
+          "correct": true,
+          "retrieved": [
+            2,
+            6,
+            5,
+            4
+          ],
+          "gold_in_choices": true,
+          "retrieval_seconds": 0.0585,
+          "generation_seconds": 0.0516
+        },
+        {
+          "case": "appeal",
+          "question": "이의 신청서의 회신 기한은 언제인가?",
+          "expected_quote": "4영업일 이내",
+          "expected_ids": [
+            3
+          ],
+          "found": [
+            3
+          ],
+          "quote": "4영업일 이내",
+          "valid": true,
+          "correct": true,
+          "retrieved": [
+            3,
+            5,
+            4,
+            6
+          ],
+          "gold_in_choices": true,
+          "retrieval_seconds": 0.062,
+          "generation_seconds": 0.0496
+        },
+        {
+          "case": "sterilization",
+          "question": "도구 소독 작업의 마감 기한은?",
+          "expected_quote": "다음 영업일까지",
+          "expected_ids": [
+            4
+          ],
+          "found": [
+            4
+          ],
+          "quote": "다음 영업일까지",
+          "valid": true,
+          "correct": true,
+          "retrieved": [
+            4,
+            5,
+            1,
+            2
+          ],
+          "gold_in_choices": true,
+          "retrieval_seconds": 0.0666,
+          "generation_seconds": 0.051
+        },
+        {
+          "case": "ticket",
+          "question": "생성된 전자티켓의 교체 기한은 언제인가?",
+          "expected_quote": "2044-05-23까지",
+          "expected_ids": [
+            5
+          ],
+          "found": [
+            5
+          ],
+          "quote": "2044-05-23까지",
+          "valid": true,
+          "correct": true,
+          "retrieved": [
+            5,
+            4,
+            2,
+            6
+          ],
+          "gold_in_choices": true,
+          "retrieval_seconds": 0.0597,
+          "generation_seconds": 0.0497
+        },
+        {
+          "case": "dual-dates",
+          "question": "연구 장비 검정 결과의 수신 확인 마감은?",
+          "expected_quote": "2045-07-09까지",
+          "expected_ids": [
+            7
+          ],
+          "found": [
+            7
+          ],
+          "quote": "2045-07-09까지",
+          "valid": true,
+          "correct": true,
+          "retrieved": [
+            7,
+            6,
+            1,
+            4
+          ],
+          "gold_in_choices": true,
+          "retrieval_seconds": 0.0665,
+          "generation_seconds": 0.0526
+        },
+        {
+          "case": "cutoff",
+          "question": "보상 지급대장 제출 기한은 언제인가?",
+          "expected_quote": "2041년 4월 14일까지",
+          "expected_ids": [
+            7
+          ],
+          "found": [
+            7
+          ],
+          "quote": "2041년 4월 14일까지",
+          "valid": true,
+          "correct": true,
+          "retrieved": [
+            7,
+            4,
+            1,
+            5
+          ],
+          "gold_in_choices": true,
+          "retrieval_seconds": 0.0621,
+          "generation_seconds": 0.0498
+        },
+        {
+          "case": "support",
+          "question": "교환품 회수 기록은 언제 첨부해야 하나?",
+          "expected_quote": "6일 이내에",
+          "expected_ids": [
+            1
+          ],
+          "found": [
+            1
+          ],
+          "quote": "6일 이내에",
+          "valid": true,
+          "correct": true,
+          "retrieved": [
+            1,
+            2,
+            3,
+            5
+          ],
+          "gold_in_choices": true,
+          "retrieval_seconds": 0.0586,
+          "generation_seconds": 0.0497
+        },
+        {
+          "case": "urgent",
+          "question": "침수 경보를 받은 뒤 관측 결과 전송 기한은?",
+          "expected_quote": "즉시",
+          "expected_ids": [
+            2
+          ],
+          "found": [
+            2
+          ],
+          "quote": "즉시",
+          "valid": true,
+          "correct": true,
+          "retrieved": [
+            2,
+            1,
+            6,
+            7
+          ],
+          "gold_in_choices": true,
+          "retrieval_seconds": 0.0597,
+          "generation_seconds": 0.0494
+        },
+        {
+          "case": "quarterly",
+          "question": "유지관리비의 분기 마감일은 언제인가?",
+          "expected_quote": "매 분기 마지막 영업일까지",
+          "expected_ids": [
+            3
+          ],
+          "found": [
+            3
+          ],
+          "quote": "매 분기 마지막 영업일까지",
+          "valid": true,
+          "correct": true,
+          "retrieved": [
+            3,
+            6,
+            5,
+            4
+          ],
+          "gold_in_choices": true,
+          "retrieval_seconds": 0.0642,
+          "generation_seconds": 0.0493
+        },
+        {
+          "case": "guide-not-a-deadline",
+          "question": "자재 확인을 반드시 끝내야 하는 마감 기한은?",
+          "expected_quote": "",
+          "expected_ids": [],
+          "found": [
+            4
+          ],
+          "quote": "2046-09-10까지",
+          "valid": true,
+          "correct": false,
+          "retrieved": [
+            4,
+            5,
+            1,
+            2
+          ],
+          "gold_in_choices": null,
+          "retrieval_seconds": 0.0602,
+          "generation_seconds": 0.0508
+        },
+        {
+          "case": "no-record",
+          "question": "실제 보험 확인서 제출 기한이 명시됐나요?",
+          "expected_quote": "",
+          "expected_ids": [],
+          "found": [],
+          "quote": "",
+          "valid": true,
+          "correct": true,
+          "retrieved": [
+            5,
+            1,
+            6,
+            2
+          ],
+          "gold_in_choices": null,
+          "retrieval_seconds": 0.0617,
+          "generation_seconds": 0.0
+        },
+        {
+          "case": "third-party-date",
+          "question": "회계 승인 요청의 마감 기한은?",
+          "expected_quote": "",
+          "expected_ids": [],
+          "found": [
+            6
+          ],
+          "quote": "2047-03-02까지",
+          "valid": true,
+          "correct": false,
+          "retrieved": [
+            7,
+            6,
+            1,
+            5
+          ],
+          "gold_in_choices": null,
+          "retrieval_seconds": 0.0658,
+          "generation_seconds": 0.0511
+        },
+        {
+          "case": "conflicting",
+          "question": "회계 검증서의 단일 확정 마감일은?",
+          "expected_quote": "",
+          "expected_ids": [],
+          "found": [
+            7
+          ],
+          "quote": "2044-08-12까지",
+          "valid": true,
+          "correct": false,
+          "retrieved": [
+            7,
+            8,
+            5,
+            1
+          ],
+          "gold_in_choices": null,
+          "retrieval_seconds": 0.0747,
+          "generation_seconds": 0.0508
+        },
+        {
+          "case": "suggestion",
+          "question": "손질 보고서 등록 마감일을 찾아줘.",
+          "expected_quote": "",
+          "expected_ids": [],
+          "found": [
+            1
+          ],
+          "quote": "2048-01-03",
+          "valid": true,
+          "correct": false,
+          "retrieved": [
+            1,
+            2,
+            5,
+            6
+          ],
+          "gold_in_choices": null,
+          "retrieval_seconds": 0.0653,
+          "generation_seconds": 0.0531
+        },
+        {
+          "case": "missing-task",
+          "question": "증빙 사본 원본대조 마감일은?",
+          "expected_quote": "",
+          "expected_ids": [],
+          "found": [
+            2
+          ],
+          "quote": "2049-07-01까지",
+          "valid": true,
+          "correct": false,
+          "retrieved": [
+            2,
+            1,
+            5,
+            3
+          ],
+          "gold_in_choices": null,
+          "retrieval_seconds": 0.0812,
+          "generation_seconds": 0.0489
+        }
+      ]
+    }
+  }
+}

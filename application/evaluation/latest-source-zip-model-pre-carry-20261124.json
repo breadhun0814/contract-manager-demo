@@ -1,0 +1,67 @@
+{
+  "synthetic": true,
+  "real_local_models": true,
+  "synthetic_ocr_metadata": true,
+  "purpose": "Repeated lifecycle/resource stability, not extraction or enterprise-contract accuracy.",
+  "requested_cycles": 3,
+  "max_seconds": 180,
+  "threads": 4,
+  "torch": "2.9.1+cpu",
+  "device": "cpu",
+  "model": "C:\\Users\\Student\\Documents\\Codex\\2026-11-24\\github-main-handoff-md-sqlite-https\\work\\contract-manager\\runs\\models\\qwen",
+  "adapter": "evaluation\\adapter-qwen-ko-v3",
+  "embedding": "C:\\Users\\Student\\Documents\\Codex\\2026-11-24\\github-main-handoff-md-sqlite-https\\work\\contract-manager\\runs\\models\\e5",
+  "query_abstentions": 0,
+  "completed_cycles": 3,
+  "retained_contract_limit": 1,
+  "peak_live_contracts": 2,
+  "deleted_contracts": 3,
+  "source_commit": null,
+  "source_worktree_dirty": null,
+  "runtime_files_sha256": {
+    "api.py": "ed41e2b7a8c06b9cd61a3076e77ef19675e632629fa766177f2ac413e8f62b34",
+    "ai_routes.py": "379b65a8d8a1a981ce2bfb92efda6886b2e86f668dc9a1d85bcc423912bbbd79",
+    "modeling.py": "0aa6975db27e674c7a4ebec1d19363ce923accd000177bc62f48ce34930b26b2",
+    "documents.py": "5a3ce161d02bd06b69ab1f88d0be71bf1a135c92870517c61390b3306b468332",
+    "ocr.py": "227c006251d0cf450e338959b7a176e77d0b5570f11202d525278fd3e3ebb249",
+    "ocr_reviews.py": "a562aefb3d2f03e25b500b90f48568826e7424c928901237816d51d568e62e67",
+    "store.py": "34a4f046e21042b3512af8b9a9a98d2fe1843bcbd1172e98dd13c2bb54f73fd1",
+    "manage.py": "d258d9d9fa005889364b6776296c778663cc605e3fcd8507cef8ccfa71e4573e",
+    "clause_links.py": "97fad23fe97606c2c77ca78f8d50dcdff2c0d61722a918bf25817c53d8032835",
+    "deadlines.py": "f9eb67c2cd6d6c6c6ae3c3a9f05135a9b16beb05e71e4951dac1e9cfcccacb5d",
+    "calendar_export.py": "549314131b22ae566a47271baba47076e50725aef478d4e0a32d7cb48c7bfe1d",
+    "security.py": "dd9f857a0be279d1278de3888eee9639f0361c2aa79788afe69a2ac7b6c1263d",
+    "sqlite_snapshot.py": "59daae25afd067c4c418bc5b1488b578652395c5fea757ae2e85e007b2359169"
+  },
+  "harness_sha256": "f6b683058426075171c2f289e2944abbc638a4bd30e934c66db391e8b61638f3",
+  "resources_before_models": {
+    "rss_mib": 286.73,
+    "handles": 357
+  },
+  "records": [
+    {
+      "cycle": 1,
+      "live_contracts": 1,
+      "cycle_seconds": 14.797,
+      "rss_mib": 2665.2,
+      "handles": 429
+    },
+    {
+      "cycle": 3,
+      "rss_mib": 2665.36,
+      "handles": 430
+    }
+  ],
+  "passed": true,
+  "elapsed_seconds": 32.803,
+  "stop_reason": "cycle_limit",
+  "distinct_contract_ids": 3,
+  "remaining_contracts_collections_checkpoints": 0,
+  "temporary_stores_removed": true,
+  "resources_after_cleanup": {
+    "rss_mib": 2663.21,
+    "handles": 417
+  },
+  "sampled_peak_rss_mib": 2665.36,
+  "sampled_peak_handles": 430
+}

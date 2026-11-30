@@ -1,0 +1,10 @@
+{
+  "development_only": true,
+  "source": "구매자는 2355-02-19까지 보고서를 제출한다.",
+  "question": "구매자의 보고서 확인 기한을 알려주시겠어요?",
+  "expected_verified_answer": false,
+  "actual_verified_answer": true,
+  "actual_answer": "2355-02-19까지",
+  "candidate_app": "0eb190b1077dcae0b8e3efa8f83a2c4fad48574c",
+  "github_uploaded": false
+}

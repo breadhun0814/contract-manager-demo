@@ -1,8 +1,8 @@
-# Contract Manager · 계약 의무 관리
+# Contract Manager Demo · 계약 의무 관리
 
-계약 원문에서 의무와 기한을 확인하고, 조건·예외를 검토한 뒤 승인과 이행 기록으로 연결하는 프로젝트의 공개 포트폴리오입니다.
+계약 원문에서 의무와 기한을 확인하고, 조건·예외를 검토한 뒤 승인과 이행 기록으로 연결하는 프로젝트입니다. 공개 체험 사이트와 실제 애플리케이션 전체 소스를 함께 제공합니다.
 
-**[포트폴리오 바로 보기](https://breadhun0814.github.io/contract-manager-portfolio/)** · [애플리케이션 원본](https://github.com/breadhun0814/contract-manager)
+**[데모 사이트 열기](https://breadhun0814.github.io/contract-manager-demo/)** · [실제 앱 전체 소스](application/) · [설치·인수인계](HANDOFF.md) · [Codex 이어하기](CONTINUE_PROMPT.md)
 
 ## 브라우저에서 체험하기
 
@@ -15,7 +15,19 @@
 
 ## 프로젝트 구성
 
-실제 애플리케이션은 React·TypeScript·FastAPI·SQLAlchemy를 사용하고, 로컬 Qwen·E5·Qdrant·Tesseract를 연결하는 구조입니다. 이 저장소는 HTML·CSS·JavaScript로 만든 소개 사이트만 포함합니다. 원본 애플리케이션 설치·복원은 원본 저장소의 HANDOFF.md를 참고하세요.
+실제 애플리케이션은 React·TypeScript·FastAPI·SQLAlchemy를 사용하고, 로컬 Qwen·E5·Qdrant·Tesseract를 연결하는 구조입니다. 루트의 HTML·CSS·JavaScript는 공개 소개 화면이며, 실제 앱은 `application` 폴더에 있습니다. GitHub Pages에서 Python API나 실제 모델이 실행되지는 않습니다.
+
+원본 `breadhun0814/contract-manager`의 최신 main 커밋 `211448a0b85509875541b127cd0b2f5179ce51f0`에 있는 Git 추적 파일 **864개 전체**를 내용 변경 없이 포함했습니다. API, UI, 화면 빌드, 테스트, 합성 예제, 평가 기록, 학습 어댑터, 설치·인수인계 문서가 모두 들어 있습니다. [SOURCE_SNAPSHOT.json](SOURCE_SNAPSHOT.json)에 파일 목록과 원본 Git blob ID를 기록했습니다. Git 변경 이력과 실험 브랜치는 복사하지 않았습니다.
+
+### Windows Python 3.12로 실제 앱 실행
+
+```powershell
+git clone --branch main https://github.com/breadhun0814/contract-manager-demo.git
+cd contract-manager-demo/application
+powershell -NoProfile -ExecutionPolicy Bypass -File .\setup-demo.ps1
+```
+
+`http://127.0.0.1:8000`에서 **demo / Demo-Contract-2026!**로 로그인합니다. 실제 모델·OCR 연결과 별도 백업 복원은 [application/HANDOFF.md](application/HANDOFF.md)를 따릅니다. 이 폴더의 AGENTS.md와 README.md도 먼저 읽으세요. 원본 문서의 옛 저장소 주소·비공개 표현은 당시 기록이므로, 이 저장소에서는 위의 새 복제 주소와 `application` 경로를 사용합니다.
 
 ## 검증 결과의 범위
 
@@ -31,12 +43,16 @@
 
 2026-11-30 포트폴리오 작업에서는 주요 승인 분기, OCR 불일치·일치, 새 버전 일정 대체, 초기화, 설명 전환과 모바일 메뉴를 브라우저로 확인했습니다. [게시·수정 안내](HANDOFF.md)에서 이번 게시 결과를 확인할 수 있습니다.
 
+소스 통합 시에는 864개 원본 파일이 모두 일치함을 확인했습니다. 실제 앱 런타임은 수정하지 않았으며, 이번 통합에서 앱 재설치·전체 회귀·실제 모델·OCR 검사를 새로 실행한 것은 아닙니다.
+
 ## 파일과 자료
 
 - `index.html`, `style.css`, `app.js`: 공개 화면 및 브라우저 체험
 - `assets/mark.svg`: 포트폴리오 아이콘
 - `assets/ocr-evidence.png`: 원본 저장소의 `evaluation/screenshots/ocr-latest-correction-20261124.png`에서 가져온 **가상 계약의 합성 검증 화면**
 - `.nojekyll`: GitHub Pages의 정적 파일 게시 설정
+- `application/`: 원본 main의 실제 앱 파일 864개 전체
+- `SOURCE_SNAPSHOT.json`, `verify_source_snapshot.py`: 복사한 원본 파일 목록 및 Git 인덱스 일치 검사
 
 실제 계약, DB, 백업, API 키, 모델 파일을 포함하지 않습니다. 참고한 디자인은 [Classroom Live 포트폴리오](https://breadhun0814.github.io/classroom-live-java/)입니다.
 

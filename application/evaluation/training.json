@@ -1,0 +1,29 @@
+{
+  "model": "../../work/model",
+  "adapter": "../../work/adapter",
+  "seed": 23,
+  "device": "cpu",
+  "python": "3.12.14",
+  "torch": "2.9.1+cpu",
+  "steps": 12,
+  "train_rows": 8,
+  "validation_rows": 3,
+  "learning_rate": 0.0003,
+  "rank": 8,
+  "loss": [
+    1.766379,
+    1.591298,
+    0.363496,
+    0.440395,
+    0.412838,
+    0.445742,
+    0.437353,
+    0.491293,
+    1.162933,
+    1.020191,
+    0.324923,
+    0.376932
+  ],
+  "validation_loss": 0.520911,
+  "seconds": 21.706
+}

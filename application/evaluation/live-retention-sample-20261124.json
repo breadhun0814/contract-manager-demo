@@ -1,0 +1,47 @@
+{
+  "synthetic": true,
+  "purpose": "Independent read-only point-in-time SQLite sampling during live retention; not a peak or throughput measurement.",
+  "recorded_utc": "2026-11-24T05:35:24.992830+00:00",
+  "observations": [
+    {
+      "run": "carry-prelimit",
+      "last_reported_cycles": 700,
+      "retained_contract_limit": 50,
+      "row_counts": {
+        "contracts": 51,
+        "versions": 102,
+        "obligations": 101,
+        "jobs": 51,
+        "evidence_files": 50
+      },
+      "foreign_key_violations": 0
+    },
+    {
+      "run": "ocr-limit-preaudit",
+      "last_reported_cycles": 380,
+      "retained_contract_limit": 50,
+      "row_counts": {
+        "contracts": 51,
+        "versions": 102,
+        "obligations": 101,
+        "jobs": 51,
+        "evidence_files": 50
+      },
+      "foreign_key_violations": 0
+    },
+    {
+      "run": "latest-audit-retry",
+      "last_reported_cycles": 190,
+      "retained_contract_limit": 50,
+      "row_counts": {
+        "contracts": 51,
+        "versions": 102,
+        "obligations": 101,
+        "jobs": 51,
+        "evidence_files": 50
+      },
+      "foreign_key_violations": 0
+    }
+  ],
+  "passed": true
+}

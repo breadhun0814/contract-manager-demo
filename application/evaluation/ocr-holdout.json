@@ -1,0 +1,108 @@
+{
+  "synthetic": true,
+  "suite": "holdout",
+  "engine": "tesseract v5.5.3.20260724",
+  "languages": "kor+eng",
+  "cases": [
+    {
+      "case": "holdout-technical",
+      "font_size": 43,
+      "rotation": 0,
+      "gold": "가상 설비의 이행 기록\n기술 확인자는 2072-01-08까지 검사표를 등록한다.",
+      "recognized": "가상 설 비 의 이행 기록\n기술 확 인자는2072-01-08까지 검 사표를 등록한다.",
+      "cer": 0.0,
+      "number_sequence_exact": true,
+      "unresolved_pages": [],
+      "seconds": 0.989,
+      "block_count": 2
+    },
+    {
+      "case": "holdout-form-small",
+      "font_size": 24,
+      "rotation": 0,
+      "gold": "가상 인수 대장\n관리 대상 2대, 추가 신청 17건\n추가 자료는 2072-04-16까지 송달한다.",
+      "recognized": "가상 인수 대장\n관리 대상 2대, 추가 신청 17건\n추가 자 료는2072-04-16까지 송 달한다.",
+      "cer": 0.0,
+      "number_sequence_exact": true,
+      "unresolved_pages": [],
+      "seconds": 0.635,
+      "block_count": 3
+    },
+    {
+      "case": "holdout-rotate-r",
+      "font_size": 41,
+      "rotation": 2.4,
+      "gold": "가상 비용 반환 합의\n가상 기획부는 2072-06-09까지 반납비 270만원을 반환한다.",
+      "recognized": "인\n101\n10!\na4\n7\nalo\n-느,\n<0\n[~\n1 반환한다.\n으\n만원\n부는 2072-06-09까지 반 납비 270\n회\n뢰\n상7\nI\n7",
+      "cer": 0.875,
+      "number_sequence_exact": false,
+      "unresolved_pages": [],
+      "seconds": 0.772,
+      "block_count": 18
+    },
+    {
+      "case": "holdout-rotate-l",
+      "font_size": 38,
+      "rotation": -2.2,
+      "gold": "가상 물품 수납 확인\n가상 출고실은 수거 확인 후 9영업일 이내 출고표를 받는다.",
+      "recognized": "가상 물품 수납 확인\n가상 출고실은 수거 확인 후 9영 업 일 이내 줄 고 표를 받는다.",
+      "cer": 0.030303030303030304,
+      "number_sequence_exact": true,
+      "unresolved_pages": [],
+      "seconds": 0.767,
+      "block_count": 2
+    },
+    {
+      "case": "holdout-single",
+      "font_size": 50,
+      "rotation": 0,
+      "gold": "반납 목록은 가상 안내소에서 직접 수정한다.",
+      "recognized": "반납 목 록 은 가상 안내 소에서 직접 수정한다.",
+      "cer": 0.0,
+      "number_sequence_exact": null,
+      "unresolved_pages": [],
+      "seconds": 0.908,
+      "block_count": 1
+    },
+    {
+      "case": "holdout-many-numbers",
+      "font_size": 45,
+      "rotation": 0.7,
+      "gold": "가상 이관 비용 명세\n이관 수량 164개, 배송비 1,090,000원, 기한은 2072-10-21이다.",
+      "recognized": "가상 이관 비용 명세\n이관 수량 164개, 배송비 1090,000원, 기 한은2072-10-21이다.",
+      "cer": 0.02127659574468085,
+      "number_sequence_exact": false,
+      "unresolved_pages": [],
+      "seconds": 0.896,
+      "block_count": 2
+    },
+    {
+      "case": "holdout-contrast",
+      "font_size": 29,
+      "rotation": -1.1,
+      "gold": "가상 장비 확인 계약\n가상 기획단은 자재 장부 36장의 값이 맞는지 대조한다.",
+      "recognized": "가상 장비 확인 계약\n가상 기 획 단 은 자재 장부 36장의 값이 맞는지 대조한다.",
+      "cer": 0.0,
+      "number_sequence_exact": true,
+      "unresolved_pages": [],
+      "seconds": 0.668,
+      "block_count": 2
+    },
+    {
+      "case": "holdout-paragraph",
+      "font_size": 47,
+      "rotation": 0,
+      "gold": "가상 증명서 확인일\n제6항 교환일 2072-03-14와 제9항 허가일 2072-03-27은 별개이다.",
+      "recognized": "가상 증명서 확 인 일\n제 6항 교환일 은\n| 교 환일2072-03-142} 제9 항 허가일2072-03-27은 별 개 이 다\nㄴㄴ I .",
+      "cer": 0.2127659574468085,
+      "number_sequence_exact": false,
+      "unresolved_pages": [],
+      "seconds": 0.736,
+      "block_count": 4
+    }
+  ],
+  "mean_character_error_rate_no_whitespace": 0.14241819793681496,
+  "numeric_sequence_accuracy": 0.5714285714285714,
+  "numeric_cases": 7,
+  "median_seconds": 0.7695000000000001
+}

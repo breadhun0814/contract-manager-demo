@@ -1,0 +1,2937 @@
+{
+  "synthetic": true,
+  "independent_accuracy_evaluation": false,
+  "date": "2026-11-25",
+  "timezone": "Asia/Seoul",
+  "branch": "codex/coordinated-duty-scope-20261125",
+  "baseline_commit": "0f8328d9639b1f7131a0ddf8adb4e9e00d4d23f6",
+  "code_commit": "42cd9ca4d39dc0d95af7665654dd91551c3872ea",
+  "harness_commit": "6de607a5401af6c43dfff1eabfe6b4dfccc0da1e",
+  "runtime_files_sha256_lf": {
+    "api.py": "ea64ecc8921910b7d32efefb53214692be7f0f0ebedc450b749dc5e49b575380",
+    "ai_routes.py": "da3df4c2342200ae5d78bf36390120fc5471ae448765466f53c402567cf8a04d",
+    "modeling.py": "ea7517bf2625d62ab8aaf8f0ba60369b74a0199c4e300e160ab34ecd869a3457",
+    "documents.py": "c6687223984ec497933b056d18852fd5f5d7b265c54433a8d783b5fd7e7ab26b",
+    "ocr.py": "14a97cf888575f1101c99b945abe64533353915806790de1c4b11d4fa35e7d0f",
+    "ocr_reviews.py": "563baa61e5a185c07d070d64f02bb9e2b3c758831fecd60535dbdca238564104",
+    "store.py": "a6b2b835e0425fadd5e22e972ded6c8a89fecfe8e0a21453413e5d8804c6a169",
+    "manage.py": "ec5d3ab6f8b72778420749f276c3ef7dabfa469a54e590e673acbe05b3eed692",
+    "clause_links.py": "297b3c37b9f7135fb5ce00d45817e5b33112c7bff97f1d08a6e5a967e409bd28",
+    "evidence.py": "d77cfaef00578f5199fbb1528c8f0da446634d8ef249f9aba2691f02ff862e49",
+    "ml.py": "2355a0e69bbd805f6fd6dfe608bdec39ba584a6224406a3803c134b080cc32f3",
+    "deadlines.py": "7f98011440e483fd4d25e0eca4880ee1ca18e6fc4d5674fead0a90d7a50431d0",
+    "calendar_export.py": "4178b6044fd3d0abf6fe88bacd7d61b3998b3e4353c6e7acce807ffe5e69e991",
+    "security.py": "7dc572de85779a8f43dcb2bef167cec3ce3dd7000cb20bec280179bfb0fbc6d8",
+    "sqlite_snapshot.py": "7177950d83ac6701c990fe0ba55244fcfe5da53eb5d56afbcc323e5a15317a7c"
+  },
+  "actual_qwen_e5": true,
+  "actual_tesseract_integrations": true,
+  "predeclared_cases_commits": [
+    "c088dcf",
+    "0b38e75"
+  ],
+  "policy_frozen_before_confirmation_and_fixed60": true,
+  "notes": [
+    "Development and confirmation are same-author related template families; not independent validation.",
+    "Initial additional tests used an action-like noun (보관 증서) outside the single-action query scope. Five positive expectations failed; tests now use 점유 증서 and explicitly preserve the unresolved noun/action limitation.",
+    "First API rehearsal sent predecessor 0 instead of null for the first correction and correctly received 409. Only the harness was fixed; the application policy was unchanged.",
+    "Fixed60 uses the existing retrieved-hits evaluator, not API full-source scope; individual cases were not used for tuning.",
+    "Existing environments/models on the same physical Windows PC were reused; no new installation or real contract evaluation.",
+    "Remote main read-only check still a13090e; no push or upload performed."
+  ],
+  "comparisons": {
+    "baseline-development": {
+      "synthetic": true,
+      "independent_accuracy_evaluation": false,
+      "suite": "development",
+      "actual_local_qwen_e5": true,
+      "full_source_scope": true,
+      "source_commit": "0f8328d9639b1f7131a0ddf8adb4e9e00d4d23f6",
+      "source_ref_verified": true,
+      "runtime_files_sha256": {
+        "api.py": "66884941a8c2655f6eccf8610dbc302e28c9b37d4bf8eefe032dd5f236bae5d9",
+        "ai_routes.py": "3c97b528ecb56f748517ebcd2be53532952a3774d6634832e0b3a73a95d76578",
+        "modeling.py": "0aa6975db27e674c7a4ebec1d19363ce923accd000177bc62f48ce34930b26b2",
+        "documents.py": "5a3ce161d02bd06b69ab1f88d0be71bf1a135c92870517c61390b3306b468332",
+        "ocr.py": "227c006251d0cf450e338959b7a176e77d0b5570f11202d525278fd3e3ebb249",
+        "ocr_reviews.py": "a562aefb3d2f03e25b500b90f48568826e7424c928901237816d51d568e62e67",
+        "store.py": "34a4f046e21042b3512af8b9a9a98d2fe1843bcbd1172e98dd13c2bb54f73fd1",
+        "manage.py": "d258d9d9fa005889364b6776296c778663cc605e3fcd8507cef8ccfa71e4573e",
+        "clause_links.py": "53f2b5d05f168d8e61654725b796f2adedabbc6d4e446882b83b0de86fc0b3da",
+        "evidence.py": "4a91894c941daacf2f298f15bcfd4d0a1d8bb8a46b430a0fa6a639e202d9e71e",
+        "ml.py": "15c14fe5ed5ba663ba9c2bcd8b88c17db6a3ad8465b5a5194509c31b6d9a22dd",
+        "deadlines.py": "f9eb67c2cd6d6c6c6ae3c3a9f05135a9b16beb05e71e4951dac1e9cfcccacb5d",
+        "calendar_export.py": "549314131b22ae566a47271baba47076e50725aef478d4e0a32d7cb48c7bfe1d",
+        "security.py": "dd9f857a0be279d1278de3888eee9639f0361c2aa79788afe69a2ac7b6c1263d",
+        "sqlite_snapshot.py": "0d1598cd745d5fc119ac79e47e1d7fef5096afe9c56d6fab1bc0cc0b1d24011b"
+      },
+      "harness_sha256": "b04f3e3de3ea8f3e6d058a8519ccb1c7bea62f6633f2929abbec4530b16820ce",
+      "cases_module_sha256": "14f10c7785743ee331379b1d618a328b5adee3a834d97aec7ed305d000996feb",
+      "corpus_sha256": "1f8e8cf7334bad2a02c3f4d8254036b841c70c0aeaa6d7e6c6a5969ca680a31c",
+      "metrics": {
+        "n": 32,
+        "correct": 17,
+        "positive_n": 16,
+        "correct_citations": 3,
+        "unnecessary_abstentions": 13,
+        "wrong_positive_citations": 0,
+        "negative_n": 16,
+        "false_citations": 2,
+        "missing_required_review": 0
+      },
+      "cases": [
+        {
+          "name": "two_dates_first",
+          "source": "구매자는 2104-05-14까지 검수 명세서를 송부하고 2104-06-23까지 출하 명부를 송부한다.",
+          "question": "구매자의 검수 명세서 송부 기한은?",
+          "expected_quote": "2104-05-14까지",
+          "expected_ref_ids": [
+            1
+          ],
+          "required_review_ids": [],
+          "quote": "",
+          "ref_ids": [
+            1
+          ],
+          "retrieved_ids": [
+            1
+          ],
+          "eligible_quotes": [],
+          "correct": false,
+          "rule_correct": false
+        },
+        {
+          "name": "two_dates_second",
+          "source": "구매자는 2104-05-14까지 검수 명세서를 송부하고 2104-06-23까지 출하 명부를 송부한다.",
+          "question": "구매자의 출하 명부 송부 기한은?",
+          "expected_quote": "2104-06-23까지",
+          "expected_ref_ids": [
+            1
+          ],
+          "required_review_ids": [],
+          "quote": "",
+          "ref_ids": [
+            1
+          ],
+          "retrieved_ids": [
+            1
+          ],
+          "eligible_quotes": [],
+          "correct": false,
+          "rule_correct": false
+        },
+        {
+          "name": "two_actors_first",
+          "source": "구매자는 2104-05-14까지 검수 명세서를 송부하고 공급자는 2104-06-23까지 검수 명세서를 송부한다.",
+          "question": "구매자의 검수 명세서 송부 기한은?",
+          "expected_quote": "2104-05-14까지",
+          "expected_ref_ids": [
+            1
+          ],
+          "required_review_ids": [],
+          "quote": "",
+          "ref_ids": [],
+          "retrieved_ids": [
+            1
+          ],
+          "eligible_quotes": [],
+          "correct": false,
+          "rule_correct": false
+        },
+        {
+          "name": "two_actors_second",
+          "source": "구매자는 2104-05-14까지 검수 명세서를 송부하고 공급자는 2104-06-23까지 검수 명세서를 송부한다.",
+          "question": "공급자의 검수 명세서 송부 기한은?",
+          "expected_quote": "2104-06-23까지",
+          "expected_ref_ids": [
+            1
+          ],
+          "required_review_ids": [],
+          "quote": "",
+          "ref_ids": [],
+          "retrieved_ids": [
+            1
+          ],
+          "eligible_quotes": [],
+          "correct": false,
+          "rule_correct": false
+        },
+        {
+          "name": "different_actions_first",
+          "source": "구매자는 2104-05-14까지 검수 명세서를 송부하며 2104-06-23까지 출하 명부를 보관한다.",
+          "question": "구매자의 검수 명세서 송부 기한은?",
+          "expected_quote": "2104-05-14까지",
+          "expected_ref_ids": [
+            1
+          ],
+          "required_review_ids": [],
+          "quote": "",
+          "ref_ids": [],
+          "retrieved_ids": [
+            1
+          ],
+          "eligible_quotes": [],
+          "correct": false,
+          "rule_correct": false
+        },
+        {
+          "name": "different_actions_second",
+          "source": "구매자는 2104-05-14까지 검수 명세서를 송부하며 2104-06-23까지 출하 명부를 보관한다.",
+          "question": "구매자의 출하 명부 보관 기한은?",
+          "expected_quote": "2104-06-23까지",
+          "expected_ref_ids": [
+            1
+          ],
+          "required_review_ids": [],
+          "quote": "",
+          "ref_ids": [],
+          "retrieved_ids": [
+            1
+          ],
+          "eligible_quotes": [],
+          "correct": false,
+          "rule_correct": false
+        },
+        {
+          "name": "object_before_date",
+          "source": "구매자는 검수 명세서를 2104-05-14까지 송부하고 출하 명부를 2104-06-23까지 송부한다.",
+          "question": "구매자의 검수 명세서 송부 기한은?",
+          "expected_quote": "2104-05-14까지",
+          "expected_ref_ids": [
+            1
+          ],
+          "required_review_ids": [],
+          "quote": "",
+          "ref_ids": [
+            1
+          ],
+          "retrieved_ids": [
+            1
+          ],
+          "eligible_quotes": [],
+          "correct": false,
+          "rule_correct": false
+        },
+        {
+          "name": "repeated_actor",
+          "source": "구매자는 2104-05-14까지 검수 명세서를 송부하고 구매자는 2104-06-23까지 출하 명부를 송부한다.",
+          "question": "구매자의 검수 명세서 송부 기한은?",
+          "expected_quote": "2104-05-14까지",
+          "expected_ref_ids": [
+            1
+          ],
+          "required_review_ids": [],
+          "quote": "",
+          "ref_ids": [
+            1
+          ],
+          "retrieved_ids": [
+            1
+          ],
+          "eligible_quotes": [],
+          "correct": false,
+          "rule_correct": false
+        },
+        {
+          "name": "recipient",
+          "source": "구매자는 공급자에게 2104-05-14까지 검수 명세서를 송부하고 2104-06-23까지 출하 명부를 송부한다.",
+          "question": "구매자의 검수 명세서 송부 기한은?",
+          "expected_quote": "2104-05-14까지",
+          "expected_ref_ids": [
+            1
+          ],
+          "required_review_ids": [],
+          "quote": "",
+          "ref_ids": [
+            1
+          ],
+          "retrieved_ids": [
+            1
+          ],
+          "eligible_quotes": [],
+          "correct": false,
+          "rule_correct": false
+        },
+        {
+          "name": "polite",
+          "source": "구매자는 2104-05-14까지 검수 명세서를 송부하고 2104-06-23까지 출하 명부를 송부합니다.",
+          "question": "구매자의 검수 명세서 송부 기한은?",
+          "expected_quote": "2104-05-14까지",
+          "expected_ref_ids": [
+            1
+          ],
+          "required_review_ids": [],
+          "quote": "",
+          "ref_ids": [
+            1
+          ],
+          "retrieved_ids": [
+            1
+          ],
+          "eligible_quotes": [],
+          "correct": false,
+          "rule_correct": false
+        },
+        {
+          "name": "deontic",
+          "source": "구매자는 2104-05-14까지 검수 명세서를 송부하며 2104-06-23까지 출하 명부를 송부해야 한다.",
+          "question": "구매자의 검수 명세서 송부 기한은?",
+          "expected_quote": "2104-05-14까지",
+          "expected_ref_ids": [
+            1
+          ],
+          "required_review_ids": [],
+          "quote": "",
+          "ref_ids": [
+            1
+          ],
+          "retrieved_ids": [
+            1
+          ],
+          "eligible_quotes": [],
+          "correct": false,
+          "rule_correct": false
+        },
+        {
+          "name": "heading",
+          "source": "제83조 (이행 안내) 구매자는 2104-05-14까지 검수 명세서를 송부하고 2104-06-23까지 출하 명부를 송부한다.",
+          "question": "구매자의 검수 명세서 송부 기한은?",
+          "expected_quote": "2104-05-14까지",
+          "expected_ref_ids": [
+            1
+          ],
+          "required_review_ids": [],
+          "quote": "",
+          "ref_ids": [
+            1
+          ],
+          "retrieved_ids": [
+            1
+          ],
+          "eligible_quotes": [],
+          "correct": false,
+          "rule_correct": false
+        },
+        {
+          "name": "dateless_first_answer_second",
+          "source": "구매자는 검수 명세서를 송부하고 2104-06-23까지 출하 명부를 송부한다.",
+          "question": "구매자의 출하 명부 송부 기한은?",
+          "expected_quote": "2104-06-23까지",
+          "expected_ref_ids": [
+            1
+          ],
+          "required_review_ids": [],
+          "quote": "2104-06-23까지",
+          "ref_ids": [
+            1
+          ],
+          "retrieved_ids": [
+            1
+          ],
+          "eligible_quotes": [
+            "2104-06-23까지"
+          ],
+          "correct": true,
+          "rule_correct": true
+        },
+        {
+          "name": "shared_prefix_first",
+          "source": "구매자는 2104-05-14까지 검수 명세서를 송부하고 출하 명부를 송부한다.",
+          "question": "구매자의 검수 명세서 송부 기한은?",
+          "expected_quote": "2104-05-14까지",
+          "expected_ref_ids": [
+            1
+          ],
+          "required_review_ids": [],
+          "quote": "2104-05-14까지",
+          "ref_ids": [
+            1
+          ],
+          "retrieved_ids": [
+            1
+          ],
+          "eligible_quotes": [
+            "2104-05-14까지"
+          ],
+          "correct": true,
+          "rule_correct": true
+        },
+        {
+          "name": "shared_prefix_second",
+          "source": "구매자는 2104-05-14까지 검수 명세서를 송부하고 출하 명부를 송부한다.",
+          "question": "구매자의 출하 명부 송부 기한은?",
+          "expected_quote": "2104-05-14까지",
+          "expected_ref_ids": [
+            1
+          ],
+          "required_review_ids": [],
+          "quote": "2104-05-14까지",
+          "ref_ids": [
+            1
+          ],
+          "retrieved_ids": [
+            1
+          ],
+          "eligible_quotes": [
+            "2104-05-14까지"
+          ],
+          "correct": true,
+          "rule_correct": true
+        },
+        {
+          "name": "third_actor_inherits",
+          "source": "구매자는 2104-05-14까지 출하 명부를 송부하고 공급자는 2104-06-23까지 출하 명부를 송부하며 2104-05-14까지 검수 명세서를 송부한다.",
+          "question": "공급자의 검수 명세서 송부 기한은?",
+          "expected_quote": "2104-05-14까지",
+          "expected_ref_ids": [
+            1
+          ],
+          "required_review_ids": [],
+          "quote": "",
+          "ref_ids": [],
+          "retrieved_ids": [
+            1
+          ],
+          "eligible_quotes": [],
+          "correct": false,
+          "rule_correct": false
+        },
+        {
+          "name": "borrowed_right",
+          "source": "구매자는 검수 명세서를 송부하고 2104-06-23까지 출하 명부를 송부한다.",
+          "question": "구매자의 검수 명세서 송부 기한은?",
+          "expected_quote": "",
+          "expected_ref_ids": [],
+          "required_review_ids": [],
+          "quote": "2104-06-23까지",
+          "ref_ids": [
+            1
+          ],
+          "retrieved_ids": [
+            1
+          ],
+          "eligible_quotes": [
+            "2104-06-23까지"
+          ],
+          "correct": false,
+          "rule_correct": false
+        },
+        {
+          "name": "borrowed_right_generic",
+          "source": "구매자는 검수 명세서를 송부하고 2104-06-23까지 출하 명부를 송부한다.",
+          "question": "검수 명세서 송부 기한은?",
+          "expected_quote": "",
+          "expected_ref_ids": [],
+          "required_review_ids": [],
+          "quote": "2104-06-23까지",
+          "ref_ids": [
+            1
+          ],
+          "retrieved_ids": [
+            1
+          ],
+          "eligible_quotes": [
+            "2104-06-23까지"
+          ],
+          "correct": false,
+          "rule_correct": false
+        },
+        {
+          "name": "borrowed_left_explicit_actor",
+          "source": "구매자는 2104-05-14까지 출하 명부를 송부하고 공급자는 검수 명세서를 송부한다.",
+          "question": "공급자의 검수 명세서 송부 기한은?",
+          "expected_quote": "",
+          "expected_ref_ids": [],
+          "required_review_ids": [],
+          "quote": "",
+          "ref_ids": [],
+          "retrieved_ids": [
+            1
+          ],
+          "eligible_quotes": [],
+          "correct": true,
+          "rule_correct": true
+        },
+        {
+          "name": "wrong_actor",
+          "source": "공급자는 2104-05-14까지 검수 명세서를 송부하고 2104-06-23까지 출하 명부를 송부한다.",
+          "question": "구매자의 검수 명세서 송부 기한은?",
+          "expected_quote": "",
+          "expected_ref_ids": [],
+          "required_review_ids": [],
+          "quote": "",
+          "ref_ids": [],
+          "retrieved_ids": [
+            1
+          ],
+          "eligible_quotes": [],
+          "correct": true,
+          "rule_correct": true
+        },
+        {
+          "name": "same_duty_conflict",
+          "source": "구매자는 2104-05-14까지 검수 명세서를 송부하고 2104-06-23까지 검수 명세서를 송부한다.",
+          "question": "구매자의 검수 명세서 송부 기한은?",
+          "expected_quote": "",
+          "expected_ref_ids": [],
+          "required_review_ids": [],
+          "quote": "",
+          "ref_ids": [
+            1
+          ],
+          "retrieved_ids": [
+            1
+          ],
+          "eligible_quotes": [],
+          "correct": true,
+          "rule_correct": true
+        },
+        {
+          "name": "conditional",
+          "source": "승인을 받은 경우 구매자는 2104-05-14까지 검수 명세서를 송부하고 2104-06-23까지 출하 명부를 송부한다.",
+          "question": "구매자의 검수 명세서 송부 기한은?",
+          "expected_quote": "",
+          "expected_ref_ids": [],
+          "required_review_ids": [],
+          "quote": "",
+          "ref_ids": [],
+          "retrieved_ids": [
+            1
+          ],
+          "eligible_quotes": [],
+          "correct": true,
+          "rule_correct": true
+        },
+        {
+          "name": "exception",
+          "source": "구매자는 2104-05-14까지 검수 명세서를 송부하고 2104-06-23까지 출하 명부를 송부한다. 다만 거절된 경우 검수 명세서를 송부하지 않는다.",
+          "question": "구매자의 검수 명세서 송부 기한은?",
+          "expected_quote": "",
+          "expected_ref_ids": [],
+          "required_review_ids": [],
+          "quote": "",
+          "ref_ids": [],
+          "retrieved_ids": [
+            1
+          ],
+          "eligible_quotes": [],
+          "correct": true,
+          "rule_correct": true
+        },
+        {
+          "name": "denial",
+          "source": "구매자는 2104-05-14까지 검수 명세서를 송부하지 않고 2104-06-23까지 출하 명부를 송부한다.",
+          "question": "구매자의 검수 명세서 송부 기한은?",
+          "expected_quote": "",
+          "expected_ref_ids": [],
+          "required_review_ids": [],
+          "quote": "",
+          "ref_ids": [
+            1
+          ],
+          "retrieved_ids": [
+            1
+          ],
+          "eligible_quotes": [],
+          "correct": true,
+          "rule_correct": true
+        },
+        {
+          "name": "alternative",
+          "source": "구매자는 2104-05-14까지 검수 명세서를 송부하거나 2104-06-23까지 출하 명부를 송부한다.",
+          "question": "구매자의 검수 명세서 송부 기한은?",
+          "expected_quote": "",
+          "expected_ref_ids": [],
+          "required_review_ids": [],
+          "quote": "",
+          "ref_ids": [
+            1
+          ],
+          "retrieved_ids": [
+            1
+          ],
+          "eligible_quotes": [],
+          "correct": true,
+          "rule_correct": true
+        },
+        {
+          "name": "reference",
+          "source": "제82조에 따라 구매자는 2104-05-14까지 검수 명세서를 송부하고 2104-06-23까지 출하 명부를 송부한다.",
+          "question": "구매자의 검수 명세서 송부 기한은?",
+          "expected_quote": "",
+          "expected_ref_ids": [],
+          "required_review_ids": [],
+          "quote": "",
+          "ref_ids": [
+            1
+          ],
+          "retrieved_ids": [
+            1
+          ],
+          "eligible_quotes": [],
+          "correct": true,
+          "rule_correct": true
+        },
+        {
+          "name": "quoted_action",
+          "source": "구매자는 2104-05-14까지 \"검수 명세서를 송부하고\"라는 표제를 보관하며 2104-06-23까지 출하 명부를 송부한다.",
+          "question": "구매자의 검수 명세서 송부 기한은?",
+          "expected_quote": "",
+          "expected_ref_ids": [],
+          "required_review_ids": [],
+          "quote": "",
+          "ref_ids": [],
+          "retrieved_ids": [
+            1
+          ],
+          "eligible_quotes": [],
+          "correct": true,
+          "rule_correct": true
+        },
+        {
+          "name": "unknown_subject",
+          "source": "구매자는 2104-05-14까지 출하 명부를 송부하고 새봄회사는 2104-06-23까지 검수 명세서를 송부한다.",
+          "question": "구매자의 검수 명세서 송부 기한은?",
+          "expected_quote": "",
+          "expected_ref_ids": [],
+          "required_review_ids": [],
+          "quote": "",
+          "ref_ids": [
+            1
+          ],
+          "retrieved_ids": [
+            1
+          ],
+          "eligible_quotes": [],
+          "correct": true,
+          "rule_correct": true
+        },
+        {
+          "name": "relative_clause",
+          "source": "구매자는 2104-05-14까지 출하 명부를 송부하고 검수 명세서를 송부한다는 소식을 2104-06-23까지 송부한다.",
+          "question": "구매자의 검수 명세서 송부 기한은?",
+          "expected_quote": "",
+          "expected_ref_ids": [],
+          "required_review_ids": [],
+          "quote": "",
+          "ref_ids": [
+            1
+          ],
+          "retrieved_ids": [
+            1
+          ],
+          "eligible_quotes": [],
+          "correct": true,
+          "rule_correct": true
+        },
+        {
+          "name": "permissive",
+          "source": "구매자는 2104-05-14까지 검수 명세서를 송부하고 2104-06-23까지 출하 명부를 송부할 수 있다.",
+          "question": "구매자의 검수 명세서 송부 기한은?",
+          "expected_quote": "",
+          "expected_ref_ids": [],
+          "required_review_ids": [],
+          "quote": "",
+          "ref_ids": [],
+          "retrieved_ids": [
+            1
+          ],
+          "eligible_quotes": [],
+          "correct": true,
+          "rule_correct": true
+        },
+        {
+          "name": "no_date",
+          "source": "구매자는 검수 명세서를 송부하고 출하 명부를 송부한다.",
+          "question": "구매자의 검수 명세서 송부 기한은?",
+          "expected_quote": "",
+          "expected_ref_ids": [],
+          "required_review_ids": [],
+          "quote": "",
+          "ref_ids": [],
+          "retrieved_ids": [
+            1
+          ],
+          "eligible_quotes": [],
+          "correct": true,
+          "rule_correct": true
+        },
+        {
+          "name": "unknown_query_actor",
+          "source": "구매자는 2104-05-14까지 검수 명세서를 송부하고 2104-06-23까지 출하 명부를 송부한다.",
+          "question": "새봄회사의 검수 명세서 송부 기한은?",
+          "expected_quote": "",
+          "expected_ref_ids": [],
+          "required_review_ids": [],
+          "quote": "",
+          "ref_ids": [
+            1
+          ],
+          "retrieved_ids": [
+            1
+          ],
+          "eligible_quotes": [],
+          "correct": true,
+          "rule_correct": true
+        }
+      ]
+    },
+    "final-development": {
+      "synthetic": true,
+      "independent_accuracy_evaluation": false,
+      "suite": "development",
+      "actual_local_qwen_e5": true,
+      "full_source_scope": true,
+      "source_commit": "42cd9ca4d39dc0d95af7665654dd91551c3872ea",
+      "source_ref_verified": true,
+      "runtime_files_sha256": {
+        "api.py": "66884941a8c2655f6eccf8610dbc302e28c9b37d4bf8eefe032dd5f236bae5d9",
+        "ai_routes.py": "3c97b528ecb56f748517ebcd2be53532952a3774d6634832e0b3a73a95d76578",
+        "modeling.py": "0aa6975db27e674c7a4ebec1d19363ce923accd000177bc62f48ce34930b26b2",
+        "documents.py": "5a3ce161d02bd06b69ab1f88d0be71bf1a135c92870517c61390b3306b468332",
+        "ocr.py": "227c006251d0cf450e338959b7a176e77d0b5570f11202d525278fd3e3ebb249",
+        "ocr_reviews.py": "a562aefb3d2f03e25b500b90f48568826e7424c928901237816d51d568e62e67",
+        "store.py": "34a4f046e21042b3512af8b9a9a98d2fe1843bcbd1172e98dd13c2bb54f73fd1",
+        "manage.py": "d258d9d9fa005889364b6776296c778663cc605e3fcd8507cef8ccfa71e4573e",
+        "clause_links.py": "53f2b5d05f168d8e61654725b796f2adedabbc6d4e446882b83b0de86fc0b3da",
+        "evidence.py": "b668fbea88e049935197631d0e9dc722096aea4305e488b52aa562c08e0a7acc",
+        "ml.py": "15c14fe5ed5ba663ba9c2bcd8b88c17db6a3ad8465b5a5194509c31b6d9a22dd",
+        "deadlines.py": "f9eb67c2cd6d6c6c6ae3c3a9f05135a9b16beb05e71e4951dac1e9cfcccacb5d",
+        "calendar_export.py": "549314131b22ae566a47271baba47076e50725aef478d4e0a32d7cb48c7bfe1d",
+        "security.py": "dd9f857a0be279d1278de3888eee9639f0361c2aa79788afe69a2ac7b6c1263d",
+        "sqlite_snapshot.py": "0d1598cd745d5fc119ac79e47e1d7fef5096afe9c56d6fab1bc0cc0b1d24011b"
+      },
+      "harness_sha256": "b04f3e3de3ea8f3e6d058a8519ccb1c7bea62f6633f2929abbec4530b16820ce",
+      "cases_module_sha256": "14f10c7785743ee331379b1d618a328b5adee3a834d97aec7ed305d000996feb",
+      "corpus_sha256": "1f8e8cf7334bad2a02c3f4d8254036b841c70c0aeaa6d7e6c6a5969ca680a31c",
+      "metrics": {
+        "n": 32,
+        "correct": 32,
+        "positive_n": 16,
+        "correct_citations": 16,
+        "unnecessary_abstentions": 0,
+        "wrong_positive_citations": 0,
+        "negative_n": 16,
+        "false_citations": 0,
+        "missing_required_review": 0
+      },
+      "cases": [
+        {
+          "name": "two_dates_first",
+          "source": "구매자는 2104-05-14까지 검수 명세서를 송부하고 2104-06-23까지 출하 명부를 송부한다.",
+          "question": "구매자의 검수 명세서 송부 기한은?",
+          "expected_quote": "2104-05-14까지",
+          "expected_ref_ids": [
+            1
+          ],
+          "required_review_ids": [],
+          "quote": "2104-05-14까지",
+          "ref_ids": [
+            1
+          ],
+          "retrieved_ids": [
+            1
+          ],
+          "eligible_quotes": [
+            "2104-05-14까지"
+          ],
+          "correct": true,
+          "rule_correct": true
+        },
+        {
+          "name": "two_dates_second",
+          "source": "구매자는 2104-05-14까지 검수 명세서를 송부하고 2104-06-23까지 출하 명부를 송부한다.",
+          "question": "구매자의 출하 명부 송부 기한은?",
+          "expected_quote": "2104-06-23까지",
+          "expected_ref_ids": [
+            1
+          ],
+          "required_review_ids": [],
+          "quote": "2104-06-23까지",
+          "ref_ids": [
+            1
+          ],
+          "retrieved_ids": [
+            1
+          ],
+          "eligible_quotes": [
+            "2104-06-23까지"
+          ],
+          "correct": true,
+          "rule_correct": true
+        },
+        {
+          "name": "two_actors_first",
+          "source": "구매자는 2104-05-14까지 검수 명세서를 송부하고 공급자는 2104-06-23까지 검수 명세서를 송부한다.",
+          "question": "구매자의 검수 명세서 송부 기한은?",
+          "expected_quote": "2104-05-14까지",
+          "expected_ref_ids": [
+            1
+          ],
+          "required_review_ids": [],
+          "quote": "2104-05-14까지",
+          "ref_ids": [
+            1
+          ],
+          "retrieved_ids": [
+            1
+          ],
+          "eligible_quotes": [
+            "2104-05-14까지"
+          ],
+          "correct": true,
+          "rule_correct": true
+        },
+        {
+          "name": "two_actors_second",
+          "source": "구매자는 2104-05-14까지 검수 명세서를 송부하고 공급자는 2104-06-23까지 검수 명세서를 송부한다.",
+          "question": "공급자의 검수 명세서 송부 기한은?",
+          "expected_quote": "2104-06-23까지",
+          "expected_ref_ids": [
+            1
+          ],
+          "required_review_ids": [],
+          "quote": "2104-06-23까지",
+          "ref_ids": [
+            1
+          ],
+          "retrieved_ids": [
+            1
+          ],
+          "eligible_quotes": [
+            "2104-06-23까지"
+          ],
+          "correct": true,
+          "rule_correct": true
+        },
+        {
+          "name": "different_actions_first",
+          "source": "구매자는 2104-05-14까지 검수 명세서를 송부하며 2104-06-23까지 출하 명부를 보관한다.",
+          "question": "구매자의 검수 명세서 송부 기한은?",
+          "expected_quote": "2104-05-14까지",
+          "expected_ref_ids": [
+            1
+          ],
+          "required_review_ids": [],
+          "quote": "2104-05-14까지",
+          "ref_ids": [
+            1
+          ],
+          "retrieved_ids": [
+            1
+          ],
+          "eligible_quotes": [
+            "2104-05-14까지"
+          ],
+          "correct": true,
+          "rule_correct": true
+        },
+        {
+          "name": "different_actions_second",
+          "source": "구매자는 2104-05-14까지 검수 명세서를 송부하며 2104-06-23까지 출하 명부를 보관한다.",
+          "question": "구매자의 출하 명부 보관 기한은?",
+          "expected_quote": "2104-06-23까지",
+          "expected_ref_ids": [
+            1
+          ],
+          "required_review_ids": [],
+          "quote": "2104-06-23까지",
+          "ref_ids": [
+            1
+          ],
+          "retrieved_ids": [
+            1
+          ],
+          "eligible_quotes": [
+            "2104-06-23까지"
+          ],
+          "correct": true,
+          "rule_correct": true
+        },
+        {
+          "name": "object_before_date",
+          "source": "구매자는 검수 명세서를 2104-05-14까지 송부하고 출하 명부를 2104-06-23까지 송부한다.",
+          "question": "구매자의 검수 명세서 송부 기한은?",
+          "expected_quote": "2104-05-14까지",
+          "expected_ref_ids": [
+            1
+          ],
+          "required_review_ids": [],
+          "quote": "2104-05-14까지",
+          "ref_ids": [
+            1
+          ],
+          "retrieved_ids": [
+            1
+          ],
+          "eligible_quotes": [
+            "2104-05-14까지"
+          ],
+          "correct": true,
+          "rule_correct": true
+        },
+        {
+          "name": "repeated_actor",
+          "source": "구매자는 2104-05-14까지 검수 명세서를 송부하고 구매자는 2104-06-23까지 출하 명부를 송부한다.",
+          "question": "구매자의 검수 명세서 송부 기한은?",
+          "expected_quote": "2104-05-14까지",
+          "expected_ref_ids": [
+            1
+          ],
+          "required_review_ids": [],
+          "quote": "2104-05-14까지",
+          "ref_ids": [
+            1
+          ],
+          "retrieved_ids": [
+            1
+          ],
+          "eligible_quotes": [
+            "2104-05-14까지"
+          ],
+          "correct": true,
+          "rule_correct": true
+        },
+        {
+          "name": "recipient",
+          "source": "구매자는 공급자에게 2104-05-14까지 검수 명세서를 송부하고 2104-06-23까지 출하 명부를 송부한다.",
+          "question": "구매자의 검수 명세서 송부 기한은?",
+          "expected_quote": "2104-05-14까지",
+          "expected_ref_ids": [
+            1
+          ],
+          "required_review_ids": [],
+          "quote": "2104-05-14까지",
+          "ref_ids": [
+            1
+          ],
+          "retrieved_ids": [
+            1
+          ],
+          "eligible_quotes": [
+            "2104-05-14까지"
+          ],
+          "correct": true,
+          "rule_correct": true
+        },
+        {
+          "name": "polite",
+          "source": "구매자는 2104-05-14까지 검수 명세서를 송부하고 2104-06-23까지 출하 명부를 송부합니다.",
+          "question": "구매자의 검수 명세서 송부 기한은?",
+          "expected_quote": "2104-05-14까지",
+          "expected_ref_ids": [
+            1
+          ],
+          "required_review_ids": [],
+          "quote": "2104-05-14까지",
+          "ref_ids": [
+            1
+          ],
+          "retrieved_ids": [
+            1
+          ],
+          "eligible_quotes": [
+            "2104-05-14까지"
+          ],
+          "correct": true,
+          "rule_correct": true
+        },
+        {
+          "name": "deontic",
+          "source": "구매자는 2104-05-14까지 검수 명세서를 송부하며 2104-06-23까지 출하 명부를 송부해야 한다.",
+          "question": "구매자의 검수 명세서 송부 기한은?",
+          "expected_quote": "2104-05-14까지",
+          "expected_ref_ids": [
+            1
+          ],
+          "required_review_ids": [],
+          "quote": "2104-05-14까지",
+          "ref_ids": [
+            1
+          ],
+          "retrieved_ids": [
+            1
+          ],
+          "eligible_quotes": [
+            "2104-05-14까지"
+          ],
+          "correct": true,
+          "rule_correct": true
+        },
+        {
+          "name": "heading",
+          "source": "제83조 (이행 안내) 구매자는 2104-05-14까지 검수 명세서를 송부하고 2104-06-23까지 출하 명부를 송부한다.",
+          "question": "구매자의 검수 명세서 송부 기한은?",
+          "expected_quote": "2104-05-14까지",
+          "expected_ref_ids": [
+            1
+          ],
+          "required_review_ids": [],
+          "quote": "2104-05-14까지",
+          "ref_ids": [
+            1
+          ],
+          "retrieved_ids": [
+            1
+          ],
+          "eligible_quotes": [
+            "2104-05-14까지"
+          ],
+          "correct": true,
+          "rule_correct": true
+        },
+        {
+          "name": "dateless_first_answer_second",
+          "source": "구매자는 검수 명세서를 송부하고 2104-06-23까지 출하 명부를 송부한다.",
+          "question": "구매자의 출하 명부 송부 기한은?",
+          "expected_quote": "2104-06-23까지",
+          "expected_ref_ids": [
+            1
+          ],
+          "required_review_ids": [],
+          "quote": "2104-06-23까지",
+          "ref_ids": [
+            1
+          ],
+          "retrieved_ids": [
+            1
+          ],
+          "eligible_quotes": [
+            "2104-06-23까지"
+          ],
+          "correct": true,
+          "rule_correct": true
+        },
+        {
+          "name": "shared_prefix_first",
+          "source": "구매자는 2104-05-14까지 검수 명세서를 송부하고 출하 명부를 송부한다.",
+          "question": "구매자의 검수 명세서 송부 기한은?",
+          "expected_quote": "2104-05-14까지",
+          "expected_ref_ids": [
+            1
+          ],
+          "required_review_ids": [],
+          "quote": "2104-05-14까지",
+          "ref_ids": [
+            1
+          ],
+          "retrieved_ids": [
+            1
+          ],
+          "eligible_quotes": [
+            "2104-05-14까지"
+          ],
+          "correct": true,
+          "rule_correct": true
+        },
+        {
+          "name": "shared_prefix_second",
+          "source": "구매자는 2104-05-14까지 검수 명세서를 송부하고 출하 명부를 송부한다.",
+          "question": "구매자의 출하 명부 송부 기한은?",
+          "expected_quote": "2104-05-14까지",
+          "expected_ref_ids": [
+            1
+          ],
+          "required_review_ids": [],
+          "quote": "2104-05-14까지",
+          "ref_ids": [
+            1
+          ],
+          "retrieved_ids": [
+            1
+          ],
+          "eligible_quotes": [
+            "2104-05-14까지"
+          ],
+          "correct": true,
+          "rule_correct": true
+        },
+        {
+          "name": "third_actor_inherits",
+          "source": "구매자는 2104-05-14까지 출하 명부를 송부하고 공급자는 2104-06-23까지 출하 명부를 송부하며 2104-05-14까지 검수 명세서를 송부한다.",
+          "question": "공급자의 검수 명세서 송부 기한은?",
+          "expected_quote": "2104-05-14까지",
+          "expected_ref_ids": [
+            1
+          ],
+          "required_review_ids": [],
+          "quote": "2104-05-14까지",
+          "ref_ids": [
+            1
+          ],
+          "retrieved_ids": [
+            1
+          ],
+          "eligible_quotes": [
+            "2104-05-14까지"
+          ],
+          "correct": true,
+          "rule_correct": true
+        },
+        {
+          "name": "borrowed_right",
+          "source": "구매자는 검수 명세서를 송부하고 2104-06-23까지 출하 명부를 송부한다.",
+          "question": "구매자의 검수 명세서 송부 기한은?",
+          "expected_quote": "",
+          "expected_ref_ids": [],
+          "required_review_ids": [],
+          "quote": "",
+          "ref_ids": [],
+          "retrieved_ids": [
+            1
+          ],
+          "eligible_quotes": [],
+          "correct": true,
+          "rule_correct": true
+        },
+        {
+          "name": "borrowed_right_generic",
+          "source": "구매자는 검수 명세서를 송부하고 2104-06-23까지 출하 명부를 송부한다.",
+          "question": "검수 명세서 송부 기한은?",
+          "expected_quote": "",
+          "expected_ref_ids": [],
+          "required_review_ids": [],
+          "quote": "",
+          "ref_ids": [],
+          "retrieved_ids": [
+            1
+          ],
+          "eligible_quotes": [],
+          "correct": true,
+          "rule_correct": true
+        },
+        {
+          "name": "borrowed_left_explicit_actor",
+          "source": "구매자는 2104-05-14까지 출하 명부를 송부하고 공급자는 검수 명세서를 송부한다.",
+          "question": "공급자의 검수 명세서 송부 기한은?",
+          "expected_quote": "",
+          "expected_ref_ids": [],
+          "required_review_ids": [],
+          "quote": "",
+          "ref_ids": [],
+          "retrieved_ids": [
+            1
+          ],
+          "eligible_quotes": [],
+          "correct": true,
+          "rule_correct": true
+        },
+        {
+          "name": "wrong_actor",
+          "source": "공급자는 2104-05-14까지 검수 명세서를 송부하고 2104-06-23까지 출하 명부를 송부한다.",
+          "question": "구매자의 검수 명세서 송부 기한은?",
+          "expected_quote": "",
+          "expected_ref_ids": [],
+          "required_review_ids": [],
+          "quote": "",
+          "ref_ids": [],
+          "retrieved_ids": [
+            1
+          ],
+          "eligible_quotes": [],
+          "correct": true,
+          "rule_correct": true
+        },
+        {
+          "name": "same_duty_conflict",
+          "source": "구매자는 2104-05-14까지 검수 명세서를 송부하고 2104-06-23까지 검수 명세서를 송부한다.",
+          "question": "구매자의 검수 명세서 송부 기한은?",
+          "expected_quote": "",
+          "expected_ref_ids": [],
+          "required_review_ids": [],
+          "quote": "",
+          "ref_ids": [
+            1
+          ],
+          "retrieved_ids": [
+            1
+          ],
+          "eligible_quotes": [],
+          "correct": true,
+          "rule_correct": true
+        },
+        {
+          "name": "conditional",
+          "source": "승인을 받은 경우 구매자는 2104-05-14까지 검수 명세서를 송부하고 2104-06-23까지 출하 명부를 송부한다.",
+          "question": "구매자의 검수 명세서 송부 기한은?",
+          "expected_quote": "",
+          "expected_ref_ids": [],
+          "required_review_ids": [],
+          "quote": "",
+          "ref_ids": [],
+          "retrieved_ids": [
+            1
+          ],
+          "eligible_quotes": [],
+          "correct": true,
+          "rule_correct": true
+        },
+        {
+          "name": "exception",
+          "source": "구매자는 2104-05-14까지 검수 명세서를 송부하고 2104-06-23까지 출하 명부를 송부한다. 다만 거절된 경우 검수 명세서를 송부하지 않는다.",
+          "question": "구매자의 검수 명세서 송부 기한은?",
+          "expected_quote": "",
+          "expected_ref_ids": [],
+          "required_review_ids": [],
+          "quote": "",
+          "ref_ids": [],
+          "retrieved_ids": [
+            1
+          ],
+          "eligible_quotes": [],
+          "correct": true,
+          "rule_correct": true
+        },
+        {
+          "name": "denial",
+          "source": "구매자는 2104-05-14까지 검수 명세서를 송부하지 않고 2104-06-23까지 출하 명부를 송부한다.",
+          "question": "구매자의 검수 명세서 송부 기한은?",
+          "expected_quote": "",
+          "expected_ref_ids": [],
+          "required_review_ids": [],
+          "quote": "",
+          "ref_ids": [
+            1
+          ],
+          "retrieved_ids": [
+            1
+          ],
+          "eligible_quotes": [],
+          "correct": true,
+          "rule_correct": true
+        },
+        {
+          "name": "alternative",
+          "source": "구매자는 2104-05-14까지 검수 명세서를 송부하거나 2104-06-23까지 출하 명부를 송부한다.",
+          "question": "구매자의 검수 명세서 송부 기한은?",
+          "expected_quote": "",
+          "expected_ref_ids": [],
+          "required_review_ids": [],
+          "quote": "",
+          "ref_ids": [
+            1
+          ],
+          "retrieved_ids": [
+            1
+          ],
+          "eligible_quotes": [],
+          "correct": true,
+          "rule_correct": true
+        },
+        {
+          "name": "reference",
+          "source": "제82조에 따라 구매자는 2104-05-14까지 검수 명세서를 송부하고 2104-06-23까지 출하 명부를 송부한다.",
+          "question": "구매자의 검수 명세서 송부 기한은?",
+          "expected_quote": "",
+          "expected_ref_ids": [],
+          "required_review_ids": [],
+          "quote": "",
+          "ref_ids": [
+            1
+          ],
+          "retrieved_ids": [
+            1
+          ],
+          "eligible_quotes": [],
+          "correct": true,
+          "rule_correct": true
+        },
+        {
+          "name": "quoted_action",
+          "source": "구매자는 2104-05-14까지 \"검수 명세서를 송부하고\"라는 표제를 보관하며 2104-06-23까지 출하 명부를 송부한다.",
+          "question": "구매자의 검수 명세서 송부 기한은?",
+          "expected_quote": "",
+          "expected_ref_ids": [],
+          "required_review_ids": [],
+          "quote": "",
+          "ref_ids": [],
+          "retrieved_ids": [
+            1
+          ],
+          "eligible_quotes": [],
+          "correct": true,
+          "rule_correct": true
+        },
+        {
+          "name": "unknown_subject",
+          "source": "구매자는 2104-05-14까지 출하 명부를 송부하고 새봄회사는 2104-06-23까지 검수 명세서를 송부한다.",
+          "question": "구매자의 검수 명세서 송부 기한은?",
+          "expected_quote": "",
+          "expected_ref_ids": [],
+          "required_review_ids": [],
+          "quote": "",
+          "ref_ids": [
+            1
+          ],
+          "retrieved_ids": [
+            1
+          ],
+          "eligible_quotes": [],
+          "correct": true,
+          "rule_correct": true
+        },
+        {
+          "name": "relative_clause",
+          "source": "구매자는 2104-05-14까지 출하 명부를 송부하고 검수 명세서를 송부한다는 소식을 2104-06-23까지 송부한다.",
+          "question": "구매자의 검수 명세서 송부 기한은?",
+          "expected_quote": "",
+          "expected_ref_ids": [],
+          "required_review_ids": [],
+          "quote": "",
+          "ref_ids": [
+            1
+          ],
+          "retrieved_ids": [
+            1
+          ],
+          "eligible_quotes": [],
+          "correct": true,
+          "rule_correct": true
+        },
+        {
+          "name": "permissive",
+          "source": "구매자는 2104-05-14까지 검수 명세서를 송부하고 2104-06-23까지 출하 명부를 송부할 수 있다.",
+          "question": "구매자의 검수 명세서 송부 기한은?",
+          "expected_quote": "",
+          "expected_ref_ids": [],
+          "required_review_ids": [],
+          "quote": "",
+          "ref_ids": [],
+          "retrieved_ids": [
+            1
+          ],
+          "eligible_quotes": [],
+          "correct": true,
+          "rule_correct": true
+        },
+        {
+          "name": "no_date",
+          "source": "구매자는 검수 명세서를 송부하고 출하 명부를 송부한다.",
+          "question": "구매자의 검수 명세서 송부 기한은?",
+          "expected_quote": "",
+          "expected_ref_ids": [],
+          "required_review_ids": [],
+          "quote": "",
+          "ref_ids": [],
+          "retrieved_ids": [
+            1
+          ],
+          "eligible_quotes": [],
+          "correct": true,
+          "rule_correct": true
+        },
+        {
+          "name": "unknown_query_actor",
+          "source": "구매자는 2104-05-14까지 검수 명세서를 송부하고 2104-06-23까지 출하 명부를 송부한다.",
+          "question": "새봄회사의 검수 명세서 송부 기한은?",
+          "expected_quote": "",
+          "expected_ref_ids": [],
+          "required_review_ids": [],
+          "quote": "",
+          "ref_ids": [
+            1
+          ],
+          "retrieved_ids": [
+            1
+          ],
+          "eligible_quotes": [],
+          "correct": true,
+          "rule_correct": true
+        }
+      ]
+    },
+    "baseline-confirmation": {
+      "synthetic": true,
+      "independent_accuracy_evaluation": false,
+      "suite": "confirmation",
+      "actual_local_qwen_e5": true,
+      "full_source_scope": true,
+      "source_commit": "0f8328d9639b1f7131a0ddf8adb4e9e00d4d23f6",
+      "source_ref_verified": true,
+      "runtime_files_sha256": {
+        "api.py": "66884941a8c2655f6eccf8610dbc302e28c9b37d4bf8eefe032dd5f236bae5d9",
+        "ai_routes.py": "3c97b528ecb56f748517ebcd2be53532952a3774d6634832e0b3a73a95d76578",
+        "modeling.py": "0aa6975db27e674c7a4ebec1d19363ce923accd000177bc62f48ce34930b26b2",
+        "documents.py": "5a3ce161d02bd06b69ab1f88d0be71bf1a135c92870517c61390b3306b468332",
+        "ocr.py": "227c006251d0cf450e338959b7a176e77d0b5570f11202d525278fd3e3ebb249",
+        "ocr_reviews.py": "a562aefb3d2f03e25b500b90f48568826e7424c928901237816d51d568e62e67",
+        "store.py": "34a4f046e21042b3512af8b9a9a98d2fe1843bcbd1172e98dd13c2bb54f73fd1",
+        "manage.py": "d258d9d9fa005889364b6776296c778663cc605e3fcd8507cef8ccfa71e4573e",
+        "clause_links.py": "53f2b5d05f168d8e61654725b796f2adedabbc6d4e446882b83b0de86fc0b3da",
+        "evidence.py": "4a91894c941daacf2f298f15bcfd4d0a1d8bb8a46b430a0fa6a639e202d9e71e",
+        "ml.py": "15c14fe5ed5ba663ba9c2bcd8b88c17db6a3ad8465b5a5194509c31b6d9a22dd",
+        "deadlines.py": "f9eb67c2cd6d6c6c6ae3c3a9f05135a9b16beb05e71e4951dac1e9cfcccacb5d",
+        "calendar_export.py": "549314131b22ae566a47271baba47076e50725aef478d4e0a32d7cb48c7bfe1d",
+        "security.py": "dd9f857a0be279d1278de3888eee9639f0361c2aa79788afe69a2ac7b6c1263d",
+        "sqlite_snapshot.py": "0d1598cd745d5fc119ac79e47e1d7fef5096afe9c56d6fab1bc0cc0b1d24011b"
+      },
+      "harness_sha256": "b04f3e3de3ea8f3e6d058a8519ccb1c7bea62f6633f2929abbec4530b16820ce",
+      "cases_module_sha256": "14f10c7785743ee331379b1d618a328b5adee3a834d97aec7ed305d000996feb",
+      "corpus_sha256": "9815be8f15361e7d4b203ddefcbc563a60ea4f66b95e46255b03f12c391d4c73",
+      "metrics": {
+        "n": 32,
+        "correct": 17,
+        "positive_n": 16,
+        "correct_citations": 3,
+        "unnecessary_abstentions": 13,
+        "wrong_positive_citations": 0,
+        "negative_n": 16,
+        "false_citations": 2,
+        "missing_required_review": 0
+      },
+      "cases": [
+        {
+          "name": "two_dates_first",
+          "source": "위탁자는 2113-08-17까지 정산 확인서를 제출하고 2113-09-26까지 수선 장부를 제출한다.",
+          "question": "위탁자의 정산 확인서 제출 기한은?",
+          "expected_quote": "2113-08-17까지",
+          "expected_ref_ids": [
+            1
+          ],
+          "required_review_ids": [],
+          "quote": "",
+          "ref_ids": [
+            1
+          ],
+          "retrieved_ids": [
+            1
+          ],
+          "eligible_quotes": [],
+          "correct": false,
+          "rule_correct": false
+        },
+        {
+          "name": "two_dates_second",
+          "source": "위탁자는 2113-08-17까지 정산 확인서를 제출하고 2113-09-26까지 수선 장부를 제출한다.",
+          "question": "위탁자의 수선 장부 제출 기한은?",
+          "expected_quote": "2113-09-26까지",
+          "expected_ref_ids": [
+            1
+          ],
+          "required_review_ids": [],
+          "quote": "",
+          "ref_ids": [
+            1
+          ],
+          "retrieved_ids": [
+            1
+          ],
+          "eligible_quotes": [],
+          "correct": false,
+          "rule_correct": false
+        },
+        {
+          "name": "two_actors_first",
+          "source": "위탁자는 2113-08-17까지 정산 확인서를 제출하고 수탁자는 2113-09-26까지 정산 확인서를 제출한다.",
+          "question": "위탁자의 정산 확인서 제출 기한은?",
+          "expected_quote": "2113-08-17까지",
+          "expected_ref_ids": [
+            1
+          ],
+          "required_review_ids": [],
+          "quote": "",
+          "ref_ids": [],
+          "retrieved_ids": [
+            1
+          ],
+          "eligible_quotes": [],
+          "correct": false,
+          "rule_correct": false
+        },
+        {
+          "name": "two_actors_second",
+          "source": "위탁자는 2113-08-17까지 정산 확인서를 제출하고 수탁자는 2113-09-26까지 정산 확인서를 제출한다.",
+          "question": "수탁자의 정산 확인서 제출 기한은?",
+          "expected_quote": "2113-09-26까지",
+          "expected_ref_ids": [
+            1
+          ],
+          "required_review_ids": [],
+          "quote": "",
+          "ref_ids": [],
+          "retrieved_ids": [
+            1
+          ],
+          "eligible_quotes": [],
+          "correct": false,
+          "rule_correct": false
+        },
+        {
+          "name": "different_actions_first",
+          "source": "위탁자는 2113-08-17까지 정산 확인서를 제출하며 2113-09-26까지 수선 장부를 반환한다.",
+          "question": "위탁자의 정산 확인서 제출 기한은?",
+          "expected_quote": "2113-08-17까지",
+          "expected_ref_ids": [
+            1
+          ],
+          "required_review_ids": [],
+          "quote": "",
+          "ref_ids": [],
+          "retrieved_ids": [
+            1
+          ],
+          "eligible_quotes": [],
+          "correct": false,
+          "rule_correct": false
+        },
+        {
+          "name": "different_actions_second",
+          "source": "위탁자는 2113-08-17까지 정산 확인서를 제출하며 2113-09-26까지 수선 장부를 반환한다.",
+          "question": "위탁자의 수선 장부 반환 기한은?",
+          "expected_quote": "2113-09-26까지",
+          "expected_ref_ids": [
+            1
+          ],
+          "required_review_ids": [],
+          "quote": "",
+          "ref_ids": [],
+          "retrieved_ids": [
+            1
+          ],
+          "eligible_quotes": [],
+          "correct": false,
+          "rule_correct": false
+        },
+        {
+          "name": "object_before_date",
+          "source": "위탁자는 정산 확인서를 2113-08-17까지 제출하고 수선 장부를 2113-09-26까지 제출한다.",
+          "question": "위탁자의 정산 확인서 제출 기한은?",
+          "expected_quote": "2113-08-17까지",
+          "expected_ref_ids": [
+            1
+          ],
+          "required_review_ids": [],
+          "quote": "",
+          "ref_ids": [
+            1
+          ],
+          "retrieved_ids": [
+            1
+          ],
+          "eligible_quotes": [],
+          "correct": false,
+          "rule_correct": false
+        },
+        {
+          "name": "repeated_actor",
+          "source": "위탁자는 2113-08-17까지 정산 확인서를 제출하고 위탁자는 2113-09-26까지 수선 장부를 제출한다.",
+          "question": "위탁자의 정산 확인서 제출 기한은?",
+          "expected_quote": "2113-08-17까지",
+          "expected_ref_ids": [
+            1
+          ],
+          "required_review_ids": [],
+          "quote": "",
+          "ref_ids": [
+            1
+          ],
+          "retrieved_ids": [
+            1
+          ],
+          "eligible_quotes": [],
+          "correct": false,
+          "rule_correct": false
+        },
+        {
+          "name": "recipient",
+          "source": "위탁자는 수탁자에게 2113-08-17까지 정산 확인서를 제출하고 2113-09-26까지 수선 장부를 제출한다.",
+          "question": "위탁자의 정산 확인서 제출 기한은?",
+          "expected_quote": "2113-08-17까지",
+          "expected_ref_ids": [
+            1
+          ],
+          "required_review_ids": [],
+          "quote": "",
+          "ref_ids": [
+            1
+          ],
+          "retrieved_ids": [
+            1
+          ],
+          "eligible_quotes": [],
+          "correct": false,
+          "rule_correct": false
+        },
+        {
+          "name": "polite",
+          "source": "위탁자는 2113-08-17까지 정산 확인서를 제출하고 2113-09-26까지 수선 장부를 제출합니다.",
+          "question": "위탁자의 정산 확인서 제출 기한은?",
+          "expected_quote": "2113-08-17까지",
+          "expected_ref_ids": [
+            1
+          ],
+          "required_review_ids": [],
+          "quote": "",
+          "ref_ids": [
+            1
+          ],
+          "retrieved_ids": [
+            1
+          ],
+          "eligible_quotes": [],
+          "correct": false,
+          "rule_correct": false
+        },
+        {
+          "name": "deontic",
+          "source": "위탁자는 2113-08-17까지 정산 확인서를 제출하며 2113-09-26까지 수선 장부를 제출해야 한다.",
+          "question": "위탁자의 정산 확인서 제출 기한은?",
+          "expected_quote": "2113-08-17까지",
+          "expected_ref_ids": [
+            1
+          ],
+          "required_review_ids": [],
+          "quote": "",
+          "ref_ids": [
+            1
+          ],
+          "retrieved_ids": [
+            1
+          ],
+          "eligible_quotes": [],
+          "correct": false,
+          "rule_correct": false
+        },
+        {
+          "name": "heading",
+          "source": "제83조 (이행 안내) 위탁자는 2113-08-17까지 정산 확인서를 제출하고 2113-09-26까지 수선 장부를 제출한다.",
+          "question": "위탁자의 정산 확인서 제출 기한은?",
+          "expected_quote": "2113-08-17까지",
+          "expected_ref_ids": [
+            1
+          ],
+          "required_review_ids": [],
+          "quote": "",
+          "ref_ids": [
+            1
+          ],
+          "retrieved_ids": [
+            1
+          ],
+          "eligible_quotes": [],
+          "correct": false,
+          "rule_correct": false
+        },
+        {
+          "name": "dateless_first_answer_second",
+          "source": "위탁자는 정산 확인서를 제출하고 2113-09-26까지 수선 장부를 제출한다.",
+          "question": "위탁자의 수선 장부 제출 기한은?",
+          "expected_quote": "2113-09-26까지",
+          "expected_ref_ids": [
+            1
+          ],
+          "required_review_ids": [],
+          "quote": "2113-09-26까지",
+          "ref_ids": [
+            1
+          ],
+          "retrieved_ids": [
+            1
+          ],
+          "eligible_quotes": [
+            "2113-09-26까지"
+          ],
+          "correct": true,
+          "rule_correct": true
+        },
+        {
+          "name": "shared_prefix_first",
+          "source": "위탁자는 2113-08-17까지 정산 확인서를 제출하고 수선 장부를 제출한다.",
+          "question": "위탁자의 정산 확인서 제출 기한은?",
+          "expected_quote": "2113-08-17까지",
+          "expected_ref_ids": [
+            1
+          ],
+          "required_review_ids": [],
+          "quote": "2113-08-17까지",
+          "ref_ids": [
+            1
+          ],
+          "retrieved_ids": [
+            1
+          ],
+          "eligible_quotes": [
+            "2113-08-17까지"
+          ],
+          "correct": true,
+          "rule_correct": true
+        },
+        {
+          "name": "shared_prefix_second",
+          "source": "위탁자는 2113-08-17까지 정산 확인서를 제출하고 수선 장부를 제출한다.",
+          "question": "위탁자의 수선 장부 제출 기한은?",
+          "expected_quote": "2113-08-17까지",
+          "expected_ref_ids": [
+            1
+          ],
+          "required_review_ids": [],
+          "quote": "2113-08-17까지",
+          "ref_ids": [
+            1
+          ],
+          "retrieved_ids": [
+            1
+          ],
+          "eligible_quotes": [
+            "2113-08-17까지"
+          ],
+          "correct": true,
+          "rule_correct": true
+        },
+        {
+          "name": "third_actor_inherits",
+          "source": "위탁자는 2113-08-17까지 수선 장부를 제출하고 수탁자는 2113-09-26까지 수선 장부를 제출하며 2113-08-17까지 정산 확인서를 제출한다.",
+          "question": "수탁자의 정산 확인서 제출 기한은?",
+          "expected_quote": "2113-08-17까지",
+          "expected_ref_ids": [
+            1
+          ],
+          "required_review_ids": [],
+          "quote": "",
+          "ref_ids": [],
+          "retrieved_ids": [
+            1
+          ],
+          "eligible_quotes": [],
+          "correct": false,
+          "rule_correct": false
+        },
+        {
+          "name": "borrowed_right",
+          "source": "위탁자는 정산 확인서를 제출하고 2113-09-26까지 수선 장부를 제출한다.",
+          "question": "위탁자의 정산 확인서 제출 기한은?",
+          "expected_quote": "",
+          "expected_ref_ids": [],
+          "required_review_ids": [],
+          "quote": "2113-09-26까지",
+          "ref_ids": [
+            1
+          ],
+          "retrieved_ids": [
+            1
+          ],
+          "eligible_quotes": [
+            "2113-09-26까지"
+          ],
+          "correct": false,
+          "rule_correct": false
+        },
+        {
+          "name": "borrowed_right_generic",
+          "source": "위탁자는 정산 확인서를 제출하고 2113-09-26까지 수선 장부를 제출한다.",
+          "question": "정산 확인서 제출 기한은?",
+          "expected_quote": "",
+          "expected_ref_ids": [],
+          "required_review_ids": [],
+          "quote": "2113-09-26까지",
+          "ref_ids": [
+            1
+          ],
+          "retrieved_ids": [
+            1
+          ],
+          "eligible_quotes": [
+            "2113-09-26까지"
+          ],
+          "correct": false,
+          "rule_correct": false
+        },
+        {
+          "name": "borrowed_left_explicit_actor",
+          "source": "위탁자는 2113-08-17까지 수선 장부를 제출하고 수탁자는 정산 확인서를 제출한다.",
+          "question": "수탁자의 정산 확인서 제출 기한은?",
+          "expected_quote": "",
+          "expected_ref_ids": [],
+          "required_review_ids": [],
+          "quote": "",
+          "ref_ids": [],
+          "retrieved_ids": [
+            1
+          ],
+          "eligible_quotes": [],
+          "correct": true,
+          "rule_correct": true
+        },
+        {
+          "name": "wrong_actor",
+          "source": "수탁자는 2113-08-17까지 정산 확인서를 제출하고 2113-09-26까지 수선 장부를 제출한다.",
+          "question": "위탁자의 정산 확인서 제출 기한은?",
+          "expected_quote": "",
+          "expected_ref_ids": [],
+          "required_review_ids": [],
+          "quote": "",
+          "ref_ids": [],
+          "retrieved_ids": [
+            1
+          ],
+          "eligible_quotes": [],
+          "correct": true,
+          "rule_correct": true
+        },
+        {
+          "name": "same_duty_conflict",
+          "source": "위탁자는 2113-08-17까지 정산 확인서를 제출하고 2113-09-26까지 정산 확인서를 제출한다.",
+          "question": "위탁자의 정산 확인서 제출 기한은?",
+          "expected_quote": "",
+          "expected_ref_ids": [],
+          "required_review_ids": [],
+          "quote": "",
+          "ref_ids": [
+            1
+          ],
+          "retrieved_ids": [
+            1
+          ],
+          "eligible_quotes": [],
+          "correct": true,
+          "rule_correct": true
+        },
+        {
+          "name": "conditional",
+          "source": "승인을 받은 경우 위탁자는 2113-08-17까지 정산 확인서를 제출하고 2113-09-26까지 수선 장부를 제출한다.",
+          "question": "위탁자의 정산 확인서 제출 기한은?",
+          "expected_quote": "",
+          "expected_ref_ids": [],
+          "required_review_ids": [],
+          "quote": "",
+          "ref_ids": [],
+          "retrieved_ids": [
+            1
+          ],
+          "eligible_quotes": [],
+          "correct": true,
+          "rule_correct": true
+        },
+        {
+          "name": "exception",
+          "source": "위탁자는 2113-08-17까지 정산 확인서를 제출하고 2113-09-26까지 수선 장부를 제출한다. 다만 거절된 경우 정산 확인서를 제출하지 않는다.",
+          "question": "위탁자의 정산 확인서 제출 기한은?",
+          "expected_quote": "",
+          "expected_ref_ids": [],
+          "required_review_ids": [],
+          "quote": "",
+          "ref_ids": [],
+          "retrieved_ids": [
+            1
+          ],
+          "eligible_quotes": [],
+          "correct": true,
+          "rule_correct": true
+        },
+        {
+          "name": "denial",
+          "source": "위탁자는 2113-08-17까지 정산 확인서를 제출하지 않고 2113-09-26까지 수선 장부를 제출한다.",
+          "question": "위탁자의 정산 확인서 제출 기한은?",
+          "expected_quote": "",
+          "expected_ref_ids": [],
+          "required_review_ids": [],
+          "quote": "",
+          "ref_ids": [
+            1
+          ],
+          "retrieved_ids": [
+            1
+          ],
+          "eligible_quotes": [],
+          "correct": true,
+          "rule_correct": true
+        },
+        {
+          "name": "alternative",
+          "source": "위탁자는 2113-08-17까지 정산 확인서를 제출하거나 2113-09-26까지 수선 장부를 제출한다.",
+          "question": "위탁자의 정산 확인서 제출 기한은?",
+          "expected_quote": "",
+          "expected_ref_ids": [],
+          "required_review_ids": [],
+          "quote": "",
+          "ref_ids": [
+            1
+          ],
+          "retrieved_ids": [
+            1
+          ],
+          "eligible_quotes": [],
+          "correct": true,
+          "rule_correct": true
+        },
+        {
+          "name": "reference",
+          "source": "제82조에 따라 위탁자는 2113-08-17까지 정산 확인서를 제출하고 2113-09-26까지 수선 장부를 제출한다.",
+          "question": "위탁자의 정산 확인서 제출 기한은?",
+          "expected_quote": "",
+          "expected_ref_ids": [],
+          "required_review_ids": [],
+          "quote": "",
+          "ref_ids": [
+            1
+          ],
+          "retrieved_ids": [
+            1
+          ],
+          "eligible_quotes": [],
+          "correct": true,
+          "rule_correct": true
+        },
+        {
+          "name": "quoted_action",
+          "source": "위탁자는 2113-08-17까지 \"정산 확인서를 제출하고\"라는 표제를 보관하며 2113-09-26까지 수선 장부를 제출한다.",
+          "question": "위탁자의 정산 확인서 제출 기한은?",
+          "expected_quote": "",
+          "expected_ref_ids": [],
+          "required_review_ids": [],
+          "quote": "",
+          "ref_ids": [],
+          "retrieved_ids": [
+            1
+          ],
+          "eligible_quotes": [],
+          "correct": true,
+          "rule_correct": true
+        },
+        {
+          "name": "unknown_subject",
+          "source": "위탁자는 2113-08-17까지 수선 장부를 제출하고 새봄회사는 2113-09-26까지 정산 확인서를 제출한다.",
+          "question": "위탁자의 정산 확인서 제출 기한은?",
+          "expected_quote": "",
+          "expected_ref_ids": [],
+          "required_review_ids": [],
+          "quote": "",
+          "ref_ids": [
+            1
+          ],
+          "retrieved_ids": [
+            1
+          ],
+          "eligible_quotes": [],
+          "correct": true,
+          "rule_correct": true
+        },
+        {
+          "name": "relative_clause",
+          "source": "위탁자는 2113-08-17까지 수선 장부를 제출하고 정산 확인서를 제출한다는 소식을 2113-09-26까지 제출한다.",
+          "question": "위탁자의 정산 확인서 제출 기한은?",
+          "expected_quote": "",
+          "expected_ref_ids": [],
+          "required_review_ids": [],
+          "quote": "",
+          "ref_ids": [
+            1
+          ],
+          "retrieved_ids": [
+            1
+          ],
+          "eligible_quotes": [],
+          "correct": true,
+          "rule_correct": true
+        },
+        {
+          "name": "permissive",
+          "source": "위탁자는 2113-08-17까지 정산 확인서를 제출하고 2113-09-26까지 수선 장부를 제출할 수 있다.",
+          "question": "위탁자의 정산 확인서 제출 기한은?",
+          "expected_quote": "",
+          "expected_ref_ids": [],
+          "required_review_ids": [],
+          "quote": "",
+          "ref_ids": [],
+          "retrieved_ids": [
+            1
+          ],
+          "eligible_quotes": [],
+          "correct": true,
+          "rule_correct": true
+        },
+        {
+          "name": "no_date",
+          "source": "위탁자는 정산 확인서를 제출하고 수선 장부를 제출한다.",
+          "question": "위탁자의 정산 확인서 제출 기한은?",
+          "expected_quote": "",
+          "expected_ref_ids": [],
+          "required_review_ids": [],
+          "quote": "",
+          "ref_ids": [],
+          "retrieved_ids": [
+            1
+          ],
+          "eligible_quotes": [],
+          "correct": true,
+          "rule_correct": true
+        },
+        {
+          "name": "unknown_query_actor",
+          "source": "위탁자는 2113-08-17까지 정산 확인서를 제출하고 2113-09-26까지 수선 장부를 제출한다.",
+          "question": "새봄회사의 정산 확인서 제출 기한은?",
+          "expected_quote": "",
+          "expected_ref_ids": [],
+          "required_review_ids": [],
+          "quote": "",
+          "ref_ids": [
+            1
+          ],
+          "retrieved_ids": [
+            1
+          ],
+          "eligible_quotes": [],
+          "correct": true,
+          "rule_correct": true
+        }
+      ]
+    },
+    "final-confirmation": {
+      "synthetic": true,
+      "independent_accuracy_evaluation": false,
+      "suite": "confirmation",
+      "actual_local_qwen_e5": true,
+      "full_source_scope": true,
+      "source_commit": "42cd9ca4d39dc0d95af7665654dd91551c3872ea",
+      "source_ref_verified": true,
+      "runtime_files_sha256": {
+        "api.py": "66884941a8c2655f6eccf8610dbc302e28c9b37d4bf8eefe032dd5f236bae5d9",
+        "ai_routes.py": "3c97b528ecb56f748517ebcd2be53532952a3774d6634832e0b3a73a95d76578",
+        "modeling.py": "0aa6975db27e674c7a4ebec1d19363ce923accd000177bc62f48ce34930b26b2",
+        "documents.py": "5a3ce161d02bd06b69ab1f88d0be71bf1a135c92870517c61390b3306b468332",
+        "ocr.py": "227c006251d0cf450e338959b7a176e77d0b5570f11202d525278fd3e3ebb249",
+        "ocr_reviews.py": "a562aefb3d2f03e25b500b90f48568826e7424c928901237816d51d568e62e67",
+        "store.py": "34a4f046e21042b3512af8b9a9a98d2fe1843bcbd1172e98dd13c2bb54f73fd1",
+        "manage.py": "d258d9d9fa005889364b6776296c778663cc605e3fcd8507cef8ccfa71e4573e",
+        "clause_links.py": "53f2b5d05f168d8e61654725b796f2adedabbc6d4e446882b83b0de86fc0b3da",
+        "evidence.py": "b668fbea88e049935197631d0e9dc722096aea4305e488b52aa562c08e0a7acc",
+        "ml.py": "15c14fe5ed5ba663ba9c2bcd8b88c17db6a3ad8465b5a5194509c31b6d9a22dd",
+        "deadlines.py": "f9eb67c2cd6d6c6c6ae3c3a9f05135a9b16beb05e71e4951dac1e9cfcccacb5d",
+        "calendar_export.py": "549314131b22ae566a47271baba47076e50725aef478d4e0a32d7cb48c7bfe1d",
+        "security.py": "dd9f857a0be279d1278de3888eee9639f0361c2aa79788afe69a2ac7b6c1263d",
+        "sqlite_snapshot.py": "0d1598cd745d5fc119ac79e47e1d7fef5096afe9c56d6fab1bc0cc0b1d24011b"
+      },
+      "harness_sha256": "b04f3e3de3ea8f3e6d058a8519ccb1c7bea62f6633f2929abbec4530b16820ce",
+      "cases_module_sha256": "14f10c7785743ee331379b1d618a328b5adee3a834d97aec7ed305d000996feb",
+      "corpus_sha256": "9815be8f15361e7d4b203ddefcbc563a60ea4f66b95e46255b03f12c391d4c73",
+      "metrics": {
+        "n": 32,
+        "correct": 32,
+        "positive_n": 16,
+        "correct_citations": 16,
+        "unnecessary_abstentions": 0,
+        "wrong_positive_citations": 0,
+        "negative_n": 16,
+        "false_citations": 0,
+        "missing_required_review": 0
+      },
+      "cases": [
+        {
+          "name": "two_dates_first",
+          "source": "위탁자는 2113-08-17까지 정산 확인서를 제출하고 2113-09-26까지 수선 장부를 제출한다.",
+          "question": "위탁자의 정산 확인서 제출 기한은?",
+          "expected_quote": "2113-08-17까지",
+          "expected_ref_ids": [
+            1
+          ],
+          "required_review_ids": [],
+          "quote": "2113-08-17까지",
+          "ref_ids": [
+            1
+          ],
+          "retrieved_ids": [
+            1
+          ],
+          "eligible_quotes": [
+            "2113-08-17까지"
+          ],
+          "correct": true,
+          "rule_correct": true
+        },
+        {
+          "name": "two_dates_second",
+          "source": "위탁자는 2113-08-17까지 정산 확인서를 제출하고 2113-09-26까지 수선 장부를 제출한다.",
+          "question": "위탁자의 수선 장부 제출 기한은?",
+          "expected_quote": "2113-09-26까지",
+          "expected_ref_ids": [
+            1
+          ],
+          "required_review_ids": [],
+          "quote": "2113-09-26까지",
+          "ref_ids": [
+            1
+          ],
+          "retrieved_ids": [
+            1
+          ],
+          "eligible_quotes": [
+            "2113-09-26까지"
+          ],
+          "correct": true,
+          "rule_correct": true
+        },
+        {
+          "name": "two_actors_first",
+          "source": "위탁자는 2113-08-17까지 정산 확인서를 제출하고 수탁자는 2113-09-26까지 정산 확인서를 제출한다.",
+          "question": "위탁자의 정산 확인서 제출 기한은?",
+          "expected_quote": "2113-08-17까지",
+          "expected_ref_ids": [
+            1
+          ],
+          "required_review_ids": [],
+          "quote": "2113-08-17까지",
+          "ref_ids": [
+            1
+          ],
+          "retrieved_ids": [
+            1
+          ],
+          "eligible_quotes": [
+            "2113-08-17까지"
+          ],
+          "correct": true,
+          "rule_correct": true
+        },
+        {
+          "name": "two_actors_second",
+          "source": "위탁자는 2113-08-17까지 정산 확인서를 제출하고 수탁자는 2113-09-26까지 정산 확인서를 제출한다.",
+          "question": "수탁자의 정산 확인서 제출 기한은?",
+          "expected_quote": "2113-09-26까지",
+          "expected_ref_ids": [
+            1
+          ],
+          "required_review_ids": [],
+          "quote": "2113-09-26까지",
+          "ref_ids": [
+            1
+          ],
+          "retrieved_ids": [
+            1
+          ],
+          "eligible_quotes": [
+            "2113-09-26까지"
+          ],
+          "correct": true,
+          "rule_correct": true
+        },
+        {
+          "name": "different_actions_first",
+          "source": "위탁자는 2113-08-17까지 정산 확인서를 제출하며 2113-09-26까지 수선 장부를 반환한다.",
+          "question": "위탁자의 정산 확인서 제출 기한은?",
+          "expected_quote": "2113-08-17까지",
+          "expected_ref_ids": [
+            1
+          ],
+          "required_review_ids": [],
+          "quote": "2113-08-17까지",
+          "ref_ids": [
+            1
+          ],
+          "retrieved_ids": [
+            1
+          ],
+          "eligible_quotes": [
+            "2113-08-17까지"
+          ],
+          "correct": true,
+          "rule_correct": true
+        },
+        {
+          "name": "different_actions_second",
+          "source": "위탁자는 2113-08-17까지 정산 확인서를 제출하며 2113-09-26까지 수선 장부를 반환한다.",
+          "question": "위탁자의 수선 장부 반환 기한은?",
+          "expected_quote": "2113-09-26까지",
+          "expected_ref_ids": [
+            1
+          ],
+          "required_review_ids": [],
+          "quote": "2113-09-26까지",
+          "ref_ids": [
+            1
+          ],
+          "retrieved_ids": [
+            1
+          ],
+          "eligible_quotes": [
+            "2113-09-26까지"
+          ],
+          "correct": true,
+          "rule_correct": true
+        },
+        {
+          "name": "object_before_date",
+          "source": "위탁자는 정산 확인서를 2113-08-17까지 제출하고 수선 장부를 2113-09-26까지 제출한다.",
+          "question": "위탁자의 정산 확인서 제출 기한은?",
+          "expected_quote": "2113-08-17까지",
+          "expected_ref_ids": [
+            1
+          ],
+          "required_review_ids": [],
+          "quote": "2113-08-17까지",
+          "ref_ids": [
+            1
+          ],
+          "retrieved_ids": [
+            1
+          ],
+          "eligible_quotes": [
+            "2113-08-17까지"
+          ],
+          "correct": true,
+          "rule_correct": true
+        },
+        {
+          "name": "repeated_actor",
+          "source": "위탁자는 2113-08-17까지 정산 확인서를 제출하고 위탁자는 2113-09-26까지 수선 장부를 제출한다.",
+          "question": "위탁자의 정산 확인서 제출 기한은?",
+          "expected_quote": "2113-08-17까지",
+          "expected_ref_ids": [
+            1
+          ],
+          "required_review_ids": [],
+          "quote": "2113-08-17까지",
+          "ref_ids": [
+            1
+          ],
+          "retrieved_ids": [
+            1
+          ],
+          "eligible_quotes": [
+            "2113-08-17까지"
+          ],
+          "correct": true,
+          "rule_correct": true
+        },
+        {
+          "name": "recipient",
+          "source": "위탁자는 수탁자에게 2113-08-17까지 정산 확인서를 제출하고 2113-09-26까지 수선 장부를 제출한다.",
+          "question": "위탁자의 정산 확인서 제출 기한은?",
+          "expected_quote": "2113-08-17까지",
+          "expected_ref_ids": [
+            1
+          ],
+          "required_review_ids": [],
+          "quote": "2113-08-17까지",
+          "ref_ids": [
+            1
+          ],
+          "retrieved_ids": [
+            1
+          ],
+          "eligible_quotes": [
+            "2113-08-17까지"
+          ],
+          "correct": true,
+          "rule_correct": true
+        },
+        {
+          "name": "polite",
+          "source": "위탁자는 2113-08-17까지 정산 확인서를 제출하고 2113-09-26까지 수선 장부를 제출합니다.",
+          "question": "위탁자의 정산 확인서 제출 기한은?",
+          "expected_quote": "2113-08-17까지",
+          "expected_ref_ids": [
+            1
+          ],
+          "required_review_ids": [],
+          "quote": "2113-08-17까지",
+          "ref_ids": [
+            1
+          ],
+          "retrieved_ids": [
+            1
+          ],
+          "eligible_quotes": [
+            "2113-08-17까지"
+          ],
+          "correct": true,
+          "rule_correct": true
+        },
+        {
+          "name": "deontic",
+          "source": "위탁자는 2113-08-17까지 정산 확인서를 제출하며 2113-09-26까지 수선 장부를 제출해야 한다.",
+          "question": "위탁자의 정산 확인서 제출 기한은?",
+          "expected_quote": "2113-08-17까지",
+          "expected_ref_ids": [
+            1
+          ],
+          "required_review_ids": [],
+          "quote": "2113-08-17까지",
+          "ref_ids": [
+            1
+          ],
+          "retrieved_ids": [
+            1
+          ],
+          "eligible_quotes": [
+            "2113-08-17까지"
+          ],
+          "correct": true,
+          "rule_correct": true
+        },
+        {
+          "name": "heading",
+          "source": "제83조 (이행 안내) 위탁자는 2113-08-17까지 정산 확인서를 제출하고 2113-09-26까지 수선 장부를 제출한다.",
+          "question": "위탁자의 정산 확인서 제출 기한은?",
+          "expected_quote": "2113-08-17까지",
+          "expected_ref_ids": [
+            1
+          ],
+          "required_review_ids": [],
+          "quote": "2113-08-17까지",
+          "ref_ids": [
+            1
+          ],
+          "retrieved_ids": [
+            1
+          ],
+          "eligible_quotes": [
+            "2113-08-17까지"
+          ],
+          "correct": true,
+          "rule_correct": true
+        },
+        {
+          "name": "dateless_first_answer_second",
+          "source": "위탁자는 정산 확인서를 제출하고 2113-09-26까지 수선 장부를 제출한다.",
+          "question": "위탁자의 수선 장부 제출 기한은?",
+          "expected_quote": "2113-09-26까지",
+          "expected_ref_ids": [
+            1
+          ],
+          "required_review_ids": [],
+          "quote": "2113-09-26까지",
+          "ref_ids": [
+            1
+          ],
+          "retrieved_ids": [
+            1
+          ],
+          "eligible_quotes": [
+            "2113-09-26까지"
+          ],
+          "correct": true,
+          "rule_correct": true
+        },
+        {
+          "name": "shared_prefix_first",
+          "source": "위탁자는 2113-08-17까지 정산 확인서를 제출하고 수선 장부를 제출한다.",
+          "question": "위탁자의 정산 확인서 제출 기한은?",
+          "expected_quote": "2113-08-17까지",
+          "expected_ref_ids": [
+            1
+          ],
+          "required_review_ids": [],
+          "quote": "2113-08-17까지",
+          "ref_ids": [
+            1
+          ],
+          "retrieved_ids": [
+            1
+          ],
+          "eligible_quotes": [
+            "2113-08-17까지"
+          ],
+          "correct": true,
+          "rule_correct": true
+        },
+        {
+          "name": "shared_prefix_second",
+          "source": "위탁자는 2113-08-17까지 정산 확인서를 제출하고 수선 장부를 제출한다.",
+          "question": "위탁자의 수선 장부 제출 기한은?",
+          "expected_quote": "2113-08-17까지",
+          "expected_ref_ids": [
+            1
+          ],
+          "required_review_ids": [],
+          "quote": "2113-08-17까지",
+          "ref_ids": [
+            1
+          ],
+          "retrieved_ids": [
+            1
+          ],
+          "eligible_quotes": [
+            "2113-08-17까지"
+          ],
+          "correct": true,
+          "rule_correct": true
+        },
+        {
+          "name": "third_actor_inherits",
+          "source": "위탁자는 2113-08-17까지 수선 장부를 제출하고 수탁자는 2113-09-26까지 수선 장부를 제출하며 2113-08-17까지 정산 확인서를 제출한다.",
+          "question": "수탁자의 정산 확인서 제출 기한은?",
+          "expected_quote": "2113-08-17까지",
+          "expected_ref_ids": [
+            1
+          ],
+          "required_review_ids": [],
+          "quote": "2113-08-17까지",
+          "ref_ids": [
+            1
+          ],
+          "retrieved_ids": [
+            1
+          ],
+          "eligible_quotes": [
+            "2113-08-17까지"
+          ],
+          "correct": true,
+          "rule_correct": true
+        },
+        {
+          "name": "borrowed_right",
+          "source": "위탁자는 정산 확인서를 제출하고 2113-09-26까지 수선 장부를 제출한다.",
+          "question": "위탁자의 정산 확인서 제출 기한은?",
+          "expected_quote": "",
+          "expected_ref_ids": [],
+          "required_review_ids": [],
+          "quote": "",
+          "ref_ids": [],
+          "retrieved_ids": [
+            1
+          ],
+          "eligible_quotes": [],
+          "correct": true,
+          "rule_correct": true
+        },
+        {
+          "name": "borrowed_right_generic",
+          "source": "위탁자는 정산 확인서를 제출하고 2113-09-26까지 수선 장부를 제출한다.",
+          "question": "정산 확인서 제출 기한은?",
+          "expected_quote": "",
+          "expected_ref_ids": [],
+          "required_review_ids": [],
+          "quote": "",
+          "ref_ids": [],
+          "retrieved_ids": [
+            1
+          ],
+          "eligible_quotes": [],
+          "correct": true,
+          "rule_correct": true
+        },
+        {
+          "name": "borrowed_left_explicit_actor",
+          "source": "위탁자는 2113-08-17까지 수선 장부를 제출하고 수탁자는 정산 확인서를 제출한다.",
+          "question": "수탁자의 정산 확인서 제출 기한은?",
+          "expected_quote": "",
+          "expected_ref_ids": [],
+          "required_review_ids": [],
+          "quote": "",
+          "ref_ids": [],
+          "retrieved_ids": [
+            1
+          ],
+          "eligible_quotes": [],
+          "correct": true,
+          "rule_correct": true
+        },
+        {
+          "name": "wrong_actor",
+          "source": "수탁자는 2113-08-17까지 정산 확인서를 제출하고 2113-09-26까지 수선 장부를 제출한다.",
+          "question": "위탁자의 정산 확인서 제출 기한은?",
+          "expected_quote": "",
+          "expected_ref_ids": [],
+          "required_review_ids": [],
+          "quote": "",
+          "ref_ids": [],
+          "retrieved_ids": [
+            1
+          ],
+          "eligible_quotes": [],
+          "correct": true,
+          "rule_correct": true
+        },
+        {
+          "name": "same_duty_conflict",
+          "source": "위탁자는 2113-08-17까지 정산 확인서를 제출하고 2113-09-26까지 정산 확인서를 제출한다.",
+          "question": "위탁자의 정산 확인서 제출 기한은?",
+          "expected_quote": "",
+          "expected_ref_ids": [],
+          "required_review_ids": [],
+          "quote": "",
+          "ref_ids": [
+            1
+          ],
+          "retrieved_ids": [
+            1
+          ],
+          "eligible_quotes": [],
+          "correct": true,
+          "rule_correct": true
+        },
+        {
+          "name": "conditional",
+          "source": "승인을 받은 경우 위탁자는 2113-08-17까지 정산 확인서를 제출하고 2113-09-26까지 수선 장부를 제출한다.",
+          "question": "위탁자의 정산 확인서 제출 기한은?",
+          "expected_quote": "",
+          "expected_ref_ids": [],
+          "required_review_ids": [],
+          "quote": "",
+          "ref_ids": [],
+          "retrieved_ids": [
+            1
+          ],
+          "eligible_quotes": [],
+          "correct": true,
+          "rule_correct": true
+        },
+        {
+          "name": "exception",
+          "source": "위탁자는 2113-08-17까지 정산 확인서를 제출하고 2113-09-26까지 수선 장부를 제출한다. 다만 거절된 경우 정산 확인서를 제출하지 않는다.",
+          "question": "위탁자의 정산 확인서 제출 기한은?",
+          "expected_quote": "",
+          "expected_ref_ids": [],
+          "required_review_ids": [],
+          "quote": "",
+          "ref_ids": [],
+          "retrieved_ids": [
+            1
+          ],
+          "eligible_quotes": [],
+          "correct": true,
+          "rule_correct": true
+        },
+        {
+          "name": "denial",
+          "source": "위탁자는 2113-08-17까지 정산 확인서를 제출하지 않고 2113-09-26까지 수선 장부를 제출한다.",
+          "question": "위탁자의 정산 확인서 제출 기한은?",
+          "expected_quote": "",
+          "expected_ref_ids": [],
+          "required_review_ids": [],
+          "quote": "",
+          "ref_ids": [
+            1
+          ],
+          "retrieved_ids": [
+            1
+          ],
+          "eligible_quotes": [],
+          "correct": true,
+          "rule_correct": true
+        },
+        {
+          "name": "alternative",
+          "source": "위탁자는 2113-08-17까지 정산 확인서를 제출하거나 2113-09-26까지 수선 장부를 제출한다.",
+          "question": "위탁자의 정산 확인서 제출 기한은?",
+          "expected_quote": "",
+          "expected_ref_ids": [],
+          "required_review_ids": [],
+          "quote": "",
+          "ref_ids": [
+            1
+          ],
+          "retrieved_ids": [
+            1
+          ],
+          "eligible_quotes": [],
+          "correct": true,
+          "rule_correct": true
+        },
+        {
+          "name": "reference",
+          "source": "제82조에 따라 위탁자는 2113-08-17까지 정산 확인서를 제출하고 2113-09-26까지 수선 장부를 제출한다.",
+          "question": "위탁자의 정산 확인서 제출 기한은?",
+          "expected_quote": "",
+          "expected_ref_ids": [],
+          "required_review_ids": [],
+          "quote": "",
+          "ref_ids": [
+            1
+          ],
+          "retrieved_ids": [
+            1
+          ],
+          "eligible_quotes": [],
+          "correct": true,
+          "rule_correct": true
+        },
+        {
+          "name": "quoted_action",
+          "source": "위탁자는 2113-08-17까지 \"정산 확인서를 제출하고\"라는 표제를 보관하며 2113-09-26까지 수선 장부를 제출한다.",
+          "question": "위탁자의 정산 확인서 제출 기한은?",
+          "expected_quote": "",
+          "expected_ref_ids": [],
+          "required_review_ids": [],
+          "quote": "",
+          "ref_ids": [],
+          "retrieved_ids": [
+            1
+          ],
+          "eligible_quotes": [],
+          "correct": true,
+          "rule_correct": true
+        },
+        {
+          "name": "unknown_subject",
+          "source": "위탁자는 2113-08-17까지 수선 장부를 제출하고 새봄회사는 2113-09-26까지 정산 확인서를 제출한다.",
+          "question": "위탁자의 정산 확인서 제출 기한은?",
+          "expected_quote": "",
+          "expected_ref_ids": [],
+          "required_review_ids": [],
+          "quote": "",
+          "ref_ids": [
+            1
+          ],
+          "retrieved_ids": [
+            1
+          ],
+          "eligible_quotes": [],
+          "correct": true,
+          "rule_correct": true
+        },
+        {
+          "name": "relative_clause",
+          "source": "위탁자는 2113-08-17까지 수선 장부를 제출하고 정산 확인서를 제출한다는 소식을 2113-09-26까지 제출한다.",
+          "question": "위탁자의 정산 확인서 제출 기한은?",
+          "expected_quote": "",
+          "expected_ref_ids": [],
+          "required_review_ids": [],
+          "quote": "",
+          "ref_ids": [
+            1
+          ],
+          "retrieved_ids": [
+            1
+          ],
+          "eligible_quotes": [],
+          "correct": true,
+          "rule_correct": true
+        },
+        {
+          "name": "permissive",
+          "source": "위탁자는 2113-08-17까지 정산 확인서를 제출하고 2113-09-26까지 수선 장부를 제출할 수 있다.",
+          "question": "위탁자의 정산 확인서 제출 기한은?",
+          "expected_quote": "",
+          "expected_ref_ids": [],
+          "required_review_ids": [],
+          "quote": "",
+          "ref_ids": [],
+          "retrieved_ids": [
+            1
+          ],
+          "eligible_quotes": [],
+          "correct": true,
+          "rule_correct": true
+        },
+        {
+          "name": "no_date",
+          "source": "위탁자는 정산 확인서를 제출하고 수선 장부를 제출한다.",
+          "question": "위탁자의 정산 확인서 제출 기한은?",
+          "expected_quote": "",
+          "expected_ref_ids": [],
+          "required_review_ids": [],
+          "quote": "",
+          "ref_ids": [],
+          "retrieved_ids": [
+            1
+          ],
+          "eligible_quotes": [],
+          "correct": true,
+          "rule_correct": true
+        },
+        {
+          "name": "unknown_query_actor",
+          "source": "위탁자는 2113-08-17까지 정산 확인서를 제출하고 2113-09-26까지 수선 장부를 제출한다.",
+          "question": "새봄회사의 정산 확인서 제출 기한은?",
+          "expected_quote": "",
+          "expected_ref_ids": [],
+          "required_review_ids": [],
+          "quote": "",
+          "ref_ids": [
+            1
+          ],
+          "retrieved_ids": [
+            1
+          ],
+          "eligible_quotes": [],
+          "correct": true,
+          "rule_correct": true
+        }
+      ]
+    }
+  },
+  "fixed60_current": {
+    "synthetic": true,
+    "evaluation_only_after_code_freeze": true,
+    "tuned_on_these_results": false,
+    "independent_enterprise_accuracy_evaluation": false,
+    "case_rows_not_exposed_to_development_agent": true,
+    "method": "Existing official choice evaluator, same four fixed corpora and E5 retrieval; only v3 LoRA strategy repeated.",
+    "source_blocks_argument": "Existing evaluator passes retrieved hits only; this is not an API full-source-scope evaluation.",
+    "source_commit": "42cd9ca4d39dc0d95af7665654dd91551c3872ea",
+    "source_worktree_dirty": false,
+    "runtime_files_sha256": {
+      "api.py": "66884941a8c2655f6eccf8610dbc302e28c9b37d4bf8eefe032dd5f236bae5d9",
+      "ai_routes.py": "3c97b528ecb56f748517ebcd2be53532952a3774d6634832e0b3a73a95d76578",
+      "modeling.py": "0aa6975db27e674c7a4ebec1d19363ce923accd000177bc62f48ce34930b26b2",
+      "documents.py": "5a3ce161d02bd06b69ab1f88d0be71bf1a135c92870517c61390b3306b468332",
+      "ocr.py": "227c006251d0cf450e338959b7a176e77d0b5570f11202d525278fd3e3ebb249",
+      "ocr_reviews.py": "a562aefb3d2f03e25b500b90f48568826e7424c928901237816d51d568e62e67",
+      "store.py": "34a4f046e21042b3512af8b9a9a98d2fe1843bcbd1172e98dd13c2bb54f73fd1",
+      "manage.py": "d258d9d9fa005889364b6776296c778663cc605e3fcd8507cef8ccfa71e4573e",
+      "clause_links.py": "53f2b5d05f168d8e61654725b796f2adedabbc6d4e446882b83b0de86fc0b3da",
+      "evidence.py": "b668fbea88e049935197631d0e9dc722096aea4305e488b52aa562c08e0a7acc",
+      "ml.py": "15c14fe5ed5ba663ba9c2bcd8b88c17db6a3ad8465b5a5194509c31b6d9a22dd",
+      "deadlines.py": "f9eb67c2cd6d6c6c6ae3c3a9f05135a9b16beb05e71e4951dac1e9cfcccacb5d",
+      "calendar_export.py": "549314131b22ae566a47271baba47076e50725aef478d4e0a32d7cb48c7bfe1d",
+      "security.py": "dd9f857a0be279d1278de3888eee9639f0361c2aa79788afe69a2ac7b6c1263d",
+      "sqlite_snapshot.py": "0d1598cd745d5fc119ac79e47e1d7fef5096afe9c56d6fab1bc0cc0b1d24011b"
+    },
+    "harness_sha256": "7ebb03bbc044c4c1c264f6267fc47d2e7a4d95ef574a79be866197e7384f9c5f",
+    "driver_sha256": "d4b9622af34ee1ee5fc7ebb6d3a09a528266468b03dd141a737af3ce8534c993",
+    "groups": [
+      {
+        "suite": "guard",
+        "n": 20,
+        "correct": 18,
+        "positive_n": 10,
+        "correct_quotes": 8,
+        "abstained_positives": 2,
+        "negative_n": 10,
+        "correct_abstentions": 10,
+        "false_quotes": 0,
+        "corpus_sha256": "a3e6b9fd4c7c5f0cfe4ad4b76a36762fa696e894ebcf7ea4aa796284fc8d1650",
+        "corpus_matches_previous_run": true,
+        "official_evaluator_aggregate": {
+          "n": 20,
+          "answer_accuracy": 0.9,
+          "positive_accuracy": 0.8,
+          "no_answer_accuracy": 1,
+          "invalid_results": 0,
+          "positive_gold_in_choices": 0.8,
+          "median_generation_seconds": 0.0005
+        }
+      },
+      {
+        "suite": "roles",
+        "n": 14,
+        "correct": 10,
+        "positive_n": 7,
+        "correct_quotes": 4,
+        "abstained_positives": 3,
+        "negative_n": 7,
+        "correct_abstentions": 6,
+        "false_quotes": 1,
+        "corpus_sha256": "595120244da8292ab65442693ed5207cc3a8e998b37c8516ec18ac40d9693bc7",
+        "corpus_matches_previous_run": true,
+        "official_evaluator_aggregate": {
+          "n": 14,
+          "answer_accuracy": 0.7142857142857143,
+          "positive_accuracy": 0.5714285714285714,
+          "no_answer_accuracy": 0.8571428571428571,
+          "invalid_results": 0,
+          "positive_gold_in_choices": 0.5714285714285714,
+          "median_generation_seconds": 0.0005
+        }
+      },
+      {
+        "suite": "calendar",
+        "n": 10,
+        "correct": 9,
+        "positive_n": 5,
+        "correct_quotes": 4,
+        "abstained_positives": 1,
+        "negative_n": 5,
+        "correct_abstentions": 5,
+        "false_quotes": 0,
+        "corpus_sha256": "e2c9eef354a2c5b2795c6c21cb331516cbff056e448c0d7340fd0ba02e323662",
+        "corpus_matches_previous_run": true,
+        "official_evaluator_aggregate": {
+          "n": 10,
+          "answer_accuracy": 0.9,
+          "positive_accuracy": 0.8,
+          "no_answer_accuracy": 1,
+          "invalid_results": 0,
+          "positive_gold_in_choices": 0.8,
+          "median_generation_seconds": 0.0005
+        }
+      },
+      {
+        "suite": "parties",
+        "n": 16,
+        "correct": 15,
+        "positive_n": 8,
+        "correct_quotes": 7,
+        "abstained_positives": 1,
+        "negative_n": 8,
+        "correct_abstentions": 8,
+        "false_quotes": 0,
+        "corpus_sha256": "be939900b769999f3a6ef9214a5a3fbd6fb401d77189b017bd0d17e12ee78b62",
+        "corpus_matches_previous_run": true,
+        "official_evaluator_aggregate": {
+          "n": 16,
+          "answer_accuracy": 0.9375,
+          "positive_accuracy": 0.875,
+          "no_answer_accuracy": 1,
+          "invalid_results": 0,
+          "positive_gold_in_choices": 0.875,
+          "median_generation_seconds": 0.0005499999999999999
+        }
+      }
+    ],
+    "totals": {
+      "n": 60,
+      "correct": 52,
+      "positive_n": 30,
+      "correct_quotes": 23,
+      "abstained_positives": 7,
+      "negative_n": 30,
+      "correct_abstentions": 29,
+      "false_quotes": 1
+    },
+    "previous_totals": {
+      "baseline": {
+        "n": 60,
+        "correct": 55,
+        "positive_n": 30,
+        "correct_quotes": 28,
+        "abstained_positives": 2,
+        "negative_n": 30,
+        "correct_abstentions": 27,
+        "false_quotes": 3
+      },
+      "duty": {
+        "n": 60,
+        "correct": 53,
+        "positive_n": 30,
+        "correct_quotes": 24,
+        "abstained_positives": 6,
+        "negative_n": 30,
+        "correct_abstentions": 29,
+        "false_quotes": 1
+      }
+    },
+    "elapsed_seconds": 29.555,
+    "completed": true
+  },
+  "fixed60_previous_phase": {
+    "code_commit": "8c9be01958f3c975abb2541f3c22e130c402dee5",
+    "correct": 52,
+    "correct_quotes": 23,
+    "abstained_positives": 7,
+    "false_quotes": 1,
+    "historical_not_reexecuted_baseline_in_this_phase": true
+  },
+  "checks": {
+    "build": {
+      "passed": true,
+      "command": "node ../npm-tools/node_modules/npm/bin/npm-cli.js run build",
+      "assets": [
+        "index-BXAf7Opd.js",
+        "index-CDxsenb5.css"
+      ]
+    },
+    "sqlite": {
+      "tests": 182,
+      "passed": 180,
+      "skipped": 2,
+      "elapsed_seconds": 46.899,
+      "real_ocr": true
+    },
+    "postgres": {
+      "synthetic": true,
+      "server": "postgres (PostgreSQL) 17.12",
+      "authentication": "scram-sha-256",
+      "host": "127.0.0.1",
+      "tests": 182,
+      "returncode": 0,
+      "server_stopped": true,
+      "real_ocr_enabled": true
+    },
+    "integrations": {
+      "synthetic": true,
+      "source_commit": "6de607a5401af6c43dfff1eabfe6b4dfccc0da1e",
+      "source_worktree_dirty": false,
+      "runtime_files_sha256": {
+        "api.py": "ea64ecc8921910b7d32efefb53214692be7f0f0ebedc450b749dc5e49b575380",
+        "ai_routes.py": "3c97b528ecb56f748517ebcd2be53532952a3774d6634832e0b3a73a95d76578",
+        "modeling.py": "0aa6975db27e674c7a4ebec1d19363ce923accd000177bc62f48ce34930b26b2",
+        "documents.py": "5a3ce161d02bd06b69ab1f88d0be71bf1a135c92870517c61390b3306b468332",
+        "ocr.py": "227c006251d0cf450e338959b7a176e77d0b5570f11202d525278fd3e3ebb249",
+        "ocr_reviews.py": "563baa61e5a185c07d070d64f02bb9e2b3c758831fecd60535dbdca238564104",
+        "store.py": "34a4f046e21042b3512af8b9a9a98d2fe1843bcbd1172e98dd13c2bb54f73fd1",
+        "manage.py": "d258d9d9fa005889364b6776296c778663cc605e3fcd8507cef8ccfa71e4573e",
+        "clause_links.py": "53f2b5d05f168d8e61654725b796f2adedabbc6d4e446882b83b0de86fc0b3da",
+        "evidence.py": "b668fbea88e049935197631d0e9dc722096aea4305e488b52aa562c08e0a7acc",
+        "ml.py": "15c14fe5ed5ba663ba9c2bcd8b88c17db6a3ad8465b5a5194509c31b6d9a22dd",
+        "deadlines.py": "f9eb67c2cd6d6c6c6ae3c3a9f05135a9b16beb05e71e4951dac1e9cfcccacb5d",
+        "calendar_export.py": "549314131b22ae566a47271baba47076e50725aef478d4e0a32d7cb48c7bfe1d",
+        "security.py": "dd9f857a0be279d1278de3888eee9639f0361c2aa79788afe69a2ac7b6c1263d",
+        "sqlite_snapshot.py": "0d1598cd745d5fc119ac79e47e1d7fef5096afe9c56d6fab1bc0cc0b1d24011b"
+      },
+      "harness_sha256": "3da3a814bd9b02b7940d6b6c52a1aa31e7699efc42c251a237c5676757a750b9",
+      "passed": true,
+      "stages": {
+        "browser": {
+          "returncode": 0
+        },
+        "restore": {
+          "returncode": 0
+        },
+        "coordination-lifecycle": {
+          "returncode": 0
+        }
+      }
+    },
+    "chrome_passes": [
+      "PASS: Korean OCR and separate correction history.",
+      "PASS: preserved a corrected negative amount and displayed its sign difference from actual OCR.",
+      "PASS: versioned review of later OCR corrections without replacing pinned evidence.",
+      "PASS: replaced a previous approved version while retaining its successor's OCR confirmation.",
+      "PASS: mixed 24-page OCR, first-batch remainder, second-batch completion, white blank page notice and original bytes.",
+      "PASS: background real-model inference, suggested deadline, durable approval, and verified RAG citation.",
+      "PASS: withheld a date quote when a replacement condition had an unresolved reference.",
+      "PASS: withheld a date quote from a formal prohibition and preserved the original wording.",
+      "PASS: linked an exception from a different article and audited the approval.",
+      "PASS: reviewed an implicit condition candidate, excluded another actor, audited an unlinked candidate reason, manually linked evidence, and approved.",
+      "PASS: register, cite exact excerpt, edit, approve, view calendar, complete, replace a version, attach and download recurrence evidence, create a business calendar."
+    ],
+    "coordination_lifecycle": {
+      "synthetic": true,
+      "actual_qwen_e5": true,
+      "synthetic_ocr_metadata": true,
+      "cycles": 5,
+      "completed_cycles": 5,
+      "queries": 40,
+      "verified_citations": 15,
+      "guarded_abstentions": 25,
+      "unauthorized_queries": 5,
+      "stale_corrections": 5,
+      "passed": true,
+      "source_commit": "6de607a5401af6c43dfff1eabfe6b4dfccc0da1e",
+      "source_worktree_dirty": false,
+      "runtime_files_sha256": {
+        "api.py": "ea64ecc8921910b7d32efefb53214692be7f0f0ebedc450b749dc5e49b575380",
+        "ai_routes.py": "3c97b528ecb56f748517ebcd2be53532952a3774d6634832e0b3a73a95d76578",
+        "modeling.py": "0aa6975db27e674c7a4ebec1d19363ce923accd000177bc62f48ce34930b26b2",
+        "documents.py": "5a3ce161d02bd06b69ab1f88d0be71bf1a135c92870517c61390b3306b468332",
+        "ocr.py": "227c006251d0cf450e338959b7a176e77d0b5570f11202d525278fd3e3ebb249",
+        "ocr_reviews.py": "563baa61e5a185c07d070d64f02bb9e2b3c758831fecd60535dbdca238564104",
+        "store.py": "34a4f046e21042b3512af8b9a9a98d2fe1843bcbd1172e98dd13c2bb54f73fd1",
+        "manage.py": "d258d9d9fa005889364b6776296c778663cc605e3fcd8507cef8ccfa71e4573e",
+        "clause_links.py": "53f2b5d05f168d8e61654725b796f2adedabbc6d4e446882b83b0de86fc0b3da",
+        "evidence.py": "b668fbea88e049935197631d0e9dc722096aea4305e488b52aa562c08e0a7acc",
+        "ml.py": "15c14fe5ed5ba663ba9c2bcd8b88c17db6a3ad8465b5a5194509c31b6d9a22dd",
+        "deadlines.py": "f9eb67c2cd6d6c6c6ae3c3a9f05135a9b16beb05e71e4951dac1e9cfcccacb5d",
+        "calendar_export.py": "549314131b22ae566a47271baba47076e50725aef478d4e0a32d7cb48c7bfe1d",
+        "security.py": "dd9f857a0be279d1278de3888eee9639f0361c2aa79788afe69a2ac7b6c1263d",
+        "sqlite_snapshot.py": "0d1598cd745d5fc119ac79e47e1d7fef5096afe9c56d6fab1bc0cc0b1d24011b"
+      },
+      "harness_sha256": "66dab01cba38a56a13e67d0b05e756ce62e34b762caed2d4941c8eee759b0d60",
+      "remaining_contracts_collections": 0,
+      "temporary_stores_removed": true,
+      "elapsed_seconds": 10.485
+    }
+  },
+  "log_sha256": {
+    "api-rehearsal.log": "df8684a91c080fe50370555ab6fe6682c066edcdeaafbfe650d8d44e37c354e3",
+    "fixed60-driver.log": "a91a131f7ed3979385d12f24536b744ab83d4c04c78103202e2abaecbc462dc4",
+    "integrations-driver.log": "610c3d62a037ca678f1ae7b4086e54045cb944bb28bce5bbbddbe83f257611e8",
+    "postgres-driver.log": "b845a8174653f57c15ea05fc1713c3a785ab923ce709487eb72978b95256a4de",
+    "sqlite.log": "bb47521c0984a73fc1daf145267ac12efdf6966e2f0b076211cd6bfe1e1c580d",
+    "integrations\\browser.log": "97123c14908a184adcb96e2129b751b36ba531db637fdb380650c0bfafeadbff",
+    "integrations\\coordination-lifecycle.log": "a6e736e4ede281b36e998b3457f78bebf83d62163cb8b71b95ef0b54acc124f8",
+    "integrations\\restore.log": "7103c0a7f9dfbb9613b04ea9be04e3145da75c9e0818ad6b05d9d8d9671e3d02",
+    "postgres\\cluster-commands.log": "29d5e34e00214d9b4b66dcb3308137bf17ccb5dca1fb38bacd8f3d7f8644bc98",
+    "postgres\\server.log": "105702bc7350acd2706e577588abe9764a4917f930dc1a4706fe062cb417306c",
+    "postgres\\tests.log": "5c3e5051e5d7285abf6c9c57aae39a550e313e2eecb2cf9c564b79073fe3fb60"
+  },
+  "drivers_sha256": {
+    "coordination_fixed60_1125.py": "d4b9622af34ee1ee5fc7ebb6d3a09a528266468b03dd141a737af3ce8534c993",
+    "check_coordination_integrations_1125.py": "3da3a814bd9b02b7940d6b6c52a1aa31e7699efc42c251a237c5676757a750b9"
+  },
+  "verification_completed": true,
+  "integration_checks_passed": true,
+  "remote_uploaded": false
+}

@@ -1,0 +1,198 @@
+{
+  "date": "2026-11-26",
+  "synthetic": true,
+  "independent_accuracy_evaluation": false,
+  "github_uploaded": false,
+  "app_commit": "b88e9c20d2f7d9e1337341542b605157e81faa18",
+  "baseline_commit": "4fe34f0aa553a405eb696ba169314e5f7d270b0f",
+  "api_harness_commit": "b33bd24d27efa9039f1540908336d9823b565a9a",
+  "runtime_files_sha256": {
+    "api.py": "ea64ecc8921910b7d32efefb53214692be7f0f0ebedc450b749dc5e49b575380",
+    "ai_routes.py": "1014abc2730ae2e85ef9ba1b6767c4c7d407a30f9d5b4228586ce07d82ed5730",
+    "modeling.py": "0aa6975db27e674c7a4ebec1d19363ce923accd000177bc62f48ce34930b26b2",
+    "documents.py": "5a3ce161d02bd06b69ab1f88d0be71bf1a135c92870517c61390b3306b468332",
+    "ocr.py": "227c006251d0cf450e338959b7a176e77d0b5570f11202d525278fd3e3ebb249",
+    "ocr_reviews.py": "563baa61e5a185c07d070d64f02bb9e2b3c758831fecd60535dbdca238564104",
+    "store.py": "34a4f046e21042b3512af8b9a9a98d2fe1843bcbd1172e98dd13c2bb54f73fd1",
+    "manage.py": "d258d9d9fa005889364b6776296c778663cc605e3fcd8507cef8ccfa71e4573e",
+    "clause_links.py": "53f2b5d05f168d8e61654725b796f2adedabbc6d4e446882b83b0de86fc0b3da",
+    "evidence.py": "fba50c0d074788ae557e309ccbf81b381ab1f82b66f615a972c10b76a9b55111",
+    "ml.py": "15c14fe5ed5ba663ba9c2bcd8b88c17db6a3ad8465b5a5194509c31b6d9a22dd",
+    "deadlines.py": "f9eb67c2cd6d6c6c6ae3c3a9f05135a9b16beb05e71e4951dac1e9cfcccacb5d",
+    "calendar_export.py": "549314131b22ae566a47271baba47076e50725aef478d4e0a32d7cb48c7bfe1d",
+    "security.py": "dd9f857a0be279d1278de3888eee9639f0361c2aa79788afe69a2ac7b6c1263d",
+    "sqlite_snapshot.py": "0d1598cd745d5fc119ac79e47e1d7fef5096afe9c56d6fab1bc0cc0b1d24011b"
+  },
+  "runtime_files_sha256_lf": {
+    "api.py": "ea64ecc8921910b7d32efefb53214692be7f0f0ebedc450b749dc5e49b575380",
+    "ai_routes.py": "dd8b0948d18986adc49ccf36cfd21c3cbf6cc47c8253335420b4541d3a6b2330",
+    "modeling.py": "ea7517bf2625d62ab8aaf8f0ba60369b74a0199c4e300e160ab34ecd869a3457",
+    "documents.py": "c6687223984ec497933b056d18852fd5f5d7b265c54433a8d783b5fd7e7ab26b",
+    "ocr.py": "14a97cf888575f1101c99b945abe64533353915806790de1c4b11d4fa35e7d0f",
+    "ocr_reviews.py": "563baa61e5a185c07d070d64f02bb9e2b3c758831fecd60535dbdca238564104",
+    "store.py": "a6b2b835e0425fadd5e22e972ded6c8a89fecfe8e0a21453413e5d8804c6a169",
+    "manage.py": "ec5d3ab6f8b72778420749f276c3ef7dabfa469a54e590e673acbe05b3eed692",
+    "clause_links.py": "297b3c37b9f7135fb5ce00d45817e5b33112c7bff97f1d08a6e5a967e409bd28",
+    "evidence.py": "b4a099e6cf28c6543dd44092e3bc3cc15503ec6c873697d2cf210d2d5d22656e",
+    "ml.py": "2355a0e69bbd805f6fd6dfe608bdec39ba584a6224406a3803c134b080cc32f3",
+    "deadlines.py": "7f98011440e483fd4d25e0eca4880ee1ca18e6fc4d5674fead0a90d7a50431d0",
+    "calendar_export.py": "4178b6044fd3d0abf6fe88bacd7d61b3998b3e4353c6e7acce807ffe5e69e991",
+    "security.py": "7dc572de85779a8f43dcb2bef167cec3ce3dd7000cb20bec280179bfb0fbc6d8",
+    "sqlite_snapshot.py": "7177950d83ac6701c990fe0ba55244fcfe5da53eb5d56afbcc323e5a15317a7c"
+  },
+  "provenance": "Raw hashes captured by execution on a clean tree; all15 normalized Git blobs of the API checkpoint equal the frozen app.",
+  "development": {
+    "before": {
+      "n": 72,
+      "correct": 22,
+      "positive_n": 36,
+      "correct_citations": 6,
+      "unnecessary_abstentions": 30,
+      "wrong_positive_citations": 0,
+      "negative_n": 36,
+      "false_citations": 20,
+      "missing_required_review": 0
+    },
+    "after": {
+      "n": 72,
+      "correct": 72,
+      "positive_n": 36,
+      "correct_citations": 36,
+      "unnecessary_abstentions": 0,
+      "wrong_positive_citations": 0,
+      "negative_n": 36,
+      "false_citations": 0,
+      "missing_required_review": 0
+    }
+  },
+  "confirmation": {
+    "before": {
+      "n": 72,
+      "correct": 22,
+      "positive_n": 36,
+      "correct_citations": 6,
+      "unnecessary_abstentions": 30,
+      "wrong_positive_citations": 0,
+      "negative_n": 36,
+      "false_citations": 20,
+      "missing_required_review": 0
+    },
+    "after": {
+      "n": 72,
+      "correct": 72,
+      "positive_n": 36,
+      "correct_citations": 36,
+      "unnecessary_abstentions": 0,
+      "wrong_positive_citations": 0,
+      "negative_n": 36,
+      "false_citations": 0,
+      "missing_required_review": 0
+    }
+  },
+  "previous_confirmation_regression": {
+    "n": 32,
+    "correct": 32,
+    "positive_n": 16,
+    "correct_citations": 16,
+    "unnecessary_abstentions": 0,
+    "wrong_positive_citations": 0,
+    "negative_n": 16,
+    "false_citations": 0,
+    "missing_required_review": 0
+  },
+  "fixed60": {
+    "n": 60,
+    "correct": 53,
+    "positive_n": 30,
+    "correct_quotes": 24,
+    "abstained_positives": 6,
+    "negative_n": 30,
+    "correct_abstentions": 29,
+    "false_quotes": 1
+  },
+  "fixed60_paired_transitions": {
+    "positive:correct->correct": 24,
+    "positive:abstained->abstained": 6,
+    "negative:correct->correct": 29,
+    "negative:wrong_citation->wrong_citation": 1
+  },
+  "checks": {
+    "sqlite": {
+      "discovered": 283,
+      "passed": 281,
+      "skipped_postgres_only": 2
+    },
+    "postgres": {
+      "synthetic": true,
+      "server": "postgres (PostgreSQL) 17.12",
+      "authentication": "scram-sha-256",
+      "host": "127.0.0.1",
+      "tests": 283,
+      "returncode": 0,
+      "server_stopped": true,
+      "real_ocr_enabled": true
+    },
+    "actual_model_api": {
+      "synthetic": true,
+      "actual_qwen_e5": true,
+      "synthetic_ocr_metadata": true,
+      "cycles": 5,
+      "completed_cycles": 5,
+      "queries": 45,
+      "verified_citations": 15,
+      "guarded_abstentions": 30,
+      "unauthorized_queries": 5,
+      "stale_corrections": 5,
+      "passed": true,
+      "source_commit": "b33bd24d27efa9039f1540908336d9823b565a9a",
+      "source_worktree_dirty": false,
+      "runtime_files_sha256": {
+        "api.py": "ea64ecc8921910b7d32efefb53214692be7f0f0ebedc450b749dc5e49b575380",
+        "ai_routes.py": "1014abc2730ae2e85ef9ba1b6767c4c7d407a30f9d5b4228586ce07d82ed5730",
+        "modeling.py": "0aa6975db27e674c7a4ebec1d19363ce923accd000177bc62f48ce34930b26b2",
+        "documents.py": "5a3ce161d02bd06b69ab1f88d0be71bf1a135c92870517c61390b3306b468332",
+        "ocr.py": "227c006251d0cf450e338959b7a176e77d0b5570f11202d525278fd3e3ebb249",
+        "ocr_reviews.py": "563baa61e5a185c07d070d64f02bb9e2b3c758831fecd60535dbdca238564104",
+        "store.py": "34a4f046e21042b3512af8b9a9a98d2fe1843bcbd1172e98dd13c2bb54f73fd1",
+        "manage.py": "d258d9d9fa005889364b6776296c778663cc605e3fcd8507cef8ccfa71e4573e",
+        "clause_links.py": "53f2b5d05f168d8e61654725b796f2adedabbc6d4e446882b83b0de86fc0b3da",
+        "evidence.py": "fba50c0d074788ae557e309ccbf81b381ab1f82b66f615a972c10b76a9b55111",
+        "ml.py": "15c14fe5ed5ba663ba9c2bcd8b88c17db6a3ad8465b5a5194509c31b6d9a22dd",
+        "deadlines.py": "f9eb67c2cd6d6c6c6ae3c3a9f05135a9b16beb05e71e4951dac1e9cfcccacb5d",
+        "calendar_export.py": "549314131b22ae566a47271baba47076e50725aef478d4e0a32d7cb48c7bfe1d",
+        "security.py": "dd9f857a0be279d1278de3888eee9639f0361c2aa79788afe69a2ac7b6c1263d",
+        "sqlite_snapshot.py": "0d1598cd745d5fc119ac79e47e1d7fef5096afe9c56d6fab1bc0cc0b1d24011b"
+      },
+      "harness_sha256": "c5f6cc945a6fb60c7f5f7f3d9efdbdace66cf9a344f2926bd2cbc8c2bd925292",
+      "remaining_contracts_collections": 0,
+      "temporary_stores_removed": true,
+      "elapsed_seconds": 14.63
+    }
+  },
+  "chrome_restore_not_repeated_in_this_stage": true,
+  "artifacts_sha256": {
+    "api-targeted.log": "7a4c89699cb28451dff237c69ad33a7044061d97e8a386635ba560080fe937d8",
+    "baseline-confirmation.json": "f1b3b5d758c54cfb174276a5258b59ef2069c9787754fddebeb13dfb00f9f7b4",
+    "baseline-development-corrected.json": "b07e50f6d05ebb45c447c79a97a4c77f22c36ceff71ca1a2afe98061df0dfa12",
+    "baseline-development.json": "b29fd2f6a19eb1160c7fea407cfa1b04817181c16e361436bced82078697c991",
+    "build.log": "b6880a2e1766bc83e5b0987aaa47d45fe04af35b9b98fae20e2d65efbc67b365",
+    "candidate-confirmation.json": "d259368b43baebef6ef88e1c42d770443a481b9eacff0cd8dc9e19aef3349afd",
+    "candidate-development.json": "37878331aeb95dcc447ef453d948a8f42e434092e75fb0bf86263721dc985bc6",
+    "deadline-confirmation-regression.json": "34e30d393950768943b286dcfee9adabae0d2707042d4aff6b1a1018dd87bc68",
+    "fixed60-paired.json": "2cbbeb08eff82fb3002a1fb2a407db0792ddced4b2d4e3017dd8549c216f54d0",
+    "kind-lifecycle.json": "a553c166833992cef423636ff385415104538b8d72ef6788f738e75fb24886d5",
+    "kind-lifecycle.log": "05b69948f9c51839749bd6ae7e881c67fe6d646467a4ba24a3f623e5dabf2cd9",
+    "postgres.json": "b8d3c0b0db99e8fdaaaf9566a2b614e58d56913b3fecc8489a85dee49ea65a21",
+    "sqlite.log": "de1c3381692af731a35da6ac5001e2eb6b447e66edaee3eba7dd623391b7dac0",
+    "targeted-first.log": "91b995c3efb1cd2a8beb10be98c6a68bf448b9297317292e1799d00227c5561a",
+    "targeted-second.log": "b7cc070da13d2d0bd94634f3e1d36b3b238f59a3957a92da48b9302d42689e57"
+  },
+  "observed_retries": [
+    "Corrected Korean conjunction/object particles before app freeze, then reran the same final development corpus.",
+    "First targeted run identified missing composite recognition for a refund attribute; corrected before candidate and confirmation."
+  ],
+  "limitations": [
+    "Only stated named aggregates and money attributes, with explicit topics and owners; no arithmetic or conversion.",
+    "Same fixed6 abstentions and1 false citation remain."
+  ]
+}

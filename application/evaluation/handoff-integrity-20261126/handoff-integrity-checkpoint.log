@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "C:\Users\Student\Documents\Codex\2026-11-24\github-main-handoff-md-sqlite-https\work\check_handoff_checkpoint_1126.py", line 38, in <module>
+    assert verify(repo,entries) == []
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

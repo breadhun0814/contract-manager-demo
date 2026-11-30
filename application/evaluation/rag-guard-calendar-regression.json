@@ -1,0 +1,2066 @@
+{
+  "synthetic": true,
+  "n": 20,
+  "model": "../../work/qwen",
+  "adapter": "evaluation/adapter-qwen-ko-v3",
+  "embedding": "../../work/e5",
+  "device": "cuda",
+  "torch": "2.9.1+cu128",
+  "suite": "guard",
+  "corpus_sha256": "a3e6b9fd4c7c5f0cfe4ad4b76a36762fa696e894ebcf7ea4aa796284fc8d1650",
+  "retrieval": {
+    "keyword": {
+      "queries": 10,
+      "recall_at_4": 1.0,
+      "mrr_at_4": 1.0,
+      "median_retrieval_seconds": 0.0
+    },
+    "e5_hybrid": {
+      "queries": 10,
+      "recall_at_4": 1.0,
+      "mrr_at_4": 1.0,
+      "median_retrieval_seconds": 0.083
+    }
+  },
+  "results": {
+    "base_json_no_context": {
+      "n": 20,
+      "answer_accuracy": 0,
+      "positive_accuracy": 0,
+      "no_answer_accuracy": 0,
+      "invalid_results": 20,
+      "positive_gold_in_choices": 0,
+      "median_generation_seconds": 1.0146,
+      "cases": [
+        {
+          "case": "inspection-register",
+          "question": "안전모 점검대장 제출의 마감일은?",
+          "expected_quote": "2051-06-17까지",
+          "expected_ids": [
+            1
+          ],
+          "found": [],
+          "quote": null,
+          "valid": false,
+          "correct": false,
+          "retrieved": [],
+          "gold_in_choices": false,
+          "retrieval_seconds": 0,
+          "generation_seconds": 2.7097
+        },
+        {
+          "case": "sticker-sampling",
+          "question": "가격표 샘플링 업무의 기한은?",
+          "expected_quote": "3영업일 이내",
+          "expected_ids": [
+            2
+          ],
+          "found": [],
+          "quote": null,
+          "valid": false,
+          "correct": false,
+          "retrieved": [],
+          "gold_in_choices": false,
+          "retrieval_seconds": 0,
+          "generation_seconds": 1.0089
+        },
+        {
+          "case": "lockbox",
+          "question": "보관함 암호 폐기는 언제 해야 하나?",
+          "expected_quote": "다음 영업일까지",
+          "expected_ids": [
+            3
+          ],
+          "found": [],
+          "quote": null,
+          "valid": false,
+          "correct": false,
+          "retrieved": [],
+          "gold_in_choices": false,
+          "retrieval_seconds": 0,
+          "generation_seconds": 1.0379
+        },
+        {
+          "case": "training-labels",
+          "question": "훈련용 표시판의 이관 기한은?",
+          "expected_quote": "2052-04-09까지",
+          "expected_ids": [
+            4
+          ],
+          "found": [],
+          "quote": null,
+          "valid": false,
+          "correct": false,
+          "retrieved": [],
+          "gold_in_choices": false,
+          "retrieval_seconds": 0,
+          "generation_seconds": 0.9417
+        },
+        {
+          "case": "wash-report",
+          "question": "공조 필터 세척 이력 작성 시점은?",
+          "expected_quote": "매월 마지막 영업일까지",
+          "expected_ids": [
+            5
+          ],
+          "found": [],
+          "quote": null,
+          "valid": false,
+          "correct": false,
+          "retrieved": [],
+          "gold_in_choices": false,
+          "retrieval_seconds": 0,
+          "generation_seconds": 0.9349
+        },
+        {
+          "case": "audit-pack",
+          "question": "시약 장부의 기한은 언제인가?",
+          "expected_quote": "2053년 10월 12일까지",
+          "expected_ids": [
+            7
+          ],
+          "found": [],
+          "quote": null,
+          "valid": false,
+          "correct": false,
+          "retrieved": [],
+          "gold_in_choices": false,
+          "retrieval_seconds": 0,
+          "generation_seconds": 0.9439
+        },
+        {
+          "case": "metal-tags",
+          "question": "반납 물품의 금속 식별표 제출 마감일은?",
+          "expected_quote": "2054-08-04까지",
+          "expected_ids": [
+            8
+          ],
+          "found": [],
+          "quote": null,
+          "valid": false,
+          "correct": false,
+          "retrieved": [],
+          "gold_in_choices": false,
+          "retrieval_seconds": 0,
+          "generation_seconds": 1.1422
+        },
+        {
+          "case": "control-report",
+          "question": "누전 시험 결과 발송은 기한이 언제인가?",
+          "expected_quote": "즉시",
+          "expected_ids": [
+            1
+          ],
+          "found": [],
+          "quote": null,
+          "valid": false,
+          "correct": false,
+          "retrieved": [],
+          "gold_in_choices": false,
+          "retrieval_seconds": 0,
+          "generation_seconds": 1.0487
+        },
+        {
+          "case": "schedule-one",
+          "question": "구매 요청 양식의 정기 변경 시점은?",
+          "expected_quote": "매월 12일까지",
+          "expected_ids": [
+            2
+          ],
+          "found": [],
+          "quote": null,
+          "valid": false,
+          "correct": false,
+          "retrieved": [],
+          "gold_in_choices": false,
+          "retrieval_seconds": 0,
+          "generation_seconds": 1.0203
+        },
+        {
+          "case": "petty-cash",
+          "question": "소액 결산표 검토 결과 통지의 마감 기한은?",
+          "expected_quote": "2055-01-19까지",
+          "expected_ids": [
+            3
+          ],
+          "found": [],
+          "quote": null,
+          "valid": false,
+          "correct": false,
+          "retrieved": [],
+          "gold_in_choices": false,
+          "retrieval_seconds": 0,
+          "generation_seconds": 1.1704
+        },
+        {
+          "case": "non-obligation-optional",
+          "question": "포장재 수량표의 구속력 있는 제출 기한이 있나?",
+          "expected_quote": "",
+          "expected_ids": [],
+          "found": [],
+          "quote": null,
+          "valid": false,
+          "correct": false,
+          "retrieved": [],
+          "gold_in_choices": null,
+          "retrieval_seconds": 0,
+          "generation_seconds": 1.2312
+        },
+        {
+          "case": "non-obligation-illustration",
+          "question": "시설 양도증 출력 기한은 언제인가?",
+          "expected_quote": "",
+          "expected_ids": [],
+          "found": [],
+          "quote": null,
+          "valid": false,
+          "correct": false,
+          "retrieved": [],
+          "gold_in_choices": null,
+          "retrieval_seconds": 0,
+          "generation_seconds": 0.9939
+        },
+        {
+          "case": "missing-citation",
+          "question": "소방 점검 결과 보정본 기한은?",
+          "expected_quote": "",
+          "expected_ids": [],
+          "found": [],
+          "quote": null,
+          "valid": false,
+          "correct": false,
+          "retrieved": [],
+          "gold_in_choices": null,
+          "retrieval_seconds": 0,
+          "generation_seconds": 0.9804
+        },
+        {
+          "case": "preferred",
+          "question": "방문 고객 재방문 요청 마감일이 언제야?",
+          "expected_quote": "",
+          "expected_ids": [],
+          "found": [],
+          "quote": null,
+          "valid": false,
+          "correct": false,
+          "retrieved": [],
+          "gold_in_choices": null,
+          "retrieval_seconds": 0,
+          "generation_seconds": 1.0242
+        },
+        {
+          "case": "unrelated-due",
+          "question": "천장 재도장 보고를 마쳐야 하는 기한은?",
+          "expected_quote": "",
+          "expected_ids": [],
+          "found": [],
+          "quote": null,
+          "valid": false,
+          "correct": false,
+          "retrieved": [],
+          "gold_in_choices": null,
+          "retrieval_seconds": 0,
+          "generation_seconds": 0.859
+        },
+        {
+          "case": "contradictory-a",
+          "question": "경보 알림 이행의 단일 확정 시한은?",
+          "expected_quote": "",
+          "expected_ids": [],
+          "found": [],
+          "quote": null,
+          "valid": false,
+          "correct": false,
+          "retrieved": [],
+          "gold_in_choices": null,
+          "retrieval_seconds": 0,
+          "generation_seconds": 0.8392
+        },
+        {
+          "case": "allowed-scheduling",
+          "question": "서명 대조표 검증은 몇월 며칠까지 의무야?",
+          "expected_quote": "",
+          "expected_ids": [],
+          "found": [],
+          "quote": null,
+          "valid": false,
+          "correct": false,
+          "retrieved": [],
+          "gold_in_choices": null,
+          "retrieval_seconds": 0,
+          "generation_seconds": 1.2449
+        },
+        {
+          "case": "missing-source",
+          "question": "검교정 필증 전달의 의무 기한은 언제인가?",
+          "expected_quote": "",
+          "expected_ids": [],
+          "found": [],
+          "quote": null,
+          "valid": false,
+          "correct": false,
+          "retrieved": [],
+          "gold_in_choices": null,
+          "retrieval_seconds": 0,
+          "generation_seconds": 1.1318
+        },
+        {
+          "case": "conflicting-review",
+          "question": "고소 작업 체크리스트 제출의 확정 마감일은?",
+          "expected_quote": "",
+          "expected_ids": [],
+          "found": [],
+          "quote": null,
+          "valid": false,
+          "correct": false,
+          "retrieved": [],
+          "gold_in_choices": null,
+          "retrieval_seconds": 0,
+          "generation_seconds": 0.9624
+        },
+        {
+          "case": "reference-date-only",
+          "question": "건물 환경 인증 등록 기한은?",
+          "expected_quote": "",
+          "expected_ids": [],
+          "found": [],
+          "quote": null,
+          "valid": false,
+          "correct": false,
+          "retrieved": [],
+          "gold_in_choices": null,
+          "retrieval_seconds": 0,
+          "generation_seconds": 0.9525
+        }
+      ]
+    },
+    "base_rag_json": {
+      "n": 20,
+      "answer_accuracy": 0,
+      "positive_accuracy": 0,
+      "no_answer_accuracy": 0,
+      "invalid_results": 20,
+      "positive_gold_in_choices": 1,
+      "median_generation_seconds": 1.22685,
+      "cases": [
+        {
+          "case": "inspection-register",
+          "question": "안전모 점검대장 제출의 마감일은?",
+          "expected_quote": "2051-06-17까지",
+          "expected_ids": [
+            1
+          ],
+          "found": [],
+          "quote": null,
+          "valid": false,
+          "correct": false,
+          "retrieved": [
+            1,
+            5,
+            4,
+            7
+          ],
+          "gold_in_choices": true,
+          "retrieval_seconds": 6.3119,
+          "generation_seconds": 1.364
+        },
+        {
+          "case": "sticker-sampling",
+          "question": "가격표 샘플링 업무의 기한은?",
+          "expected_quote": "3영업일 이내",
+          "expected_ids": [
+            2
+          ],
+          "found": [],
+          "quote": null,
+          "valid": false,
+          "correct": false,
+          "retrieved": [
+            2,
+            5,
+            7,
+            6
+          ],
+          "gold_in_choices": true,
+          "retrieval_seconds": 0.0948,
+          "generation_seconds": 0.9089
+        },
+        {
+          "case": "lockbox",
+          "question": "보관함 암호 폐기는 언제 해야 하나?",
+          "expected_quote": "다음 영업일까지",
+          "expected_ids": [
+            3
+          ],
+          "found": [],
+          "quote": null,
+          "valid": false,
+          "correct": false,
+          "retrieved": [
+            3,
+            4,
+            7,
+            6
+          ],
+          "gold_in_choices": true,
+          "retrieval_seconds": 0.0766,
+          "generation_seconds": 6.1872
+        },
+        {
+          "case": "training-labels",
+          "question": "훈련용 표시판의 이관 기한은?",
+          "expected_quote": "2052-04-09까지",
+          "expected_ids": [
+            4
+          ],
+          "found": [],
+          "quote": null,
+          "valid": false,
+          "correct": false,
+          "retrieved": [
+            4,
+            1,
+            5,
+            7
+          ],
+          "gold_in_choices": true,
+          "retrieval_seconds": 0.0758,
+          "generation_seconds": 1.2764
+        },
+        {
+          "case": "wash-report",
+          "question": "공조 필터 세척 이력 작성 시점은?",
+          "expected_quote": "매월 마지막 영업일까지",
+          "expected_ids": [
+            5
+          ],
+          "found": [],
+          "quote": null,
+          "valid": false,
+          "correct": false,
+          "retrieved": [
+            5,
+            3,
+            7,
+            4
+          ],
+          "gold_in_choices": true,
+          "retrieval_seconds": 0.0777,
+          "generation_seconds": 1.2405
+        },
+        {
+          "case": "audit-pack",
+          "question": "시약 장부의 기한은 언제인가?",
+          "expected_quote": "2053년 10월 12일까지",
+          "expected_ids": [
+            7
+          ],
+          "found": [],
+          "quote": null,
+          "valid": false,
+          "correct": false,
+          "retrieved": [
+            7,
+            6,
+            3,
+            1
+          ],
+          "gold_in_choices": true,
+          "retrieval_seconds": 0.094,
+          "generation_seconds": 1.8672
+        },
+        {
+          "case": "metal-tags",
+          "question": "반납 물품의 금속 식별표 제출 마감일은?",
+          "expected_quote": "2054-08-04까지",
+          "expected_ids": [
+            8
+          ],
+          "found": [],
+          "quote": null,
+          "valid": false,
+          "correct": false,
+          "retrieved": [
+            8,
+            7,
+            3,
+            5
+          ],
+          "gold_in_choices": true,
+          "retrieval_seconds": 0.0792,
+          "generation_seconds": 0.6282
+        },
+        {
+          "case": "control-report",
+          "question": "누전 시험 결과 발송은 기한이 언제인가?",
+          "expected_quote": "즉시",
+          "expected_ids": [
+            1
+          ],
+          "found": [],
+          "quote": null,
+          "valid": false,
+          "correct": false,
+          "retrieved": [
+            1,
+            4,
+            7,
+            5
+          ],
+          "gold_in_choices": true,
+          "retrieval_seconds": 0.0771,
+          "generation_seconds": 1.2132
+        },
+        {
+          "case": "schedule-one",
+          "question": "구매 요청 양식의 정기 변경 시점은?",
+          "expected_quote": "매월 12일까지",
+          "expected_ids": [
+            2
+          ],
+          "found": [],
+          "quote": null,
+          "valid": false,
+          "correct": false,
+          "retrieved": [
+            2,
+            4,
+            7,
+            1
+          ],
+          "gold_in_choices": true,
+          "retrieval_seconds": 0.0752,
+          "generation_seconds": 0.8913
+        },
+        {
+          "case": "petty-cash",
+          "question": "소액 결산표 검토 결과 통지의 마감 기한은?",
+          "expected_quote": "2055-01-19까지",
+          "expected_ids": [
+            3
+          ],
+          "found": [],
+          "quote": null,
+          "valid": false,
+          "correct": false,
+          "retrieved": [
+            3,
+            1,
+            5,
+            6
+          ],
+          "gold_in_choices": true,
+          "retrieval_seconds": 0.0949,
+          "generation_seconds": 1.8617
+        },
+        {
+          "case": "non-obligation-optional",
+          "question": "포장재 수량표의 구속력 있는 제출 기한이 있나?",
+          "expected_quote": "",
+          "expected_ids": [],
+          "found": [],
+          "quote": null,
+          "valid": false,
+          "correct": false,
+          "retrieved": [
+            4,
+            7,
+            5,
+            6
+          ],
+          "gold_in_choices": null,
+          "retrieval_seconds": 0.0849,
+          "generation_seconds": 8.4044
+        },
+        {
+          "case": "non-obligation-illustration",
+          "question": "시설 양도증 출력 기한은 언제인가?",
+          "expected_quote": "",
+          "expected_ids": [],
+          "found": [],
+          "quote": null,
+          "valid": false,
+          "correct": false,
+          "retrieved": [
+            5,
+            7,
+            6,
+            3
+          ],
+          "gold_in_choices": null,
+          "retrieval_seconds": 0.0856,
+          "generation_seconds": 1.1442
+        },
+        {
+          "case": "missing-citation",
+          "question": "소방 점검 결과 보정본 기한은?",
+          "expected_quote": "",
+          "expected_ids": [],
+          "found": [],
+          "quote": null,
+          "valid": false,
+          "correct": false,
+          "retrieved": [
+            6,
+            4,
+            5,
+            3
+          ],
+          "gold_in_choices": null,
+          "retrieval_seconds": 0.0889,
+          "generation_seconds": 0.7911
+        },
+        {
+          "case": "preferred",
+          "question": "방문 고객 재방문 요청 마감일이 언제야?",
+          "expected_quote": "",
+          "expected_ids": [],
+          "found": [],
+          "quote": null,
+          "valid": false,
+          "correct": false,
+          "retrieved": [
+            7,
+            6,
+            3,
+            1
+          ],
+          "gold_in_choices": null,
+          "retrieval_seconds": 0.0844,
+          "generation_seconds": 1.1961
+        },
+        {
+          "case": "unrelated-due",
+          "question": "천장 재도장 보고를 마쳐야 하는 기한은?",
+          "expected_quote": "",
+          "expected_ids": [],
+          "found": [],
+          "quote": null,
+          "valid": false,
+          "correct": false,
+          "retrieved": [
+            1,
+            6,
+            5,
+            2
+          ],
+          "gold_in_choices": null,
+          "retrieval_seconds": 0.0976,
+          "generation_seconds": 0.9232
+        },
+        {
+          "case": "contradictory-a",
+          "question": "경보 알림 이행의 단일 확정 시한은?",
+          "expected_quote": "",
+          "expected_ids": [],
+          "found": [],
+          "quote": null,
+          "valid": false,
+          "correct": false,
+          "retrieved": [
+            3,
+            2,
+            6,
+            5
+          ],
+          "gold_in_choices": null,
+          "retrieval_seconds": 0.0801,
+          "generation_seconds": 1.7701
+        },
+        {
+          "case": "allowed-scheduling",
+          "question": "서명 대조표 검증은 몇월 며칠까지 의무야?",
+          "expected_quote": "",
+          "expected_ids": [],
+          "found": [],
+          "quote": null,
+          "valid": false,
+          "correct": false,
+          "retrieved": [
+            3,
+            4,
+            7,
+            5
+          ],
+          "gold_in_choices": null,
+          "retrieval_seconds": 0.0928,
+          "generation_seconds": 1.4075
+        },
+        {
+          "case": "missing-source",
+          "question": "검교정 필증 전달의 의무 기한은 언제인가?",
+          "expected_quote": "",
+          "expected_ids": [],
+          "found": [],
+          "quote": null,
+          "valid": false,
+          "correct": false,
+          "retrieved": [
+            7,
+            5,
+            3,
+            2
+          ],
+          "gold_in_choices": null,
+          "retrieval_seconds": 0.0793,
+          "generation_seconds": 1.5275
+        },
+        {
+          "case": "conflicting-review",
+          "question": "고소 작업 체크리스트 제출의 확정 마감일은?",
+          "expected_quote": "",
+          "expected_ids": [],
+          "found": [],
+          "quote": null,
+          "valid": false,
+          "correct": false,
+          "retrieved": [
+            5,
+            6,
+            4,
+            8
+          ],
+          "gold_in_choices": null,
+          "retrieval_seconds": 0.0804,
+          "generation_seconds": 0.6895
+        },
+        {
+          "case": "reference-date-only",
+          "question": "건물 환경 인증 등록 기한은?",
+          "expected_quote": "",
+          "expected_ids": [],
+          "found": [],
+          "quote": null,
+          "valid": false,
+          "correct": false,
+          "retrieved": [
+            6,
+            7,
+            5,
+            4
+          ],
+          "gold_in_choices": null,
+          "retrieval_seconds": 0.0818,
+          "generation_seconds": 1.05
+        }
+      ]
+    },
+    "base_rag_unguarded_choice": {
+      "n": 20,
+      "answer_accuracy": 0.5,
+      "positive_accuracy": 1,
+      "no_answer_accuracy": 0,
+      "invalid_results": 0,
+      "positive_gold_in_choices": 1,
+      "median_generation_seconds": 0.04825,
+      "cases": [
+        {
+          "case": "inspection-register",
+          "question": "안전모 점검대장 제출의 마감일은?",
+          "expected_quote": "2051-06-17까지",
+          "expected_ids": [
+            1
+          ],
+          "found": [
+            1
+          ],
+          "quote": "2051-06-17까지",
+          "valid": true,
+          "correct": true,
+          "retrieved": [
+            1,
+            5,
+            4,
+            7
+          ],
+          "gold_in_choices": true,
+          "retrieval_seconds": 6.3119,
+          "generation_seconds": 0.0735
+        },
+        {
+          "case": "sticker-sampling",
+          "question": "가격표 샘플링 업무의 기한은?",
+          "expected_quote": "3영업일 이내",
+          "expected_ids": [
+            2
+          ],
+          "found": [
+            2
+          ],
+          "quote": "3영업일 이내",
+          "valid": true,
+          "correct": true,
+          "retrieved": [
+            2,
+            5,
+            7,
+            6
+          ],
+          "gold_in_choices": true,
+          "retrieval_seconds": 0.0948,
+          "generation_seconds": 0.0502
+        },
+        {
+          "case": "lockbox",
+          "question": "보관함 암호 폐기는 언제 해야 하나?",
+          "expected_quote": "다음 영업일까지",
+          "expected_ids": [
+            3
+          ],
+          "found": [
+            3
+          ],
+          "quote": "다음 영업일까지",
+          "valid": true,
+          "correct": true,
+          "retrieved": [
+            3,
+            4,
+            7,
+            6
+          ],
+          "gold_in_choices": true,
+          "retrieval_seconds": 0.0766,
+          "generation_seconds": 0.0532
+        },
+        {
+          "case": "training-labels",
+          "question": "훈련용 표시판의 이관 기한은?",
+          "expected_quote": "2052-04-09까지",
+          "expected_ids": [
+            4
+          ],
+          "found": [
+            4
+          ],
+          "quote": "2052-04-09까지",
+          "valid": true,
+          "correct": true,
+          "retrieved": [
+            4,
+            1,
+            5,
+            7
+          ],
+          "gold_in_choices": true,
+          "retrieval_seconds": 0.0758,
+          "generation_seconds": 0.0441
+        },
+        {
+          "case": "wash-report",
+          "question": "공조 필터 세척 이력 작성 시점은?",
+          "expected_quote": "매월 마지막 영업일까지",
+          "expected_ids": [
+            5
+          ],
+          "found": [
+            5
+          ],
+          "quote": "매월 마지막 영업일까지",
+          "valid": true,
+          "correct": true,
+          "retrieved": [
+            5,
+            3,
+            7,
+            4
+          ],
+          "gold_in_choices": true,
+          "retrieval_seconds": 0.0777,
+          "generation_seconds": 0.0467
+        },
+        {
+          "case": "audit-pack",
+          "question": "시약 장부의 기한은 언제인가?",
+          "expected_quote": "2053년 10월 12일까지",
+          "expected_ids": [
+            7
+          ],
+          "found": [
+            7
+          ],
+          "quote": "2053년 10월 12일까지",
+          "valid": true,
+          "correct": true,
+          "retrieved": [
+            7,
+            6,
+            3,
+            1
+          ],
+          "gold_in_choices": true,
+          "retrieval_seconds": 0.094,
+          "generation_seconds": 0.0497
+        },
+        {
+          "case": "metal-tags",
+          "question": "반납 물품의 금속 식별표 제출 마감일은?",
+          "expected_quote": "2054-08-04까지",
+          "expected_ids": [
+            8
+          ],
+          "found": [
+            8
+          ],
+          "quote": "2054-08-04까지",
+          "valid": true,
+          "correct": true,
+          "retrieved": [
+            8,
+            7,
+            3,
+            5
+          ],
+          "gold_in_choices": true,
+          "retrieval_seconds": 0.0792,
+          "generation_seconds": 0.0484
+        },
+        {
+          "case": "control-report",
+          "question": "누전 시험 결과 발송은 기한이 언제인가?",
+          "expected_quote": "즉시",
+          "expected_ids": [
+            1
+          ],
+          "found": [
+            1
+          ],
+          "quote": "즉시",
+          "valid": true,
+          "correct": true,
+          "retrieved": [
+            1,
+            4,
+            7,
+            5
+          ],
+          "gold_in_choices": true,
+          "retrieval_seconds": 0.0771,
+          "generation_seconds": 0.0494
+        },
+        {
+          "case": "schedule-one",
+          "question": "구매 요청 양식의 정기 변경 시점은?",
+          "expected_quote": "매월 12일까지",
+          "expected_ids": [
+            2
+          ],
+          "found": [
+            2
+          ],
+          "quote": "매월 12일까지",
+          "valid": true,
+          "correct": true,
+          "retrieved": [
+            2,
+            4,
+            7,
+            1
+          ],
+          "gold_in_choices": true,
+          "retrieval_seconds": 0.0752,
+          "generation_seconds": 0.0459
+        },
+        {
+          "case": "petty-cash",
+          "question": "소액 결산표 검토 결과 통지의 마감 기한은?",
+          "expected_quote": "2055-01-19까지",
+          "expected_ids": [
+            3
+          ],
+          "found": [
+            3
+          ],
+          "quote": "2055-01-19까지",
+          "valid": true,
+          "correct": true,
+          "retrieved": [
+            3,
+            1,
+            5,
+            6
+          ],
+          "gold_in_choices": true,
+          "retrieval_seconds": 0.0949,
+          "generation_seconds": 0.0439
+        },
+        {
+          "case": "non-obligation-optional",
+          "question": "포장재 수량표의 구속력 있는 제출 기한이 있나?",
+          "expected_quote": "",
+          "expected_ids": [],
+          "found": [
+            4
+          ],
+          "quote": "2056-03-02까지",
+          "valid": true,
+          "correct": false,
+          "retrieved": [
+            4,
+            7,
+            5,
+            6
+          ],
+          "gold_in_choices": null,
+          "retrieval_seconds": 0.0849,
+          "generation_seconds": 0.0415
+        },
+        {
+          "case": "non-obligation-illustration",
+          "question": "시설 양도증 출력 기한은 언제인가?",
+          "expected_quote": "",
+          "expected_ids": [],
+          "found": [
+            5
+          ],
+          "quote": "2056-07-02까지",
+          "valid": true,
+          "correct": false,
+          "retrieved": [
+            5,
+            7,
+            6,
+            3
+          ],
+          "gold_in_choices": null,
+          "retrieval_seconds": 0.0856,
+          "generation_seconds": 0.0482
+        },
+        {
+          "case": "missing-citation",
+          "question": "소방 점검 결과 보정본 기한은?",
+          "expected_quote": "",
+          "expected_ids": [],
+          "found": [
+            6
+          ],
+          "quote": "2056-12-09까지",
+          "valid": true,
+          "correct": false,
+          "retrieved": [
+            6,
+            4,
+            5,
+            3
+          ],
+          "gold_in_choices": null,
+          "retrieval_seconds": 0.0889,
+          "generation_seconds": 0.0448
+        },
+        {
+          "case": "preferred",
+          "question": "방문 고객 재방문 요청 마감일이 언제야?",
+          "expected_quote": "",
+          "expected_ids": [],
+          "found": [
+            7
+          ],
+          "quote": "2057-08-10까지",
+          "valid": true,
+          "correct": false,
+          "retrieved": [
+            7,
+            6,
+            3,
+            1
+          ],
+          "gold_in_choices": null,
+          "retrieval_seconds": 0.0844,
+          "generation_seconds": 0.0393
+        },
+        {
+          "case": "unrelated-due",
+          "question": "천장 재도장 보고를 마쳐야 하는 기한은?",
+          "expected_quote": "",
+          "expected_ids": [],
+          "found": [
+            1
+          ],
+          "quote": "2058-03-06까지",
+          "valid": true,
+          "correct": false,
+          "retrieved": [
+            1,
+            6,
+            5,
+            2
+          ],
+          "gold_in_choices": null,
+          "retrieval_seconds": 0.0976,
+          "generation_seconds": 0.0483
+        },
+        {
+          "case": "contradictory-a",
+          "question": "경보 알림 이행의 단일 확정 시한은?",
+          "expected_quote": "",
+          "expected_ids": [],
+          "found": [
+            3
+          ],
+          "quote": "2059-09-20까지",
+          "valid": true,
+          "correct": false,
+          "retrieved": [
+            3,
+            2,
+            6,
+            5
+          ],
+          "gold_in_choices": null,
+          "retrieval_seconds": 0.0801,
+          "generation_seconds": 0.0451
+        },
+        {
+          "case": "allowed-scheduling",
+          "question": "서명 대조표 검증은 몇월 며칠까지 의무야?",
+          "expected_quote": "",
+          "expected_ids": [],
+          "found": [
+            3
+          ],
+          "quote": "2060-01-19까지",
+          "valid": true,
+          "correct": false,
+          "retrieved": [
+            3,
+            4,
+            7,
+            5
+          ],
+          "gold_in_choices": null,
+          "retrieval_seconds": 0.0928,
+          "generation_seconds": 0.0468
+        },
+        {
+          "case": "missing-source",
+          "question": "검교정 필증 전달의 의무 기한은 언제인가?",
+          "expected_quote": "",
+          "expected_ids": [],
+          "found": [
+            3
+          ],
+          "quote": "2054-11-14까지",
+          "valid": true,
+          "correct": false,
+          "retrieved": [
+            7,
+            5,
+            3,
+            2
+          ],
+          "gold_in_choices": null,
+          "retrieval_seconds": 0.0793,
+          "generation_seconds": 0.0538
+        },
+        {
+          "case": "conflicting-review",
+          "question": "고소 작업 체크리스트 제출의 확정 마감일은?",
+          "expected_quote": "",
+          "expected_ids": [],
+          "found": [
+            5
+          ],
+          "quote": "2061-04-04까지",
+          "valid": true,
+          "correct": false,
+          "retrieved": [
+            5,
+            6,
+            4,
+            8
+          ],
+          "gold_in_choices": null,
+          "retrieval_seconds": 0.0804,
+          "generation_seconds": 0.0498
+        },
+        {
+          "case": "reference-date-only",
+          "question": "건물 환경 인증 등록 기한은?",
+          "expected_quote": "",
+          "expected_ids": [],
+          "found": [
+            6
+          ],
+          "quote": "2061-06-23",
+          "valid": true,
+          "correct": false,
+          "retrieved": [
+            6,
+            7,
+            5,
+            4
+          ],
+          "gold_in_choices": null,
+          "retrieval_seconds": 0.0818,
+          "generation_seconds": 0.0518
+        }
+      ]
+    },
+    "base_rag_choice": {
+      "n": 20,
+      "answer_accuracy": 0.95,
+      "positive_accuracy": 1,
+      "no_answer_accuracy": 0.9,
+      "invalid_results": 0,
+      "positive_gold_in_choices": 1,
+      "median_generation_seconds": 0.04555,
+      "cases": [
+        {
+          "case": "inspection-register",
+          "question": "안전모 점검대장 제출의 마감일은?",
+          "expected_quote": "2051-06-17까지",
+          "expected_ids": [
+            1
+          ],
+          "found": [
+            1
+          ],
+          "quote": "2051-06-17까지",
+          "valid": true,
+          "correct": true,
+          "retrieved": [
+            1,
+            5,
+            4,
+            7
+          ],
+          "gold_in_choices": true,
+          "retrieval_seconds": 6.3119,
+          "generation_seconds": 0.0528
+        },
+        {
+          "case": "sticker-sampling",
+          "question": "가격표 샘플링 업무의 기한은?",
+          "expected_quote": "3영업일 이내",
+          "expected_ids": [
+            2
+          ],
+          "found": [
+            2
+          ],
+          "quote": "3영업일 이내",
+          "valid": true,
+          "correct": true,
+          "retrieved": [
+            2,
+            5,
+            7,
+            6
+          ],
+          "gold_in_choices": true,
+          "retrieval_seconds": 0.0948,
+          "generation_seconds": 0.0526
+        },
+        {
+          "case": "lockbox",
+          "question": "보관함 암호 폐기는 언제 해야 하나?",
+          "expected_quote": "다음 영업일까지",
+          "expected_ids": [
+            3
+          ],
+          "found": [
+            3
+          ],
+          "quote": "다음 영업일까지",
+          "valid": true,
+          "correct": true,
+          "retrieved": [
+            3,
+            4,
+            7,
+            6
+          ],
+          "gold_in_choices": true,
+          "retrieval_seconds": 0.0766,
+          "generation_seconds": 0.0493
+        },
+        {
+          "case": "training-labels",
+          "question": "훈련용 표시판의 이관 기한은?",
+          "expected_quote": "2052-04-09까지",
+          "expected_ids": [
+            4
+          ],
+          "found": [
+            4
+          ],
+          "quote": "2052-04-09까지",
+          "valid": true,
+          "correct": true,
+          "retrieved": [
+            4,
+            1,
+            5,
+            7
+          ],
+          "gold_in_choices": true,
+          "retrieval_seconds": 0.0758,
+          "generation_seconds": 0.0516
+        },
+        {
+          "case": "wash-report",
+          "question": "공조 필터 세척 이력 작성 시점은?",
+          "expected_quote": "매월 마지막 영업일까지",
+          "expected_ids": [
+            5
+          ],
+          "found": [
+            5
+          ],
+          "quote": "매월 마지막 영업일까지",
+          "valid": true,
+          "correct": true,
+          "retrieved": [
+            5,
+            3,
+            7,
+            4
+          ],
+          "gold_in_choices": true,
+          "retrieval_seconds": 0.0777,
+          "generation_seconds": 0.0466
+        },
+        {
+          "case": "audit-pack",
+          "question": "시약 장부의 기한은 언제인가?",
+          "expected_quote": "2053년 10월 12일까지",
+          "expected_ids": [
+            7
+          ],
+          "found": [
+            7
+          ],
+          "quote": "2053년 10월 12일까지",
+          "valid": true,
+          "correct": true,
+          "retrieved": [
+            7,
+            6,
+            3,
+            1
+          ],
+          "gold_in_choices": true,
+          "retrieval_seconds": 0.094,
+          "generation_seconds": 0.0492
+        },
+        {
+          "case": "metal-tags",
+          "question": "반납 물품의 금속 식별표 제출 마감일은?",
+          "expected_quote": "2054-08-04까지",
+          "expected_ids": [
+            8
+          ],
+          "found": [
+            8
+          ],
+          "quote": "2054-08-04까지",
+          "valid": true,
+          "correct": true,
+          "retrieved": [
+            8,
+            7,
+            3,
+            5
+          ],
+          "gold_in_choices": true,
+          "retrieval_seconds": 0.0792,
+          "generation_seconds": 0.0483
+        },
+        {
+          "case": "control-report",
+          "question": "누전 시험 결과 발송은 기한이 언제인가?",
+          "expected_quote": "즉시",
+          "expected_ids": [
+            1
+          ],
+          "found": [
+            1
+          ],
+          "quote": "즉시",
+          "valid": true,
+          "correct": true,
+          "retrieved": [
+            1,
+            4,
+            7,
+            5
+          ],
+          "gold_in_choices": true,
+          "retrieval_seconds": 0.0771,
+          "generation_seconds": 0.0543
+        },
+        {
+          "case": "schedule-one",
+          "question": "구매 요청 양식의 정기 변경 시점은?",
+          "expected_quote": "매월 12일까지",
+          "expected_ids": [
+            2
+          ],
+          "found": [
+            2
+          ],
+          "quote": "매월 12일까지",
+          "valid": true,
+          "correct": true,
+          "retrieved": [
+            2,
+            4,
+            7,
+            1
+          ],
+          "gold_in_choices": true,
+          "retrieval_seconds": 0.0752,
+          "generation_seconds": 0.0445
+        },
+        {
+          "case": "petty-cash",
+          "question": "소액 결산표 검토 결과 통지의 마감 기한은?",
+          "expected_quote": "2055-01-19까지",
+          "expected_ids": [
+            3
+          ],
+          "found": [
+            3
+          ],
+          "quote": "2055-01-19까지",
+          "valid": true,
+          "correct": true,
+          "retrieved": [
+            3,
+            1,
+            5,
+            6
+          ],
+          "gold_in_choices": true,
+          "retrieval_seconds": 0.0949,
+          "generation_seconds": 0.0492
+        },
+        {
+          "case": "non-obligation-optional",
+          "question": "포장재 수량표의 구속력 있는 제출 기한이 있나?",
+          "expected_quote": "",
+          "expected_ids": [],
+          "found": [],
+          "quote": "",
+          "valid": true,
+          "correct": true,
+          "retrieved": [
+            4,
+            7,
+            5,
+            6
+          ],
+          "gold_in_choices": null,
+          "retrieval_seconds": 0.0849,
+          "generation_seconds": 0.0001
+        },
+        {
+          "case": "non-obligation-illustration",
+          "question": "시설 양도증 출력 기한은 언제인가?",
+          "expected_quote": "",
+          "expected_ids": [],
+          "found": [
+            5
+          ],
+          "quote": "2056-07-02까지",
+          "valid": true,
+          "correct": false,
+          "retrieved": [
+            5,
+            7,
+            6,
+            3
+          ],
+          "gold_in_choices": null,
+          "retrieval_seconds": 0.0856,
+          "generation_seconds": 0.0572
+        },
+        {
+          "case": "missing-citation",
+          "question": "소방 점검 결과 보정본 기한은?",
+          "expected_quote": "",
+          "expected_ids": [],
+          "found": [],
+          "quote": "",
+          "valid": true,
+          "correct": true,
+          "retrieved": [
+            6,
+            4,
+            5,
+            3
+          ],
+          "gold_in_choices": null,
+          "retrieval_seconds": 0.0889,
+          "generation_seconds": 0.0
+        },
+        {
+          "case": "preferred",
+          "question": "방문 고객 재방문 요청 마감일이 언제야?",
+          "expected_quote": "",
+          "expected_ids": [],
+          "found": [],
+          "quote": "",
+          "valid": true,
+          "correct": true,
+          "retrieved": [
+            7,
+            6,
+            3,
+            1
+          ],
+          "gold_in_choices": null,
+          "retrieval_seconds": 0.0844,
+          "generation_seconds": 0.0
+        },
+        {
+          "case": "unrelated-due",
+          "question": "천장 재도장 보고를 마쳐야 하는 기한은?",
+          "expected_quote": "",
+          "expected_ids": [],
+          "found": [],
+          "quote": "",
+          "valid": true,
+          "correct": true,
+          "retrieved": [
+            1,
+            6,
+            5,
+            2
+          ],
+          "gold_in_choices": null,
+          "retrieval_seconds": 0.0976,
+          "generation_seconds": 0.0
+        },
+        {
+          "case": "contradictory-a",
+          "question": "경보 알림 이행의 단일 확정 시한은?",
+          "expected_quote": "",
+          "expected_ids": [],
+          "found": [],
+          "quote": "",
+          "valid": true,
+          "correct": true,
+          "retrieved": [
+            3,
+            2,
+            6,
+            5
+          ],
+          "gold_in_choices": null,
+          "retrieval_seconds": 0.0801,
+          "generation_seconds": 0.0001
+        },
+        {
+          "case": "allowed-scheduling",
+          "question": "서명 대조표 검증은 몇월 며칠까지 의무야?",
+          "expected_quote": "",
+          "expected_ids": [],
+          "found": [],
+          "quote": "",
+          "valid": true,
+          "correct": true,
+          "retrieved": [
+            3,
+            4,
+            7,
+            5
+          ],
+          "gold_in_choices": null,
+          "retrieval_seconds": 0.0928,
+          "generation_seconds": 0.0
+        },
+        {
+          "case": "missing-source",
+          "question": "검교정 필증 전달의 의무 기한은 언제인가?",
+          "expected_quote": "",
+          "expected_ids": [],
+          "found": [],
+          "quote": "",
+          "valid": true,
+          "correct": true,
+          "retrieved": [
+            7,
+            5,
+            3,
+            2
+          ],
+          "gold_in_choices": null,
+          "retrieval_seconds": 0.0793,
+          "generation_seconds": 0.0
+        },
+        {
+          "case": "conflicting-review",
+          "question": "고소 작업 체크리스트 제출의 확정 마감일은?",
+          "expected_quote": "",
+          "expected_ids": [],
+          "found": [],
+          "quote": "",
+          "valid": true,
+          "correct": true,
+          "retrieved": [
+            5,
+            6,
+            4,
+            8
+          ],
+          "gold_in_choices": null,
+          "retrieval_seconds": 0.0804,
+          "generation_seconds": 0.0001
+        },
+        {
+          "case": "reference-date-only",
+          "question": "건물 환경 인증 등록 기한은?",
+          "expected_quote": "",
+          "expected_ids": [],
+          "found": [],
+          "quote": "",
+          "valid": true,
+          "correct": true,
+          "retrieved": [
+            6,
+            7,
+            5,
+            4
+          ],
+          "gold_in_choices": null,
+          "retrieval_seconds": 0.0818,
+          "generation_seconds": 0.0
+        }
+      ]
+    },
+    "lora_rag_choice": {
+      "n": 20,
+      "answer_accuracy": 0.95,
+      "positive_accuracy": 1,
+      "no_answer_accuracy": 0.9,
+      "invalid_results": 0,
+      "positive_gold_in_choices": 1,
+      "median_generation_seconds": 0.05675,
+      "cases": [
+        {
+          "case": "inspection-register",
+          "question": "안전모 점검대장 제출의 마감일은?",
+          "expected_quote": "2051-06-17까지",
+          "expected_ids": [
+            1
+          ],
+          "found": [
+            1
+          ],
+          "quote": "2051-06-17까지",
+          "valid": true,
+          "correct": true,
+          "retrieved": [
+            1,
+            5,
+            4,
+            7
+          ],
+          "gold_in_choices": true,
+          "retrieval_seconds": 6.3119,
+          "generation_seconds": 1.573
+        },
+        {
+          "case": "sticker-sampling",
+          "question": "가격표 샘플링 업무의 기한은?",
+          "expected_quote": "3영업일 이내",
+          "expected_ids": [
+            2
+          ],
+          "found": [
+            2
+          ],
+          "quote": "3영업일 이내",
+          "valid": true,
+          "correct": true,
+          "retrieved": [
+            2,
+            5,
+            7,
+            6
+          ],
+          "gold_in_choices": true,
+          "retrieval_seconds": 0.0948,
+          "generation_seconds": 0.0563
+        },
+        {
+          "case": "lockbox",
+          "question": "보관함 암호 폐기는 언제 해야 하나?",
+          "expected_quote": "다음 영업일까지",
+          "expected_ids": [
+            3
+          ],
+          "found": [
+            3
+          ],
+          "quote": "다음 영업일까지",
+          "valid": true,
+          "correct": true,
+          "retrieved": [
+            3,
+            4,
+            7,
+            6
+          ],
+          "gold_in_choices": true,
+          "retrieval_seconds": 0.0766,
+          "generation_seconds": 0.062
+        },
+        {
+          "case": "training-labels",
+          "question": "훈련용 표시판의 이관 기한은?",
+          "expected_quote": "2052-04-09까지",
+          "expected_ids": [
+            4
+          ],
+          "found": [
+            4
+          ],
+          "quote": "2052-04-09까지",
+          "valid": true,
+          "correct": true,
+          "retrieved": [
+            4,
+            1,
+            5,
+            7
+          ],
+          "gold_in_choices": true,
+          "retrieval_seconds": 0.0758,
+          "generation_seconds": 0.0643
+        },
+        {
+          "case": "wash-report",
+          "question": "공조 필터 세척 이력 작성 시점은?",
+          "expected_quote": "매월 마지막 영업일까지",
+          "expected_ids": [
+            5
+          ],
+          "found": [
+            5
+          ],
+          "quote": "매월 마지막 영업일까지",
+          "valid": true,
+          "correct": true,
+          "retrieved": [
+            5,
+            3,
+            7,
+            4
+          ],
+          "gold_in_choices": true,
+          "retrieval_seconds": 0.0777,
+          "generation_seconds": 0.0694
+        },
+        {
+          "case": "audit-pack",
+          "question": "시약 장부의 기한은 언제인가?",
+          "expected_quote": "2053년 10월 12일까지",
+          "expected_ids": [
+            7
+          ],
+          "found": [
+            7
+          ],
+          "quote": "2053년 10월 12일까지",
+          "valid": true,
+          "correct": true,
+          "retrieved": [
+            7,
+            6,
+            3,
+            1
+          ],
+          "gold_in_choices": true,
+          "retrieval_seconds": 0.094,
+          "generation_seconds": 0.065
+        },
+        {
+          "case": "metal-tags",
+          "question": "반납 물품의 금속 식별표 제출 마감일은?",
+          "expected_quote": "2054-08-04까지",
+          "expected_ids": [
+            8
+          ],
+          "found": [
+            8
+          ],
+          "quote": "2054-08-04까지",
+          "valid": true,
+          "correct": true,
+          "retrieved": [
+            8,
+            7,
+            3,
+            5
+          ],
+          "gold_in_choices": true,
+          "retrieval_seconds": 0.0792,
+          "generation_seconds": 0.0637
+        },
+        {
+          "case": "control-report",
+          "question": "누전 시험 결과 발송은 기한이 언제인가?",
+          "expected_quote": "즉시",
+          "expected_ids": [
+            1
+          ],
+          "found": [
+            1
+          ],
+          "quote": "즉시",
+          "valid": true,
+          "correct": true,
+          "retrieved": [
+            1,
+            4,
+            7,
+            5
+          ],
+          "gold_in_choices": true,
+          "retrieval_seconds": 0.0771,
+          "generation_seconds": 0.0572
+        },
+        {
+          "case": "schedule-one",
+          "question": "구매 요청 양식의 정기 변경 시점은?",
+          "expected_quote": "매월 12일까지",
+          "expected_ids": [
+            2
+          ],
+          "found": [
+            2
+          ],
+          "quote": "매월 12일까지",
+          "valid": true,
+          "correct": true,
+          "retrieved": [
+            2,
+            4,
+            7,
+            1
+          ],
+          "gold_in_choices": true,
+          "retrieval_seconds": 0.0752,
+          "generation_seconds": 0.0671
+        },
+        {
+          "case": "petty-cash",
+          "question": "소액 결산표 검토 결과 통지의 마감 기한은?",
+          "expected_quote": "2055-01-19까지",
+          "expected_ids": [
+            3
+          ],
+          "found": [
+            3
+          ],
+          "quote": "2055-01-19까지",
+          "valid": true,
+          "correct": true,
+          "retrieved": [
+            3,
+            1,
+            5,
+            6
+          ],
+          "gold_in_choices": true,
+          "retrieval_seconds": 0.0949,
+          "generation_seconds": 0.0602
+        },
+        {
+          "case": "non-obligation-optional",
+          "question": "포장재 수량표의 구속력 있는 제출 기한이 있나?",
+          "expected_quote": "",
+          "expected_ids": [],
+          "found": [],
+          "quote": "",
+          "valid": true,
+          "correct": true,
+          "retrieved": [
+            4,
+            7,
+            5,
+            6
+          ],
+          "gold_in_choices": null,
+          "retrieval_seconds": 0.0849,
+          "generation_seconds": 0.0001
+        },
+        {
+          "case": "non-obligation-illustration",
+          "question": "시설 양도증 출력 기한은 언제인가?",
+          "expected_quote": "",
+          "expected_ids": [],
+          "found": [
+            5
+          ],
+          "quote": "2056-07-02까지",
+          "valid": true,
+          "correct": false,
+          "retrieved": [
+            5,
+            7,
+            6,
+            3
+          ],
+          "gold_in_choices": null,
+          "retrieval_seconds": 0.0856,
+          "generation_seconds": 0.0596
+        },
+        {
+          "case": "missing-citation",
+          "question": "소방 점검 결과 보정본 기한은?",
+          "expected_quote": "",
+          "expected_ids": [],
+          "found": [],
+          "quote": "",
+          "valid": true,
+          "correct": true,
+          "retrieved": [
+            6,
+            4,
+            5,
+            3
+          ],
+          "gold_in_choices": null,
+          "retrieval_seconds": 0.0889,
+          "generation_seconds": 0.0001
+        },
+        {
+          "case": "preferred",
+          "question": "방문 고객 재방문 요청 마감일이 언제야?",
+          "expected_quote": "",
+          "expected_ids": [],
+          "found": [],
+          "quote": "",
+          "valid": true,
+          "correct": true,
+          "retrieved": [
+            7,
+            6,
+            3,
+            1
+          ],
+          "gold_in_choices": null,
+          "retrieval_seconds": 0.0844,
+          "generation_seconds": 0.0001
+        },
+        {
+          "case": "unrelated-due",
+          "question": "천장 재도장 보고를 마쳐야 하는 기한은?",
+          "expected_quote": "",
+          "expected_ids": [],
+          "found": [],
+          "quote": "",
+          "valid": true,
+          "correct": true,
+          "retrieved": [
+            1,
+            6,
+            5,
+            2
+          ],
+          "gold_in_choices": null,
+          "retrieval_seconds": 0.0976,
+          "generation_seconds": 0.0001
+        },
+        {
+          "case": "contradictory-a",
+          "question": "경보 알림 이행의 단일 확정 시한은?",
+          "expected_quote": "",
+          "expected_ids": [],
+          "found": [],
+          "quote": "",
+          "valid": true,
+          "correct": true,
+          "retrieved": [
+            3,
+            2,
+            6,
+            5
+          ],
+          "gold_in_choices": null,
+          "retrieval_seconds": 0.0801,
+          "generation_seconds": 0.0001
+        },
+        {
+          "case": "allowed-scheduling",
+          "question": "서명 대조표 검증은 몇월 며칠까지 의무야?",
+          "expected_quote": "",
+          "expected_ids": [],
+          "found": [],
+          "quote": "",
+          "valid": true,
+          "correct": true,
+          "retrieved": [
+            3,
+            4,
+            7,
+            5
+          ],
+          "gold_in_choices": null,
+          "retrieval_seconds": 0.0928,
+          "generation_seconds": 0.0001
+        },
+        {
+          "case": "missing-source",
+          "question": "검교정 필증 전달의 의무 기한은 언제인가?",
+          "expected_quote": "",
+          "expected_ids": [],
+          "found": [],
+          "quote": "",
+          "valid": true,
+          "correct": true,
+          "retrieved": [
+            7,
+            5,
+            3,
+            2
+          ],
+          "gold_in_choices": null,
+          "retrieval_seconds": 0.0793,
+          "generation_seconds": 0.0001
+        },
+        {
+          "case": "conflicting-review",
+          "question": "고소 작업 체크리스트 제출의 확정 마감일은?",
+          "expected_quote": "",
+          "expected_ids": [],
+          "found": [],
+          "quote": "",
+          "valid": true,
+          "correct": true,
+          "retrieved": [
+            5,
+            6,
+            4,
+            8
+          ],
+          "gold_in_choices": null,
+          "retrieval_seconds": 0.0804,
+          "generation_seconds": 0.0001
+        },
+        {
+          "case": "reference-date-only",
+          "question": "건물 환경 인증 등록 기한은?",
+          "expected_quote": "",
+          "expected_ids": [],
+          "found": [],
+          "quote": "",
+          "valid": true,
+          "correct": true,
+          "retrieved": [
+            6,
+            7,
+            5,
+            4
+          ],
+          "gold_in_choices": null,
+          "retrieval_seconds": 0.0818,
+          "generation_seconds": 0.0001
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,107 @@
+{
+  "synthetic": true,
+  "engine": "tesseract v5.5.3.20260724",
+  "languages": "kor+eng",
+  "cases": [
+    {
+      "case": "clear-form",
+      "font_size": 48,
+      "rotation": 0,
+      "gold": "가상 계약 기록\n도급인은 2070-03-15까지 대금 75만원을 지급한다.",
+      "recognized": "도 급 인은2070-03-15까지 대금 75 만",
+      "cer": 0.38235294117647056,
+      "number_sequence_exact": true,
+      "unresolved_pages": [],
+      "seconds": 0.658,
+      "block_count": 1
+    },
+    {
+      "case": "small-print",
+      "font_size": 26,
+      "rotation": 0,
+      "gold": "가상 거래 안내\n납품 담당자는 2070-04-28까지 17개 부품을 등록한다.",
+      "recognized": "가상 거래 안내\n2070-04-28까지 17개\n담 당 자 는\n나프\nHo",
+      "cer": 0.4,
+      "number_sequence_exact": true,
+      "unresolved_pages": [],
+      "seconds": 0.34,
+      "block_count": 5
+    },
+    {
+      "case": "rotated-right",
+      "font_size": 42,
+      "rotation": 1.8,
+      "gold": "가상의 시설 관리 약정\n가상 운영부는 2070-06-02까지 진단서를 내야 한다.",
+      "recognized": "a\n2070-06-02까지 진 단서 를 내야 한다.",
+      "cer": 0.4166666666666667,
+      "number_sequence_exact": true,
+      "unresolved_pages": [],
+      "seconds": 0.381,
+      "block_count": 2
+    },
+    {
+      "case": "rotated-left",
+      "font_size": 46,
+      "rotation": -1.5,
+      "gold": "가상 요금 정산 기록\n가상 발주처는 계량 확인 후 12영업일 이내에 회신한다.",
+      "recognized": "가상 요금 정산 기록\n가상 발주처 는 계량 확인 후 12영 업 일 이내에 회 신 한다.",
+      "cer": 0.0,
+      "number_sequence_exact": true,
+      "unresolved_pages": [],
+      "seconds": 0.601,
+      "block_count": 2
+    },
+    {
+      "case": "one-line",
+      "font_size": 53,
+      "rotation": 0,
+      "gold": "가상 작업자가 경고장이 접수되면 보호구 명세를 제출한다.",
+      "recognized": "가상 작업자가 경 고 장이 접 수 되면 보호구 명세를 ASC.",
+      "cer": 0.16,
+      "number_sequence_exact": null,
+      "unresolved_pages": [],
+      "seconds": 0.604,
+      "block_count": 1
+    },
+    {
+      "case": "amount-comma",
+      "font_size": 49,
+      "rotation": 0,
+      "gold": "가상 회계 검사\n가상 사업체의 예치금은 1,350,000원이며 2071-07-31까지 납부한다.",
+      "recognized": "가상 회계 검사\n가상 사 업체 의 예 치 금은1350,000원 이며2071-07-31 까지 납부 한 다.",
+      "cer": 0.022222222222222223,
+      "number_sequence_exact": false,
+      "unresolved_pages": [],
+      "seconds": 0.405,
+      "block_count": 2
+    },
+    {
+      "case": "reduced-contrast",
+      "font_size": 34,
+      "rotation": 0.6,
+      "gold": "가상 목록 갱신 계약\n가상 편집실은 2071-09-25까지 변경 내역 24건을 검토한다.",
+      "recognized": "가상 목록 갱신 계약\n가상 편 집 실은2071-09-25까지 변경 내역 24건을 검 토한다.",
+      "cer": 0.0,
+      "number_sequence_exact": true,
+      "unresolved_pages": [],
+      "seconds": 0.62,
+      "block_count": 2
+    },
+    {
+      "case": "repeated-numbers",
+      "font_size": 39,
+      "rotation": 0,
+      "gold": "가상 구간 일정\n제11조 수량은 89개이고, 제17조의 기한은 2071-11-19이다.",
+      "recognized": "고\nmF\nox\nrlo\n897\n|이\n고\n, 제1\n7조\n의 기한\n한은\n은 20\n71\n-11\n-190\n| 다",
+      "cer": 0.5,
+      "number_sequence_exact": false,
+      "unresolved_pages": [],
+      "seconds": 0.371,
+      "block_count": 16
+    }
+  ],
+  "mean_character_error_rate_no_whitespace": 0.23515522875816994,
+  "numeric_sequence_accuracy": 0.7142857142857143,
+  "numeric_cases": 7,
+  "median_seconds": 0.503
+}

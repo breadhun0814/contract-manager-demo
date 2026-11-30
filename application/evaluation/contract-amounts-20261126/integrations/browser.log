@@ -1,0 +1,60 @@
+C:\Users\Student\Documents\Codex\work\cm1124\Lib\site-packages\langgraph\checkpoint\base\__init__.py:17: LangChainPendingDeprecationWarning: The default value of `allowed_objects` will change in a future version. Pass an explicit value (e.g., allowed_objects='messages' or allowed_objects='core') to suppress this warning.
+  from langgraph.checkpoint.serde.jsonplus import JsonPlusSerializer
+C:\Users\Student\Documents\Codex\work\cm1124\Lib\site-packages\langgraph\checkpoint\base\__init__.py:17: LangChainPendingDeprecationWarning: The default value of `allowed_objects` will change in a future version. Pass an explicit value (e.g., allowed_objects='messages' or allowed_objects='core') to suppress this warning.
+  from langgraph.checkpoint.serde.jsonplus import JsonPlusSerializer
+C:\Users\Student\Documents\Codex\work\cm1124\Lib\site-packages\langgraph\checkpoint\base\__init__.py:17: LangChainPendingDeprecationWarning: The default value of `allowed_objects` will change in a future version. Pass an explicit value (e.g., allowed_objects='messages' or allowed_objects='core') to suppress this warning.
+  from langgraph.checkpoint.serde.jsonplus import JsonPlusSerializer
+INFO:     Started server process [13528]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:51958 (Press CTRL+C to quit)
+PASS: Korean OCR and separate correction history.
+PASS: preserved a corrected negative amount and displayed its sign difference from actual OCR.
+PASS: versioned review of later OCR corrections without replacing pinned evidence.
+PASS: replaced a previous approved version while retaining its successor's OCR confirmation.
+PASS: mixed 24-page OCR, first-batch remainder, second-batch completion, white blank page notice and original bytes.
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+PASS: background real-model inference, suggested deadline, durable approval, and verified RAG citation.
+PASS: withheld a date quote when a replacement condition had an unresolved reference.
+PASS: withheld a date quote from a formal prohibition and preserved the original wording.
+PASS: money evidence 다른 주체 금액 분리 and displayed source/answer.
+PASS: money evidence 같은 주체 상충 금액 and displayed source/answer.
+PASS: money evidence 400문단 원문 근거 보완 and displayed source/answer.
+PASS: money evidence 금액과 기한 전체 답변 and displayed source/answer.
+PASS: money evidence 기한만 있는 복합 질문 보류 and displayed source/answer.
+PASS: money evidence 명시된 합계 and displayed source/answer.
+PASS: money evidence 명시되지 않은 합계 보류 and displayed source/answer.
+PASS: money evidence 기본 금액을 반환액으로 사용하지 않음 and displayed source/answer.
+PASS: money evidence 자연스러운 금액 요청 and displayed source/answer.
+PASS: money evidence 금액 없는 자연스러운 요청 보류 and displayed source/answer.
+PASS: money evidence 다른 조항의 금액 조건 대조 and displayed source/answer.
+PASS: money evidence 생략된 금액 조건 대조 and displayed source/answer.
+PASS: money evidence 다른 비용을 가리키는 조건 분리 and displayed source/answer.
+PASS: money evidence 계약금과 계약금액 구분 and displayed source/answer.
+node:internal/modules/run_main:107
+    triggerUncaughtException(
+    ^
+
+AssertionError [ERR_ASSERTION]: The input did not match the regular expression /금액·조건·예외/. Input:
+
+'답변으로 제시할 인용을 확인하지 못했습니다. 검색 원문을 검토하세요.'
+
+    at file:///C:/Users/Student/Documents/Codex/2026-11-24/github-main-handoff-md-sqlite-https/work/cm1126-contract-final-validation/tests/browser.mjs:377:16 {
+  generatedMessage: true,
+  code: 'ERR_ASSERTION',
+  actual: '답변으로 제시할 인용을 확인하지 못했습니다. 검색 원문을 검토하세요.',
+  expected: /금액·조건·예외/,
+  operator: 'match',
+  diff: 'simple'
+}
+
+Node.js v24.22.3
+Traceback (most recent call last):
+  File "C:\Users\Student\Documents\Codex\2026-11-24\github-main-handoff-md-sqlite-https\work\cm1126-contract-final-validation\tests\run_browser.py", line 55, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "C:\Users\Student\Documents\Codex\2026-11-24\github-main-handoff-md-sqlite-https\work\cm1126-contract-final-validation\tests\run_browser.py", line 41, in main
+    subprocess.run(["node", "tests/browser.mjs"], env=env, check=True)
+  File "C:\Program Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1123-915-0_26.1123.915.0_x64__3k8sg7r9htsxt\dependencies\python\Lib\subprocess.py", line 571, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['node', 'tests/browser.mjs']' returned non-zero exit status 1.

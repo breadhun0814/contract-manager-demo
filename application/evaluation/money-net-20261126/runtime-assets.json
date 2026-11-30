@@ -1,0 +1,189 @@
+{
+  "date": "2026-11-26",
+  "synthetic_tests_only": true,
+  "source_commit": "c52a1eac68b247b9e7371e9af0f1d2df5e8d7515",
+  "published_main": "ce4b0d822fd4609531cb42ad644b263d7035479c",
+  "runtime_comparison": {
+    "api.py": {
+      "published_lf": "ea64ecc8921910b7d32efefb53214692be7f0f0ebedc450b749dc5e49b575380",
+      "app_lf": "ea64ecc8921910b7d32efefb53214692be7f0f0ebedc450b749dc5e49b575380",
+      "unchanged": true
+    },
+    "ai_routes.py": {
+      "published_lf": "da3df4c2342200ae5d78bf36390120fc5471ae448765466f53c402567cf8a04d",
+      "app_lf": "dd8b0948d18986adc49ccf36cfd21c3cbf6cc47c8253335420b4541d3a6b2330",
+      "unchanged": false
+    },
+    "modeling.py": {
+      "published_lf": "ea7517bf2625d62ab8aaf8f0ba60369b74a0199c4e300e160ab34ecd869a3457",
+      "app_lf": "ea7517bf2625d62ab8aaf8f0ba60369b74a0199c4e300e160ab34ecd869a3457",
+      "unchanged": true
+    },
+    "documents.py": {
+      "published_lf": "c6687223984ec497933b056d18852fd5f5d7b265c54433a8d783b5fd7e7ab26b",
+      "app_lf": "c6687223984ec497933b056d18852fd5f5d7b265c54433a8d783b5fd7e7ab26b",
+      "unchanged": true
+    },
+    "ocr.py": {
+      "published_lf": "14a97cf888575f1101c99b945abe64533353915806790de1c4b11d4fa35e7d0f",
+      "app_lf": "14a97cf888575f1101c99b945abe64533353915806790de1c4b11d4fa35e7d0f",
+      "unchanged": true
+    },
+    "ocr_reviews.py": {
+      "published_lf": "563baa61e5a185c07d070d64f02bb9e2b3c758831fecd60535dbdca238564104",
+      "app_lf": "563baa61e5a185c07d070d64f02bb9e2b3c758831fecd60535dbdca238564104",
+      "unchanged": true
+    },
+    "store.py": {
+      "published_lf": "a6b2b835e0425fadd5e22e972ded6c8a89fecfe8e0a21453413e5d8804c6a169",
+      "app_lf": "a6b2b835e0425fadd5e22e972ded6c8a89fecfe8e0a21453413e5d8804c6a169",
+      "unchanged": true
+    },
+    "manage.py": {
+      "published_lf": "ec5d3ab6f8b72778420749f276c3ef7dabfa469a54e590e673acbe05b3eed692",
+      "app_lf": "ec5d3ab6f8b72778420749f276c3ef7dabfa469a54e590e673acbe05b3eed692",
+      "unchanged": true
+    },
+    "clause_links.py": {
+      "published_lf": "297b3c37b9f7135fb5ce00d45817e5b33112c7bff97f1d08a6e5a967e409bd28",
+      "app_lf": "e7f741b645fae153fa6c4ffdadbcdf89c6535ef70d1fcec7398756c51a4d1c63",
+      "unchanged": false
+    },
+    "evidence.py": {
+      "published_lf": "cafd264f42dee3c774a8cb64892d4ab0e1ec42aec8f29913c4b26d1310611fe6",
+      "app_lf": "08692d55ee158a9a0263a47285878e61b46d7141c8fc12e73c290f3e92eab200",
+      "unchanged": false
+    },
+    "ml.py": {
+      "published_lf": "2355a0e69bbd805f6fd6dfe608bdec39ba584a6224406a3803c134b080cc32f3",
+      "app_lf": "2355a0e69bbd805f6fd6dfe608bdec39ba584a6224406a3803c134b080cc32f3",
+      "unchanged": true
+    },
+    "deadlines.py": {
+      "published_lf": "7f98011440e483fd4d25e0eca4880ee1ca18e6fc4d5674fead0a90d7a50431d0",
+      "app_lf": "7f98011440e483fd4d25e0eca4880ee1ca18e6fc4d5674fead0a90d7a50431d0",
+      "unchanged": true
+    },
+    "calendar_export.py": {
+      "published_lf": "4178b6044fd3d0abf6fe88bacd7d61b3998b3e4353c6e7acce807ffe5e69e991",
+      "app_lf": "4178b6044fd3d0abf6fe88bacd7d61b3998b3e4353c6e7acce807ffe5e69e991",
+      "unchanged": true
+    },
+    "security.py": {
+      "published_lf": "7dc572de85779a8f43dcb2bef167cec3ce3dd7000cb20bec280179bfb0fbc6d8",
+      "app_lf": "7dc572de85779a8f43dcb2bef167cec3ce3dd7000cb20bec280179bfb0fbc6d8",
+      "unchanged": true
+    },
+    "sqlite_snapshot.py": {
+      "published_lf": "7177950d83ac6701c990fe0ba55244fcfe5da53eb5d56afbcc323e5a15317a7c",
+      "app_lf": "7177950d83ac6701c990fe0ba55244fcfe5da53eb5d56afbcc323e5a15317a7c",
+      "unchanged": true
+    }
+  },
+  "unchanged_ai_route_functions_ast": [
+    "selected",
+    "content_fingerprint",
+    "source_revision",
+    "collection",
+    "drop_collection",
+    "index",
+    "lexical_scores",
+    "pick_blocks",
+    "search"
+  ],
+  "local_assets": {
+    "runs/models/qwen": {
+      "config.json": {
+        "bytes": 659,
+        "sha256": "18e18afcaccafade98daf13a54092927904649e1dd4eba8299ab717d5d94ff45"
+      },
+      "generation_config.json": {
+        "bytes": 242,
+        "sha256": "e558847a8b4402616f1273797b015104dc266fe4b520056fca88823ba8f8ebe6"
+      },
+      "merges.txt": {
+        "bytes": 1671839,
+        "sha256": "599bab54075088774b1733fde865d5bd747cbcc7a547c5bc12610e874e26f5e3"
+      },
+      "model.safetensors": {
+        "bytes": 988097824,
+        "sha256": "fdf756fa7fcbe7404d5c60e26bff1a0c8b8aa1f72ced49e7dd0210fe288fb7fe"
+      },
+      "tokenizer.json": {
+        "bytes": 7031645,
+        "sha256": "c0382117ea329cdf097041132f6d735924b697924d6f6fc3945713e96ce87539"
+      },
+      "tokenizer_config.json": {
+        "bytes": 7305,
+        "sha256": "5b5d4f65d0acd3b2d56a35b56d374a36cbc1c8fa5cf3b3febbbfabf22f359583"
+      },
+      "vocab.json": {
+        "bytes": 2776833,
+        "sha256": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910"
+      }
+    },
+    "runs/models/e5": {
+      "config.json": {
+        "bytes": 655,
+        "sha256": "69137736cab8b8903a07fe8afaafdda25aac55415a12a55d1bffa9f581abf959"
+      },
+      "model.safetensors": {
+        "bytes": 470641600,
+        "sha256": "1a55775f53449dac10a2bcbc312469fac40b96d53198c407081a831f81c98477"
+      },
+      "sentencepiece.bpe.model": {
+        "bytes": 5069051,
+        "sha256": "cfc8146abe2a0488e9e2a0c56de7952f7c11ab059eca145a0a727afce0db2865"
+      },
+      "special_tokens_map.json": {
+        "bytes": 167,
+        "sha256": "d05497f1da52c5e09554c0cd874037a083e1dc1b9cfd48034d1c717f1afc07a7"
+      },
+      "tokenizer.json": {
+        "bytes": 17082730,
+        "sha256": "0b44a9d7b51c3c62626640cda0e2c2f70fdacdc25bbbd68038369d14ebdf4c39"
+      },
+      "tokenizer_config.json": {
+        "bytes": 443,
+        "sha256": "a1d6bc8734a6f635dc158508bef000f8e2e5a759c7d92f984b2c86e5ff53425b"
+      }
+    },
+    "evaluation/adapter-qwen-ko-v3": {
+      "adapter_config.json": {
+        "bytes": 1008,
+        "sha256": "ec34d74a027fdfad13f65f6609f01e7684e62f11c8d16198692cf60af5b5d561"
+      },
+      "adapter_model.safetensors": {
+        "bytes": 2175168,
+        "sha256": "88d3e4e7c49a4680d9fc0d4509967cbc90b5d2b90cd0169e050770840ad2842d"
+      },
+      "README.md": {
+        "bytes": 884,
+        "sha256": "7cab276b9173d1d766be3bf017c1625f6df7a0956e35a3d83872421ace87912a"
+      }
+    }
+  },
+  "python": "3.12.14",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "packages": {
+    "torch": "2.9.1",
+    "transformers": "4.57.3",
+    "sentence-transformers": null,
+    "peft": "0.18.0",
+    "qdrant-client": "1.16.1",
+    "SQLAlchemy": "2.0.44",
+    "fastapi": "0.123.0",
+    "pydantic": "2.14.4",
+    "langgraph": "1.0.5",
+    "langgraph-checkpoint-sqlite": "3.0.1"
+  },
+  "environment": {
+    "AI_ALLOW_OPENAI": "0",
+    "HF_HUB_OFFLINE": "1",
+    "TRANSFORMERS_OFFLINE": "1",
+    "AI_LOCAL_DEVICE": "cpu",
+    "OMP_NUM_THREADS": "4"
+  },
+  "harness_sha256": "27dbb5ec99d707427c275fb19a5636bdb6fb02bf9dca10d22460c7161b722868",
+  "network_used_by_this_checker": false
+}

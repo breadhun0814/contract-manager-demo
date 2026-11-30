@@ -1,0 +1,1916 @@
+{
+  "synthetic": true,
+  "splits": {
+    "train": 300,
+    "validation": 42
+  },
+  "model": "../../work/qwen",
+  "adapter": "../../work/qwen-ko-v3-adapter",
+  "prompt": "extract-ko-spans-v2",
+  "device": "cuda",
+  "dataset": "ko-2026-11-v3",
+  "split": "validation",
+  "embedding_path": null,
+  "model_revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+  "max_new_tokens": 384,
+  "gpu": "NVIDIA GeForce RTX 4060",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "python": "3.12.14",
+  "torch": "2.9.1+cu128",
+  "split_sha256": "e6ab6ec03960515244e3e7a4541f6fff61d84dcab20eb1b2989a22104bcf9989",
+  "deadline_gold_rule_accuracy": 1.0,
+  "extraction": {
+    "base": {
+      "metrics": {
+        "party": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 30,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "action": {
+          "tp": 0,
+          "fp": 34,
+          "fn": 30,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "condition": {
+          "tp": 0,
+          "fp": 29,
+          "fn": 12,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "deadline_text": {
+          "tp": 5,
+          "fp": 24,
+          "fn": 25,
+          "precision": 0.1724137931034483,
+          "recall": 0.16666666666666666,
+          "f1": 0.1694915254237288
+        },
+        "obligation": {
+          "tp": 0,
+          "fp": 34,
+          "fn": 30,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "evidence": {
+          "tp": 7,
+          "fp": 27,
+          "fn": 23,
+          "precision": 0.20588235294117646,
+          "recall": 0.23333333333333334,
+          "f1": 0.21875
+        },
+        "defer": {
+          "tp": 0,
+          "fp": 33,
+          "fn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        }
+      },
+      "valid_rate": 0.8095238095238095,
+      "exact_case_accuracy": 0.0,
+      "median_seconds": 4.549,
+      "failures": [
+        {
+          "contract": "ko-2026-11-v2/inverted-date/00",
+          "kind": "mismatch",
+          "expected": [
+            {
+              "party": "가상 조사자",
+              "action": "요약 문서를 인계한다",
+              "condition": "",
+              "deadline_text": "2039년 3월 11일 오전",
+              "refs": [
+                {
+                  "id": 1,
+                  "quote": "인계 처리 시점은 2039년 3월 11일 오전으로 하고, 가상 조사자 측에서 요약 문서를 인계한다."
+                }
+              ]
+            }
+          ],
+          "actual": [
+            {
+              "party": "",
+              "action": "인계",
+              "condition": "2039년 3월 11일 오전",
+              "deadline_text": "요약 문서 인계",
+              "refs": [
+                {
+                  "id": 1,
+                  "quote": "인계 처리 시점은 2039년 3월 11일 오전으로 하고, 가상 조사자 측에서 요약 문서를 인계한다."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "contract": "ko-2026-11-v2/termination-negotiated/00",
+          "kind": "mismatch",
+          "expected": [
+            {
+              "party": "가상 조사자",
+              "action": "위임 철회서를 제출한다",
+              "condition": "계약 종료 시",
+              "deadline_text": "별도 협의",
+              "refs": [
+                {
+                  "id": 1,
+                  "quote": "계약 종료 시 가상 조사자에서 위임 철회서를 제출한다. 제출일은 별도 협의한다."
+                }
+              ]
+            }
+          ],
+          "actual": [
+            {
+              "party": "",
+              "action": "계약 종료 시",
+              "condition": "위임 철회서 제출",
+              "deadline_text": "제출일은 별도 협의합니다.",
+              "refs": [
+                {
+                  "id": 1,
+                  "quote": "계약 종료 시 가상 조사자에서 위임 철회서를 제출한다."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "contract": "ko-2026-11-v2/classification-policy/00",
+          "kind": "mismatch",
+          "expected": [],
+          "actual": [
+            {
+              "party": "",
+              "action": "보관",
+              "condition": "규칙적이고 정확한",
+              "deadline_text": "2023년 1월 1일까지",
+              "refs": [
+                {
+                  "id": 1,
+                  "quote": "보관되는 요약 문서의 유형은 사업장에 게시된 양식으로 분류한다."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "contract": "ko-2026-11-v2/inverted-date/01",
+          "kind": "invalid JSON/schema/evidence",
+          "expected": [
+            {
+              "party": "가상 기록실",
+              "action": "복구 결과를 인계한다",
+              "condition": "",
+              "deadline_text": "2039년 4월 12일 오전",
+              "refs": [
+                {
+                  "id": 1,
+                  "quote": "인계 처리 시점은 2039년 4월 12일 오전으로 하고, 가상 기록실 측에서 복구 결과를 인계한다."
+                }
+              ]
+            }
+          ],
+          "actual": []
+        },
+        {
+          "contract": "ko-2026-11-v2/termination-negotiated/01",
+          "kind": "mismatch",
+          "expected": [
+            {
+              "party": "가상 기록실",
+              "action": "위임 철회서를 제출한다",
+              "condition": "계약 종료 시",
+              "deadline_text": "별도 협의",
+              "refs": [
+                {
+                  "id": 1,
+                  "quote": "계약 종료 시 가상 기록실에서 위임 철회서를 제출한다. 제출일은 별도 협의한다."
+                }
+              ]
+            }
+          ],
+          "actual": [
+            {
+              "party": "",
+              "action": "계약 종료 시",
+              "condition": "위임 철회서 제출",
+              "deadline_text": "제출일",
+              "refs": [
+                {
+                  "id": 1,
+                  "quote": "계약 종료 시 가상 기록실에서 위임 철회서를 제출한다."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "contract": "ko-2026-11-v2/classification-policy/01",
+          "kind": "mismatch",
+          "expected": [],
+          "actual": [
+            {
+              "party": "",
+              "action": "보관",
+              "condition": "복구 결과의 유형은 사업장에 게시된 양식으로 분류합니다.",
+              "deadline_text": "2023-10-05",
+              "refs": [
+                {
+                  "id": 1,
+                  "quote": "보관되는 복구 결과의 유형은 사업장에 게시된 양식으로 분류한다."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "contract": "ko-2026-11-v2/inverted-date/02",
+          "kind": "invalid JSON/schema/evidence",
+          "expected": [
+            {
+              "party": "가상 설계처",
+              "action": "재설계 내역를 인계한다",
+              "condition": "",
+              "deadline_text": "2039년 5월 13일 오전",
+              "refs": [
+                {
+                  "id": 1,
+                  "quote": "인계 처리 시점은 2039년 5월 13일 오전으로 하고, 가상 설계처 측에서 재설계 내역를 인계한다."
+                }
+              ]
+            }
+          ],
+          "actual": []
+        },
+        {
+          "contract": "ko-2026-11-v2/termination-negotiated/02",
+          "kind": "mismatch",
+          "expected": [
+            {
+              "party": "가상 설계처",
+              "action": "위임 철회서를 제출한다",
+              "condition": "계약 종료 시",
+              "deadline_text": "별도 협의",
+              "refs": [
+                {
+                  "id": 1,
+                  "quote": "계약 종료 시 가상 설계처에서 위임 철회서를 제출한다. 제출일은 별도 협의한다."
+                }
+              ]
+            }
+          ],
+          "actual": [
+            {
+              "party": "",
+              "action": "계약 종료 시",
+              "condition": "위임 철회서 제출",
+              "deadline_text": "제출일",
+              "refs": [
+                {
+                  "id": 1,
+                  "quote": "계약 종료 시 가상 설계처에서 위임 철회서를 제출한다."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "contract": "ko-2026-11-v2/classification-policy/02",
+          "kind": "mismatch",
+          "expected": [],
+          "actual": [
+            {
+              "party": "",
+              "action": "재설계 내역을 분류합니다.",
+              "condition": "",
+              "deadline_text": "",
+              "refs": [
+                {
+                  "id": 1,
+                  "quote": "보관되는 재설계 내역의 유형은 사업장에 게시된 양식으로 분류한다."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "contract": "ko-2026-11-v2/inverted-date/03",
+          "kind": "mismatch",
+          "expected": [
+            {
+              "party": "가상 경비업체",
+              "action": "현장 일지를 인계한다",
+              "condition": "",
+              "deadline_text": "2039년 6월 14일 오전",
+              "refs": [
+                {
+                  "id": 1,
+                  "quote": "인계 처리 시점은 2039년 6월 14일 오전으로 하고, 가상 경비업체 측에서 현장 일지를 인계한다."
+                }
+              ]
+            }
+          ],
+          "actual": [
+            {
+              "party": "",
+              "action": "인계",
+              "condition": "2039년 6월 14일 오전",
+              "deadline_text": "인계 처리 시점",
+              "refs": [
+                {
+                  "id": 1,
+                  "quote": "인계 처리 시점은 2039년 6월 14일 오전으로 하고, 가상 경비업체 측에서 현장 일지를 인계한다."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "contract": "ko-2026-11-v2/termination-negotiated/03",
+          "kind": "invalid JSON/schema/evidence",
+          "expected": [
+            {
+              "party": "가상 경비업체",
+              "action": "위임 철회서를 제출한다",
+              "condition": "계약 종료 시",
+              "deadline_text": "별도 협의",
+              "refs": [
+                {
+                  "id": 1,
+                  "quote": "계약 종료 시 가상 경비업체에서 위임 철회서를 제출한다. 제출일은 별도 협의한다."
+                }
+              ]
+            }
+          ],
+          "actual": []
+        },
+        {
+          "contract": "ko-2026-11-v2/classification-policy/03",
+          "kind": "mismatch",
+          "expected": [],
+          "actual": [
+            {
+              "party": "",
+              "action": "현장 일지의 유형을 분류합니다.",
+              "condition": "",
+              "deadline_text": "",
+              "refs": [
+                {
+                  "id": 1,
+                  "quote": "보관되는 현장 일지의 유형은 사업장에 게시된 양식으로 분류한다."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "contract": "ko-2026-11-v2/inverted-date/04",
+          "kind": "invalid JSON/schema/evidence",
+          "expected": [
+            {
+              "party": "가상 전산실",
+              "action": "작업 현황를 인계한다",
+              "condition": "",
+              "deadline_text": "2039년 7월 15일 오전",
+              "refs": [
+                {
+                  "id": 1,
+                  "quote": "인계 처리 시점은 2039년 7월 15일 오전으로 하고, 가상 전산실 측에서 작업 현황를 인계한다."
+                }
+              ]
+            }
+          ],
+          "actual": []
+        },
+        {
+          "contract": "ko-2026-11-v2/termination-negotiated/04",
+          "kind": "mismatch",
+          "expected": [
+            {
+              "party": "가상 전산실",
+              "action": "위임 철회서를 제출한다",
+              "condition": "계약 종료 시",
+              "deadline_text": "별도 협의",
+              "refs": [
+                {
+                  "id": 1,
+                  "quote": "계약 종료 시 가상 전산실에서 위임 철회서를 제출한다. 제출일은 별도 협의한다."
+                }
+              ]
+            }
+          ],
+          "actual": [
+            {
+              "party": "",
+              "action": "계약 종료 시",
+              "condition": "위임 철회서 제출",
+              "deadline_text": "제출일",
+              "refs": [
+                {
+                  "id": 1,
+                  "quote": "계약 종료 시 가상 전산실에서 위임 철회서를 제출한다."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "contract": "ko-2026-11-v2/classification-policy/04",
+          "kind": "mismatch",
+          "expected": [],
+          "actual": [
+            {
+              "party": "",
+              "action": "현황 분류",
+              "condition": "",
+              "deadline_text": "",
+              "refs": [
+                {
+                  "id": 1,
+                  "quote": "보관되는 작업 현황의 유형은 사업장에 게시된 양식으로 분류한다."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "contract": "ko-2026-11-v2/inverted-date/05",
+          "kind": "mismatch",
+          "expected": [
+            {
+              "party": "가상 안전업체",
+              "action": "보호구 명세를 인계한다",
+              "condition": "",
+              "deadline_text": "2039년 8월 16일 오전",
+              "refs": [
+                {
+                  "id": 1,
+                  "quote": "인계 처리 시점은 2039년 8월 16일 오전으로 하고, 가상 안전업체 측에서 보호구 명세를 인계한다."
+                }
+              ]
+            }
+          ],
+          "actual": [
+            {
+              "party": "",
+              "action": "인계",
+              "condition": "2039년 8월 16일 오전",
+              "deadline_text": "인계 처리 시점",
+              "refs": [
+                {
+                  "id": 1,
+                  "quote": "인계 처리 시점은 2039년 8월 16일 오전으로 하고, 가상 안전업체 측에서 보호구 명세를 인계한다."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "contract": "ko-2026-11-v2/termination-negotiated/05",
+          "kind": "invalid JSON/schema/evidence",
+          "expected": [
+            {
+              "party": "가상 안전업체",
+              "action": "위임 철회서를 제출한다",
+              "condition": "계약 종료 시",
+              "deadline_text": "별도 협의",
+              "refs": [
+                {
+                  "id": 1,
+                  "quote": "계약 종료 시 가상 안전업체에서 위임 철회서를 제출한다. 제출일은 별도 협의한다."
+                }
+              ]
+            }
+          ],
+          "actual": []
+        },
+        {
+          "contract": "ko-2026-11-v2/classification-policy/05",
+          "kind": "mismatch",
+          "expected": [],
+          "actual": [
+            {
+              "party": "",
+              "action": "보관",
+              "condition": "유형이 사업장에 게시된 양식으로 분류되며",
+              "deadline_text": "분류",
+              "refs": [
+                {
+                  "id": 1,
+                  "quote": "보관되는 보호구 명세의 유형은 사업장에 게시된 양식으로 분류한다."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "contract": "ko-2026-11-v3/effect-at-end/00",
+          "kind": "mismatch",
+          "expected": [
+            {
+              "party": "가상 건물회계실",
+              "action": "관리 수량을 증명한다",
+              "condition": "",
+              "deadline_text": "2058-01-10",
+              "refs": [
+                {
+                  "id": 1,
+                  "quote": "절대 시한의 효력은 2058-01-10 종료 시에 발생하며, 대상 이행은 가상 건물회계실에서 관리 수량을 증명한다."
+                }
+              ]
+            }
+          ],
+          "actual": [
+            {
+              "party": "",
+              "action": "대상이 이행해야 할 행동",
+              "condition": "대상이 이행할 수 있는 기준",
+              "deadline_text": "대상이 이행해야 하는 일정",
+              "refs": [
+                {
+                  "id": 1,
+                  "quote": "절대 시한의 효력은 2058-01-10 종료 시에 발생하며, 대상 이행은 가상 건물회계실에서 관리 수량을 증명한다."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "contract": "ko-2026-11-v3/conditional-after-duty/00",
+          "kind": "mismatch",
+          "expected": [
+            {
+              "party": "가상 건물회계실",
+              "action": "관리 수량을 증명한다",
+              "condition": "원가 입증서가 재발송되는 경우",
+              "deadline_text": "완료 통지 직후",
+              "refs": [
+                {
+                  "id": 1,
+                  "quote": "지정 역할이 명확한 가상 건물회계실이 관리 수량을 증명한다. 원가 입증서가 재발송되는 경우에는 완료 통지 직후에 처리한다."
+                }
+              ]
+            }
+          ],
+          "actual": [
+            {
+              "party": "지정 역할",
+              "action": "인증 및 확인",
+              "condition": "원가 입증서가 재발송되면 완료 통지를 처리",
+              "deadline_text": "재발송 후 24시간 내",
+              "refs": [
+                {
+                  "id": 1,
+                  "quote": "지정 역할이 명확한 가상 건물회계실이 관리 수량을 증명한다."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "contract": "ko-2026-11-v3/quarterly-tail-role/00",
+          "kind": "mismatch",
+          "expected": [
+            {
+              "party": "가상 건물회계실",
+              "action": "관리 수량을 증명한다",
+              "condition": "",
+              "deadline_text": "분기 최종 근무일까지",
+              "refs": [
+                {
+                  "id": 1,
+                  "quote": "반복 항목은 관리 수량을 증명한다. 처리 주기는 분기 최종 근무일까지이며 수행부서는 가상 건물회계실이다."
+                }
+              ]
+            }
+          ],
+          "actual": [
+            {
+              "party": "",
+              "action": "반복 항목은 관리 수량을 증명한다.",
+              "condition": "처리 주기는 분기 최종 근무일까지이며",
+              "deadline_text": " 수행부서는 가상 건물회계실이다.",
+              "refs": [
+                {
+                  "id": 1,
+                  "quote": "반복 항목은 관리 수량을 증명한다."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "contract": "ko-2026-11-v3/illustrative-worksheet/00",
+          "kind": "mismatch",
+          "expected": [],
+          "actual": [
+            {
+              "party": "",
+              "action": "원가 입증서 관련 기입 숫자는 올해 평가의 참고자료다.",
+              "condition": "",
+              "deadline_text": "",
+              "refs": [
+                {
+                  "id": 1,
+                  "quote": "원가 입증서 관련 기입 숫자는 올해 평가의 참고자료다."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "contract": "ko-2026-11-v3/effect-at-end/01",
+          "kind": "mismatch",
+          "expected": [
+            {
+              "party": "가상 연수팀",
+              "action": "설명 영상을 게시한다",
+              "condition": "",
+              "deadline_text": "2058-02-11",
+              "refs": [
+                {
+                  "id": 1,
+                  "quote": "절대 시한의 효력은 2058-02-11 종료 시에 발생하며, 대상 이행은 가상 연수팀에서 설명 영상을 게시한다."
+                }
+              ]
+            }
+          ],
+          "actual": [
+            {
+              "party": "",
+              "action": "대상이 이행해야 할 행동",
+              "condition": "대상이 이행할 수 있는 모든 조건",
+              "deadline_text": "대상이 이행해야 하는 최종 시점",
+              "refs": [
+                {
+                  "id": 1,
+                  "quote": "절대 시한의 효력은 2058-02-11 종료 시에 발생하며"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "contract": "ko-2026-11-v3/conditional-after-duty/01",
+          "kind": "mismatch",
+          "expected": [
+            {
+              "party": "가상 연수팀",
+              "action": "설명 영상을 게시한다",
+              "condition": "설명 요청가 재발송되는 경우",
+              "deadline_text": "완료 통지 직후",
+              "refs": [
+                {
+                  "id": 1,
+                  "quote": "지정 역할이 명확한 가상 연수팀이 설명 영상을 게시한다. 설명 요청가 재발송되는 경우에는 완료 통지 직후에 처리한다."
+                }
+              ]
+            }
+          ],
+          "actual": [
+            {
+              "party": "",
+              "action": "설명 영상 게시",
+              "condition": "재발송",
+              "deadline_text": "완료 통지 직후",
+              "refs": [
+                {
+                  "id": 1,
+                  "quote": "지정 역할이 명확한 가상 연수팀이 설명 영상을 게시한다."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "contract": "ko-2026-11-v3/quarterly-tail-role/01",
+          "kind": "mismatch",
+          "expected": [
+            {
+              "party": "가상 연수팀",
+              "action": "설명 영상을 게시한다",
+              "condition": "",
+              "deadline_text": "분기 최종 근무일까지",
+              "refs": [
+                {
+                  "id": 1,
+                  "quote": "반복 항목은 설명 영상을 게시한다. 처리 주기는 분기 최종 근무일까지이며 수행부서는 가상 연수팀이다."
+                }
+              ]
+            }
+          ],
+          "actual": [
+            {
+              "party": "",
+              "action": "반복 항목은 설명 영상을 게시한다.",
+              "condition": "처리 주기는 분기 최종 근무일까지이며 수행부서는 가상 연수팀이다.",
+              "deadline_text": "분기 최종 근무일",
+              "refs": [
+                {
+                  "id": 1,
+                  "quote": "반복 항목은 설명 영상을 게시한다."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "contract": "ko-2026-11-v3/illustrative-worksheet/01",
+          "kind": "invalid JSON/schema/evidence",
+          "expected": [],
+          "actual": []
+        },
+        {
+          "contract": "ko-2026-11-v3/effect-at-end/02",
+          "kind": "mismatch",
+          "expected": [
+            {
+              "party": "가상 감독반",
+              "action": "폐수 성상을 기록한다",
+              "condition": "",
+              "deadline_text": "2058-03-12",
+              "refs": [
+                {
+                  "id": 1,
+                  "quote": "절대 시한의 효력은 2058-03-12 종료 시에 발생하며, 대상 이행은 가상 감독반에서 폐수 성상을 기록한다."
+                }
+              ]
+            }
+          ],
+          "actual": [
+            {
+              "party": "",
+              "action": "대상이 이행해야 할 행동",
+              "condition": "대상이 이행할 수 있는 모든 조건",
+              "deadline_text": "대상이 이행해야 하는 최종 일정",
+              "refs": [
+                {
+                  "id": 1,
+                  "quote": "절대 시한의 효력은 2058-03-12 종료 시에 발생하며, 대상 이행은 가상 감독반에서 폐수 성상을 기록한다."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "contract": "ko-2026-11-v3/conditional-after-duty/02",
+          "kind": "mismatch",
+          "expected": [
+            {
+              "party": "가상 감독반",
+              "action": "폐수 성상을 기록한다",
+              "condition": "산출 사례가 재발송되는 경우",
+              "deadline_text": "완료 통지 직후",
+              "refs": [
+                {
+                  "id": 1,
+                  "quote": "지정 역할이 명확한 가상 감독반이 폐수 성상을 기록한다. 산출 사례가 재발송되는 경우에는 완료 통지 직후에 처리한다."
+                }
+              ]
+            }
+          ],
+          "actual": [
+            {
+              "party": "",
+              "action": "지정 역할이 명확한 가상 감독반이 폐수 성상을 기록한다.",
+              "condition": "산출 사례가 재발송되는 경우에는 완료 통지 직후에 처리한다.",
+              "deadline_text": "재발송 후",
+              "refs": [
+                {
+                  "id": 1,
+                  "quote": "지정 역할이 명확한 가상 감독반이 폐수 성상을 기록한다."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "contract": "ko-2026-11-v3/quarterly-tail-role/02",
+          "kind": "mismatch",
+          "expected": [
+            {
+              "party": "가상 감독반",
+              "action": "폐수 성상을 기록한다",
+              "condition": "",
+              "deadline_text": "분기 최종 근무일까지",
+              "refs": [
+                {
+                  "id": 1,
+                  "quote": "반복 항목은 폐수 성상을 기록한다. 처리 주기는 분기 최종 근무일까지이며 수행부서는 가상 감독반이다."
+                }
+              ]
+            }
+          ],
+          "actual": [
+            {
+              "party": "",
+              "action": "반복 항목은 폐수 성상을 기록한다.",
+              "condition": " 처리 주기는 분기 최종 근무일까지이며 수행부서는 가상 감독반이다.",
+              "deadline_text": "분기 최종 근무일까지",
+              "refs": [
+                {
+                  "id": 1,
+                  "quote": "반복 항목은 폐수 성상을 기록한다."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "contract": "ko-2026-11-v3/illustrative-worksheet/02",
+          "kind": "mismatch",
+          "expected": [],
+          "actual": [
+            {
+              "party": "",
+              "action": "예시 화면",
+              "condition": "",
+              "deadline_text": "",
+              "refs": [
+                {
+                  "id": 1,
+                  "quote": "산출 사례 관련 기입 숫자는 올해 평가의 참고자료다."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "contract": "ko-2026-11-v3/effect-at-end/03",
+          "kind": "mismatch",
+          "expected": [
+            {
+              "party": "가상 외부이관소",
+              "action": "소모 자재를 인도한다",
+              "condition": "",
+              "deadline_text": "2058-04-13",
+              "refs": [
+                {
+                  "id": 1,
+                  "quote": "절대 시한의 효력은 2058-04-13 종료 시에 발생하며, 대상 이행은 가상 외부이관소에서 소모 자재를 인도한다."
+                }
+              ]
+            }
+          ],
+          "actual": [
+            {
+              "party": "",
+              "action": "인도",
+              "condition": "기타",
+              "deadline_text": "2058-04-13",
+              "refs": [
+                {
+                  "id": 1,
+                  "quote": "절대 시한의 효력은 2058-04-13 종료 시에 발생하며, 대상 이행은 가상 외부이관소에서 소모 자재를 인도한다."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "contract": "ko-2026-11-v3/conditional-after-duty/03",
+          "kind": "mismatch",
+          "expected": [
+            {
+              "party": "가상 외부이관소",
+              "action": "소모 자재를 인도한다",
+              "condition": "유지 확인가 재발송되는 경우",
+              "deadline_text": "완료 통지 직후",
+              "refs": [
+                {
+                  "id": 1,
+                  "quote": "지정 역할이 명확한 가상 외부이관소이 소모 자재를 인도한다. 유지 확인가 재발송되는 경우에는 완료 통지 직후에 처리한다."
+                }
+              ]
+            }
+          ],
+          "actual": [
+            {
+              "party": "",
+              "action": "인도",
+              "condition": "미리 정해진 가상 외부이관소",
+              "deadline_text": "완료 통지 직후",
+              "refs": [
+                {
+                  "id": 1,
+                  "quote": "지정 역할이 명확한 가상 외부이관소이 소모 자재를 인도한다."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "contract": "ko-2026-11-v3/quarterly-tail-role/03",
+          "kind": "mismatch",
+          "expected": [
+            {
+              "party": "가상 외부이관소",
+              "action": "소모 자재를 인도한다",
+              "condition": "",
+              "deadline_text": "분기 최종 근무일까지",
+              "refs": [
+                {
+                  "id": 1,
+                  "quote": "반복 항목은 소모 자재를 인도한다. 처리 주기는 분기 최종 근무일까지이며 수행부서는 가상 외부이관소이다."
+                }
+              ]
+            }
+          ],
+          "actual": [
+            {
+              "party": "",
+              "action": "인도",
+              "condition": "분기 최종 근무일까지",
+              "deadline_text": "처리",
+              "refs": [
+                {
+                  "id": 1,
+                  "quote": "반복 항목은 소모 자재를 인도한다."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "contract": "ko-2026-11-v3/illustrative-worksheet/03",
+          "kind": "invalid JSON/schema/evidence",
+          "expected": [],
+          "actual": []
+        },
+        {
+          "contract": "ko-2026-11-v3/effect-at-end/04",
+          "kind": "mismatch",
+          "expected": [
+            {
+              "party": "가상 연대사무실",
+              "action": "재구성 목록을 평가한다",
+              "condition": "",
+              "deadline_text": "2058-05-14",
+              "refs": [
+                {
+                  "id": 1,
+                  "quote": "절대 시한의 효력은 2058-05-14 종료 시에 발생하며, 대상 이행은 가상 연대사무실에서 재구성 목록을 평가한다."
+                }
+              ]
+            }
+          ],
+          "actual": [
+            {
+              "party": "",
+              "action": "재구성",
+              "condition": "대상 이행",
+              "deadline_text": "2058-05-14",
+              "refs": [
+                {
+                  "id": 1,
+                  "quote": "절대 시한의 효력은 2058-05-14 종료 시에 발생하며, 대상 이행은 가상 연대사무실에서 재구성 목록을 평가한다."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "contract": "ko-2026-11-v3/conditional-after-duty/04",
+          "kind": "mismatch",
+          "expected": [
+            {
+              "party": "가상 연대사무실",
+              "action": "재구성 목록을 평가한다",
+              "condition": "안건 번호가 재발송되는 경우",
+              "deadline_text": "완료 통지 직후",
+              "refs": [
+                {
+                  "id": 1,
+                  "quote": "지정 역할이 명확한 가상 연대사무실이 재구성 목록을 평가한다. 안건 번호가 재발송되는 경우에는 완료 통지 직후에 처리한다."
+                }
+              ]
+            }
+          ],
+          "actual": [
+            {
+              "party": "",
+              "action": "재구성 목록을 평가합니다.",
+              "condition": "재발송되는 경우 완료 통지를 처리합니다.",
+              "deadline_text": "완료 통지를 처리 후",
+              "refs": [
+                {
+                  "id": 1,
+                  "quote": "지정 역할이 명확한 가상 연대사무실이 재구성 목록을 평가한다."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "contract": "ko-2026-11-v3/quarterly-tail-role/04",
+          "kind": "mismatch",
+          "expected": [
+            {
+              "party": "가상 연대사무실",
+              "action": "재구성 목록을 평가한다",
+              "condition": "",
+              "deadline_text": "분기 최종 근무일까지",
+              "refs": [
+                {
+                  "id": 1,
+                  "quote": "반복 항목은 재구성 목록을 평가한다. 처리 주기는 분기 최종 근무일까지이며 수행부서는 가상 연대사무실이다."
+                }
+              ]
+            }
+          ],
+          "actual": [
+            {
+              "party": "",
+              "action": "재구성 목록을 평가합니다.",
+              "condition": "분기 최종 근무일까지",
+              "deadline_text": "수행부서는 가상 연대사무실입니다.",
+              "refs": [
+                {
+                  "id": 1,
+                  "quote": "반복 항목은 재구성 목록을 평가한다."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "contract": "ko-2026-11-v3/illustrative-worksheet/04",
+          "kind": "invalid JSON/schema/evidence",
+          "expected": [],
+          "actual": []
+        },
+        {
+          "contract": "ko-2026-11-v3/effect-at-end/05",
+          "kind": "mismatch",
+          "expected": [
+            {
+              "party": "가상 이행위원회",
+              "action": "협조 확인서를 수신한다",
+              "condition": "",
+              "deadline_text": "2058-06-15",
+              "refs": [
+                {
+                  "id": 1,
+                  "quote": "절대 시한의 효력은 2058-06-15 종료 시에 발생하며, 대상 이행은 가상 이행위원회에서 협조 확인서를 수신한다."
+                }
+              ]
+            }
+          ],
+          "actual": [
+            {
+              "party": "",
+              "action": "대상이 이행해야 할 일",
+              "condition": "대상이 이행할 수 있는 모든 조건",
+              "deadline_text": "대상이 이행해야 하는 최종 시점",
+              "refs": [
+                {
+                  "id": 1,
+                  "quote": "절대 시한의 효력은 2058-06-15 종료 시에 발생하며"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "contract": "ko-2026-11-v3/conditional-after-duty/05",
+          "kind": "mismatch",
+          "expected": [
+            {
+              "party": "가상 이행위원회",
+              "action": "협조 확인서를 수신한다",
+              "condition": "기호표가 재발송되는 경우",
+              "deadline_text": "완료 통지 직후",
+              "refs": [
+                {
+                  "id": 1,
+                  "quote": "지정 역할이 명확한 가상 이행위원회이 협조 확인서를 수신한다. 기호표가 재발송되는 경우에는 완료 통지 직후에 처리한다."
+                }
+              ]
+            }
+          ],
+          "actual": [
+            {
+              "party": "",
+              "action": "수신",
+              "condition": "기호표가 재발송되는 경우에는 완료 통지 직후에 처리",
+              "deadline_text": "재발송 후",
+              "refs": [
+                {
+                  "id": 1,
+                  "quote": "지정 역할이 명확한 가상 이행위원회이 협조 확인서를 수신한다."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "contract": "ko-2026-11-v3/quarterly-tail-role/05",
+          "kind": "mismatch",
+          "expected": [
+            {
+              "party": "가상 이행위원회",
+              "action": "협조 확인서를 수신한다",
+              "condition": "",
+              "deadline_text": "분기 최종 근무일까지",
+              "refs": [
+                {
+                  "id": 1,
+                  "quote": "반복 항목은 협조 확인서를 수신한다. 처리 주기는 분기 최종 근무일까지이며 수행부서는 가상 이행위원회이다."
+                }
+              ]
+            }
+          ],
+          "actual": [
+            {
+              "party": "",
+              "action": "수신",
+              "condition": "분기 최종 근무일까지",
+              "deadline_text": "처리",
+              "refs": [
+                {
+                  "id": 1,
+                  "quote": "반복 항목은 협조 확인서를 수신한다."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "contract": "ko-2026-11-v3/illustrative-worksheet/05",
+          "kind": "mismatch",
+          "expected": [],
+          "actual": [
+            {
+              "party": "",
+              "action": "예시 화면",
+              "condition": "기호표 관련 기입 숫자는 올해 평가의 참고자료다.",
+              "deadline_text": "2023년 6월 30일",
+              "refs": [
+                {
+                  "id": 1,
+                  "quote": "실제 서식이 아니라 예시 화면이다."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "lora": {
+      "metrics": {
+        "party": {
+          "tp": 28,
+          "fp": 0,
+          "fn": 2,
+          "precision": 1.0,
+          "recall": 0.9333333333333333,
+          "f1": 0.9655172413793104
+        },
+        "action": {
+          "tp": 21,
+          "fp": 7,
+          "fn": 9,
+          "precision": 0.75,
+          "recall": 0.7,
+          "f1": 0.7241379310344828
+        },
+        "condition": {
+          "tp": 0,
+          "fp": 5,
+          "fn": 12,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "deadline_text": {
+          "tp": 10,
+          "fp": 18,
+          "fn": 20,
+          "precision": 0.35714285714285715,
+          "recall": 0.3333333333333333,
+          "f1": 0.3448275862068966
+        },
+        "obligation": {
+          "tp": 21,
+          "fp": 7,
+          "fn": 9,
+          "precision": 0.75,
+          "recall": 0.7,
+          "f1": 0.7241379310344828
+        },
+        "evidence": {
+          "tp": 28,
+          "fp": 0,
+          "fn": 2,
+          "precision": 1.0,
+          "recall": 0.9333333333333333,
+          "f1": 0.9655172413793104
+        },
+        "defer": {
+          "tp": 0,
+          "fp": 6,
+          "fn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        }
+      },
+      "valid_rate": 0.9761904761904762,
+      "exact_case_accuracy": 0.47619047619047616,
+      "median_seconds": 4.842,
+      "failures": [
+        {
+          "contract": "ko-2026-11-v2/termination-negotiated/00",
+          "kind": "mismatch",
+          "expected": [
+            {
+              "party": "가상 조사자",
+              "action": "위임 철회서를 제출한다",
+              "condition": "계약 종료 시",
+              "deadline_text": "별도 협의",
+              "refs": [
+                {
+                  "id": 1,
+                  "quote": "계약 종료 시 가상 조사자에서 위임 철회서를 제출한다. 제출일은 별도 협의한다."
+                }
+              ]
+            }
+          ],
+          "actual": [
+            {
+              "party": "가상 조사자",
+              "action": "위임 철회서를 제출한다",
+              "condition": "",
+              "deadline_text": "별도 협의한다",
+              "refs": [
+                {
+                  "id": 1,
+                  "quote": "계약 종료 시 가상 조사자에서 위임 철회서를 제출한다. 제출일은 별도 협의한다."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "contract": "ko-2026-11-v2/termination-negotiated/01",
+          "kind": "mismatch",
+          "expected": [
+            {
+              "party": "가상 기록실",
+              "action": "위임 철회서를 제출한다",
+              "condition": "계약 종료 시",
+              "deadline_text": "별도 협의",
+              "refs": [
+                {
+                  "id": 1,
+                  "quote": "계약 종료 시 가상 기록실에서 위임 철회서를 제출한다. 제출일은 별도 협의한다."
+                }
+              ]
+            }
+          ],
+          "actual": [
+            {
+              "party": "가상 기록실",
+              "action": "위임 철회서를 제출한다",
+              "condition": "",
+              "deadline_text": "별도 협의한다",
+              "refs": [
+                {
+                  "id": 1,
+                  "quote": "계약 종료 시 가상 기록실에서 위임 철회서를 제출한다. 제출일은 별도 협의한다."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "contract": "ko-2026-11-v2/inverted-date/02",
+          "kind": "invalid JSON/schema/evidence",
+          "expected": [
+            {
+              "party": "가상 설계처",
+              "action": "재설계 내역를 인계한다",
+              "condition": "",
+              "deadline_text": "2039년 5월 13일 오전",
+              "refs": [
+                {
+                  "id": 1,
+                  "quote": "인계 처리 시점은 2039년 5월 13일 오전으로 하고, 가상 설계처 측에서 재설계 내역를 인계한다."
+                }
+              ]
+            }
+          ],
+          "actual": []
+        },
+        {
+          "contract": "ko-2026-11-v2/termination-negotiated/02",
+          "kind": "mismatch",
+          "expected": [
+            {
+              "party": "가상 설계처",
+              "action": "위임 철회서를 제출한다",
+              "condition": "계약 종료 시",
+              "deadline_text": "별도 협의",
+              "refs": [
+                {
+                  "id": 1,
+                  "quote": "계약 종료 시 가상 설계처에서 위임 철회서를 제출한다. 제출일은 별도 협의한다."
+                }
+              ]
+            }
+          ],
+          "actual": [
+            {
+              "party": "가상 설계처",
+              "action": "위임 철회서를 제출한다",
+              "condition": "",
+              "deadline_text": "별도 협의한다",
+              "refs": [
+                {
+                  "id": 1,
+                  "quote": "계약 종료 시 가상 설계처에서 위임 철회서를 제출한다. 제출일은 별도 협의한다."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "contract": "ko-2026-11-v2/termination-negotiated/03",
+          "kind": "mismatch",
+          "expected": [
+            {
+              "party": "가상 경비업체",
+              "action": "위임 철회서를 제출한다",
+              "condition": "계약 종료 시",
+              "deadline_text": "별도 협의",
+              "refs": [
+                {
+                  "id": 1,
+                  "quote": "계약 종료 시 가상 경비업체에서 위임 철회서를 제출한다. 제출일은 별도 협의한다."
+                }
+              ]
+            }
+          ],
+          "actual": [
+            {
+              "party": "가상 경비업체",
+              "action": "위임 철회서를 제출한다",
+              "condition": "",
+              "deadline_text": "별도 협의한다",
+              "refs": [
+                {
+                  "id": 1,
+                  "quote": "계약 종료 시 가상 경비업체에서 위임 철회서를 제출한다. 제출일은 별도 협의한다."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "contract": "ko-2026-11-v2/inverted-date/04",
+          "kind": "mismatch",
+          "expected": [
+            {
+              "party": "가상 전산실",
+              "action": "작업 현황를 인계한다",
+              "condition": "",
+              "deadline_text": "2039년 7월 15일 오전",
+              "refs": [
+                {
+                  "id": 1,
+                  "quote": "인계 처리 시점은 2039년 7월 15일 오전으로 하고, 가상 전산실 측에서 작업 현황를 인계한다."
+                }
+              ]
+            }
+          ],
+          "actual": [
+            {
+              "party": "가상 전산실",
+              "action": "작업 현황을 인계한다",
+              "condition": "",
+              "deadline_text": "2039년 7월 15일 오전",
+              "refs": [
+                {
+                  "id": 1,
+                  "quote": "인계 처리 시점은 2039년 7월 15일 오전으로 하고, 가상 전산실 측에서 작업 현황를 인계한다."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "contract": "ko-2026-11-v2/termination-negotiated/04",
+          "kind": "mismatch",
+          "expected": [
+            {
+              "party": "가상 전산실",
+              "action": "위임 철회서를 제출한다",
+              "condition": "계약 종료 시",
+              "deadline_text": "별도 협의",
+              "refs": [
+                {
+                  "id": 1,
+                  "quote": "계약 종료 시 가상 전산실에서 위임 철회서를 제출한다. 제출일은 별도 협의한다."
+                }
+              ]
+            }
+          ],
+          "actual": [
+            {
+              "party": "가상 전산실",
+              "action": "위임 철회서를 제출한다",
+              "condition": "",
+              "deadline_text": "별도 협의한다",
+              "refs": [
+                {
+                  "id": 1,
+                  "quote": "계약 종료 시 가상 전산실에서 위임 철회서를 제출한다. 제출일은 별도 협의한다."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "contract": "ko-2026-11-v2/termination-negotiated/05",
+          "kind": "mismatch",
+          "expected": [
+            {
+              "party": "가상 안전업체",
+              "action": "위임 철회서를 제출한다",
+              "condition": "계약 종료 시",
+              "deadline_text": "별도 협의",
+              "refs": [
+                {
+                  "id": 1,
+                  "quote": "계약 종료 시 가상 안전업체에서 위임 철회서를 제출한다. 제출일은 별도 협의한다."
+                }
+              ]
+            }
+          ],
+          "actual": [
+            {
+              "party": "가상 안전업체",
+              "action": "위임 철회서를 제출한다",
+              "condition": "",
+              "deadline_text": "별도 협의한다",
+              "refs": [
+                {
+                  "id": 1,
+                  "quote": "계약 종료 시 가상 안전업체에서 위임 철회서를 제출한다. 제출일은 별도 협의한다."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "contract": "ko-2026-11-v3/effect-at-end/00",
+          "kind": "mismatch",
+          "expected": [
+            {
+              "party": "가상 건물회계실",
+              "action": "관리 수량을 증명한다",
+              "condition": "",
+              "deadline_text": "2058-01-10",
+              "refs": [
+                {
+                  "id": 1,
+                  "quote": "절대 시한의 효력은 2058-01-10 종료 시에 발생하며, 대상 이행은 가상 건물회계실에서 관리 수량을 증명한다."
+                }
+              ]
+            }
+          ],
+          "actual": [
+            {
+              "party": "가상 건물회계실",
+              "action": "수량을 증명한다",
+              "condition": "",
+              "deadline_text": "2058-01-10 종료 시에",
+              "refs": [
+                {
+                  "id": 1,
+                  "quote": "절대 시한의 효력은 2058-01-10 종료 시에 발생하며, 대상 이행은 가상 건물회계실에서 관리 수량을 증명한다."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "contract": "ko-2026-11-v3/conditional-after-duty/00",
+          "kind": "mismatch",
+          "expected": [
+            {
+              "party": "가상 건물회계실",
+              "action": "관리 수량을 증명한다",
+              "condition": "원가 입증서가 재발송되는 경우",
+              "deadline_text": "완료 통지 직후",
+              "refs": [
+                {
+                  "id": 1,
+                  "quote": "지정 역할이 명확한 가상 건물회계실이 관리 수량을 증명한다. 원가 입증서가 재발송되는 경우에는 완료 통지 직후에 처리한다."
+                }
+              ]
+            }
+          ],
+          "actual": [
+            {
+              "party": "가상 건물회계실",
+              "action": "수량을 증명한다",
+              "condition": "재발송되는 경우에는 완료 통지 직후에 처리한다",
+              "deadline_text": "처리한다",
+              "refs": [
+                {
+                  "id": 1,
+                  "quote": "지정 역할이 명확한 가상 건물회계실이 관리 수량을 증명한다. 원가 입증서가 재발송되는 경우에는 완료 통지 직후에 처리한다."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "contract": "ko-2026-11-v3/effect-at-end/01",
+          "kind": "mismatch",
+          "expected": [
+            {
+              "party": "가상 연수팀",
+              "action": "설명 영상을 게시한다",
+              "condition": "",
+              "deadline_text": "2058-02-11",
+              "refs": [
+                {
+                  "id": 1,
+                  "quote": "절대 시한의 효력은 2058-02-11 종료 시에 발생하며, 대상 이행은 가상 연수팀에서 설명 영상을 게시한다."
+                }
+              ]
+            }
+          ],
+          "actual": [
+            {
+              "party": "가상 연수팀",
+              "action": "설명 영상을 게시한다",
+              "condition": "",
+              "deadline_text": "2058-02-11 종료 시",
+              "refs": [
+                {
+                  "id": 1,
+                  "quote": "절대 시한의 효력은 2058-02-11 종료 시에 발생하며, 대상 이행은 가상 연수팀에서 설명 영상을 게시한다."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "contract": "ko-2026-11-v3/conditional-after-duty/01",
+          "kind": "mismatch",
+          "expected": [
+            {
+              "party": "가상 연수팀",
+              "action": "설명 영상을 게시한다",
+              "condition": "설명 요청가 재발송되는 경우",
+              "deadline_text": "완료 통지 직후",
+              "refs": [
+                {
+                  "id": 1,
+                  "quote": "지정 역할이 명확한 가상 연수팀이 설명 영상을 게시한다. 설명 요청가 재발송되는 경우에는 완료 통지 직후에 처리한다."
+                }
+              ]
+            }
+          ],
+          "actual": [
+            {
+              "party": "가상 연수팀",
+              "action": "解说 영상을 게시한다",
+              "condition": "재발송되는 경우에는 완료 통지 직후에 처리한다",
+              "deadline_text": "처리한다",
+              "refs": [
+                {
+                  "id": 1,
+                  "quote": "지정 역할이 명확한 가상 연수팀이 설명 영상을 게시한다. 설명 요청가 재발송되는 경우에는 완료 통지 직후에 처리한다."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "contract": "ko-2026-11-v3/quarterly-tail-role/01",
+          "kind": "mismatch",
+          "expected": [
+            {
+              "party": "가상 연수팀",
+              "action": "설명 영상을 게시한다",
+              "condition": "",
+              "deadline_text": "분기 최종 근무일까지",
+              "refs": [
+                {
+                  "id": 1,
+                  "quote": "반복 항목은 설명 영상을 게시한다. 처리 주기는 분기 최종 근무일까지이며 수행부서는 가상 연수팀이다."
+                }
+              ]
+            }
+          ],
+          "actual": []
+        },
+        {
+          "contract": "ko-2026-11-v3/effect-at-end/02",
+          "kind": "mismatch",
+          "expected": [
+            {
+              "party": "가상 감독반",
+              "action": "폐수 성상을 기록한다",
+              "condition": "",
+              "deadline_text": "2058-03-12",
+              "refs": [
+                {
+                  "id": 1,
+                  "quote": "절대 시한의 효력은 2058-03-12 종료 시에 발생하며, 대상 이행은 가상 감독반에서 폐수 성상을 기록한다."
+                }
+              ]
+            }
+          ],
+          "actual": [
+            {
+              "party": "가상 감독반",
+              "action": "평소 성상을 기록한다",
+              "condition": "",
+              "deadline_text": "2058-03-12 종료 시에",
+              "refs": [
+                {
+                  "id": 1,
+                  "quote": "절대 시한의 효력은 2058-03-12 종료 시에 발생하며, 대상 이행은 가상 감독반에서 폐수 성상을 기록한다."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "contract": "ko-2026-11-v3/conditional-after-duty/02",
+          "kind": "mismatch",
+          "expected": [
+            {
+              "party": "가상 감독반",
+              "action": "폐수 성상을 기록한다",
+              "condition": "산출 사례가 재발송되는 경우",
+              "deadline_text": "완료 통지 직후",
+              "refs": [
+                {
+                  "id": 1,
+                  "quote": "지정 역할이 명확한 가상 감독반이 폐수 성상을 기록한다. 산출 사례가 재발송되는 경우에는 완료 통지 직후에 처리한다."
+                }
+              ]
+            }
+          ],
+          "actual": [
+            {
+              "party": "가상 감독반",
+              "action": "평소 성상을 기록한다",
+              "condition": "",
+              "deadline_text": "처리한다",
+              "refs": [
+                {
+                  "id": 1,
+                  "quote": "지정 역할이 명확한 가상 감독반이 폐수 성상을 기록한다. 산출 사례가 재발송되는 경우에는 완료 통지 직후에 처리한다."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "contract": "ko-2026-11-v3/quarterly-tail-role/02",
+          "kind": "mismatch",
+          "expected": [
+            {
+              "party": "가상 감독반",
+              "action": "폐수 성상을 기록한다",
+              "condition": "",
+              "deadline_text": "분기 최종 근무일까지",
+              "refs": [
+                {
+                  "id": 1,
+                  "quote": "반복 항목은 폐수 성상을 기록한다. 처리 주기는 분기 최종 근무일까지이며 수행부서는 가상 감독반이다."
+                }
+              ]
+            }
+          ],
+          "actual": [
+            {
+              "party": "가상 감독반",
+              "action": "평소 성상을 기록한다",
+              "condition": "",
+              "deadline_text": "분기 최종 근무일까지",
+              "refs": [
+                {
+                  "id": 1,
+                  "quote": "반복 항목은 폐수 성상을 기록한다. 처리 주기는 분기 최종 근무일까지이며 수행부서는 가상 감독반이다."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "contract": "ko-2026-11-v3/effect-at-end/03",
+          "kind": "mismatch",
+          "expected": [
+            {
+              "party": "가상 외부이관소",
+              "action": "소모 자재를 인도한다",
+              "condition": "",
+              "deadline_text": "2058-04-13",
+              "refs": [
+                {
+                  "id": 1,
+                  "quote": "절대 시한의 효력은 2058-04-13 종료 시에 발생하며, 대상 이행은 가상 외부이관소에서 소모 자재를 인도한다."
+                }
+              ]
+            }
+          ],
+          "actual": [
+            {
+              "party": "가상 외부이관소",
+              "action": "소모 자재를 인도한다",
+              "condition": "",
+              "deadline_text": "2058-04-13 종료 시에",
+              "refs": [
+                {
+                  "id": 1,
+                  "quote": "절대 시한의 효력은 2058-04-13 종료 시에 발생하며, 대상 이행은 가상 외부이관소에서 소모 자재를 인도한다."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "contract": "ko-2026-11-v3/conditional-after-duty/03",
+          "kind": "mismatch",
+          "expected": [
+            {
+              "party": "가상 외부이관소",
+              "action": "소모 자재를 인도한다",
+              "condition": "유지 확인가 재발송되는 경우",
+              "deadline_text": "완료 통지 직후",
+              "refs": [
+                {
+                  "id": 1,
+                  "quote": "지정 역할이 명확한 가상 외부이관소이 소모 자재를 인도한다. 유지 확인가 재발송되는 경우에는 완료 통지 직후에 처리한다."
+                }
+              ]
+            }
+          ],
+          "actual": [
+            {
+              "party": "가상 외부이관소",
+              "action": "소모 자재를 인도한다",
+              "condition": "반응 확인가 재발송되는 경우에는 완료 통지 직후에 처리한다",
+              "deadline_text": "처리한다",
+              "refs": [
+                {
+                  "id": 1,
+                  "quote": "지정 역할이 명확한 가상 외부이관소이 소모 자재를 인도한다. 유지 확인가 재발송되는 경우에는 완료 통지 직후에 처리한다."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "contract": "ko-2026-11-v3/effect-at-end/04",
+          "kind": "mismatch",
+          "expected": [
+            {
+              "party": "가상 연대사무실",
+              "action": "재구성 목록을 평가한다",
+              "condition": "",
+              "deadline_text": "2058-05-14",
+              "refs": [
+                {
+                  "id": 1,
+                  "quote": "절대 시한의 효력은 2058-05-14 종료 시에 발생하며, 대상 이행은 가상 연대사무실에서 재구성 목록을 평가한다."
+                }
+              ]
+            }
+          ],
+          "actual": [
+            {
+              "party": "가상 연대사무실",
+              "action": "재구성 목록을 평가한다",
+              "condition": "",
+              "deadline_text": "2058-05-14 종료 시에",
+              "refs": [
+                {
+                  "id": 1,
+                  "quote": "절대 시한의 효력은 2058-05-14 종료 시에 발생하며, 대상 이행은 가상 연대사무실에서 재구성 목록을 평가한다."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "contract": "ko-2026-11-v3/conditional-after-duty/04",
+          "kind": "mismatch",
+          "expected": [
+            {
+              "party": "가상 연대사무실",
+              "action": "재구성 목록을 평가한다",
+              "condition": "안건 번호가 재발송되는 경우",
+              "deadline_text": "완료 통지 직후",
+              "refs": [
+                {
+                  "id": 1,
+                  "quote": "지정 역할이 명확한 가상 연대사무실이 재구성 목록을 평가한다. 안건 번호가 재발송되는 경우에는 완료 통지 직후에 처리한다."
+                }
+              ]
+            }
+          ],
+          "actual": [
+            {
+              "party": "가상 연대사무실",
+              "action": "재구성 목록을 평가한다",
+              "condition": "안건 번호가 재발송되는 경우에는 완료 통지 직후에 처리한다",
+              "deadline_text": "처리한다",
+              "refs": [
+                {
+                  "id": 1,
+                  "quote": "지정 역할이 명확한 가상 연대사무실이 재구성 목록을 평가한다. 안건 번호가 재발송되는 경우에는 완료 통지 직후에 처리한다."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "contract": "ko-2026-11-v3/effect-at-end/05",
+          "kind": "mismatch",
+          "expected": [
+            {
+              "party": "가상 이행위원회",
+              "action": "협조 확인서를 수신한다",
+              "condition": "",
+              "deadline_text": "2058-06-15",
+              "refs": [
+                {
+                  "id": 1,
+                  "quote": "절대 시한의 효력은 2058-06-15 종료 시에 발생하며, 대상 이행은 가상 이행위원회에서 협조 확인서를 수신한다."
+                }
+              ]
+            }
+          ],
+          "actual": [
+            {
+              "party": "가상 이행위원회",
+              "action": "협조 확인서를 수신한다",
+              "condition": "",
+              "deadline_text": "2058-06-15 종료 시에 발생",
+              "refs": [
+                {
+                  "id": 1,
+                  "quote": "절대 시한의 효력은 2058-06-15 종료 시에 발생하며, 대상 이행은 가상 이행위원회에서 협조 확인서를 수신한다."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "contract": "ko-2026-11-v3/conditional-after-duty/05",
+          "kind": "mismatch",
+          "expected": [
+            {
+              "party": "가상 이행위원회",
+              "action": "협조 확인서를 수신한다",
+              "condition": "기호표가 재발송되는 경우",
+              "deadline_text": "완료 통지 직후",
+              "refs": [
+                {
+                  "id": 1,
+                  "quote": "지정 역할이 명확한 가상 이행위원회이 협조 확인서를 수신한다. 기호표가 재발송되는 경우에는 완료 통지 직후에 처리한다."
+                }
+              ]
+            }
+          ],
+          "actual": [
+            {
+              "party": "가상 이행위원회",
+              "action": "협조 확인서를 수신한다",
+              "condition": "기호표가 재발송되는 경우에는 완료 통지 직후에 처리한다",
+              "deadline_text": "처리한다",
+              "refs": [
+                {
+                  "id": 1,
+                  "quote": "지정 역할이 명확한 가상 이행위원회이 협조 확인서를 수신한다. 기호표가 재발송되는 경우에는 완료 통지 직후에 처리한다."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

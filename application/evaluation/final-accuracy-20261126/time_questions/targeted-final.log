@@ -1,0 +1,8 @@
+test_literal_interrogative_object_names_are_not_discarded (tests.test_date_question_forms.DateQuestionFormsTests.test_literal_interrogative_object_names_are_not_discarded) ... ok
+test_predeclared_development (tests.test_date_question_forms.DateQuestionFormsTests.test_predeclared_development) ... ok
+test_quoted_day_names_do_not_create_a_date_request (tests.test_date_question_forms.DateQuestionFormsTests.test_quoted_day_names_do_not_create_a_date_request) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.008s
+
+OK

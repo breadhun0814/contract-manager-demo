@@ -1,0 +1,38 @@
+{
+  "model": "../../work/model",
+  "adapter": "../../work/adapter",
+  "synthetic": true,
+  "query": {
+    "status": 200,
+    "body": {
+      "answer": "모델 답변을 검증하지 못했습니다. 아래는 검색된 원문 후보입니다.",
+      "refs": [
+        {
+          "id": 1,
+          "text": "가상의 운영자는 2035-01-09까지 목록을 제출한다.",
+          "page": null
+        }
+      ],
+      "verified_answer": false
+    }
+  },
+  "analysis": {
+    "status": 502,
+    "body": {
+      "detail": "모델 연결·응답 형식·원문 근거 검증에 실패했습니다. 설정과 원문을 확인하고 다시 시도하세요."
+    },
+    "job": {
+      "id": 1,
+      "version_id": 1,
+      "state": "failed",
+      "details": {
+        "error": "JSONDecodeError",
+        "model": "model"
+      }
+    },
+    "candidates": 0,
+    "candidate_fields": [],
+    "review": null
+  },
+  "index_created": true
+}

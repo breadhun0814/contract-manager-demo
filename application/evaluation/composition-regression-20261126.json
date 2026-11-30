@@ -1,0 +1,310 @@
+{
+  "date": "2026-11-26",
+  "synthetic": true,
+  "independent_accuracy_evaluation": false,
+  "github_uploaded": false,
+  "purpose": "Development-template other-party noise invariance only; no protected final/confirmation rows loaded",
+  "completed_runs": [
+    {
+      "source_commit": "5baeb9aaac5f931f1abfefa5ba1d28b0272841af",
+      "count": 1000,
+      "seed": 20261126,
+      "metrics": {
+        "n": 1000,
+        "correct": 1000,
+        "positive_n": 468,
+        "correct_citations": 468,
+        "unnecessary_abstentions": 0,
+        "wrong_positive_citations": 0,
+        "negative_n": 532,
+        "false_citations": 0,
+        "missing_required_review": 0
+      },
+      "model_usage": {
+        "source_passages": 162819,
+        "embedding_queries": 1000,
+        "choice_calls": 468
+      },
+      "corpus_sha256": "0b0949f9e638b788a72b1704887a9db229e17ee366b2bd8080c316bfc2cf0ee4",
+      "parent_modules": [
+        "synthetic_amount_evidence",
+        "synthetic_money_claims",
+        "synthetic_money_retrieval",
+        "synthetic_money_tokens",
+        "synthetic_money_targets",
+        "synthetic_money_deadline",
+        "synthetic_money_kinds",
+        "synthetic_money_conditions",
+        "synthetic_money_requests"
+      ]
+    },
+    {
+      "source_commit": "4075092274bb08f2fbc9aa3e24b61c6c117484df",
+      "count": 1000,
+      "seed": 20261126,
+      "metrics": {
+        "n": 1000,
+        "correct": 1000,
+        "positive_n": 468,
+        "correct_citations": 468,
+        "unnecessary_abstentions": 0,
+        "wrong_positive_citations": 0,
+        "negative_n": 532,
+        "false_citations": 0,
+        "missing_required_review": 0
+      },
+      "model_usage": {
+        "source_passages": 162819,
+        "embedding_queries": 1000,
+        "choice_calls": 468
+      },
+      "corpus_sha256": "0b0949f9e638b788a72b1704887a9db229e17ee366b2bd8080c316bfc2cf0ee4",
+      "parent_modules": [
+        "synthetic_amount_evidence",
+        "synthetic_money_claims",
+        "synthetic_money_retrieval",
+        "synthetic_money_tokens",
+        "synthetic_money_targets",
+        "synthetic_money_deadline",
+        "synthetic_money_kinds",
+        "synthetic_money_conditions",
+        "synthetic_money_requests"
+      ]
+    },
+    {
+      "source_commit": "d0defb742ca510c283c980250b69a44e5fcaabdd",
+      "count": 1000,
+      "seed": 20261126,
+      "metrics": {
+        "n": 1000,
+        "correct": 1000,
+        "positive_n": 468,
+        "correct_citations": 468,
+        "unnecessary_abstentions": 0,
+        "wrong_positive_citations": 0,
+        "negative_n": 532,
+        "false_citations": 0,
+        "missing_required_review": 0
+      },
+      "model_usage": {
+        "source_passages": 162819,
+        "embedding_queries": 1000,
+        "choice_calls": 468
+      },
+      "corpus_sha256": "0b0949f9e638b788a72b1704887a9db229e17ee366b2bd8080c316bfc2cf0ee4",
+      "parent_modules": [
+        "synthetic_amount_evidence",
+        "synthetic_money_claims",
+        "synthetic_money_retrieval",
+        "synthetic_money_tokens",
+        "synthetic_money_targets",
+        "synthetic_money_deadline",
+        "synthetic_money_kinds",
+        "synthetic_money_conditions",
+        "synthetic_money_requests"
+      ]
+    },
+    {
+      "source_commit": "d0defb742ca510c283c980250b69a44e5fcaabdd",
+      "count": 1000,
+      "seed": 20261127,
+      "metrics": {
+        "n": 1000,
+        "correct": 1000,
+        "positive_n": 496,
+        "correct_citations": 496,
+        "unnecessary_abstentions": 0,
+        "wrong_positive_citations": 0,
+        "negative_n": 504,
+        "false_citations": 0,
+        "missing_required_review": 0
+      },
+      "model_usage": {
+        "source_passages": 165962,
+        "embedding_queries": 1000,
+        "choice_calls": 496
+      },
+      "corpus_sha256": "9928973cf2ec2874c84a397915313ec00e01b77e4c514731ff2896e020556967",
+      "parent_modules": [
+        "synthetic_amount_evidence",
+        "synthetic_money_claims",
+        "synthetic_money_retrieval",
+        "synthetic_money_tokens",
+        "synthetic_money_targets",
+        "synthetic_money_deadline",
+        "synthetic_money_kinds",
+        "synthetic_money_conditions",
+        "synthetic_money_requests",
+        "synthetic_contract_amount_kinds",
+        "synthetic_money_units",
+        "synthetic_money_notation"
+      ]
+    },
+    {
+      "source_commit": "c52a1eac68b247b9e7371e9af0f1d2df5e8d7515",
+      "count": 1000,
+      "seed": 20261127,
+      "metrics": {
+        "n": 1000,
+        "correct": 1000,
+        "positive_n": 496,
+        "correct_citations": 496,
+        "unnecessary_abstentions": 0,
+        "wrong_positive_citations": 0,
+        "negative_n": 504,
+        "false_citations": 0,
+        "missing_required_review": 0
+      },
+      "model_usage": {
+        "source_passages": 165962,
+        "embedding_queries": 1000,
+        "choice_calls": 496
+      },
+      "corpus_sha256": "9928973cf2ec2874c84a397915313ec00e01b77e4c514731ff2896e020556967",
+      "parent_modules": [
+        "synthetic_amount_evidence",
+        "synthetic_money_claims",
+        "synthetic_money_retrieval",
+        "synthetic_money_tokens",
+        "synthetic_money_targets",
+        "synthetic_money_deadline",
+        "synthetic_money_kinds",
+        "synthetic_money_conditions",
+        "synthetic_money_requests",
+        "synthetic_contract_amount_kinds",
+        "synthetic_money_units",
+        "synthetic_money_notation"
+      ]
+    },
+    {
+      "source_commit": "a5ab938f0b30d89e00db73a7fe16297949a9692e",
+      "count": 1000,
+      "seed": 20261127,
+      "metrics": {
+        "n": 1000,
+        "correct": 1000,
+        "positive_n": 496,
+        "correct_citations": 496,
+        "unnecessary_abstentions": 0,
+        "wrong_positive_citations": 0,
+        "negative_n": 504,
+        "false_citations": 0,
+        "missing_required_review": 0
+      },
+      "model_usage": {
+        "source_passages": 165962,
+        "embedding_queries": 1000,
+        "choice_calls": 496
+      },
+      "corpus_sha256": "9928973cf2ec2874c84a397915313ec00e01b77e4c514731ff2896e020556967",
+      "parent_modules": [
+        "synthetic_amount_evidence",
+        "synthetic_money_claims",
+        "synthetic_money_retrieval",
+        "synthetic_money_tokens",
+        "synthetic_money_targets",
+        "synthetic_money_deadline",
+        "synthetic_money_kinds",
+        "synthetic_money_conditions",
+        "synthetic_money_requests",
+        "synthetic_contract_amount_kinds",
+        "synthetic_money_units",
+        "synthetic_money_notation"
+      ]
+    }
+  ],
+  "paired_same_corpus": [
+    {
+      "before": "5baeb9aaac5f931f1abfefa5ba1d28b0272841af",
+      "after": "4075092274bb08f2fbc9aa3e24b61c6c117484df",
+      "n": 1000,
+      "same_retrieved_ids": 1000,
+      "same_answers": 1000
+    },
+    {
+      "before": "5baeb9aaac5f931f1abfefa5ba1d28b0272841af",
+      "after": "d0defb742ca510c283c980250b69a44e5fcaabdd",
+      "n": 1000,
+      "same_retrieved_ids": 1000,
+      "same_answers": 1000
+    },
+    {
+      "before": "d0defb742ca510c283c980250b69a44e5fcaabdd",
+      "after": "c52a1eac68b247b9e7371e9af0f1d2df5e8d7515",
+      "n": 1000,
+      "same_retrieved_ids": 1000,
+      "same_answers": 1000
+    },
+    {
+      "before": "d0defb742ca510c283c980250b69a44e5fcaabdd",
+      "after": "a5ab938f0b30d89e00db73a7fe16297949a9692e",
+      "n": 1000,
+      "same_retrieved_ids": 1000,
+      "same_answers": 1000
+    }
+  ],
+  "cross_corpus_input_overlap": 11,
+  "superseded_partial_runs_not_counted_complete": {
+    "intermediate_runs_only": true,
+    "final_run_continues": true,
+    "runs": [
+      {
+        "run": "model-date-final-v2-1000",
+        "reason": "Superseded intermediate source; prioritize the final a5ab938 run before15:00 KST",
+        "counted_as_complete": false,
+        "last_progress": {
+          "completed": 676,
+          "correct": 676,
+          "false_citations": 0,
+          "unnecessary_abstentions": 0,
+          "elapsed_seconds": 1234.58
+        },
+        "stopped_owned_process_trees": 1
+      },
+      {
+        "run": "model-closure-v2-1000",
+        "reason": "Superseded intermediate source; prioritize the final a5ab938 run before15:00 KST",
+        "counted_as_complete": false,
+        "last_progress": {
+          "completed": 279,
+          "correct": 279,
+          "false_citations": 0,
+          "unnecessary_abstentions": 0,
+          "elapsed_seconds": 641.247
+        },
+        "stopped_owned_process_trees": 1
+      }
+    ]
+  },
+  "artifacts_sha256": {
+    "model-closure-v2-1000.log": "b4d31856fd1b5796e7f47cb12c7afcd1762297c75decd39892acda8128d4cdb5",
+    "model-closure-v2-1000.progress.jsonl": "9f115073603b04a595949dfcf5f8fad9dde01b38f03939a8b2960a793322632c",
+    "model-date-final-v2-1000.log": "f1adaa4ee0c87825c4ef18411c84ef6eddacf660eb0737b8c9424cd6ab72ff56",
+    "model-date-final-v2-1000.progress.jsonl": "c01c9f426da177510cfbbd3d9f7aedff5407c396ea3c78d1fe453adb8f80e2d8",
+    "model-final-current-v2-1000.json": "02674747fcd095a78bc6d8f89adc3b4ba717583cd74e79ac96b24a9ebbc10c58",
+    "model-final-current-v2-1000.log": "bbcf6d21e569566a2b06911bd53ded61d2edb944585f59711da52223e200f14f",
+    "model-final-current-v2-1000.progress.jsonl": "750bf74698e7e0a4a05e32b9e23235556746bda534cc1025f1cdaae2a4710f2e",
+    "model-net-v2-1000.json": "6ea7c751af06eb97e5169cbdc0517d6d8bc9a5c3622a7e056a5b313cafa67b54",
+    "model-net-v2-1000.log": "bbcf6d21e569566a2b06911bd53ded61d2edb944585f59711da52223e200f14f",
+    "model-net-v2-1000.progress.jsonl": "f5c2a2d72dbd3fa79e6b19e95d821e9680d65526607366fe9741473864e7d9a1",
+    "model-notation-1000.json": "1023e7083335f2f8b6d0f3d273b5f587182d8f89940dbd8e0ea48aca17444bd8",
+    "model-notation-1000.log": "ff9f79acb90293af4a5f0cc70f3b7637e977e579bd7a0d8c400bc7f811a386ae",
+    "model-notation-1000.progress.jsonl": "6efe0a402cb78d074ee24877b523c3ad6eda3f42f2ea4de5ece6d6ade37f78a3",
+    "model-stratified-1000.json": "b6e23b3948c9a47e8e8ce3a69842d8ee7b30987f62690fc3d73ed5420aaf0331",
+    "model-stratified-1000.log": "ff9f79acb90293af4a5f0cc70f3b7637e977e579bd7a0d8c400bc7f811a386ae",
+    "model-stratified-1000.progress.jsonl": "f711e47afe7921e20f7a114811f9f1c99fbe618c88ee4ffc0dc76352905da38a",
+    "model-units-1000.json": "2a77034893cf6f78c02ba4a29d28eef7540dee0853bfa5b66a39c4b50ab8010e",
+    "model-units-1000.log": "ff9f79acb90293af4a5f0cc70f3b7637e977e579bd7a0d8c400bc7f811a386ae",
+    "model-units-1000.progress.jsonl": "d7844dfecc27d15d178423272b96fa8e3fa97d39b0faaadd8e6e431b3d9489ad",
+    "model-v2-1000.json": "9994d211ce0ae9a802d36af394bae3d35a4c2e197b095a89208f0e3661ca63d6",
+    "model-v2-1000.log": "bbcf6d21e569566a2b06911bd53ded61d2edb944585f59711da52223e200f14f",
+    "model-v2-1000.progress.jsonl": "e05639f67c298949db39d95fc5f2730d687ad0c89a65c780459bc352857ee0cf",
+    "rules-stratified-1000.json": "77617ec34d1e2c05352bb696682b4f77051a10f9d9cb95e21c4f1ec0c5ea44b9",
+    "rules-stratified-1000.log": "c775cbf536264c672f9a6b0313c03a98a4c3f083244e860047140875859e5551",
+    "rules-stratified-1000.progress.jsonl": "e7919b27b10c41760624094c7e0153b184ddba49c67d52ca1448058f1a93cdd2",
+    "rules-v2-1000.json": "0723b87da27653e38dba847c790bcd9b984c25d47f904d1a38fce755bc88353f",
+    "rules-v2-1000.log": "1d177e42a87dde97d5d1a25fbfbd7ca234f964bad430810cbfe6cdff6a147e63",
+    "rules-v2-1000.progress.jsonl": "e527cee4d62c3be2db1cd78b845648d0b82bba66e0b82e0fa37095351f5e55f7",
+    "superseded-fuzz-runs.json": "1a7a2c4a15fd1827d7dd285dd7a22621b7e5506853c78e2e861a8e984a1dbf2a"
+  }
+}

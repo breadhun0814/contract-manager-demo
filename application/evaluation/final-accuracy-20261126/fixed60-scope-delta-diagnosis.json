@@ -1,0 +1,52 @@
+{
+  "synthetic": true,
+  "source_commit": "a5ab938f0b30d89e00db73a7fe16297949a9692e",
+  "actual_local_qwen_e5": true,
+  "completed": true,
+  "individual_cases_printed_or_saved": false,
+  "product_policy_changed": false,
+  "purpose": "Aggregate direct-function branch diagnosis; no label revision or protected-case tuning",
+  "harness_sha256": "85e542fbe33829292c94fac28055afb46ee3893cd27973dbb9e27a4a5a2b891b",
+  "groups": [
+    {
+      "suite": "guard",
+      "counts": {
+        "n": 20,
+        "positive_n": 10,
+        "retrieved_correct_to_full_hold": 1,
+        "extra_hold_reason_linked_condition_or_exception": 1
+      },
+      "corpus_sha256": "a3e6b9fd4c7c5f0cfe4ad4b76a36762fa696e894ebcf7ea4aa796284fc8d1650"
+    },
+    {
+      "suite": "roles",
+      "counts": {
+        "n": 14,
+        "positive_n": 7
+      },
+      "corpus_sha256": "595120244da8292ab65442693ed5207cc3a8e998b37c8516ec18ac40d9693bc7"
+    },
+    {
+      "suite": "calendar",
+      "counts": {
+        "n": 10,
+        "positive_n": 5
+      },
+      "corpus_sha256": "e2c9eef354a2c5b2795c6c21cb331516cbff056e448c0d7340fd0ba02e323662"
+    },
+    {
+      "suite": "parties",
+      "counts": {
+        "n": 16,
+        "positive_n": 8
+      },
+      "corpus_sha256": "be939900b769999f3a6ef9214a5a3fbd6fb401d77189b017bd0d17e12ee78b62"
+    }
+  ],
+  "totals": {
+    "n": 60,
+    "positive_n": 30,
+    "retrieved_correct_to_full_hold": 1,
+    "extra_hold_reason_linked_condition_or_exception": 1
+  }
+}

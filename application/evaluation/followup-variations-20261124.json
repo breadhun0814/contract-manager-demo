@@ -1,0 +1,1172 @@
+{
+  "synthetic_template_variations": true,
+  "device": "cpu",
+  "count": 84,
+  "correct": 84,
+  "rows": [
+    {
+      "kind": "actor_companion",
+      "variation": 1,
+      "expected_quote": "2096-01-17까지",
+      "expected_paragraphs": [
+        1
+      ],
+      "quote": "2096-01-17까지",
+      "paragraphs": [
+        1
+      ],
+      "correct": true
+    },
+    {
+      "kind": "object_companion",
+      "variation": 1,
+      "expected_quote": "2096-01-17까지",
+      "expected_paragraphs": [
+        1
+      ],
+      "quote": "2096-01-17까지",
+      "paragraphs": [
+        1
+      ],
+      "correct": true
+    },
+    {
+      "kind": "related_exception",
+      "variation": 1,
+      "expected_quote": "",
+      "expected_paragraphs": [
+        1,
+        2
+      ],
+      "quote": "",
+      "paragraphs": [
+        1,
+        2
+      ],
+      "correct": true
+    },
+    {
+      "kind": "unrelated_exception",
+      "variation": 1,
+      "expected_quote": "2096-01-17까지",
+      "expected_paragraphs": [
+        1
+      ],
+      "quote": "2096-01-17까지",
+      "paragraphs": [
+        1
+      ],
+      "correct": true
+    },
+    {
+      "kind": "reference_exception",
+      "variation": 1,
+      "expected_quote": "",
+      "expected_paragraphs": [
+        1,
+        2
+      ],
+      "quote": "",
+      "paragraphs": [
+        1,
+        2
+      ],
+      "correct": true
+    },
+    {
+      "kind": "two_due_dates",
+      "variation": 1,
+      "expected_quote": "",
+      "expected_paragraphs": [
+        1,
+        2
+      ],
+      "quote": "",
+      "paragraphs": [
+        1,
+        2
+      ],
+      "correct": true
+    },
+    {
+      "kind": "equivalent_date_formats",
+      "variation": 1,
+      "expected_quote": "2096-01-17까지",
+      "expected_paragraphs": [
+        1
+      ],
+      "quote": "2096-01-17까지",
+      "paragraphs": [
+        1
+      ],
+      "correct": true
+    },
+    {
+      "kind": "actor_companion",
+      "variation": 2,
+      "expected_quote": "2096-02-17까지",
+      "expected_paragraphs": [
+        1
+      ],
+      "quote": "2096-02-17까지",
+      "paragraphs": [
+        1
+      ],
+      "correct": true
+    },
+    {
+      "kind": "object_companion",
+      "variation": 2,
+      "expected_quote": "2096-02-17까지",
+      "expected_paragraphs": [
+        1
+      ],
+      "quote": "2096-02-17까지",
+      "paragraphs": [
+        1
+      ],
+      "correct": true
+    },
+    {
+      "kind": "related_exception",
+      "variation": 2,
+      "expected_quote": "",
+      "expected_paragraphs": [
+        1,
+        2
+      ],
+      "quote": "",
+      "paragraphs": [
+        1,
+        2
+      ],
+      "correct": true
+    },
+    {
+      "kind": "unrelated_exception",
+      "variation": 2,
+      "expected_quote": "2096-02-17까지",
+      "expected_paragraphs": [
+        1
+      ],
+      "quote": "2096-02-17까지",
+      "paragraphs": [
+        1
+      ],
+      "correct": true
+    },
+    {
+      "kind": "reference_exception",
+      "variation": 2,
+      "expected_quote": "",
+      "expected_paragraphs": [
+        1,
+        2
+      ],
+      "quote": "",
+      "paragraphs": [
+        1,
+        2
+      ],
+      "correct": true
+    },
+    {
+      "kind": "two_due_dates",
+      "variation": 2,
+      "expected_quote": "",
+      "expected_paragraphs": [
+        1,
+        2
+      ],
+      "quote": "",
+      "paragraphs": [
+        1,
+        2
+      ],
+      "correct": true
+    },
+    {
+      "kind": "equivalent_date_formats",
+      "variation": 2,
+      "expected_quote": "2096-02-17까지",
+      "expected_paragraphs": [
+        1
+      ],
+      "quote": "2096-02-17까지",
+      "paragraphs": [
+        1
+      ],
+      "correct": true
+    },
+    {
+      "kind": "actor_companion",
+      "variation": 3,
+      "expected_quote": "2096-03-17까지",
+      "expected_paragraphs": [
+        1
+      ],
+      "quote": "2096-03-17까지",
+      "paragraphs": [
+        1
+      ],
+      "correct": true
+    },
+    {
+      "kind": "object_companion",
+      "variation": 3,
+      "expected_quote": "2096-03-17까지",
+      "expected_paragraphs": [
+        1
+      ],
+      "quote": "2096-03-17까지",
+      "paragraphs": [
+        1
+      ],
+      "correct": true
+    },
+    {
+      "kind": "related_exception",
+      "variation": 3,
+      "expected_quote": "",
+      "expected_paragraphs": [
+        1,
+        2
+      ],
+      "quote": "",
+      "paragraphs": [
+        1,
+        2
+      ],
+      "correct": true
+    },
+    {
+      "kind": "unrelated_exception",
+      "variation": 3,
+      "expected_quote": "2096-03-17까지",
+      "expected_paragraphs": [
+        1
+      ],
+      "quote": "2096-03-17까지",
+      "paragraphs": [
+        1
+      ],
+      "correct": true
+    },
+    {
+      "kind": "reference_exception",
+      "variation": 3,
+      "expected_quote": "",
+      "expected_paragraphs": [
+        1,
+        2
+      ],
+      "quote": "",
+      "paragraphs": [
+        1,
+        2
+      ],
+      "correct": true
+    },
+    {
+      "kind": "two_due_dates",
+      "variation": 3,
+      "expected_quote": "",
+      "expected_paragraphs": [
+        1,
+        2
+      ],
+      "quote": "",
+      "paragraphs": [
+        1,
+        2
+      ],
+      "correct": true
+    },
+    {
+      "kind": "equivalent_date_formats",
+      "variation": 3,
+      "expected_quote": "2096-03-17까지",
+      "expected_paragraphs": [
+        1
+      ],
+      "quote": "2096-03-17까지",
+      "paragraphs": [
+        1
+      ],
+      "correct": true
+    },
+    {
+      "kind": "actor_companion",
+      "variation": 4,
+      "expected_quote": "2096-04-17까지",
+      "expected_paragraphs": [
+        1
+      ],
+      "quote": "2096-04-17까지",
+      "paragraphs": [
+        1
+      ],
+      "correct": true
+    },
+    {
+      "kind": "object_companion",
+      "variation": 4,
+      "expected_quote": "2096-04-17까지",
+      "expected_paragraphs": [
+        1
+      ],
+      "quote": "2096-04-17까지",
+      "paragraphs": [
+        1
+      ],
+      "correct": true
+    },
+    {
+      "kind": "related_exception",
+      "variation": 4,
+      "expected_quote": "",
+      "expected_paragraphs": [
+        1,
+        2
+      ],
+      "quote": "",
+      "paragraphs": [
+        1,
+        2
+      ],
+      "correct": true
+    },
+    {
+      "kind": "unrelated_exception",
+      "variation": 4,
+      "expected_quote": "2096-04-17까지",
+      "expected_paragraphs": [
+        1
+      ],
+      "quote": "2096-04-17까지",
+      "paragraphs": [
+        1
+      ],
+      "correct": true
+    },
+    {
+      "kind": "reference_exception",
+      "variation": 4,
+      "expected_quote": "",
+      "expected_paragraphs": [
+        1,
+        2
+      ],
+      "quote": "",
+      "paragraphs": [
+        1,
+        2
+      ],
+      "correct": true
+    },
+    {
+      "kind": "two_due_dates",
+      "variation": 4,
+      "expected_quote": "",
+      "expected_paragraphs": [
+        1,
+        2
+      ],
+      "quote": "",
+      "paragraphs": [
+        1,
+        2
+      ],
+      "correct": true
+    },
+    {
+      "kind": "equivalent_date_formats",
+      "variation": 4,
+      "expected_quote": "2096-04-17까지",
+      "expected_paragraphs": [
+        1
+      ],
+      "quote": "2096-04-17까지",
+      "paragraphs": [
+        1
+      ],
+      "correct": true
+    },
+    {
+      "kind": "actor_companion",
+      "variation": 5,
+      "expected_quote": "2096-05-17까지",
+      "expected_paragraphs": [
+        1
+      ],
+      "quote": "2096-05-17까지",
+      "paragraphs": [
+        1
+      ],
+      "correct": true
+    },
+    {
+      "kind": "object_companion",
+      "variation": 5,
+      "expected_quote": "2096-05-17까지",
+      "expected_paragraphs": [
+        1
+      ],
+      "quote": "2096-05-17까지",
+      "paragraphs": [
+        1
+      ],
+      "correct": true
+    },
+    {
+      "kind": "related_exception",
+      "variation": 5,
+      "expected_quote": "",
+      "expected_paragraphs": [
+        1,
+        2
+      ],
+      "quote": "",
+      "paragraphs": [
+        1,
+        2
+      ],
+      "correct": true
+    },
+    {
+      "kind": "unrelated_exception",
+      "variation": 5,
+      "expected_quote": "2096-05-17까지",
+      "expected_paragraphs": [
+        1
+      ],
+      "quote": "2096-05-17까지",
+      "paragraphs": [
+        1
+      ],
+      "correct": true
+    },
+    {
+      "kind": "reference_exception",
+      "variation": 5,
+      "expected_quote": "",
+      "expected_paragraphs": [
+        1,
+        2
+      ],
+      "quote": "",
+      "paragraphs": [
+        1,
+        2
+      ],
+      "correct": true
+    },
+    {
+      "kind": "two_due_dates",
+      "variation": 5,
+      "expected_quote": "",
+      "expected_paragraphs": [
+        1,
+        2
+      ],
+      "quote": "",
+      "paragraphs": [
+        1,
+        2
+      ],
+      "correct": true
+    },
+    {
+      "kind": "equivalent_date_formats",
+      "variation": 5,
+      "expected_quote": "2096-05-17까지",
+      "expected_paragraphs": [
+        1
+      ],
+      "quote": "2096-05-17까지",
+      "paragraphs": [
+        1
+      ],
+      "correct": true
+    },
+    {
+      "kind": "actor_companion",
+      "variation": 6,
+      "expected_quote": "2096-06-17까지",
+      "expected_paragraphs": [
+        1
+      ],
+      "quote": "2096-06-17까지",
+      "paragraphs": [
+        1
+      ],
+      "correct": true
+    },
+    {
+      "kind": "object_companion",
+      "variation": 6,
+      "expected_quote": "2096-06-17까지",
+      "expected_paragraphs": [
+        1
+      ],
+      "quote": "2096-06-17까지",
+      "paragraphs": [
+        1
+      ],
+      "correct": true
+    },
+    {
+      "kind": "related_exception",
+      "variation": 6,
+      "expected_quote": "",
+      "expected_paragraphs": [
+        1,
+        2
+      ],
+      "quote": "",
+      "paragraphs": [
+        1,
+        2
+      ],
+      "correct": true
+    },
+    {
+      "kind": "unrelated_exception",
+      "variation": 6,
+      "expected_quote": "2096-06-17까지",
+      "expected_paragraphs": [
+        1
+      ],
+      "quote": "2096-06-17까지",
+      "paragraphs": [
+        1
+      ],
+      "correct": true
+    },
+    {
+      "kind": "reference_exception",
+      "variation": 6,
+      "expected_quote": "",
+      "expected_paragraphs": [
+        1,
+        2
+      ],
+      "quote": "",
+      "paragraphs": [
+        1,
+        2
+      ],
+      "correct": true
+    },
+    {
+      "kind": "two_due_dates",
+      "variation": 6,
+      "expected_quote": "",
+      "expected_paragraphs": [
+        1,
+        2
+      ],
+      "quote": "",
+      "paragraphs": [
+        1,
+        2
+      ],
+      "correct": true
+    },
+    {
+      "kind": "equivalent_date_formats",
+      "variation": 6,
+      "expected_quote": "2096-06-17까지",
+      "expected_paragraphs": [
+        1
+      ],
+      "quote": "2096-06-17까지",
+      "paragraphs": [
+        1
+      ],
+      "correct": true
+    },
+    {
+      "kind": "actor_companion",
+      "variation": 7,
+      "expected_quote": "2096-07-17까지",
+      "expected_paragraphs": [
+        1
+      ],
+      "quote": "2096-07-17까지",
+      "paragraphs": [
+        1
+      ],
+      "correct": true
+    },
+    {
+      "kind": "object_companion",
+      "variation": 7,
+      "expected_quote": "2096-07-17까지",
+      "expected_paragraphs": [
+        1
+      ],
+      "quote": "2096-07-17까지",
+      "paragraphs": [
+        1
+      ],
+      "correct": true
+    },
+    {
+      "kind": "related_exception",
+      "variation": 7,
+      "expected_quote": "",
+      "expected_paragraphs": [
+        1,
+        2
+      ],
+      "quote": "",
+      "paragraphs": [
+        1,
+        2
+      ],
+      "correct": true
+    },
+    {
+      "kind": "unrelated_exception",
+      "variation": 7,
+      "expected_quote": "2096-07-17까지",
+      "expected_paragraphs": [
+        1
+      ],
+      "quote": "2096-07-17까지",
+      "paragraphs": [
+        1
+      ],
+      "correct": true
+    },
+    {
+      "kind": "reference_exception",
+      "variation": 7,
+      "expected_quote": "",
+      "expected_paragraphs": [
+        1,
+        2
+      ],
+      "quote": "",
+      "paragraphs": [
+        1,
+        2
+      ],
+      "correct": true
+    },
+    {
+      "kind": "two_due_dates",
+      "variation": 7,
+      "expected_quote": "",
+      "expected_paragraphs": [
+        1,
+        2
+      ],
+      "quote": "",
+      "paragraphs": [
+        1,
+        2
+      ],
+      "correct": true
+    },
+    {
+      "kind": "equivalent_date_formats",
+      "variation": 7,
+      "expected_quote": "2096-07-17까지",
+      "expected_paragraphs": [
+        1
+      ],
+      "quote": "2096-07-17까지",
+      "paragraphs": [
+        1
+      ],
+      "correct": true
+    },
+    {
+      "kind": "actor_companion",
+      "variation": 8,
+      "expected_quote": "2096-08-17까지",
+      "expected_paragraphs": [
+        1
+      ],
+      "quote": "2096-08-17까지",
+      "paragraphs": [
+        1
+      ],
+      "correct": true
+    },
+    {
+      "kind": "object_companion",
+      "variation": 8,
+      "expected_quote": "2096-08-17까지",
+      "expected_paragraphs": [
+        1
+      ],
+      "quote": "2096-08-17까지",
+      "paragraphs": [
+        1
+      ],
+      "correct": true
+    },
+    {
+      "kind": "related_exception",
+      "variation": 8,
+      "expected_quote": "",
+      "expected_paragraphs": [
+        1,
+        2
+      ],
+      "quote": "",
+      "paragraphs": [
+        1,
+        2
+      ],
+      "correct": true
+    },
+    {
+      "kind": "unrelated_exception",
+      "variation": 8,
+      "expected_quote": "2096-08-17까지",
+      "expected_paragraphs": [
+        1
+      ],
+      "quote": "2096-08-17까지",
+      "paragraphs": [
+        1
+      ],
+      "correct": true
+    },
+    {
+      "kind": "reference_exception",
+      "variation": 8,
+      "expected_quote": "",
+      "expected_paragraphs": [
+        1,
+        2
+      ],
+      "quote": "",
+      "paragraphs": [
+        1,
+        2
+      ],
+      "correct": true
+    },
+    {
+      "kind": "two_due_dates",
+      "variation": 8,
+      "expected_quote": "",
+      "expected_paragraphs": [
+        1,
+        2
+      ],
+      "quote": "",
+      "paragraphs": [
+        1,
+        2
+      ],
+      "correct": true
+    },
+    {
+      "kind": "equivalent_date_formats",
+      "variation": 8,
+      "expected_quote": "2096-08-17까지",
+      "expected_paragraphs": [
+        1
+      ],
+      "quote": "2096-08-17까지",
+      "paragraphs": [
+        1
+      ],
+      "correct": true
+    },
+    {
+      "kind": "actor_companion",
+      "variation": 9,
+      "expected_quote": "2096-09-17까지",
+      "expected_paragraphs": [
+        1
+      ],
+      "quote": "2096-09-17까지",
+      "paragraphs": [
+        1
+      ],
+      "correct": true
+    },
+    {
+      "kind": "object_companion",
+      "variation": 9,
+      "expected_quote": "2096-09-17까지",
+      "expected_paragraphs": [
+        1
+      ],
+      "quote": "2096-09-17까지",
+      "paragraphs": [
+        1
+      ],
+      "correct": true
+    },
+    {
+      "kind": "related_exception",
+      "variation": 9,
+      "expected_quote": "",
+      "expected_paragraphs": [
+        1,
+        2
+      ],
+      "quote": "",
+      "paragraphs": [
+        1,
+        2
+      ],
+      "correct": true
+    },
+    {
+      "kind": "unrelated_exception",
+      "variation": 9,
+      "expected_quote": "2096-09-17까지",
+      "expected_paragraphs": [
+        1
+      ],
+      "quote": "2096-09-17까지",
+      "paragraphs": [
+        1
+      ],
+      "correct": true
+    },
+    {
+      "kind": "reference_exception",
+      "variation": 9,
+      "expected_quote": "",
+      "expected_paragraphs": [
+        1,
+        2
+      ],
+      "quote": "",
+      "paragraphs": [
+        1,
+        2
+      ],
+      "correct": true
+    },
+    {
+      "kind": "two_due_dates",
+      "variation": 9,
+      "expected_quote": "",
+      "expected_paragraphs": [
+        1,
+        2
+      ],
+      "quote": "",
+      "paragraphs": [
+        1,
+        2
+      ],
+      "correct": true
+    },
+    {
+      "kind": "equivalent_date_formats",
+      "variation": 9,
+      "expected_quote": "2096-09-17까지",
+      "expected_paragraphs": [
+        1
+      ],
+      "quote": "2096-09-17까지",
+      "paragraphs": [
+        1
+      ],
+      "correct": true
+    },
+    {
+      "kind": "actor_companion",
+      "variation": 10,
+      "expected_quote": "2096-10-17까지",
+      "expected_paragraphs": [
+        1
+      ],
+      "quote": "2096-10-17까지",
+      "paragraphs": [
+        1
+      ],
+      "correct": true
+    },
+    {
+      "kind": "object_companion",
+      "variation": 10,
+      "expected_quote": "2096-10-17까지",
+      "expected_paragraphs": [
+        1
+      ],
+      "quote": "2096-10-17까지",
+      "paragraphs": [
+        1
+      ],
+      "correct": true
+    },
+    {
+      "kind": "related_exception",
+      "variation": 10,
+      "expected_quote": "",
+      "expected_paragraphs": [
+        1,
+        2
+      ],
+      "quote": "",
+      "paragraphs": [
+        1,
+        2
+      ],
+      "correct": true
+    },
+    {
+      "kind": "unrelated_exception",
+      "variation": 10,
+      "expected_quote": "2096-10-17까지",
+      "expected_paragraphs": [
+        1
+      ],
+      "quote": "2096-10-17까지",
+      "paragraphs": [
+        1
+      ],
+      "correct": true
+    },
+    {
+      "kind": "reference_exception",
+      "variation": 10,
+      "expected_quote": "",
+      "expected_paragraphs": [
+        1,
+        2
+      ],
+      "quote": "",
+      "paragraphs": [
+        1,
+        2
+      ],
+      "correct": true
+    },
+    {
+      "kind": "two_due_dates",
+      "variation": 10,
+      "expected_quote": "",
+      "expected_paragraphs": [
+        1,
+        2
+      ],
+      "quote": "",
+      "paragraphs": [
+        1,
+        2
+      ],
+      "correct": true
+    },
+    {
+      "kind": "equivalent_date_formats",
+      "variation": 10,
+      "expected_quote": "2096-10-17까지",
+      "expected_paragraphs": [
+        1
+      ],
+      "quote": "2096-10-17까지",
+      "paragraphs": [
+        1
+      ],
+      "correct": true
+    },
+    {
+      "kind": "actor_companion",
+      "variation": 11,
+      "expected_quote": "2096-11-17까지",
+      "expected_paragraphs": [
+        1
+      ],
+      "quote": "2096-11-17까지",
+      "paragraphs": [
+        1
+      ],
+      "correct": true
+    },
+    {
+      "kind": "object_companion",
+      "variation": 11,
+      "expected_quote": "2096-11-17까지",
+      "expected_paragraphs": [
+        1
+      ],
+      "quote": "2096-11-17까지",
+      "paragraphs": [
+        1
+      ],
+      "correct": true
+    },
+    {
+      "kind": "related_exception",
+      "variation": 11,
+      "expected_quote": "",
+      "expected_paragraphs": [
+        1,
+        2
+      ],
+      "quote": "",
+      "paragraphs": [
+        1,
+        2
+      ],
+      "correct": true
+    },
+    {
+      "kind": "unrelated_exception",
+      "variation": 11,
+      "expected_quote": "2096-11-17까지",
+      "expected_paragraphs": [
+        1
+      ],
+      "quote": "2096-11-17까지",
+      "paragraphs": [
+        1
+      ],
+      "correct": true
+    },
+    {
+      "kind": "reference_exception",
+      "variation": 11,
+      "expected_quote": "",
+      "expected_paragraphs": [
+        1,
+        2
+      ],
+      "quote": "",
+      "paragraphs": [
+        1,
+        2
+      ],
+      "correct": true
+    },
+    {
+      "kind": "two_due_dates",
+      "variation": 11,
+      "expected_quote": "",
+      "expected_paragraphs": [
+        1,
+        2
+      ],
+      "quote": "",
+      "paragraphs": [
+        1,
+        2
+      ],
+      "correct": true
+    },
+    {
+      "kind": "equivalent_date_formats",
+      "variation": 11,
+      "expected_quote": "2096-11-17까지",
+      "expected_paragraphs": [
+        1
+      ],
+      "quote": "2096-11-17까지",
+      "paragraphs": [
+        1
+      ],
+      "correct": true
+    },
+    {
+      "kind": "actor_companion",
+      "variation": 12,
+      "expected_quote": "2096-12-17까지",
+      "expected_paragraphs": [
+        1
+      ],
+      "quote": "2096-12-17까지",
+      "paragraphs": [
+        1
+      ],
+      "correct": true
+    },
+    {
+      "kind": "object_companion",
+      "variation": 12,
+      "expected_quote": "2096-12-17까지",
+      "expected_paragraphs": [
+        1
+      ],
+      "quote": "2096-12-17까지",
+      "paragraphs": [
+        1
+      ],
+      "correct": true
+    },
+    {
+      "kind": "related_exception",
+      "variation": 12,
+      "expected_quote": "",
+      "expected_paragraphs": [
+        1,
+        2
+      ],
+      "quote": "",
+      "paragraphs": [
+        1,
+        2
+      ],
+      "correct": true
+    },
+    {
+      "kind": "unrelated_exception",
+      "variation": 12,
+      "expected_quote": "2096-12-17까지",
+      "expected_paragraphs": [
+        1
+      ],
+      "quote": "2096-12-17까지",
+      "paragraphs": [
+        1
+      ],
+      "correct": true
+    },
+    {
+      "kind": "reference_exception",
+      "variation": 12,
+      "expected_quote": "",
+      "expected_paragraphs": [
+        1,
+        2
+      ],
+      "quote": "",
+      "paragraphs": [
+        1,
+        2
+      ],
+      "correct": true
+    },
+    {
+      "kind": "two_due_dates",
+      "variation": 12,
+      "expected_quote": "",
+      "expected_paragraphs": [
+        1,
+        2
+      ],
+      "quote": "",
+      "paragraphs": [
+        1,
+        2
+      ],
+      "correct": true
+    },
+    {
+      "kind": "equivalent_date_formats",
+      "variation": 12,
+      "expected_quote": "2096-12-17까지",
+      "expected_paragraphs": [
+        1
+      ],
+      "quote": "2096-12-17까지",
+      "paragraphs": [
+        1
+      ],
+      "correct": true
+    }
+  ]
+}

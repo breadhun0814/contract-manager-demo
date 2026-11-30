@@ -1,0 +1,175 @@
+{
+  "completed_at_kst": "2026-11-26T15:00:21+09:00",
+  "time_source": "clock.curr_time supplied UTC",
+  "goal_scope": "Accuracy implementation, verification and local handoff until15:00; not zero remaining errors",
+  "github_uploaded": false,
+  "remote_main_observed_at_close": "ce4b0d822fd4609531cb42ad644b263d7035479c",
+  "app_commit": "a5ab938f0b30d89e00db73a7fe16297949a9692e",
+  "source_manifest_checkpoint": "f0bba7c76cbb500ec1aed2f9a1c01a2302067250",
+  "bundle_commit": "21b2c959650a27b0c582a4a1ee5dd4cce11a9f6a",
+  "closing_metadata_not_in_bundle": true,
+  "source_files_rechecked": 819,
+  "source_receipt_passed": true,
+  "fixed60_historical_strict": {
+    "n": 60,
+    "correct": 54,
+    "positive_n": 30,
+    "correct_quotes": 25,
+    "abstained_positives": 5,
+    "negative_n": 30,
+    "correct_abstentions": 29,
+    "false_quotes": 0
+  },
+  "fixed60_actual_api": {
+    "before": {
+      "n": 60,
+      "positive_n": 30,
+      "negative_n": 30,
+      "correct": 53,
+      "correct_citations": 24,
+      "unnecessary_abstentions": 6,
+      "wrong_positive_citations": 0,
+      "false_citations": 1,
+      "invalid_source_quotes": 0,
+      "unverified_with_refs": 35,
+      "parsed_text_and_ids_preserved": 60
+    },
+    "after": {
+      "n": 60,
+      "positive_n": 30,
+      "negative_n": 30,
+      "correct": 54,
+      "correct_citations": 24,
+      "unnecessary_abstentions": 6,
+      "wrong_positive_citations": 0,
+      "false_citations": 0,
+      "invalid_source_quotes": 0,
+      "unverified_with_refs": 36,
+      "parsed_text_and_ids_preserved": 60
+    },
+    "transport": "FastAPI TestClient with actual local Qwen/E5; not network/browser"
+  },
+  "unresolved_actual_api_positive_abstentions": 6,
+  "actual_api_false_citations": 0,
+  "confirmation_matrix": {
+    "n": 504,
+    "correct": 504,
+    "positive_n": 230,
+    "correct_citations": 230,
+    "unnecessary_abstentions": 0,
+    "wrong_positive_citations": 0,
+    "negative_n": 274,
+    "false_citations": 0,
+    "missing_required_review": 0
+  },
+  "sqlite": {
+    "discovered": 323,
+    "passed": 321,
+    "postgres_only_skipped": 2
+  },
+  "postgres_discovered_and_passed": 323,
+  "automatic_chrome_flows": 44,
+  "latest_development_composition": {
+    "n": 1000,
+    "correct": 1000,
+    "positive_n": 496,
+    "correct_citations": 496,
+    "unnecessary_abstentions": 0,
+    "wrong_positive_citations": 0,
+    "negative_n": 504,
+    "false_citations": 0,
+    "missing_required_review": 0
+  },
+  "final_validation_job_exit_statuses": {
+    "observed_at_utc": "2026-11-26 05:56:30 UTC",
+    "source": "Completed exec session exit status; output content omitted",
+    "final_jobs_only_not_historical_failed_or_stopped_runs": true,
+    "jobs": {
+      "final_sqlite": {
+        "session": 74300,
+        "exit_code": 0
+      },
+      "confirmation_matrix_and_legacy_fixed60": {
+        "session": 69563,
+        "exit_code": 0
+      },
+      "request_frame_development_confirmation": {
+        "session": 71969,
+        "exit_code": 0
+      },
+      "actual_model_browser_and_api_integrations": {
+        "session": 40217,
+        "exit_code": 0
+      },
+      "final_development_composition_1000": {
+        "session": 50915,
+        "exit_code": 0
+      },
+      "fresh_source_core_with_real_ocr": {
+        "session": 1169,
+        "exit_code": 0
+      },
+      "fresh_source_http_demo": {
+        "session": 38060,
+        "exit_code": 0
+      },
+      "current_fixed60_aggregate_diagnosis": {
+        "session": 29903,
+        "exit_code": 0
+      },
+      "published_fixed60_aggregate_diagnosis": {
+        "session": 73916,
+        "exit_code": 0
+      },
+      "current_fixed60_actual_api": {
+        "session": 32119,
+        "exit_code": 0
+      },
+      "published_fixed60_actual_api": {
+        "session": 46049,
+        "exit_code": 0
+      },
+      "source_scope_delta_diagnosis": {
+        "session": 52927,
+        "exit_code": 0
+      }
+    }
+  },
+  "independent_enterprise_accuracy_evaluation": false,
+  "other_physical_pc_verified": false,
+  "package": {
+    "github_uploaded": false,
+    "package_name": "contract-manager-handoff-1500-20261126.zip",
+    "package_bytes": 10058783,
+    "package_sha256": "8fd64bf387b64bae169e6da4178f04a668a618626ad482d8805b29d75d7a7a1c",
+    "entries_sha256": {
+      "contract-manager-local-20261126-21b2c95.bundle": "edb211453d3b3ef26750fd11214bafcbb50845ad1189ed8a85df854e30851146",
+      "LOCAL_TRANSFER_20261126.md": "a1b171375bffa192bcb135083e6a8116389ecd0da8228881aca109393e0ae1d8",
+      "NEXT_ACCURACY_WORK_20261126.md": "d3aa81b40eccc06e1ef06ef72781ef0ea70adba9a931f7a9e7fffde44a825475",
+      "TRANSFER_CHECK.json": "504bf373cd6030513c224083a6b0c4d0919ae689785008456d66b4c719bfdd05"
+    },
+    "zip_crc_and_entry_hashes_passed": true,
+    "bundle_commit": "21b2c959650a27b0c582a4a1ee5dd4cce11a9f6a",
+    "app_commit": "a5ab938f0b30d89e00db73a7fe16297949a9692e",
+    "new_loose_handoff_metadata_in_zip": [
+      "NEXT_ACCURACY_WORK_20261126.md"
+    ],
+    "actual_local_clone_verified": true,
+    "other_physical_pc": false,
+    "new_environment_installed_in_clone": false
+  },
+  "metadata_outside_source_manifest": [
+    "evaluation/LOCAL_TRANSFER_20261126.md",
+    "evaluation/NEXT_ACCURACY_WORK_20261126.md",
+    "evaluation/local-package-20261126.json",
+    "evaluation/local-transfer-20261126.json"
+  ],
+  "metadata_sha256": {
+    "evaluation/LOCAL_TRANSFER_20261126.md": "a1b171375bffa192bcb135083e6a8116389ecd0da8228881aca109393e0ae1d8",
+    "evaluation/NEXT_ACCURACY_WORK_20261126.md": "d3aa81b40eccc06e1ef06ef72781ef0ea70adba9a931f7a9e7fffde44a825475",
+    "evaluation/local-package-20261126.json": "f9a83ade7026e9c8b2569f9c59748881471769b2aff716f12d19a11acdad0489",
+    "evaluation/local-transfer-20261126.json": "504bf373cd6030513c224083a6b0c4d0919ae689785008456d66b4c719bfdd05"
+  },
+  "closing_report_self_excluded_from_hashes": true,
+  "remaining_work": "evaluation/NEXT_ACCURACY_WORK_20261126.md"
+}

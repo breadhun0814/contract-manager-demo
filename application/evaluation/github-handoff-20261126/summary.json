@@ -1,0 +1,18 @@
+{
+  "synthetic": true,
+  "same_physical_windows": true,
+  "archive_commit": "ba9e85a139ef01989b2d1e19580d96b66321ba74",
+  "archive_sha256": "d7dce8b868718848b3e887dccbaa22c017436eda22bb5d415d5eae4c9a4c077d",
+  "new_core_virtual_environment": true,
+  "setup_demo_passed": true,
+  "pip_check_passed": true,
+  "core_discovered": 323,
+  "core_passed": 321,
+  "postgres_only_skipped": 2,
+  "real_ocr_enabled": true,
+  "demo_http_passed": true,
+  "model_connected_in_fresh_demo": false,
+  "new_ml_installation": false,
+  "other_physical_pc": false,
+  "passed": true
+}

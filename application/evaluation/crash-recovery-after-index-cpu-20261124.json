@@ -1,0 +1,20 @@
+{
+  "synthetic": true,
+  "real_local_models": true,
+  "passed": true,
+  "source_commit": "774a8d57daef427475cbae145f52884b1fc18893",
+  "harness_sha256": "6cf41d2eaaf8896ef37bc83d4e4b713dd30e85b57d18b26e814869489544f77d",
+  "requested_checkpoint_stage": "after-index",
+  "purpose": "Owned process interruption and durable analysis resume, not model accuracy.",
+  "checkpoints_before_kill": 4,
+  "job_before_kill": "running",
+  "owned_server_interrupted": true,
+  "index_collection_existed_before_kill": true,
+  "restart_detected_inactive_running_job": true,
+  "candidate_count": 1,
+  "final_job": "finished",
+  "chrome_resumed_and_approved": true,
+  "original_sha256": "cd5ab774ab1aaa3a19ed233b794f22995e7169254df5e8d9d1c88ce5f4923589",
+  "temporary_stores_removed": true,
+  "servers_stopped": true
+}

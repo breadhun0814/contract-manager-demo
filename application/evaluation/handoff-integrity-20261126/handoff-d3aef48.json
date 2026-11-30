@@ -1,0 +1,2386 @@
+{
+  "schema": "contract-manager-handoff-v1",
+  "app_commit": "d0defb742ca510c283c980250b69a44e5fcaabdd",
+  "checkpoint_commit": "d3aef486e352457a627201281d95fa8e10a7a129",
+  "files": {
+    ".env.example": {
+      "normalization": "raw",
+      "sha256": "26170f1b0cb331bfce248f6742afa1aac8fdf3db4a9ee230796b76d1703d39ff"
+    },
+    ".gitattributes": {
+      "normalization": "lf",
+      "sha256": "209616139166a7629661074f8d92fefbbdb37524fb67349bb7d6f46692b8b9a3"
+    },
+    ".gitignore": {
+      "normalization": "lf",
+      "sha256": "b69398c6b589b7f92c3f48eec0766ef4d350098163711d4439999194b43cdce9"
+    },
+    "AGENTS.md": {
+      "normalization": "lf",
+      "sha256": "a8ecc2815d09e8d0e3c0fa5e941ee09eab17d4ff38f0c75296c05446385756ba"
+    },
+    "CONTINUE_PROMPT.md": {
+      "normalization": "lf",
+      "sha256": "c4d743110a657e24d0c5d70502f3e8ddacc1867c5201bbb9b16e06abac30918b"
+    },
+    "HANDOFF.md": {
+      "normalization": "lf",
+      "sha256": "2d0893d379c84f8043f31d183c2893b5a942444264e73663beb8c5973186fc54"
+    },
+    "PLAN.md": {
+      "normalization": "lf",
+      "sha256": "d2e1fb7c7bb32bac1eaba6d727c1eb97944f75f7041bc8cd8bd2194288541c2a"
+    },
+    "README.md": {
+      "normalization": "lf",
+      "sha256": "a9f859f7f2048f085998223cfd08d389d5a7b6efebb756a08324b95b4e32930c"
+    },
+    "ai_routes.py": {
+      "normalization": "lf",
+      "sha256": "dd8b0948d18986adc49ccf36cfd21c3cbf6cc47c8253335420b4541d3a6b2330"
+    },
+    "alembic.ini": {
+      "normalization": "lf",
+      "sha256": "377e9009746d59eeeff9f4bfa7111f197acb3e3472f95b7840fa17bb684be574"
+    },
+    "api.py": {
+      "normalization": "lf",
+      "sha256": "ea64ecc8921910b7d32efefb53214692be7f0f0ebedc450b749dc5e49b575380"
+    },
+    "calendar_export.py": {
+      "normalization": "lf",
+      "sha256": "4178b6044fd3d0abf6fe88bacd7d61b3998b3e4353c6e7acce807ffe5e69e991"
+    },
+    "clause_evaluate.py": {
+      "normalization": "lf",
+      "sha256": "ce26d08500006b113cf7b3ec2d8a0c016e471a3b2aa976240f49596a7669e029"
+    },
+    "clause_links.py": {
+      "normalization": "lf",
+      "sha256": "e7f741b645fae153fa6c4ffdadbcdf89c6535ef70d1fcec7398756c51a4d1c63"
+    },
+    "deadline_suggestions.py": {
+      "normalization": "lf",
+      "sha256": "f87b1acbaf8900cf51a6be2c038d252a6de981cde8fd09c94e246c5d71e6b30c"
+    },
+    "deadlines.py": {
+      "normalization": "lf",
+      "sha256": "7f98011440e483fd4d25e0eca4880ee1ca18e6fc4d5674fead0a90d7a50431d0"
+    },
+    "dist/assets/index-BXAf7Opd.js": {
+      "normalization": "lf",
+      "sha256": "f4d9f79178e7da315dcfdef6c888e0682aa09b31ab26f8007f9ae1daec77025a"
+    },
+    "dist/assets/index-CDxsenb5.css": {
+      "normalization": "lf",
+      "sha256": "fc9b80480687fde3f581fafc70fa10044c9bd480f9f368c953992b7b95ac2256"
+    },
+    "dist/index.html": {
+      "normalization": "lf",
+      "sha256": "782c7363cf96cb3f1d2e738499b129b9fda21d24debe49af586f79a4033cefc4"
+    },
+    "doctor.py": {
+      "normalization": "lf",
+      "sha256": "374dbccc402bb315df9222dc77ca5169a861e1678ad81a9767d0f04138ad1f9a"
+    },
+    "documents.py": {
+      "normalization": "lf",
+      "sha256": "c6687223984ec497933b056d18852fd5f5d7b265c54433a8d783b5fd7e7ab26b"
+    },
+    "download_models.py": {
+      "normalization": "lf",
+      "sha256": "2490c23d25e317fb99d49e89490c5bd9895fce85a9c3b412a370034898491f3f"
+    },
+    "evaluation/ACCURACY_1600_20261125.md": {
+      "normalization": "lf",
+      "sha256": "6a706cd26c0550287a8db575264a983e079eb8dd392347fa880f7af21c0b9048"
+    },
+    "evaluation/AMOUNT_EVIDENCE_ACCURACY_20261126.md": {
+      "normalization": "lf",
+      "sha256": "8371ecff02e5b1ff73f82803155404df3429b21976d2b9aa735cf925cceddeae"
+    },
+    "evaluation/ANSWER_FORM_ACCURACY_20261125.md": {
+      "normalization": "lf",
+      "sha256": "1e715fef5e7044ad557c75a154e7fa6e92e92494c357dcd5912919e92a1276ac"
+    },
+    "evaluation/CONTRACT_AMOUNT_ACCURACY_20261126.md": {
+      "normalization": "lf",
+      "sha256": "dbded724992addd021bc9b5e8a30a4f3bef9154b8afb0511dc9da5d67ed7b4b7"
+    },
+    "evaluation/COORDINATION_ACCURACY_20261125.md": {
+      "normalization": "lf",
+      "sha256": "d67f17fda2840016498901e3e382d27788771a4079fe025c9133a6db6e96f239"
+    },
+    "evaluation/DEADLINE_QUERY_ACCURACY_20261125.md": {
+      "normalization": "lf",
+      "sha256": "04926917653686a3b2d6a612117dfb1a118edf18202b1028c1115716e3668a99"
+    },
+    "evaluation/GITHUB_HANDOFF_20261125.md": {
+      "normalization": "lf",
+      "sha256": "a59bd6f8564e43c96e395820121eb669bc540219bf1ac7e3a94875182f153815"
+    },
+    "evaluation/MONEY_CLAIMS_ACCURACY_20261126.md": {
+      "normalization": "lf",
+      "sha256": "2108f0793124d95186f5960c1126c945a3db0f386a84f12814c4a535687ad54e"
+    },
+    "evaluation/MONEY_CONDITION_ACCURACY_20261126.md": {
+      "normalization": "lf",
+      "sha256": "6cc3ee9025ec29e32332780354ee77bf03aa168aea8c1edb924cdef099d54158"
+    },
+    "evaluation/MONEY_DEADLINE_ACCURACY_20261126.md": {
+      "normalization": "lf",
+      "sha256": "97223087d1be9a1b4a9a576e02e2460f24fc095f5bbc66a588ff950ae26c8015"
+    },
+    "evaluation/MONEY_KIND_ACCURACY_20261126.md": {
+      "normalization": "lf",
+      "sha256": "03bcd8a03ba53b6a179f5943db6069145a2a918e6127892d6e4a43aebe8de9a9"
+    },
+    "evaluation/MONEY_NOTATION_ACCURACY_20261126.md": {
+      "normalization": "lf",
+      "sha256": "2a7d2795c736a588db357dc2f380f0bfc257519cfa055841ae2eb3ac766696a3"
+    },
+    "evaluation/MONEY_REQUEST_ACCURACY_20261126.md": {
+      "normalization": "lf",
+      "sha256": "59a2660addb7424ea3de0a890c17b3b59423cce9eea3cafd3462ef999c9d92ab"
+    },
+    "evaluation/MONEY_RETRIEVAL_ACCURACY_20261126.md": {
+      "normalization": "lf",
+      "sha256": "421981f0948472ba5b6b889d8d2ca3dfa6f4e73991e16bb6d59357cd06ad3dbd"
+    },
+    "evaluation/MONEY_TARGET_ACCURACY_20261126.md": {
+      "normalization": "lf",
+      "sha256": "9e09688923a674f92632ebb88b2f6ac0351b663b2ba8c7eec547b6c7d5d5f01f"
+    },
+    "evaluation/MONEY_TOKEN_ACCURACY_20261126.md": {
+      "normalization": "lf",
+      "sha256": "6ba1c8bddfef2101bb09e6d6bd6ef3d0cf2c30e1d83c2a4d019b3478d422c3c1"
+    },
+    "evaluation/MONEY_UNIT_ACCURACY_20261126.md": {
+      "normalization": "lf",
+      "sha256": "2ea03ea50cdbe09851fb3ffdc84d6b6e42ff51a861e533b968f207911de969a5"
+    },
+    "evaluation/REAL_CONTRACT_REVIEW.md": {
+      "normalization": "lf",
+      "sha256": "45e83f8673ca8ab621b5bdd3cce848c857d94f015f8cedebfb14cdd5026ff328"
+    },
+    "evaluation/VERIFICATION.md": {
+      "normalization": "lf",
+      "sha256": "a2c28e651e51db4a75bbc46deed2062711c584b5359ea40123b17f94d019fe79"
+    },
+    "evaluation/WORK_SESSION_20261126.md": {
+      "normalization": "lf",
+      "sha256": "61b891f66d8e7a80b8e42a0a263ab0a16e1596d12d64d0b2b44f1a4d8fef4d83"
+    },
+    "evaluation/accuracy-1600-20261125.json": {
+      "normalization": "lf",
+      "sha256": "a2c0418021208fab9a8faf6fca0a13607803317ed2417ff210391a013c48116a"
+    },
+    "evaluation/adapter-qwen-ko-v3/README.md": {
+      "normalization": "lf",
+      "sha256": "b082fe50c041279394cb01fe96efe7763854d80902dcdabeff7372ce5478e26e"
+    },
+    "evaluation/adapter-qwen-ko-v3/adapter_config.json": {
+      "normalization": "lf",
+      "sha256": "3ec149ffb4e922df6c9346478fdcb49485e72c8d3fb0ed68ded034340ee4d205"
+    },
+    "evaluation/adapter-qwen-ko-v3/adapter_model.safetensors": {
+      "normalization": "raw",
+      "sha256": "88d3e4e7c49a4680d9fc0d4509967cbc90b5d2b90cd0169e050770840ad2842d"
+    },
+    "evaluation/adapter-qwen-ko-v4/README.md": {
+      "normalization": "lf",
+      "sha256": "162d2999adae7ffc77c0fdaaa8e6ed00da96ef790c9df124af4bb80712b4f30a"
+    },
+    "evaluation/adapter-qwen-ko-v4/adapter_config.json": {
+      "normalization": "lf",
+      "sha256": "3ec149ffb4e922df6c9346478fdcb49485e72c8d3fb0ed68ded034340ee4d205"
+    },
+    "evaluation/adapter-qwen-ko-v4/adapter_model.safetensors": {
+      "normalization": "raw",
+      "sha256": "8355f4fdc0921947fead2b4f398a19d3085e45661945dcdc094262253f944b2d"
+    },
+    "evaluation/adapter-qwen-ko/README.md": {
+      "normalization": "lf",
+      "sha256": "c6a20d5d28445b51e532e6ae5df4fb52b45d0b92a7a0d8bbf05ce9744dc069cc"
+    },
+    "evaluation/adapter-qwen-ko/adapter_config.json": {
+      "normalization": "lf",
+      "sha256": "3ec149ffb4e922df6c9346478fdcb49485e72c8d3fb0ed68ded034340ee4d205"
+    },
+    "evaluation/adapter-qwen-ko/adapter_model.safetensors": {
+      "normalization": "raw",
+      "sha256": "40d985d3ca01f0f7ac837955013d3cc003f4e0af3484d6740d82773ec01af82d"
+    },
+    "evaluation/adapter/README.md": {
+      "normalization": "lf",
+      "sha256": "52afb42468fa05365f618288655d61233ebdb820c61be8d3b8aa2c70f6e82d9b"
+    },
+    "evaluation/adapter/adapter_config.json": {
+      "normalization": "lf",
+      "sha256": "900fb78c70cc2a08172a4af76501efc65272bc0cce0ec3cb862421b62fc3b3e9"
+    },
+    "evaluation/adapter/adapter_model.safetensors": {
+      "normalization": "raw",
+      "sha256": "eeede6b6e6b288cc9ed99aab9a2e80185cac5ffc5f32b5049b8a157fc2dbb441"
+    },
+    "evaluation/amount-evidence-20261126/amount-lifecycle.json": {
+      "normalization": "lf",
+      "sha256": "1a8d44c072ec7927b23ab69f3f39c82d1957eb900beedcca0c1076b31db15c24"
+    },
+    "evaluation/amount-evidence-20261126/amount_fixed60_1126.py.executed.txt": {
+      "normalization": "lf",
+      "sha256": "47a22e8712cfef526a1e6026fb9f82dcd3bc6f32c0d8ed5f2e4d33db083451f6"
+    },
+    "evaluation/amount-evidence-20261126/baseline-confirmation.json": {
+      "normalization": "lf",
+      "sha256": "afdf93194e73980ffc615726943eef9ac3ef0868e4ab32362f7150a869829f1d"
+    },
+    "evaluation/amount-evidence-20261126/baseline-development.json": {
+      "normalization": "lf",
+      "sha256": "87c2597c9faaa9ec62a9e2ff21169dcc0e0cc85750f8735cf7f65351dcaf0912"
+    },
+    "evaluation/amount-evidence-20261126/browser.log": {
+      "normalization": "lf",
+      "sha256": "cbaa8bf22c780a524ab4e0fb7487241ea8d0c49167836ef837155043f49f0228"
+    },
+    "evaluation/amount-evidence-20261126/build.log": {
+      "normalization": "lf",
+      "sha256": "3d54e02f12509f26a41c499e8d38cd99c5618a034024766f58a4dac0fb965aa6"
+    },
+    "evaluation/amount-evidence-20261126/check_amount_integrations_1126.py.executed.txt": {
+      "normalization": "lf",
+      "sha256": "bdc7c5078f2b844f434e8bdce8906ce3cb5e48485880bbe541df2c7dc3d068c8"
+    },
+    "evaluation/amount-evidence-20261126/development-rules-first.json": {
+      "normalization": "lf",
+      "sha256": "15d9e5cb7144b8d24c51b530dbb32035490a3f218a4830341bac3a74fd2b21fa"
+    },
+    "evaluation/amount-evidence-20261126/development-rules-third.json": {
+      "normalization": "lf",
+      "sha256": "ce20a96718819150bc55192dfe235de48146ff44c4cea74a68039ceb77bbf937"
+    },
+    "evaluation/amount-evidence-20261126/final-confirmation.json": {
+      "normalization": "lf",
+      "sha256": "f8a4f0524b7ad1a78c258038f19c525ce3838ac282f94bf2117a73e43943516a"
+    },
+    "evaluation/amount-evidence-20261126/final-development.json": {
+      "normalization": "lf",
+      "sha256": "c1fccbf4d92e7547ed0a61fe0eb3fee1b89071781c4148455729d828400ad541"
+    },
+    "evaluation/amount-evidence-20261126/fixed60-paired.json": {
+      "normalization": "lf",
+      "sha256": "4175c800bc30ac210eaf7741a769bbcbf6ee56b6f846a6b6538e195c85b519c9"
+    },
+    "evaluation/amount-evidence-20261126/fixed60-reproducible.json": {
+      "normalization": "lf",
+      "sha256": "f85cad5c2baf32a15bb6bcfdf50cc6042d00485ee98c61efcc8eb513d856a875"
+    },
+    "evaluation/amount-evidence-20261126/integrations.json": {
+      "normalization": "lf",
+      "sha256": "e070275bb63ed3a0cefac6ce934d4da9bf52ccb5f223850b2ff8c8699dc4487c"
+    },
+    "evaluation/amount-evidence-20261126/postgres.json": {
+      "normalization": "lf",
+      "sha256": "4f787eaafcc8780085140cc61d6e9d07def90dce6d027f68cbc0ccfe6cdf9136"
+    },
+    "evaluation/amount-evidence-20261126/restore.log": {
+      "normalization": "lf",
+      "sha256": "05740cf8177448d6beb518bde9b9e167e880a12afc1d08e1cbcde0608980b09b"
+    },
+    "evaluation/amount-evidence-20261126/sqlite.log": {
+      "normalization": "lf",
+      "sha256": "c0f995583c87d8f2dd98c8ae7901974384066d660382ab75a12226c97afc926c"
+    },
+    "evaluation/amount-evidence-accuracy-20261126.json": {
+      "normalization": "lf",
+      "sha256": "65ecbb439b7ad36e67d05823fd7ff428f1ddbffb8318f8534794afb6d6875943"
+    },
+    "evaluation/answer-form-accuracy-20261125.json": {
+      "normalization": "lf",
+      "sha256": "ffe23c68cd0bf316ac168ff7e5c060ba8065361aa1042752b390a9e0e506729c"
+    },
+    "evaluation/check_followup_variations.py": {
+      "normalization": "lf",
+      "sha256": "b3b7cf83978a6a83ee52d3e400d27cbfd0a691b2df9e5207f6c85114f65d3f8f"
+    },
+    "evaluation/clause-review-independent.json": {
+      "normalization": "lf",
+      "sha256": "59b72250960282bba09d3e88ee6743b24377242d4fee8844f171bc72fe0d35a2"
+    },
+    "evaluation/clause-review-model-before-retry.json": {
+      "normalization": "lf",
+      "sha256": "8bf6e81721f7605c82fb3e69138d1b8a80c89e5d18862b652482c548306bf830"
+    },
+    "evaluation/clause-review-model.json": {
+      "normalization": "lf",
+      "sha256": "554fc5bbd235d2cce10a939d0b6836fdd74bbcde6484e9ea915e92a6bc70a211"
+    },
+    "evaluation/continuation-final-20261125.json": {
+      "normalization": "lf",
+      "sha256": "82a5d607d4279294dd09e5838a6a41d7385833f0021cd0da9bacba028ef4db15"
+    },
+    "evaluation/continuation-verification-20261125.json": {
+      "normalization": "lf",
+      "sha256": "fbc4860564baad0221cad1abbeb33f847f57607a4cae9c15a7e2a86a2993f026"
+    },
+    "evaluation/contract-amounts-20261126/baseline-confirmation.json": {
+      "normalization": "lf",
+      "sha256": "4ec38e398f1d14bf221b27af7de4315660136daaac05823a4c6b04d662adbce7"
+    },
+    "evaluation/contract-amounts-20261126/baseline-development.json": {
+      "normalization": "lf",
+      "sha256": "eed2d406446de2d61fe32ad35c5cb8dd5c7a853de09ec26cbf4d8ed8cd25d633"
+    },
+    "evaluation/contract-amounts-20261126/build.log": {
+      "normalization": "lf",
+      "sha256": "b34d5cb989c82def07edc1a879d003a4cb899253038a8b218b66b020f8da385f"
+    },
+    "evaluation/contract-amounts-20261126/candidate-confirmation.json": {
+      "normalization": "lf",
+      "sha256": "fddfc782ed4ea231bc943f04e34842bff84176fd182775a1031b8b98ab0e643c"
+    },
+    "evaluation/contract-amounts-20261126/candidate-development.json": {
+      "normalization": "lf",
+      "sha256": "bdbf796bd63db0e8b58ee8bc722b7c020449850c0893092ba251e352c0d9fba5"
+    },
+    "evaluation/contract-amounts-20261126/confirmation-matrix.json": {
+      "normalization": "lf",
+      "sha256": "34c4c8db6bdcd703c7bf1ced01b4bd46e1ec38d674be6f4945d320d8f41ee142"
+    },
+    "evaluation/contract-amounts-20261126/contract-lifecycle.json": {
+      "normalization": "lf",
+      "sha256": "8a880e2a21bef9946d01eb38c3e033974fee57b411294e9fb80ccfc687e597cf"
+    },
+    "evaluation/contract-amounts-20261126/contract-lifecycle.log": {
+      "normalization": "lf",
+      "sha256": "76a945dee3c77d2cfd2d9585649adc2dee7001e3b233b9503c70611f412c22f5"
+    },
+    "evaluation/contract-amounts-20261126/fixed60-paired-published.json": {
+      "normalization": "lf",
+      "sha256": "dab1bcb63582ca433d34f6a7e0967824b4d0f6e595a284f007ff98a4e7427bc0"
+    },
+    "evaluation/contract-amounts-20261126/integrations-driver.log": {
+      "normalization": "lf",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "evaluation/contract-amounts-20261126/integrations/browser.log": {
+      "normalization": "lf",
+      "sha256": "1bccca192921d11080394b3c3601ea4aa104179034178fffe6aa2b4e5dff46ea"
+    },
+    "evaluation/contract-amounts-20261126/integrations/integrations.json": {
+      "normalization": "lf",
+      "sha256": "0239d595db8266f68f8faad84158b3f51127f31a36bb6a91e4cc9b8c3b73573b"
+    },
+    "evaluation/contract-amounts-20261126/postgres.json": {
+      "normalization": "lf",
+      "sha256": "1d33950eb032856fb43d56390b01f1ae3e5b15abe0d59f1e0551817cc99a148a"
+    },
+    "evaluation/contract-amounts-20261126/sqlite.log": {
+      "normalization": "lf",
+      "sha256": "7301be84f6d654b67ef6e69eacd304f1f7ba58cac641dfd2f1d35e5cbb947c6e"
+    },
+    "evaluation/contract-amounts-20261126/targeted.log": {
+      "normalization": "lf",
+      "sha256": "7c16ded02d505ccc08f3bac3d0c4a852f7fa1d8318eb9cfc938af70c88c6362e"
+    },
+    "evaluation/contract-amounts-accuracy-20261126.json": {
+      "normalization": "lf",
+      "sha256": "9ea150d9ed70864f24b122fcf843a9db9f01f1f4f059103f51816ae2b9d2921c"
+    },
+    "evaluation/coordination-accuracy-20261125.json": {
+      "normalization": "lf",
+      "sha256": "91b6ed095a1e8aacb3729daa6f922b509ecbf07149a9931484db2bd4e05f0e9e"
+    },
+    "evaluation/cpu-runtime-20261124.json": {
+      "normalization": "lf",
+      "sha256": "2138ac760afc1a861a9f82d5355bde2a8f9f600f60a9cd87d845829737b00d71"
+    },
+    "evaluation/crash-recovery-after-index-cpu-20261124.json": {
+      "normalization": "lf",
+      "sha256": "6387f2bcfb1386c307ab530ec4fe92398bd0ed75587e9b0254f884d63688c394"
+    },
+    "evaluation/crash-recovery-early-cpu-20261124.json": {
+      "normalization": "lf",
+      "sha256": "53ae5351b7080e526586bbee230073fd137dbc12ee88a2d00ca830c12f4f75c0"
+    },
+    "evaluation/deadline-query-accuracy-20261125.json": {
+      "normalization": "lf",
+      "sha256": "d768f98c3184119114a50a6d215772587bd9ee0941b87456d90817f04d0b3f59"
+    },
+    "evaluation/evaluate_amount_evidence.py": {
+      "normalization": "lf",
+      "sha256": "e4f3b89df95a95c42416e7d6418c12292627a64ae81b0cfc1bbe74bb654a4170"
+    },
+    "evaluation/evaluate_answer_forms.py": {
+      "normalization": "lf",
+      "sha256": "a55f222ce00659523ee5d5c61def61db0edb1df504e0fbdf9dd250b5ad9ae31a"
+    },
+    "evaluation/evaluate_compound_deadlines.py": {
+      "normalization": "lf",
+      "sha256": "91f403b810b04765af0ddff205163476dc3aa6601c18a6f86e0efc52ad63ea19"
+    },
+    "evaluation/evaluate_contract_amount_kinds.py": {
+      "normalization": "lf",
+      "sha256": "dbffa5e72eead56ef584265ed55451163692e277670a03ca63adbbd32811d8cf"
+    },
+    "evaluation/evaluate_coordination.py": {
+      "normalization": "lf",
+      "sha256": "8d4cfe017b758eb68e1beb9b128df189ca4ee73815e132b7b285bd5edfbfdd7c"
+    },
+    "evaluation/evaluate_date_roles.py": {
+      "normalization": "lf",
+      "sha256": "00520cdd63223071a626ff72b1469cbe97fea5587d6f8907f633fb6e56e75467"
+    },
+    "evaluation/evaluate_fixed60_paired.py": {
+      "normalization": "lf",
+      "sha256": "40ea65dd8282bf27b16bc1c857bddb4c955e7ba56dc6e6cf0c4631fd3524567d"
+    },
+    "evaluation/evaluate_followup_context.py": {
+      "normalization": "lf",
+      "sha256": "78117685211d9bc351fc22595205076bcb619625239042fa8495eced8ea380d8"
+    },
+    "evaluation/evaluate_mixed_duties.py": {
+      "normalization": "lf",
+      "sha256": "cf4662199ca2bab7f64882f0499e511a7c88715603d5796b69f0aa27a2f04ae0"
+    },
+    "evaluation/evaluate_money_claims.py": {
+      "normalization": "lf",
+      "sha256": "93d71668073237d24618b089a2919eab84cadfbed27520b88d0b35a0a8fd2fce"
+    },
+    "evaluation/evaluate_money_composition.py": {
+      "normalization": "lf",
+      "sha256": "a79e2dcc865aae02b7eb0e1dba5309c22ad96ac1628b429b2f52966c94b6982b"
+    },
+    "evaluation/evaluate_money_composition_v2.py": {
+      "normalization": "lf",
+      "sha256": "5e4bbc5364afccd7133dea049e33267c440e9788331a786655ba561d052dbf97"
+    },
+    "evaluation/evaluate_money_conditions.py": {
+      "normalization": "lf",
+      "sha256": "cfca1f096c2c7432b1fa77b7bc37ac41bee55d7571064d90a5814378024b97a3"
+    },
+    "evaluation/evaluate_money_deadline.py": {
+      "normalization": "lf",
+      "sha256": "f0194876a29be89c584b29f6fe5e824f26f05d6b10651dcbf01b1e6106f842f6"
+    },
+    "evaluation/evaluate_money_kinds.py": {
+      "normalization": "lf",
+      "sha256": "97ac1172293a828f5db4ec80418f97f3158a48e4395a8753a7fa2812f61a75b8"
+    },
+    "evaluation/evaluate_money_matrix.py": {
+      "normalization": "lf",
+      "sha256": "b74bc9b31d0c29fbee5daa2ac5bf9123333e16f0405d3efded0f1303105517ac"
+    },
+    "evaluation/evaluate_money_notation.py": {
+      "normalization": "lf",
+      "sha256": "f36dc20a9c68f45fe5fe7ed400208125466263a42eafe5823e9fd41e1c1adc46"
+    },
+    "evaluation/evaluate_money_requests.py": {
+      "normalization": "lf",
+      "sha256": "34c045b38d87b46a667f566f220a9331fbd72432b8843684228e1945a9d3bf97"
+    },
+    "evaluation/evaluate_money_retrieval.py": {
+      "normalization": "lf",
+      "sha256": "f8bd10c1e4cdd6925c02dbbde7d9a7ca36d01c930cbd0c06762b749365e4979e"
+    },
+    "evaluation/evaluate_money_targets.py": {
+      "normalization": "lf",
+      "sha256": "b42ca836e5666304a4dc7e86ead8f9549441517bd9420cd032de846a483f89ed"
+    },
+    "evaluation/evaluate_money_tokens.py": {
+      "normalization": "lf",
+      "sha256": "7c362b7756c971e598574bfca2d645d3738ea070f72eb6d30a704b6edb74b01f"
+    },
+    "evaluation/evaluate_money_units.py": {
+      "normalization": "lf",
+      "sha256": "6d45c8ea1d674c626c00f0eb9b90d5a05e159714cf4ead93bfb349332f840a71"
+    },
+    "evaluation/evaluate_nonbinding.py": {
+      "normalization": "lf",
+      "sha256": "43f699079219b3b2a89dcdf8e5a83b551220fef9e8728c6510b7dea8b1b092f4"
+    },
+    "evaluation/evaluate_object_identity.py": {
+      "normalization": "lf",
+      "sha256": "25bb854512c7c4cd6c73baf7327131efe8d736cdecfe9b957f5fc7626157912b"
+    },
+    "evaluation/evaluate_reference_context.py": {
+      "normalization": "lf",
+      "sha256": "2570248aa91507b6c9cf1866fcf3f950e2a2a5a8a78e6f5ed6741f46010779ba"
+    },
+    "evaluation/fixtures/implicit-clauses-20261124.json": {
+      "normalization": "lf",
+      "sha256": "5081021efd2a6cfce11ff9a1814292bba28568e35905a97406efe3008a462769"
+    },
+    "evaluation/followup-context-development-20261124.json": {
+      "normalization": "lf",
+      "sha256": "dc958e2eb3354f8a6091e3cc1e5204812e17360e5b33d8e545e35fa00d040f7e"
+    },
+    "evaluation/followup-ocr-multipage-20261124.json": {
+      "normalization": "lf",
+      "sha256": "4cf8a7a260f947932f2f521035079299f105324fbe55b25510810abe250f0bef"
+    },
+    "evaluation/followup-runtime-20261124.json": {
+      "normalization": "lf",
+      "sha256": "353f7d54c8d13ddc79a5bfbd934bcbda86025100d6c5b9ef57c28ca4bfb30222"
+    },
+    "evaluation/followup-variations-20261124.json": {
+      "normalization": "lf",
+      "sha256": "3a8683a874574d3dd2451d6212f8672c1ad4b1e04d7b9705ac9fc630f7744b47"
+    },
+    "evaluation/fresh-source-zip-20261124.json": {
+      "normalization": "lf",
+      "sha256": "c500b88e1aaba405602b2626c74ff1e7332be95d8f11370f308df26ae3977011"
+    },
+    "evaluation/fresh-source-zip-install-diagnostics-20261124.json": {
+      "normalization": "lf",
+      "sha256": "81453711d0104f325ad39103c647cbd660638da9990a46a6d7a27790dac5b60c"
+    },
+    "evaluation/fresh-source-zip-ocr-carry-20261124.json": {
+      "normalization": "lf",
+      "sha256": "aec34df12f09e4809ca8726cf305c4c5902b3c9d169285ff2303ce36b5381690"
+    },
+    "evaluation/fresh-source-zip-pre-carry-20261124.json": {
+      "normalization": "lf",
+      "sha256": "fea9bd41a6eb2513121ff00131ee73c46a315b86dc4ba643e984a671e87aa863"
+    },
+    "evaluation/fresh-windows-install-20261124.json": {
+      "normalization": "lf",
+      "sha256": "d030303255e72ea6d4741ed6a78f12b7051d8d941b6eaa3cc7b09503ebe83ad8"
+    },
+    "evaluation/github-handoff-20261125.json": {
+      "normalization": "lf",
+      "sha256": "d6f71dc902cb5a7487252b54eca72f6511254e08cc7fe42c50f2462e45da6633"
+    },
+    "evaluation/implicit-clauses-separate-20261124.json": {
+      "normalization": "lf",
+      "sha256": "e6bdacff60f42be442838ae49ac6e2f7322f513af7be86a9f842f859dfb244c3"
+    },
+    "evaluation/installation-diagnostics-20261124.json": {
+      "normalization": "lf",
+      "sha256": "35ff1cd98de8dbacf5badde9212e5b2318c789979ce753e21eb8f4ce6e538104"
+    },
+    "evaluation/latest-source-zip-model-20261124.json": {
+      "normalization": "lf",
+      "sha256": "8e05e4b4b84e63100126da84ea4a4c80280021e722f3ace4447e35cf33b6e5cb"
+    },
+    "evaluation/latest-source-zip-model-pre-carry-20261124.json": {
+      "normalization": "lf",
+      "sha256": "f73aba32d26e536683bc6fbf8915a83dc15481e73dd33804c30d035c5d4ca45f"
+    },
+    "evaluation/live-retention-sample-20261124.json": {
+      "normalization": "lf",
+      "sha256": "f3f95128e56916f5630c703c6c43427f18bef115f9b9fec524efd313ed51b279"
+    },
+    "evaluation/mixed-duty-development-20261125.json": {
+      "normalization": "lf",
+      "sha256": "9f81fb8807c532f1fd0e990765e6d1ec3afc2a05b9024643eaa635c813596559"
+    },
+    "evaluation/model-api.json": {
+      "normalization": "lf",
+      "sha256": "982bf4b8478284137b69c0ba2ff82a7de35ea18ebc360be9fceb40222e525ce3"
+    },
+    "evaluation/money-claims-20261126/api-targeted.log": {
+      "normalization": "lf",
+      "sha256": "b2e75bdec03980503e8b410d088f2c74922453f2650b42429a007bb11d34674b"
+    },
+    "evaluation/money-claims-20261126/baseline-confirmation.json": {
+      "normalization": "lf",
+      "sha256": "2c1f90aa23f714ec4f3a39124cd68744e44bb5d5e32c290c153055bdc82de5d1"
+    },
+    "evaluation/money-claims-20261126/baseline-development.json": {
+      "normalization": "lf",
+      "sha256": "d6546b9b24787f9309d789822f9841cc0d2d766ef3eb0b82e8093f8f4cd45804"
+    },
+    "evaluation/money-claims-20261126/browser.log": {
+      "normalization": "lf",
+      "sha256": "9fdfcaa1fc45df18d780a5630716fc4cb8cac4354854c29796323542153ccdc3"
+    },
+    "evaluation/money-claims-20261126/build.log": {
+      "normalization": "lf",
+      "sha256": "010e4d2f159007ce29f372c8f492293edcb3d23a81dd89d0dad909ed6a81c28e"
+    },
+    "evaluation/money-claims-20261126/candidate-confirmation.json": {
+      "normalization": "lf",
+      "sha256": "c9d65dbe9e6e9b88566704aadfd04a70841f6cef913aee2290d0fd209a93bc0d"
+    },
+    "evaluation/money-claims-20261126/candidate-development.json": {
+      "normalization": "lf",
+      "sha256": "01e71c04cb301d9de3dc0b47e3970b0b1cc64d6bc34967aa729e5c363fc741a3"
+    },
+    "evaluation/money-claims-20261126/fixed60-paired.json": {
+      "normalization": "lf",
+      "sha256": "bba6520a91c654f66eb9b158cc85cd18577aa38c9775c4a2976f66bfb1cca17f"
+    },
+    "evaluation/money-claims-20261126/integrations.json": {
+      "normalization": "lf",
+      "sha256": "33cb648b8dd49288c863888e334afbba5c608b14ef0d234cba949bfc691f3504"
+    },
+    "evaluation/money-claims-20261126/money-lifecycle-corrected.json": {
+      "normalization": "lf",
+      "sha256": "57621025f00a24966e7a36bbdbd33547031cbe08fd61010cac1a8f3eb9a69f6c"
+    },
+    "evaluation/money-claims-20261126/money-lifecycle-corrected.log": {
+      "normalization": "lf",
+      "sha256": "9f5fd6de718da624a33e1b4636a57aa81ee33efa0ac2f379f81570fbb2027ce6"
+    },
+    "evaluation/money-claims-20261126/money-lifecycle.log": {
+      "normalization": "lf",
+      "sha256": "b249586ce38426a667e66b21839f18678e6ab609a2de79734aaea4c2bc553d94"
+    },
+    "evaluation/money-claims-20261126/postgres.json": {
+      "normalization": "lf",
+      "sha256": "018e3bcac144928ebb2b100c57c71ebc80ccc2abb60dd83ff704440f63bf6c76"
+    },
+    "evaluation/money-claims-20261126/previous-confirmation-regression.json": {
+      "normalization": "lf",
+      "sha256": "a46675da607aee18befb573460ad2488de716d7a935ef4121526d2ccf69c8efb"
+    },
+    "evaluation/money-claims-20261126/previous-development-regression.json": {
+      "normalization": "lf",
+      "sha256": "9bc902afa431de22bfd56875e5a6a67501214de9c4cdd5734bd4a21e386555e0"
+    },
+    "evaluation/money-claims-20261126/restore.log": {
+      "normalization": "lf",
+      "sha256": "05740cf8177448d6beb518bde9b9e167e880a12afc1d08e1cbcde0608980b09b"
+    },
+    "evaluation/money-claims-20261126/sqlite.log": {
+      "normalization": "lf",
+      "sha256": "a37242df1ca60a99510e0396f15dd06f9d569e04b6469c95bdab6e94a3b21588"
+    },
+    "evaluation/money-claims-20261126/targeted-first.log": {
+      "normalization": "lf",
+      "sha256": "99ae448742cc570777017a6c2160fe570f7e1e6786e45c86596badb26d69fd87"
+    },
+    "evaluation/money-claims-20261126/targeted-second.log": {
+      "normalization": "lf",
+      "sha256": "92533f16a09c4864581a58c877875cba55eb2520e2e132b5cfb2cbc6aef3632d"
+    },
+    "evaluation/money-claims-accuracy-20261126.json": {
+      "normalization": "lf",
+      "sha256": "a7606774d247f5efc1b95f5efc0c3003131f3ee20c22c498c18d5997901b908e"
+    },
+    "evaluation/money-condition-accuracy-20261126.json": {
+      "normalization": "lf",
+      "sha256": "6fc71b5e3c4787dbd180fd6bd7caaa9f115d8edbb63a741f75a0a8f5325d7827"
+    },
+    "evaluation/money-conditions-20261126/api-targeted.log": {
+      "normalization": "lf",
+      "sha256": "07b5bc6af27f6bd387d9b2bc912f1cb25b0eb58311886daec7586f07a2ffd826"
+    },
+    "evaluation/money-conditions-20261126/baseline-confirmation.json": {
+      "normalization": "lf",
+      "sha256": "281061fb00382703c871c40d97d513435bdf417fa4c5a2300370f8bf5b2a02e2"
+    },
+    "evaluation/money-conditions-20261126/baseline-development-corrected.json": {
+      "normalization": "lf",
+      "sha256": "7f90c133468a4ed0226672cd36f48752b7d03b9e6c186e7a14179bec997c6f06"
+    },
+    "evaluation/money-conditions-20261126/baseline-development.json": {
+      "normalization": "lf",
+      "sha256": "040229b5d744000418b5b4fd572e0bf2c6b8c7e48df1fe68042fef1f6c3a19e8"
+    },
+    "evaluation/money-conditions-20261126/build.log": {
+      "normalization": "lf",
+      "sha256": "3d54e02f12509f26a41c499e8d38cd99c5618a034024766f58a4dac0fb965aa6"
+    },
+    "evaluation/money-conditions-20261126/candidate-confirmation.json": {
+      "normalization": "lf",
+      "sha256": "e72b5d15bb2dae0688b3eb63d175cee4832960078992196c0bbd3881fabc50b1"
+    },
+    "evaluation/money-conditions-20261126/candidate-development.json": {
+      "normalization": "lf",
+      "sha256": "63fde82479c98c440dfe960525a9b8c4b256d973310fca44273f42dc0404da01"
+    },
+    "evaluation/money-conditions-20261126/condition-lifecycle.json": {
+      "normalization": "lf",
+      "sha256": "632fc7f0f523d3f3bc16360ea148f2c08496e51f575ba45d8cc82934b487ccb6"
+    },
+    "evaluation/money-conditions-20261126/condition-lifecycle.log": {
+      "normalization": "lf",
+      "sha256": "d486ffc955105377752ffbb962536dbe68421df9bc408a72ae0eb0a06080078c"
+    },
+    "evaluation/money-conditions-20261126/fixed60-paired.json": {
+      "normalization": "lf",
+      "sha256": "04e739fed54375dbb90bc838a96fa8f33f385cdbd65ef897d0fe6002930ce908"
+    },
+    "evaluation/money-conditions-20261126/kinds-confirmation-regression.json": {
+      "normalization": "lf",
+      "sha256": "e56a73b126f7913fe9fc6019632d7d60af3331fd10c80a7a2da2f46a50f97eff"
+    },
+    "evaluation/money-conditions-20261126/postgres.json": {
+      "normalization": "lf",
+      "sha256": "11bd9a1e6a55854af99cbe7bf85db9a385b6f175c760861e2c52d7986eb8e8f7"
+    },
+    "evaluation/money-conditions-20261126/sqlite.log": {
+      "normalization": "lf",
+      "sha256": "c89d1050f268420fa873ede3ab791b3d64d80226fc8c55f87154a2cfe63de8ec"
+    },
+    "evaluation/money-conditions-20261126/targeted-first.log": {
+      "normalization": "lf",
+      "sha256": "5612781a5cc562887f459fe06a085e0da2e01f0a050c7950cbce3c981df3216c"
+    },
+    "evaluation/money-conditions-20261126/targeted-second.log": {
+      "normalization": "lf",
+      "sha256": "6d5a7773644d4763bad9a8204580e01632b6d423911b2973fd85f99ce2bb5b27"
+    },
+    "evaluation/money-deadline-20261126/api-targeted.log": {
+      "normalization": "lf",
+      "sha256": "eedc1c94d71d998ec6596c49c08ec4e05a5499000720dc64bb54463f16ac52be"
+    },
+    "evaluation/money-deadline-20261126/baseline-confirmation.json": {
+      "normalization": "lf",
+      "sha256": "f527e8d18b0b9889c8dd33370dd624463a7c3fa16f498763dfcdfb68e53a8863"
+    },
+    "evaluation/money-deadline-20261126/baseline-development.json": {
+      "normalization": "lf",
+      "sha256": "9c0a81449113ba1de4c50a8b68cbfd60c120d6500b76a4ae014487e8ef2867cb"
+    },
+    "evaluation/money-deadline-20261126/browser.log": {
+      "normalization": "lf",
+      "sha256": "7fb035607e09f659449c7dd842061e941e1a46d1a0255bbb5bd3b28472cb672e"
+    },
+    "evaluation/money-deadline-20261126/build.log": {
+      "normalization": "lf",
+      "sha256": "a3b14b72ffcaf50e5154f935c0ae1c4a227ed305fe5349eecabf91f3ff5fed37"
+    },
+    "evaluation/money-deadline-20261126/candidate-confirmation.json": {
+      "normalization": "lf",
+      "sha256": "3d62a0af8b20d4e7b0fa00df5853a0a6983e75f9b58d3c1ac9a793df2a7d53b2"
+    },
+    "evaluation/money-deadline-20261126/candidate-development.json": {
+      "normalization": "lf",
+      "sha256": "dcc00eb6876b9f0dae34c9378a7be230fb89f1aa72a57038d48616bd4d095fdb"
+    },
+    "evaluation/money-deadline-20261126/fixed60-paired.json": {
+      "normalization": "lf",
+      "sha256": "273fdc8e533312ca4b7e4b9886de3a91d745f926ff85431fad36c2532b8daabb"
+    },
+    "evaluation/money-deadline-20261126/integrations.json": {
+      "normalization": "lf",
+      "sha256": "f77545a0b7604d2c8818d4f6ac747e4e55e26889f55e171589a906bd1e00794a"
+    },
+    "evaluation/money-deadline-20261126/joint-lifecycle.json": {
+      "normalization": "lf",
+      "sha256": "208fd34ff4b0cdafc3d1578530d7d8c3921ab7cd3f370b6cc3c76d29c82c7fb1"
+    },
+    "evaluation/money-deadline-20261126/joint-lifecycle.log": {
+      "normalization": "lf",
+      "sha256": "0bdc4270fd979b4f7c83358493fdb1e929e8fa84fe8750ebe35e75149c37a9bb"
+    },
+    "evaluation/money-deadline-20261126/postgres.json": {
+      "normalization": "lf",
+      "sha256": "e8cef8178fd1a7f21a02b1087b692d86e9ba39a81ce147065c678b2810beb77c"
+    },
+    "evaluation/money-deadline-20261126/restore.log": {
+      "normalization": "lf",
+      "sha256": "05740cf8177448d6beb518bde9b9e167e880a12afc1d08e1cbcde0608980b09b"
+    },
+    "evaluation/money-deadline-20261126/sqlite.log": {
+      "normalization": "lf",
+      "sha256": "6eec85d6b0b4479accc2cadbcbffb6024ce737ec2ba7fc6fffd4088a5036c50b"
+    },
+    "evaluation/money-deadline-20261126/targeted-first.log": {
+      "normalization": "lf",
+      "sha256": "200ad1c9658b650246cc768fd8b1db6396cece370c529b2ce45c2a78d163c7b3"
+    },
+    "evaluation/money-deadline-20261126/targeted-second.log": {
+      "normalization": "lf",
+      "sha256": "7a607244f61ee16ccc4ba545db6efd2ab3951f09997485ab83b0b82333c6a021"
+    },
+    "evaluation/money-deadline-20261126/targets-confirmation-regression.json": {
+      "normalization": "lf",
+      "sha256": "7a79e0d3f4b9003f66a4b49c247208dd2083c95aaa77a3a46f4d80cf55350712"
+    },
+    "evaluation/money-deadline-accuracy-20261126.json": {
+      "normalization": "lf",
+      "sha256": "6f1f8c25438849818f5b9db8b958b7163f4482b6c757a66a430215fb14ca84b6"
+    },
+    "evaluation/money-kind-accuracy-20261126.json": {
+      "normalization": "lf",
+      "sha256": "ed4ece94d48f43122c68efba418ddcd35a1c8dab941982b719f6bf2b695683d3"
+    },
+    "evaluation/money-kinds-20261126/api-targeted.log": {
+      "normalization": "lf",
+      "sha256": "44c39a7d9920ceb6f6aaa014d0ae5afba401d8464d3cfd596be85c7c92b107db"
+    },
+    "evaluation/money-kinds-20261126/baseline-confirmation.json": {
+      "normalization": "lf",
+      "sha256": "170e8151e90e729e8bcd7e35c52a68a0ed8c0512c3026b60204b61762ee4b123"
+    },
+    "evaluation/money-kinds-20261126/baseline-development-corrected.json": {
+      "normalization": "lf",
+      "sha256": "9d09729b523acf1e4fd8bf3e9ba7665213bf64bb334ed308bb038eca0e1db2d7"
+    },
+    "evaluation/money-kinds-20261126/baseline-development.json": {
+      "normalization": "lf",
+      "sha256": "0cf0b61840140a4bc316ca20b322c9d9f225ce40195691a4572800d00cc99a02"
+    },
+    "evaluation/money-kinds-20261126/build.log": {
+      "normalization": "lf",
+      "sha256": "0596980ca6d04b46a4f09a7425c2d15682f109a64ee715c5b57767a07dff2366"
+    },
+    "evaluation/money-kinds-20261126/candidate-confirmation.json": {
+      "normalization": "lf",
+      "sha256": "b5cc61a92ee814df91f7c20979aa9078d6c709bcaee5159cdde4b19f984519ec"
+    },
+    "evaluation/money-kinds-20261126/candidate-development.json": {
+      "normalization": "lf",
+      "sha256": "6bae7e092448adfe986e8ac82c4b4dc359d0e7a7695f4b83c06d02b59c98f121"
+    },
+    "evaluation/money-kinds-20261126/deadline-confirmation-regression.json": {
+      "normalization": "lf",
+      "sha256": "e912ec370245637564d4cd3c3129b2e844362bd7e4d84c8ecf0ace32c23b6902"
+    },
+    "evaluation/money-kinds-20261126/fixed60-paired.json": {
+      "normalization": "lf",
+      "sha256": "3c5aeab038656fb5dec0d0ff3a3e3d4382b38863ce9c6e2b3c047b8c77830dbc"
+    },
+    "evaluation/money-kinds-20261126/kind-lifecycle.json": {
+      "normalization": "lf",
+      "sha256": "b7fc90e841bc84cc94bd75f2ed099859fd8ce6ddee8a45d2b0e58205903fa83d"
+    },
+    "evaluation/money-kinds-20261126/kind-lifecycle.log": {
+      "normalization": "lf",
+      "sha256": "4cd888ecaece90d07737cc98178a04d9b5be94507d28d58c62aa8ce46c019f17"
+    },
+    "evaluation/money-kinds-20261126/postgres.json": {
+      "normalization": "lf",
+      "sha256": "a3b6463d1098a70bac48e99245a1ce9e10f1566f78c40b045f19cd532559658b"
+    },
+    "evaluation/money-kinds-20261126/sqlite.log": {
+      "normalization": "lf",
+      "sha256": "ee4d8a4164a3f453e796f4d5f85d3e17b1a44e319462499cb806efd06f1df1d3"
+    },
+    "evaluation/money-kinds-20261126/targeted-first.log": {
+      "normalization": "lf",
+      "sha256": "ba8f2b6c79f7446c1817af2489d830ba761d39fbfebd2c1d77e5765c010400fe"
+    },
+    "evaluation/money-kinds-20261126/targeted-second.log": {
+      "normalization": "lf",
+      "sha256": "37230430ec43078bd4ccd1b3f72ea51ca81daed525412cf63f02a75ba3b35287"
+    },
+    "evaluation/money-notation-20261126/baseline-confirmation.json": {
+      "normalization": "lf",
+      "sha256": "7899e196dcf0a4161ca7be9d7aab1d5b5b559306f79da4725b19816ab0f22a9e"
+    },
+    "evaluation/money-notation-20261126/baseline-development.json": {
+      "normalization": "lf",
+      "sha256": "59431878feba300786072719272a3a3ea60ec5bfd552179c33dcf8d3915bad73"
+    },
+    "evaluation/money-notation-20261126/build.log": {
+      "normalization": "lf",
+      "sha256": "f80c81d59b4d0654ace0f107a11bd5e9dcf10afe4a624f7dd1ebd10c57e0c0b0"
+    },
+    "evaluation/money-notation-20261126/candidate-confirmation.json": {
+      "normalization": "lf",
+      "sha256": "89a88b08e6d197d8cd7a79799cf4645b01f3b36b1a450184767fae1c86ab15a4"
+    },
+    "evaluation/money-notation-20261126/candidate-development.json": {
+      "normalization": "lf",
+      "sha256": "56d027d3aaf005ebd8f72058c903367d84d522282ed5570c2fa138f8c243362f"
+    },
+    "evaluation/money-notation-20261126/confirmation-matrix.json": {
+      "normalization": "lf",
+      "sha256": "0f4e44496be43c8cc0db64d006eb5a165a1b12afe09117102dac7b6962945cac"
+    },
+    "evaluation/money-notation-20261126/fixed60-paired-published.json": {
+      "normalization": "lf",
+      "sha256": "253c4f3206db6e900273837294e058190ad78272327f8b11ca4501968478ff55"
+    },
+    "evaluation/money-notation-20261126/fresh-core-tests.log": {
+      "normalization": "lf",
+      "sha256": "25326cc5e5bafc1120595f84e470a79bfad6a3953fb8306c3f624dbeb381320b"
+    },
+    "evaluation/money-notation-20261126/fresh-demo-driver.log": {
+      "normalization": "lf",
+      "sha256": "c8f8c6f9f1a253e090fba2a41f2ae11ebd6cae3701e097e0068ba575354e5abc"
+    },
+    "evaluation/money-notation-20261126/fresh-demo-server-1.log": {
+      "normalization": "lf",
+      "sha256": "00a7624da18b5787fd8a4f553d724a60aa99052a00a3501fd59ecc2b0817722d"
+    },
+    "evaluation/money-notation-20261126/fresh-demo-server-2.log": {
+      "normalization": "lf",
+      "sha256": "0e30ed041c9f5abe9fc6152da904ac104e540e304fa69182c009e600098ea048"
+    },
+    "evaluation/money-notation-20261126/fresh-demo.json": {
+      "normalization": "lf",
+      "sha256": "68a80eb1cd88ec90be932cd318d841bea4363791313aaa300d70a0d1483cad37"
+    },
+    "evaluation/money-notation-20261126/fresh-pip-check.log": {
+      "normalization": "lf",
+      "sha256": "9261363b733079a641c2e4cc9bc46ffa1d8336945a87f807b6cf68847dbc9b09"
+    },
+    "evaluation/money-notation-20261126/fresh-setup.log": {
+      "normalization": "lf",
+      "sha256": "629ff717f5858a34ff3157b87638793dfda208e24906add446fda272433d8eb0"
+    },
+    "evaluation/money-notation-20261126/integrations/bounded-source.json": {
+      "normalization": "lf",
+      "sha256": "e5e56219689a4e010638e03ed8210dcf3c142bb918eb1f9197c350db0ebe22e5"
+    },
+    "evaluation/money-notation-20261126/integrations/bounded-source.log": {
+      "normalization": "lf",
+      "sha256": "d658718bde25b7112bd15cb9940b49d1f1593c68207d902ca020dbbcfe20b387"
+    },
+    "evaluation/money-notation-20261126/integrations/bounded-source.progress.jsonl": {
+      "normalization": "lf",
+      "sha256": "be93543012428368644503a08eb3a463e11f8e0c4f8edde6a09e325d2052ab69"
+    },
+    "evaluation/money-notation-20261126/integrations/browser.log": {
+      "normalization": "lf",
+      "sha256": "8a2e3e0712914111374866656130ac2a126ca38b2764da599f047f60204942fb"
+    },
+    "evaluation/money-notation-20261126/integrations/condition-lifecycle.json": {
+      "normalization": "lf",
+      "sha256": "f36c997030617cb1991a8f68bfdfe585325d016e27af9212c8faa5dc9552bf1b"
+    },
+    "evaluation/money-notation-20261126/integrations/condition-lifecycle.log": {
+      "normalization": "lf",
+      "sha256": "2211fb40e8661b339cba2c4f9221b10ba2a2f017b66cfa9bb21567be69e1a2dc"
+    },
+    "evaluation/money-notation-20261126/integrations/contract-lifecycle.json": {
+      "normalization": "lf",
+      "sha256": "b00ea3093aa763e7b4934ea2707d03b8e3728d141eb63bf48ad7e8f0e5135aef"
+    },
+    "evaluation/money-notation-20261126/integrations/contract-lifecycle.log": {
+      "normalization": "lf",
+      "sha256": "4e29d86e34d05b8b6b44c1624763333973fdab3d04ec73e01ea5470fb4b4bb43"
+    },
+    "evaluation/money-notation-20261126/integrations/integrations.json": {
+      "normalization": "lf",
+      "sha256": "c4acedf031befa0fe546baf3666f1985d09d4036496f19d6e8449ec67773c276"
+    },
+    "evaluation/money-notation-20261126/integrations/joint-lifecycle.json": {
+      "normalization": "lf",
+      "sha256": "6344a8e62ce2e58795eb8d577fe77171d7ec2b747dc2a5fb5f5865b55e94d450"
+    },
+    "evaluation/money-notation-20261126/integrations/joint-lifecycle.log": {
+      "normalization": "lf",
+      "sha256": "fa4b4a361a3fa2370a38ad3af638fa546e70f3dfb82230d5b19b91b0f53d4bac"
+    },
+    "evaluation/money-notation-20261126/integrations/natural-lifecycle.json": {
+      "normalization": "lf",
+      "sha256": "c5338683f4e8f9efae983f327812ede82958bef0bfde14915553cd2205a27ec4"
+    },
+    "evaluation/money-notation-20261126/integrations/natural-lifecycle.log": {
+      "normalization": "lf",
+      "sha256": "ea8ddea7b45d32d321cede61dfa5e12b4ac44c33431482dbb2d0074140fee25c"
+    },
+    "evaluation/money-notation-20261126/integrations/notation-lifecycle.json": {
+      "normalization": "lf",
+      "sha256": "a46380f6554ea4725b56d2e96e9df94c99c8ea7ccdd5c16d7f5a6ca1b9d7fc7b"
+    },
+    "evaluation/money-notation-20261126/integrations/notation-lifecycle.log": {
+      "normalization": "lf",
+      "sha256": "29967182d160f3bf5a3bd2a0b4a3905339bd6d63c003ba23f49b82c1e101cf37"
+    },
+    "evaluation/money-notation-20261126/integrations/restore.log": {
+      "normalization": "lf",
+      "sha256": "05740cf8177448d6beb518bde9b9e167e880a12afc1d08e1cbcde0608980b09b"
+    },
+    "evaluation/money-notation-20261126/integrations/unit-lifecycle.json": {
+      "normalization": "lf",
+      "sha256": "3ca95de94a60a885e58b3458e425eeea346cea625ef22dac799392ba73bf9b42"
+    },
+    "evaluation/money-notation-20261126/integrations/unit-lifecycle.log": {
+      "normalization": "lf",
+      "sha256": "ec5dcbcb2ffa20c8348a27f547c875d0e6e3e98f6eec921d3a29ac6992884986"
+    },
+    "evaluation/money-notation-20261126/postgres.json": {
+      "normalization": "lf",
+      "sha256": "2f176ebade3a1e20d04ed9f8893ecd2dd938d355936de038119080e9ed7bad3f"
+    },
+    "evaluation/money-notation-20261126/runtime-assets-retry.log": {
+      "normalization": "lf",
+      "sha256": "128e30f6a6f68646868a6372a37855e3374a927ff68038e1d4ee7615316dec2c"
+    },
+    "evaluation/money-notation-20261126/runtime-assets.json": {
+      "normalization": "lf",
+      "sha256": "90b76963115a23ac068238b9d97e00708765aa4fe44f30c4d6ac4d8fe370778d"
+    },
+    "evaluation/money-notation-20261126/runtime-assets.log": {
+      "normalization": "lf",
+      "sha256": "931b1038edc8340c855c565eb28797f8628b22d5b90d0bd46aef165d999db799"
+    },
+    "evaluation/money-notation-20261126/sqlite.log": {
+      "normalization": "lf",
+      "sha256": "7b519ea7bb69c71232a15440b51e2d5c3e0d0aa5e68cc61403f730f4b7fbdfa2"
+    },
+    "evaluation/money-notation-20261126/targeted-first.log": {
+      "normalization": "lf",
+      "sha256": "ec8cb49d111b5f0b37221af77d20e6eb1447a0ddde1f4b051ed5e31b177b2694"
+    },
+    "evaluation/money-notation-accuracy-20261126.json": {
+      "normalization": "lf",
+      "sha256": "71626fbeeda04b5e6e0c04edfdd1bc9642f9a770443b924df5dc9103bb46dc71"
+    },
+    "evaluation/money-requests-20261126/api-targeted.log": {
+      "normalization": "lf",
+      "sha256": "9952b761a5bb4ddb33bda77cd1f0151e00ea562cfd5d17f0d239b483940be21c"
+    },
+    "evaluation/money-requests-20261126/baseline-confirmation.json": {
+      "normalization": "lf",
+      "sha256": "aadf0e1295861c66d8c5ff6770679d4cbb24b81d923b9139894c59733d3028d5"
+    },
+    "evaluation/money-requests-20261126/baseline-development-corrected.json": {
+      "normalization": "lf",
+      "sha256": "9bc66f1e264f74e82bb9a47f6f2a3060916b599de56836e713e58a06a6a7a10d"
+    },
+    "evaluation/money-requests-20261126/baseline-development.json": {
+      "normalization": "lf",
+      "sha256": "a1e02ba64ff6a44fd41f2f3a15cf4a2d0187ac362183425236bf94d26bae0262"
+    },
+    "evaluation/money-requests-20261126/baseline-development.log": {
+      "normalization": "lf",
+      "sha256": "9bb8b5a19db58763cc02e6a5a6d8fcbbcd671d392fa50c3b32cdaa3feb04796c"
+    },
+    "evaluation/money-requests-20261126/build.log": {
+      "normalization": "lf",
+      "sha256": "c2bac775a50a75bdbe30fba6479217613923021b933004558a0280c200a16792"
+    },
+    "evaluation/money-requests-20261126/candidate-confirmation.json": {
+      "normalization": "lf",
+      "sha256": "ae0a26489f915c96da82e096da5fef8d4870b87c53a89509b8b171b462cc3fb7"
+    },
+    "evaluation/money-requests-20261126/candidate-development.json": {
+      "normalization": "lf",
+      "sha256": "311e143af205359cc75c88ddf1f511a60b0650a234ac09ba3c684231d1f26aa1"
+    },
+    "evaluation/money-requests-20261126/confirmation-matrix.json": {
+      "normalization": "lf",
+      "sha256": "c33b48b3608cf49edf83d58a9487d6073517264964e3e673d4699e4cd7ef8531"
+    },
+    "evaluation/money-requests-20261126/fixed60-paired-published.json": {
+      "normalization": "lf",
+      "sha256": "4e669ad50a714062bb2eb5d643dd8837a56b499bf33f7f742001d15899b917ea"
+    },
+    "evaluation/money-requests-20261126/integrations/bounded-source.json": {
+      "normalization": "lf",
+      "sha256": "9d10c46e6a590fc2730269f99b0af1f703fc128f660d7afd741c36714f4c327c"
+    },
+    "evaluation/money-requests-20261126/integrations/bounded-source.log": {
+      "normalization": "lf",
+      "sha256": "95a5f365a2cbf9f72f73fbf7e09f18d269bccfa91f5600d246a74d6684831e17"
+    },
+    "evaluation/money-requests-20261126/integrations/bounded-source.progress.jsonl": {
+      "normalization": "lf",
+      "sha256": "ecc403362c474b955b5af398bc72f49b7b3c4ca7d309840dc8a9414e89932a5c"
+    },
+    "evaluation/money-requests-20261126/integrations/browser.log": {
+      "normalization": "lf",
+      "sha256": "0401453b46b50794589629ca6bb03ee5684329f4ca3977bf432ea4438ebbe03f"
+    },
+    "evaluation/money-requests-20261126/integrations/condition-lifecycle.json": {
+      "normalization": "lf",
+      "sha256": "e2943d06e3b80d5e7f206de047499e5e2ef4059d07be48fb729227cfd65ad8ed"
+    },
+    "evaluation/money-requests-20261126/integrations/condition-lifecycle.log": {
+      "normalization": "lf",
+      "sha256": "a5fe1df56d77628c6c5515496bcd0a22128918f4312f5524b4d0658fa6a2035c"
+    },
+    "evaluation/money-requests-20261126/integrations/integrations.json": {
+      "normalization": "lf",
+      "sha256": "c933e4da894fd4507abafb6ed7e056d137760d38c0679007ca2778d8a1e90f8b"
+    },
+    "evaluation/money-requests-20261126/integrations/joint-lifecycle.json": {
+      "normalization": "lf",
+      "sha256": "8a8b000f604dfa5d9819b34ff040b58111fb7ab99915b0739602e9a6c6bc7679"
+    },
+    "evaluation/money-requests-20261126/integrations/joint-lifecycle.log": {
+      "normalization": "lf",
+      "sha256": "1c087ab8b2cc017f0b736e8f6a0ab88ee440f168fa97d131a21ef38d020224d1"
+    },
+    "evaluation/money-requests-20261126/integrations/natural-lifecycle.json": {
+      "normalization": "lf",
+      "sha256": "9cb6119fb9afe88c5e59ace247f87489c8750bc21fee1c36f5c970aa61140098"
+    },
+    "evaluation/money-requests-20261126/integrations/natural-lifecycle.log": {
+      "normalization": "lf",
+      "sha256": "5430c0e2fd9b1ebd6c6d8078658c7fec764dc5b597c1e82f855a653d73d8b7a8"
+    },
+    "evaluation/money-requests-20261126/integrations/restore.log": {
+      "normalization": "lf",
+      "sha256": "05740cf8177448d6beb518bde9b9e167e880a12afc1d08e1cbcde0608980b09b"
+    },
+    "evaluation/money-requests-20261126/postgres.json": {
+      "normalization": "lf",
+      "sha256": "c2d9fade1232b2943ad5fd30d319f748c123596c4aad66ac24f963b2c9bfac07"
+    },
+    "evaluation/money-requests-20261126/sqlite.log": {
+      "normalization": "lf",
+      "sha256": "a4cb357773ff3a5e82109a9f04b2852fc9be1b13535f1d7640d79842f2ae4200"
+    },
+    "evaluation/money-requests-20261126/targeted-first.log": {
+      "normalization": "lf",
+      "sha256": "293826485ff31aa73e47653bd3f647e0b6a89b2040fd0df8d5d9a582abff6a10"
+    },
+    "evaluation/money-requests-accuracy-20261126.json": {
+      "normalization": "lf",
+      "sha256": "a9adab5581b90cf53819dc9aac57f149cf5d2b5f6063240476bce7ea8778c5c2"
+    },
+    "evaluation/money-retrieval-20261126/baseline-confirmation.json": {
+      "normalization": "lf",
+      "sha256": "3fa5f8397abf9d1e9c5f74d3b3d6596802edf981c14151d2bd53528acc57fc30"
+    },
+    "evaluation/money-retrieval-20261126/baseline-development.json": {
+      "normalization": "lf",
+      "sha256": "ebed366e45221554a1f1218f12ee46feaee2dc60507eea3b2ff73d4030058981"
+    },
+    "evaluation/money-retrieval-20261126/browser.log": {
+      "normalization": "lf",
+      "sha256": "4feb6f7ee8c781f7922499b83230d4bdc8498de4550c72176435908c42da7ffc"
+    },
+    "evaluation/money-retrieval-20261126/build.log": {
+      "normalization": "lf",
+      "sha256": "455e7695b42f65d770831ab78299409b26b27311a3a57de00afe66818c9d825f"
+    },
+    "evaluation/money-retrieval-20261126/candidate-confirmation.json": {
+      "normalization": "lf",
+      "sha256": "b92044ab4ae51a9613dc0172ec7949c7d180866635d7aaa72df40d8ef4c505fc"
+    },
+    "evaluation/money-retrieval-20261126/candidate-development.json": {
+      "normalization": "lf",
+      "sha256": "d0353887fcfb081c333fc2c166e5b6531df34598afcf7e99218342f7c73dfdf0"
+    },
+    "evaluation/money-retrieval-20261126/claims-confirmation-regression.json": {
+      "normalization": "lf",
+      "sha256": "ab3985b55c8e2b0009fef215a9f69dfc289d9683e133685478d4ad24a1caa6d2"
+    },
+    "evaluation/money-retrieval-20261126/fixed60-paired.json": {
+      "normalization": "lf",
+      "sha256": "1c83ea5fbf48fd6f9e4b863fc3edc85004ce19f7309b6c1ed3f2679157f2d315"
+    },
+    "evaluation/money-retrieval-20261126/integrations.json": {
+      "normalization": "lf",
+      "sha256": "1d624b4466131b5d7e9a9ce1a97b5d4b1451a7c9e56407a07b387d8321ae740d"
+    },
+    "evaluation/money-retrieval-20261126/postgres.json": {
+      "normalization": "lf",
+      "sha256": "1cef4d5d9ec65b93d509dbf2170ca5dbb71faf502dd346272e01f6b6e68d7516"
+    },
+    "evaluation/money-retrieval-20261126/restore.log": {
+      "normalization": "lf",
+      "sha256": "05740cf8177448d6beb518bde9b9e167e880a12afc1d08e1cbcde0608980b09b"
+    },
+    "evaluation/money-retrieval-20261126/retrieval-lifecycle-corrected.json": {
+      "normalization": "lf",
+      "sha256": "e3e4863fbd449286104278e24d19167d9cc3a46312da21fb959efadcda603b5b"
+    },
+    "evaluation/money-retrieval-20261126/retrieval-lifecycle-corrected.log": {
+      "normalization": "lf",
+      "sha256": "f25ae344fa2578b1dee653370e2fc77aa0890f01304ce19918b8fe7627ffaadd"
+    },
+    "evaluation/money-retrieval-20261126/retrieval-lifecycle.log": {
+      "normalization": "lf",
+      "sha256": "43947876069f46004e58cad114da076927545005f5f63a1ecc016f77c23bc210"
+    },
+    "evaluation/money-retrieval-20261126/sqlite.log": {
+      "normalization": "lf",
+      "sha256": "c47028e0e84c6dca361743e38bf39bd9260c031e5adc2859fd4bb250fedfec7e"
+    },
+    "evaluation/money-retrieval-20261126/targeted-corrected.log": {
+      "normalization": "lf",
+      "sha256": "ba1164ebbcbd7d4ed3279ef963a9664e849d1b8d0f91e24bdbd356f0b3b5ef32"
+    },
+    "evaluation/money-retrieval-20261126/targeted-verified.log": {
+      "normalization": "lf",
+      "sha256": "48b43f070c59a3c19e7d1c38ba8d0a36cca5964095872fa3770763676a487301"
+    },
+    "evaluation/money-retrieval-20261126/targeted.log": {
+      "normalization": "lf",
+      "sha256": "81a85a1a23e7f0504edefa3f6c26bd68ad1924cc3d1285f6e118b12166ac93bc"
+    },
+    "evaluation/money-retrieval-accuracy-20261126.json": {
+      "normalization": "lf",
+      "sha256": "5273a39a8afcad8d329b65acd80222ead83822cc24d7c81220247ea2173798fc"
+    },
+    "evaluation/money-target-accuracy-20261126.json": {
+      "normalization": "lf",
+      "sha256": "505f4d6ba8c421b1de09ae5ad5e7fc196eac4cb1e6a85c1bc67067e40cb132fd"
+    },
+    "evaluation/money-targets-20261126/api-targeted.log": {
+      "normalization": "lf",
+      "sha256": "3736081b971cd9022d96bb5f934c427130eb94a213ee641d0181c9cb5f27279c"
+    },
+    "evaluation/money-targets-20261126/baseline-confirmation.json": {
+      "normalization": "lf",
+      "sha256": "03d3343b10495c5a4bc63210fcd0d83fc511e602d8d649f0bd3b7a065b190006"
+    },
+    "evaluation/money-targets-20261126/baseline-development.json": {
+      "normalization": "lf",
+      "sha256": "17dfc8a0bfd530af63ab452fc4a07cc73ca91587048457e9c115aeef00b2b219"
+    },
+    "evaluation/money-targets-20261126/build.log": {
+      "normalization": "lf",
+      "sha256": "bfb62d04ff8b988446e7230f7542def11f5089a605556aa06727d31ac96a9774"
+    },
+    "evaluation/money-targets-20261126/candidate-confirmation.json": {
+      "normalization": "lf",
+      "sha256": "bc00c8a21a0c01810506ce3d8130cbe21bab972e04c6a3e0ffc777a49851e8a5"
+    },
+    "evaluation/money-targets-20261126/candidate-development.json": {
+      "normalization": "lf",
+      "sha256": "cf346fae845e818fb790c03b33652cb3e130a68e63bcb9c6a75bfb152ccb014d"
+    },
+    "evaluation/money-targets-20261126/fixed60-paired.json": {
+      "normalization": "lf",
+      "sha256": "04c765acfc5d08ae7658e553f0b8b6b88c86db7132203e82a69ab39210eb94e0"
+    },
+    "evaluation/money-targets-20261126/postgres.json": {
+      "normalization": "lf",
+      "sha256": "1f2fae6810ba3c252e1bac4f73b1b8345839115b2623521036e3fee1e6b6d77c"
+    },
+    "evaluation/money-targets-20261126/sqlite.log": {
+      "normalization": "lf",
+      "sha256": "fc00089a01525195c0d47a88785adf8de36a017df7d6142d4eae0fa1d63fc36f"
+    },
+    "evaluation/money-targets-20261126/target-lifecycle.json": {
+      "normalization": "lf",
+      "sha256": "1cef10aa5cb6f10eae00baf0a6015b332385f79e25dedb60c04e290f3efbb571"
+    },
+    "evaluation/money-targets-20261126/target-lifecycle.log": {
+      "normalization": "lf",
+      "sha256": "e83233636854ec7224f5a873088afcafefe6e9f5f761af38f8fe6cfa0b008d16"
+    },
+    "evaluation/money-targets-20261126/targeted-first.log": {
+      "normalization": "lf",
+      "sha256": "1670953bf3cb668550f8da0f4a8114b5a86771e68731da0f57baf4f8a6e45d42"
+    },
+    "evaluation/money-targets-20261126/targeted-second.log": {
+      "normalization": "lf",
+      "sha256": "51b4fc6bd864f4774b172ea2bb7e5947b53c00f587cdc0b7e778c91156bfedd3"
+    },
+    "evaluation/money-targets-20261126/tokens-confirmation-regression.json": {
+      "normalization": "lf",
+      "sha256": "0e480894d8f8ebc52f4cb3ea0a5a0b2e9ed536e6f810db2e395c1568c3ddb097"
+    },
+    "evaluation/money-token-accuracy-20261126.json": {
+      "normalization": "lf",
+      "sha256": "fd90e2c72ab8920f7dbb9c49eec6890a9ea5db36cd634c6604bbba4b5a90a8ee"
+    },
+    "evaluation/money-tokens-20261126/api-targeted.log": {
+      "normalization": "lf",
+      "sha256": "c44ded31ea79d10dd579ab346fd97f2d865b1965448bff266e6a0ab1c8cee7ed"
+    },
+    "evaluation/money-tokens-20261126/baseline-confirmation.json": {
+      "normalization": "lf",
+      "sha256": "d72fa1fe0639008cb806392c1c3654a8ca130563827d00ff3615ef69a94c9f6d"
+    },
+    "evaluation/money-tokens-20261126/baseline-development-corrected.json": {
+      "normalization": "lf",
+      "sha256": "524b84fc7843b2c2eb2372ba0ca711a712ac2a5f02c5f3f8c1cc461c495ac5f0"
+    },
+    "evaluation/money-tokens-20261126/baseline-development.json": {
+      "normalization": "lf",
+      "sha256": "65cb543c46021041d49303bab7f40cbf41875193f330e24c4411f28a0c69db1a"
+    },
+    "evaluation/money-tokens-20261126/build.log": {
+      "normalization": "lf",
+      "sha256": "db6895162b140a25c1eb5354a3ce9c5116d3745d891ba437b6e3a66b16dea3de"
+    },
+    "evaluation/money-tokens-20261126/candidate-confirmation.json": {
+      "normalization": "lf",
+      "sha256": "a24d659d8ddb5b0a478f1ca8ab7e54341fa1abdceb0dbf688d997d6041925770"
+    },
+    "evaluation/money-tokens-20261126/candidate-development.json": {
+      "normalization": "lf",
+      "sha256": "8a52490e12d3b9ca17e1024b6ff90942f110d8ba3f4ae49c4361f203a4b3f16f"
+    },
+    "evaluation/money-tokens-20261126/fixed60-paired.json": {
+      "normalization": "lf",
+      "sha256": "01d68880ee82a4853ab2959644761b452e3fb8bfd5f32550ee6901108c1f2431"
+    },
+    "evaluation/money-tokens-20261126/postgres.json": {
+      "normalization": "lf",
+      "sha256": "6e36c0bcafbbe9f873e690008327c69642b7b286f3c93d38b138c97fc4577f5b"
+    },
+    "evaluation/money-tokens-20261126/recall-confirmation-regression.json": {
+      "normalization": "lf",
+      "sha256": "81a9f1375fc0340f4d30cbde8d5bf32cab4999876dbe7b777edd86d9a6b2530b"
+    },
+    "evaluation/money-tokens-20261126/source-soak-pilot.json": {
+      "normalization": "lf",
+      "sha256": "6d95b2c242120b3cfc6fb79ebde887452649b4ee6ab454b484646407e18e1486"
+    },
+    "evaluation/money-tokens-20261126/source-soak-pilot.log": {
+      "normalization": "lf",
+      "sha256": "18e26e98dddad35d6e9fb38d0e33a6d97697f0dd4fb61f6cdb98af5cecb3686b"
+    },
+    "evaluation/money-tokens-20261126/sqlite.log": {
+      "normalization": "lf",
+      "sha256": "70778536ce1bd22203573af143b1650feffe043c38b76e361f897b6e71126e5c"
+    },
+    "evaluation/money-tokens-20261126/targeted-first.log": {
+      "normalization": "lf",
+      "sha256": "edc597fd1e106e3224b8015bb87cb8cbe4f40f6fb6ee43dd9e89f3cc26a0889a"
+    },
+    "evaluation/money-tokens-20261126/token-lifecycle.json": {
+      "normalization": "lf",
+      "sha256": "e0e9a7a5ba156d0134923e636eb8aef3c75f7d13c2732ab094469c2879a6026d"
+    },
+    "evaluation/money-tokens-20261126/token-lifecycle.log": {
+      "normalization": "lf",
+      "sha256": "b35e193838316e6cce888ccff6c14caa4c0e39d4a55cf4c91d79ccae29fad797"
+    },
+    "evaluation/money-units-20261126/baseline-confirmation.json": {
+      "normalization": "lf",
+      "sha256": "e53c24d75b83b5f4ad79502c5da6f9fcaaab853f19361c2569d0ad6c4261d676"
+    },
+    "evaluation/money-units-20261126/baseline-development.json": {
+      "normalization": "lf",
+      "sha256": "962e3a4c110741060224e5062d46a158ae7c547302913f5753fb6f827319904d"
+    },
+    "evaluation/money-units-20261126/build.log": {
+      "normalization": "lf",
+      "sha256": "5ed854d1bc8998e3a27c7a96715cc7df04926b1dc5570f6f7e091e528d1294c5"
+    },
+    "evaluation/money-units-20261126/candidate-confirmation.json": {
+      "normalization": "lf",
+      "sha256": "cf62e069e80989b7d790e198749c93060f82eb5536d5eca2e1d3d03302e008d0"
+    },
+    "evaluation/money-units-20261126/candidate-development.json": {
+      "normalization": "lf",
+      "sha256": "b24c6fe6823e47daa2aa938d5ca2a2ec983fe3795de61b71e9991c059d9cad51"
+    },
+    "evaluation/money-units-20261126/confirmation-matrix.json": {
+      "normalization": "lf",
+      "sha256": "440d202930444f5dcb778324f9b337836a9d993e1f6e557beb698d6f6b0209d2"
+    },
+    "evaluation/money-units-20261126/fixed60-paired-published.json": {
+      "normalization": "lf",
+      "sha256": "ef810258f4df33028540ebb0beb74f6fc6bef2668008ba01e2c650866c863f45"
+    },
+    "evaluation/money-units-20261126/integrations/bounded-source.json": {
+      "normalization": "lf",
+      "sha256": "c98328ee2d5e4b282ba27241a6585b08ea4cb60854ee173f76543093193b149c"
+    },
+    "evaluation/money-units-20261126/integrations/bounded-source.log": {
+      "normalization": "lf",
+      "sha256": "75f95eed3d2ba41bd3b0cf0a76cfa1d3dac2ac74795f3ccb5e30a65630da7b9d"
+    },
+    "evaluation/money-units-20261126/integrations/bounded-source.progress.jsonl": {
+      "normalization": "lf",
+      "sha256": "cfde6e359f9cc9da8438ac1f5f2e5dde1e1a5779eebb488b0500a26e2e8f6dda"
+    },
+    "evaluation/money-units-20261126/integrations/browser.log": {
+      "normalization": "lf",
+      "sha256": "3692f84eedf92187b9327e226a599ec1b0250d4b4503f9bea2e1de95271a434b"
+    },
+    "evaluation/money-units-20261126/integrations/condition-lifecycle.json": {
+      "normalization": "lf",
+      "sha256": "c9fc1d521a28dc2c7ef38513f464539d2acf73213219a5357e55a50dc63f5901"
+    },
+    "evaluation/money-units-20261126/integrations/condition-lifecycle.log": {
+      "normalization": "lf",
+      "sha256": "4c12f53618b28b5a8dabf83f1cbe14b0b5390601a10c699dfb0d10968889ce7b"
+    },
+    "evaluation/money-units-20261126/integrations/contract-lifecycle.json": {
+      "normalization": "lf",
+      "sha256": "44ea9b7e99ee35626f28b6a59a10da8dd95981d781a1889554e715c9dcc136d8"
+    },
+    "evaluation/money-units-20261126/integrations/contract-lifecycle.log": {
+      "normalization": "lf",
+      "sha256": "f7adb47c76cadccb82cdd5dc02430312d6311897d409d4f0c0e9ed91837e4f56"
+    },
+    "evaluation/money-units-20261126/integrations/integrations.json": {
+      "normalization": "lf",
+      "sha256": "fe2ce458a518e6aff6487c7a9653d668c06c5bc64607882d25bbb55bebc46106"
+    },
+    "evaluation/money-units-20261126/integrations/joint-lifecycle.json": {
+      "normalization": "lf",
+      "sha256": "3d6492bd03ab1517a75603647dac5765a18765bea33ffb70d89aeb449d69002c"
+    },
+    "evaluation/money-units-20261126/integrations/joint-lifecycle.log": {
+      "normalization": "lf",
+      "sha256": "d3e1f87eb699312223c1f887bd5c4e44fd4e2fde989cbedece6d72ca927011df"
+    },
+    "evaluation/money-units-20261126/integrations/natural-lifecycle.json": {
+      "normalization": "lf",
+      "sha256": "55abc68183aadf0ca8a5be76f98482f528a318d57ea8db47609770639b6736f0"
+    },
+    "evaluation/money-units-20261126/integrations/natural-lifecycle.log": {
+      "normalization": "lf",
+      "sha256": "02c404fc799adfd24d6e3a121d3cd904cc99ea13b48b5ec894996794fbbacc48"
+    },
+    "evaluation/money-units-20261126/integrations/restore.log": {
+      "normalization": "lf",
+      "sha256": "05740cf8177448d6beb518bde9b9e167e880a12afc1d08e1cbcde0608980b09b"
+    },
+    "evaluation/money-units-20261126/integrations/unit-lifecycle.json": {
+      "normalization": "lf",
+      "sha256": "05635cee3133de8553b44cdf8791507e5cde3778a52b236d21193e1e16ec27c0"
+    },
+    "evaluation/money-units-20261126/integrations/unit-lifecycle.log": {
+      "normalization": "lf",
+      "sha256": "98b6e3d3850057ce712be15f9c48445a04be30b6b2d8f2c2093cde68eb843f13"
+    },
+    "evaluation/money-units-20261126/postgres.json": {
+      "normalization": "lf",
+      "sha256": "c69e70b9d20d97ef1b3d682ee0173489e008655f9ef5e90142fcece547bf8fe1"
+    },
+    "evaluation/money-units-20261126/sqlite.log": {
+      "normalization": "lf",
+      "sha256": "55cf7befcb8dc9f4e957459506d94ab762ed13c3648d05d7dffa3637afd0282f"
+    },
+    "evaluation/money-units-20261126/targeted-first.log": {
+      "normalization": "lf",
+      "sha256": "57773fa147dc69842175476f08403010846dc00c97f3173f58c819289f7e3d06"
+    },
+    "evaluation/money-units-accuracy-20261126.json": {
+      "normalization": "lf",
+      "sha256": "6ffd75050624ef0398e74bb4128012d1177cf6a04cf91032a31b74cc44916589"
+    },
+    "evaluation/ocr-admission-real-20261124.json": {
+      "normalization": "lf",
+      "sha256": "f418993e8e4a9f4083c0c6bcd6927db6ab22c671f48ccadd0cdcf33c02376b91"
+    },
+    "evaluation/ocr-best-synthetic.json": {
+      "normalization": "lf",
+      "sha256": "930f204d08cb04dded61154214b2e01979c3a1d707056cba956927012212fcc1"
+    },
+    "evaluation/ocr-holdout.json": {
+      "normalization": "lf",
+      "sha256": "3d08ea198a0370102076fa3ad910e1adbc687edd95ae7c444f0b9cacb14d16a4"
+    },
+    "evaluation/ocr-http-chrome-20261124.json": {
+      "normalization": "lf",
+      "sha256": "a3a01e495f6961932608bcd9d8bf65611f5c30ab8976190b6ebe5e8a9a1b4ead"
+    },
+    "evaluation/ocr-layout-development.json": {
+      "normalization": "lf",
+      "sha256": "ef535a595f190aa0af6825fdc52457ad7024bdfcbd6921498b7dde6cdad4fd1b"
+    },
+    "evaluation/ocr-multipage-after-20261124.json": {
+      "normalization": "lf",
+      "sha256": "b4eb8dffec8e2b98817ef4f29e23c4a53fa6483289b012b48370051e9df16412"
+    },
+    "evaluation/ocr-multipage-before-20261124.json": {
+      "normalization": "lf",
+      "sha256": "87c56722a0baeab42d897f7db6d575d27503bdcd1c9df7a8f8420f456b078784"
+    },
+    "evaluation/ocr-resource-max-20261124.json": {
+      "normalization": "lf",
+      "sha256": "a268c69069e045d5eff956b24064e88c4b2aa6c30beaad23c8d9351583a7224c"
+    },
+    "evaluation/ocr-review-carry-real-model-20261124.json": {
+      "normalization": "lf",
+      "sha256": "953f19c0f4b86af52d6560b82013328de5f461cb76d386da72ca6b0513c5eff3"
+    },
+    "evaluation/ocr-review-list-scale-20261124.json": {
+      "normalization": "lf",
+      "sha256": "d1eb580047168c80fda2b48639afc8446a8daee955d1d068e5b1cdf1d7908afb"
+    },
+    "evaluation/ocr-synthetic.json": {
+      "normalization": "lf",
+      "sha256": "d7d5b54715161667c4f256f9185101c26644ddc2188abad16b1ce795700ca7c4"
+    },
+    "evaluation/ocr-tesseract554-cpu-regression.json": {
+      "normalization": "lf",
+      "sha256": "1c0103f4a1ae5600e83c892337447705c1451dd7600207af43049b08694ebfa0"
+    },
+    "evaluation/ocr-white-page-regression-20261124.json": {
+      "normalization": "lf",
+      "sha256": "080e64c2d2c4e4ce45868941e8e742af927ace69d7a448396f88c9e0e6085b22"
+    },
+    "evaluation/postgres-realocr-20261124.json": {
+      "normalization": "lf",
+      "sha256": "b22bcda4a3773b5f57678a4abb5bd9a9bee7814b6eaac017602dfb9eb7ce2e99"
+    },
+    "evaluation/queue-real-model-cpu-20261124.json": {
+      "normalization": "lf",
+      "sha256": "185cb2d5599fb40d956d62deee22bbb630095fc12e89a72349124298cd26c481"
+    },
+    "evaluation/qwen-api.json": {
+      "normalization": "lf",
+      "sha256": "cbee8ed3285a8c66b9dc917dfc5ee4fcda9ce1ff973321ba289a7bfe2fed1425"
+    },
+    "evaluation/qwen-default-spans-cpu-api.json": {
+      "normalization": "lf",
+      "sha256": "f237fbc1ccc0caea3427a908d4ecf19356b542d361207b1fa37ba5644d105e4f"
+    },
+    "evaluation/qwen-gpu-api.json": {
+      "normalization": "lf",
+      "sha256": "f8160f48554b21845d8430ebc6af578581fe4016e34416f90ee6679955dd2758"
+    },
+    "evaluation/qwen-gpu-training.json": {
+      "normalization": "lf",
+      "sha256": "13971d70f0c5e48af905da6f5a10f04e7ff7b0a39a900548287c1925b27161b6"
+    },
+    "evaluation/qwen-gpu-validation.json": {
+      "normalization": "lf",
+      "sha256": "b3304dd867d5a89c966fd693b5c340cf6931f6ab1ee26aec359083a0cf126a4d"
+    },
+    "evaluation/qwen-heldout.json": {
+      "normalization": "lf",
+      "sha256": "9d82524d4117af55b9c47890bab551b9710e09437b48dfd3bb005f67e88b17a3"
+    },
+    "evaluation/qwen-model-selection.json": {
+      "normalization": "lf",
+      "sha256": "4e6ab1edca82f2fb23ed50969ae26b2f8557ac011258506548c46446ffbc0e37"
+    },
+    "evaluation/qwen-v2-on-v3-validation.json": {
+      "normalization": "lf",
+      "sha256": "69d9fd9789f1665bd55ac2c8499b6d7fd2e83d54ec8df2fdf94e59209e549539"
+    },
+    "evaluation/qwen-v3-api.json": {
+      "normalization": "lf",
+      "sha256": "945dd639093beb06ba871692a80307af30069dc472db2c9decc32d13db0bb8c7"
+    },
+    "evaluation/qwen-v3-heldout.json": {
+      "normalization": "lf",
+      "sha256": "1355d49687124bd33f6e25d11b52a17ed2e7dd68f19566c5c2a20841bf8f954b"
+    },
+    "evaluation/qwen-v3-on-v4-validation.json": {
+      "normalization": "lf",
+      "sha256": "7e7aac0ddd985f0bb10ab7d6b8b1ecf6f303ed0361b1113cf4e62c1bc3e1c9a6"
+    },
+    "evaluation/qwen-v3-training.json": {
+      "normalization": "lf",
+      "sha256": "d66717955541400d7cacd4c1c590893ee5e7dd56cd6a2deed5c1244561f93ea7"
+    },
+    "evaluation/qwen-v3-validation.json": {
+      "normalization": "lf",
+      "sha256": "f16b25bccbabcb52274a666342e6bee2f5fccb9999fe609369214da923079664"
+    },
+    "evaluation/qwen-v4-heldout.json": {
+      "normalization": "lf",
+      "sha256": "177bb5cf23b17a559a6ed75e6646046f2f1d4f290124e4bb7c30fb3529be57f3"
+    },
+    "evaluation/qwen-v4-model-selection.json": {
+      "normalization": "lf",
+      "sha256": "d89d6e16dfe82b7fc751814fd02738c0ffd2357bfab14dbd429de1ce0138b660"
+    },
+    "evaluation/qwen-v4-training.json": {
+      "normalization": "lf",
+      "sha256": "fa0b743a1cccd9988530428af32f19c393800627b156a55f318f67af25ad14b5"
+    },
+    "evaluation/qwen-v4-validation.json": {
+      "normalization": "lf",
+      "sha256": "598fbaca6fcc7ad175cd2d39484abad18957545386c617c995e99db88b8fdf98"
+    },
+    "evaluation/qwen15-gpu-training.json": {
+      "normalization": "lf",
+      "sha256": "5dffdca09519cc209ca096ee80752c1a489233a224b4321742ee9874a352ab14"
+    },
+    "evaluation/qwen15-gpu-validation.json": {
+      "normalization": "lf",
+      "sha256": "bd182ba76df191fab68f4172fcf9dcd292dd4326dffb9b2179c8e4a67e92088a"
+    },
+    "evaluation/rag-calendar-baseline-cpu-regression.json": {
+      "normalization": "lf",
+      "sha256": "91e499f4b61fdb1d222fb459885cb395a1d6e7d7be65fe3f0f4d2dcf9468f61f"
+    },
+    "evaluation/rag-calendar-cpu-regression.json": {
+      "normalization": "lf",
+      "sha256": "b0eef5d9bc2e93b9977f5cd2a9cff91b9a6c6def4fbe04ac0fee091d2e7fa28b"
+    },
+    "evaluation/rag-calendar-date-validation-regression.json": {
+      "normalization": "lf",
+      "sha256": "cacf2244dea3a3245b41cbe6f2cd35dba6bdfbb03b15908570dcd194ee59c084"
+    },
+    "evaluation/rag-calendar-duty-cpu-regression.json": {
+      "normalization": "lf",
+      "sha256": "af4ac3e874b3fd63e9fd27b183474308f8ab6ee53812f969b59337be6f145755"
+    },
+    "evaluation/rag-calendar-independent.json": {
+      "normalization": "lf",
+      "sha256": "6eab9d36a0edca3666ef52817cb6fe7f817dc98d00672374a08e55be3ecbc76d"
+    },
+    "evaluation/rag-cpu-comparison-20261124.json": {
+      "normalization": "lf",
+      "sha256": "1aa50b8640914f94abb08b50199bdc6e3444931a0fbaf47897a5347dab87f665"
+    },
+    "evaluation/rag-fixed60-final-20261125.json": {
+      "normalization": "lf",
+      "sha256": "3720e3063b967cfbe73ab645e7a918b03279c4702631804d762ba512cd1495f6"
+    },
+    "evaluation/rag-guard-application-regression.json": {
+      "normalization": "lf",
+      "sha256": "81058c47a7bde422132683952a39c0ae3b89580f5728f49469611a4c708a26d8"
+    },
+    "evaluation/rag-guard-baseline-cpu-regression.json": {
+      "normalization": "lf",
+      "sha256": "8f38f53d073c9aeda06af7ae5ae6496ff7f985f1e1cff7652cbc519908514af9"
+    },
+    "evaluation/rag-guard-calendar-regression.json": {
+      "normalization": "lf",
+      "sha256": "347b7c7a8b1b1aa08b76bd28d31935ced6196223b3adc36c32f83dda68486989"
+    },
+    "evaluation/rag-guard-duty-cpu-regression.json": {
+      "normalization": "lf",
+      "sha256": "2e197d99d0d6f06cb0143e020f37706c6cdba7b6c1dc555b3d4ce9f22b98ab2d"
+    },
+    "evaluation/rag-guard-heldout.json": {
+      "normalization": "lf",
+      "sha256": "086b5a9d1017c56a7dee8fa436eadcaecc694c7f179e3142793a4f8b7dfeab8f"
+    },
+    "evaluation/rag-guard-v3-heldout.json": {
+      "normalization": "lf",
+      "sha256": "806b6e1f3e2c225b3ec00e2e7f4a431dbf5ba99b086b2974f8b3ec390b1351d9"
+    },
+    "evaluation/rag-parties-baseline-cpu-regression.json": {
+      "normalization": "lf",
+      "sha256": "6910df5123fafedf4e14d65a9de2f37cd5f596d7135fe77552cc9c5fe6036628"
+    },
+    "evaluation/rag-parties-duty-cpu-regression.json": {
+      "normalization": "lf",
+      "sha256": "b1779c8ce66895250cd7c3a54a4d1e2b09a3208cc1aaf42c3b63d338960465e4"
+    },
+    "evaluation/rag-parties-independent.json": {
+      "normalization": "lf",
+      "sha256": "411310fe4459a7431f94e52a3d49eb456df2120dee75ca9ab8f21d0a333893fc"
+    },
+    "evaluation/rag-roles-baseline-cpu-regression.json": {
+      "normalization": "lf",
+      "sha256": "dfc9972946b2b018c9edac91fc32cf8484de871436883ba4b4a2de4bb3e2d5db"
+    },
+    "evaluation/rag-roles-calendar-regression.json": {
+      "normalization": "lf",
+      "sha256": "f6e07074f0f5a1d193d220262a49acba601f9b5e46fef52bf9e0904319dedfb1"
+    },
+    "evaluation/rag-roles-duty-cpu-regression.json": {
+      "normalization": "lf",
+      "sha256": "6581e71df888cc1ed0cbbe637d54cbb8b024da8c5e4766c54c7b248a1048b3d3"
+    },
+    "evaluation/rag-roles-independent.json": {
+      "normalization": "lf",
+      "sha256": "e565861a4e7bb9655fed527214725a2e5d571985971bc4f3f129bf508bccc300"
+    },
+    "evaluation/rag-selection-heldout.json": {
+      "normalization": "lf",
+      "sha256": "e9ed40c53654a7a8ee04d4603fbd003be2191a481920a9988d3ed7e5cebefb34"
+    },
+    "evaluation/reference-context-development-20261125.json": {
+      "normalization": "lf",
+      "sha256": "d2836c12fc71ec22b7670125161fdb85acfeaf755cca1dbd104103a305b6b474"
+    },
+    "evaluation/runtime-artifact-integrity-20261124.json": {
+      "normalization": "lf",
+      "sha256": "d916d1adb9f870636a30e2ac6a2914eadb256668ff025689f449829708d12368"
+    },
+    "evaluation/runtime-soak-carry-prelimit-cpu-20261124.json": {
+      "normalization": "lf",
+      "sha256": "bc8f03d7c683331961647ca34013ca6d4d47a1e598fcf3824480d594b2e6b9a3"
+    },
+    "evaluation/runtime-soak-cpu-20261124.json": {
+      "normalization": "lf",
+      "sha256": "7cb39fa115c3943e154c60bbbe76b4a61857c95c278647d0fa27cad63316554a"
+    },
+    "evaluation/runtime-soak-default-control-20261124.json": {
+      "normalization": "lf",
+      "sha256": "5dfed5b9fc40dbd7ba8de0e3a39d22021a8526aa64ec931e78cb5693948200cf"
+    },
+    "evaluation/runtime-soak-latest-zip-cpu-20261124.json": {
+      "normalization": "lf",
+      "sha256": "8090a447623c5579988274655bbfb96485970cd0453528c40b8f9473687f9e15"
+    },
+    "evaluation/runtime-soak-ocr-limit-preaudit-cpu-20261124.json": {
+      "normalization": "lf",
+      "sha256": "580effc2cbb0825cbddff7204b96713d535396fb86815128c9b432129cc00638"
+    },
+    "evaluation/runtime-soak-pre-carry-cpu-20261124.json": {
+      "normalization": "lf",
+      "sha256": "04a47c621305c0b419af1fb8f68f9492b26593597f1ebe87319cb150d3d8dca9"
+    },
+    "evaluation/runtime-soak-retained20-cpu-20261124.json": {
+      "normalization": "lf",
+      "sha256": "740e8636e14641f0fc51cceb89d2abb83ce7af4fe3a0a840341c13990b66cd55"
+    },
+    "evaluation/runtime-soak-zero-control-20261124.json": {
+      "normalization": "lf",
+      "sha256": "db0b8b3c8632e5add92a95caa93eb7eadb98bf28345cd32e1dbeb0978712f0ac"
+    },
+    "evaluation/screenshots/ocr-capacity-retry-20261124.png": {
+      "normalization": "raw",
+      "sha256": "1e25a5815c19b13280d8e673a6b66540d043fa8768bc5ccdbdfcfb1cc0e06424"
+    },
+    "evaluation/screenshots/ocr-carried-review-20261124.png": {
+      "normalization": "raw",
+      "sha256": "6cd633fe2b5ab675233b915e766675eb24b610d1e64a91383e46350dd7432f92"
+    },
+    "evaluation/screenshots/ocr-latest-correction-20261124.png": {
+      "normalization": "raw",
+      "sha256": "8caaadb3fded3351f16155b1ebe91e482e58b564198344c918fdbbe203c2c495"
+    },
+    "evaluation/screenshots/ocr-multipage-20261124.png": {
+      "normalization": "raw",
+      "sha256": "08754003ccda5f742725ade25675fe5225eecfb8b330670e84b8bb55cd1ac0b9"
+    },
+    "evaluation/screenshots/ocr-update-review-20261124.png": {
+      "normalization": "raw",
+      "sha256": "361712404783e4f923b9867f6db8f0e08f3ee4e73292a70507a31fa6f16950cc"
+    },
+    "evaluation/smoke.json": {
+      "normalization": "lf",
+      "sha256": "72c4f7e4201ae5410178b7fbce9764b501061433795a3d1b4d3bd13b133db615"
+    },
+    "evaluation/source-zip-model-smoke-20261124.json": {
+      "normalization": "lf",
+      "sha256": "3595e248ac17a4652e6f2d2ddeacf1632707ae8345558d50ac2f70da93aabea2"
+    },
+    "evaluation/synthetic_amount_evidence.py": {
+      "normalization": "lf",
+      "sha256": "ef4795602d088383fa72858816313622f9fa3bef47bd034a514c95083b38753d"
+    },
+    "evaluation/synthetic_answer_forms.py": {
+      "normalization": "lf",
+      "sha256": "89a58b8879b92b15f7a249e54517fbcc3943ee050da1621cbb642138808418aa"
+    },
+    "evaluation/synthetic_compound_deadlines.py": {
+      "normalization": "lf",
+      "sha256": "dfe0e5aa30baeb738018ff0e6d95800c12d3580ead154cb53470fabe5dec32c3"
+    },
+    "evaluation/synthetic_contract_amount_kinds.py": {
+      "normalization": "lf",
+      "sha256": "29a939d6e9cb0a4d84a9de4e48987552f0b173b8b85f66714d0fe88f52a59e43"
+    },
+    "evaluation/synthetic_coordination.py": {
+      "normalization": "lf",
+      "sha256": "65e54443825967538dad0dddaacfcc90691ab5240c443ac3f864ce19e46e9b9b"
+    },
+    "evaluation/synthetic_date_roles.py": {
+      "normalization": "lf",
+      "sha256": "3ca07d19e21817d1d96a29a43c9bb5826b1df411e354a0a336f2eb381b316450"
+    },
+    "evaluation/synthetic_money_claims.py": {
+      "normalization": "lf",
+      "sha256": "3fb54375f49f3b1ce0ee33d4d1ac46f654ddad22be696bedef0ff4805c049160"
+    },
+    "evaluation/synthetic_money_composition.py": {
+      "normalization": "lf",
+      "sha256": "dc508cd88c7d4cae63c334921fa9118e247c8aa12b43c8695126da98e19a575c"
+    },
+    "evaluation/synthetic_money_composition_v2.py": {
+      "normalization": "lf",
+      "sha256": "3c4aeccb23fa584c8af26b40cffaf8d423f026be41808bcf987bb238a0bf46b6"
+    },
+    "evaluation/synthetic_money_conditions.py": {
+      "normalization": "lf",
+      "sha256": "2c8f56636b73d7157499e1cfd548603f58c9cb7aafc014192607a3e26a50b1db"
+    },
+    "evaluation/synthetic_money_deadline.py": {
+      "normalization": "lf",
+      "sha256": "f70e1db7d68212b9e588b4c1d3343efa5d9b441615df2723141105f8673556cd"
+    },
+    "evaluation/synthetic_money_kinds.py": {
+      "normalization": "lf",
+      "sha256": "b51f7dd4d45df47eb12865d6a267af120ac35d9d9daecace92060f108f78a5a1"
+    },
+    "evaluation/synthetic_money_notation.py": {
+      "normalization": "lf",
+      "sha256": "b400233465f794cc9f74fac3189faefdaa1226b434d02211ba8661917a923e25"
+    },
+    "evaluation/synthetic_money_requests.py": {
+      "normalization": "lf",
+      "sha256": "a1102c91a0d6f05fb62594e9ae249a15fb888419f492f638af2112c928fe531a"
+    },
+    "evaluation/synthetic_money_retrieval.py": {
+      "normalization": "lf",
+      "sha256": "e7c2b7a53f6a3c9e047068395bfba558132e8f61768b23743027a59d35ee5952"
+    },
+    "evaluation/synthetic_money_targets.py": {
+      "normalization": "lf",
+      "sha256": "6c0b145db188db30aea5af52258f2ef2ebab742b558fbbe26cbcb90f1f7f07f7"
+    },
+    "evaluation/synthetic_money_tokens.py": {
+      "normalization": "lf",
+      "sha256": "7b1d8c1e9289c2c852b24d12cca345a3826f9a025c0a50b202fdcc82fa43c9fe"
+    },
+    "evaluation/synthetic_money_units.py": {
+      "normalization": "lf",
+      "sha256": "f1bceec2faec44701023531653f2f9e9c27116d712f02335cd3ebb1cfd8403a4"
+    },
+    "evaluation/synthetic_nonbinding.py": {
+      "normalization": "lf",
+      "sha256": "cfa589b4fc565843d51f4d6a062959e258478fd1292ab095cc38dfe637f017aa"
+    },
+    "evaluation/synthetic_object_identity.py": {
+      "normalization": "lf",
+      "sha256": "e33ced72c1906db4bf2aa652e01dc2da66af70984c85d94d0f408426ce27aa03"
+    },
+    "evaluation/tests-current-20261124.json": {
+      "normalization": "lf",
+      "sha256": "13584e5a2e5aa9e4442bf5b32afe4872e1265dee5b72080754a676844110931e"
+    },
+    "evaluation/training.json": {
+      "normalization": "lf",
+      "sha256": "43cb29ee36468f5bb0f77288e765526a5a0d4782119789720671a03efe075d42"
+    },
+    "evaluation/verify_handoff.py": {
+      "normalization": "lf",
+      "sha256": "2fb39d8d8e44510f263c89098ee61dc9905a78f19e256ad650d9ead38c32f3d7"
+    },
+    "evidence.py": {
+      "normalization": "lf",
+      "sha256": "0fa1bf4884b7d707686e64de2adf668d18555e4b4fad802b8c64e7239292ac22"
+    },
+    "examples/corpus.schema.json": {
+      "normalization": "lf",
+      "sha256": "ba5c46a39c6850a75da663a105e313ca48d6fe5f76f5c7abd251e84c78089388"
+    },
+    "examples/cross-article-review.txt": {
+      "normalization": "lf",
+      "sha256": "41cbb7b274a4fae773e939e5ac573dc709254e038c4883ea82a49e83e4ee84b8"
+    },
+    "examples/demo-1.txt": {
+      "normalization": "lf",
+      "sha256": "6af32a59eedf9fda104a6304611306175b03fcfba8e5531549fd2d662ae75db7"
+    },
+    "examples/demo-2.txt": {
+      "normalization": "lf",
+      "sha256": "42385e3c026a633a3421a7b85cefde3de9b7357e6ee0486c721821ec9d14ce46"
+    },
+    "examples/demo-3.txt": {
+      "normalization": "lf",
+      "sha256": "c940f99f7cb1cb28cf6ceb2bd3a4958b8ddbe5d4e7c9114df47d45e6a4a4bb24"
+    },
+    "examples/demo-4.txt": {
+      "normalization": "lf",
+      "sha256": "760d14c20bf5880caf06aac2fd46eb10097f4be7a84ddb9530aa63a00808c9fe"
+    },
+    "examples/demo-5.txt": {
+      "normalization": "lf",
+      "sha256": "3f526e3ef012fc22812d65de972fa0d84557475fbd107aabdf3589877e5e03e4"
+    },
+    "examples/demo-6.txt": {
+      "normalization": "lf",
+      "sha256": "8a0504eb51dbecc20e5cd35bb7322f6d68c02e2556837b68fd495d9d1f83f5db"
+    },
+    "examples/demo-7.txt": {
+      "normalization": "lf",
+      "sha256": "58cae4f56c9de9ed4c32525037597a9fb4e9a79fc35a2c97fec1e0939735419e"
+    },
+    "examples/demo-8-v2.txt": {
+      "normalization": "lf",
+      "sha256": "03bde13bc644ff3747538cc2a4e74960de439eeebd3994a6f94b39cead4982dd"
+    },
+    "examples/demo-8.txt": {
+      "normalization": "lf",
+      "sha256": "8f5098fbeec272a585653f62cc46b8e64d5e1a918fdda99ada54cfb4df27715b"
+    },
+    "examples/gold.json": {
+      "normalization": "lf",
+      "sha256": "81bb5f4a16c092f366a8ba73909ac261adbeb541c286fee70cac370fe809b974"
+    },
+    "examples/implicit-clause-review.txt": {
+      "normalization": "lf",
+      "sha256": "3e0edc931a1a1309395831b0b34c3687a76e88bb66b40e92f60935d56275bbe9"
+    },
+    "examples/review-session.synthetic.json": {
+      "normalization": "lf",
+      "sha256": "f342dabe36602e3c537ff04cd1ebc79eaf40f0ee682f48e79f3822dae155b4e5"
+    },
+    "http_limits.py": {
+      "normalization": "lf",
+      "sha256": "b19de1a7127747e7f17adc28271fa805754879d0c54d3472a876097b9a09d616"
+    },
+    "index.html": {
+      "normalization": "lf",
+      "sha256": "dfdecd25ca8a626f26f52d138da6c6bfcd409d4a965877623c737200fb6a1f47"
+    },
+    "manage.py": {
+      "normalization": "lf",
+      "sha256": "ec5d3ab6f8b72778420749f276c3ef7dabfa469a54e590e673acbe05b3eed692"
+    },
+    "migrations/env.py": {
+      "normalization": "lf",
+      "sha256": "49f22e229a005b58f1bdc092e3e036d4cbd36b77c6f5d9b34630a39457aebd3f"
+    },
+    "migrations/versions/0001_initial.py": {
+      "normalization": "lf",
+      "sha256": "34af713fde83cd2e48d77a0b1d805100d2ba5e6fe1fc949138d5407ce1c5cc0f"
+    },
+    "migrations/versions/0002_evidence_files.py": {
+      "normalization": "lf",
+      "sha256": "93fd7155b5045561fe60c6b35697cea34cb5c4d6ab9caa92fde28e75bce93c01"
+    },
+    "migrations/versions/0003_business_calendars.py": {
+      "normalization": "lf",
+      "sha256": "c2498cc1295c318b0ecb1f2f2cefcb1bf53f85b3eb64567550598fda19160ee9"
+    },
+    "ml.py": {
+      "normalization": "lf",
+      "sha256": "2355a0e69bbd805f6fd6dfe608bdec39ba584a6224406a3803c134b080cc32f3"
+    },
+    "ml_corpus.py": {
+      "normalization": "lf",
+      "sha256": "3c3cb9b969c1c9332067bfac7ef86ad2c481bbddc9fd94c1af3c79ed177f5de0"
+    },
+    "ml_corpus_v3.py": {
+      "normalization": "lf",
+      "sha256": "a2c46a90f37f28df0d34ca7cc060381e0258647a172c6f781f2efc9e81b24e53"
+    },
+    "ml_corpus_v4.py": {
+      "normalization": "lf",
+      "sha256": "7e40f794a570d046e6d516e4ab61a80745578942c53d60a7d375a423573114d2"
+    },
+    "ml_data.py": {
+      "normalization": "lf",
+      "sha256": "04ab1a2d5d51973807deb3619a6d9fdd40fde04c6df2917d8fbcfff6d19070c8"
+    },
+    "ml_holdout.py": {
+      "normalization": "lf",
+      "sha256": "d0ee6138b458773c24f2005e81befff069380df20678bbfc8ea06a2183943110"
+    },
+    "ml_holdout_v3.py": {
+      "normalization": "lf",
+      "sha256": "7d05e91cc29790436f2969f83c85c6b11bfd2364bd186bd087a463ba2a214d0b"
+    },
+    "ml_holdout_v4.py": {
+      "normalization": "lf",
+      "sha256": "a50ca4df8ec1c24c4f506f3ce0ad24e2a9a0106b7569842f3193ee67313b946b"
+    },
+    "modeling.py": {
+      "normalization": "lf",
+      "sha256": "ea7517bf2625d62ab8aaf8f0ba60369b74a0199c4e300e160ab34ecd869a3457"
+    },
+    "ocr.py": {
+      "normalization": "lf",
+      "sha256": "14a97cf888575f1101c99b945abe64533353915806790de1c4b11d4fa35e7d0f"
+    },
+    "ocr_reviews.py": {
+      "normalization": "lf",
+      "sha256": "563baa61e5a185c07d070d64f02bb9e2b3c758831fecd60535dbdca238564104"
+    },
+    "package-lock.json": {
+      "normalization": "lf",
+      "sha256": "80f514a094984d9800e66e571bbc91eaac1c0dc7dcba4eb675dce2464c446290"
+    },
+    "package.json": {
+      "normalization": "lf",
+      "sha256": "104bc1e8d5ea982fa91246cc9fb05aa831a02c31ab02c9767a9ca78ccaf69878"
+    },
+    "prompts.py": {
+      "normalization": "lf",
+      "sha256": "7fa9ebeae6e352b71d94a66c92d94b993aedad1561d94fe37dff9bf4b2202ecb"
+    },
+    "rag_calendar_holdout.py": {
+      "normalization": "lf",
+      "sha256": "fbf227659fe665392520816701ca677d94ee13326fb02db90de583bdac44034d"
+    },
+    "rag_evaluate.py": {
+      "normalization": "lf",
+      "sha256": "6a16e32ba68d7aabf5150b1d0da49f18a9e02499486cc56fbaafe9c493e93d83"
+    },
+    "rag_guard_holdout.py": {
+      "normalization": "lf",
+      "sha256": "51abaae396f659b6553c9927e8e76d29322e62c175302d3249e71aee1f51e1ce"
+    },
+    "rag_holdout.py": {
+      "normalization": "lf",
+      "sha256": "dbcce306eff8b2468c50057e047ac0d0a9c36a193113dd045a93e404fab24ba6"
+    },
+    "rag_parties_holdout.py": {
+      "normalization": "lf",
+      "sha256": "8e372a896ea3c1fa8bfddaa83e693fb08b9e93ded7698b39ee4e79f21f006589"
+    },
+    "rag_roles_holdout.py": {
+      "normalization": "lf",
+      "sha256": "116cbb23b2416b9f6d4a51e8e3ee377b160ffc47b12aee35e94ad851215208b0"
+    },
+    "requirements-ml.in": {
+      "normalization": "raw",
+      "sha256": "b5ea594a387d9d153f3a63d8522ef3004483a01577513cb4f7a9c12fd5657f44"
+    },
+    "requirements-ml.lock": {
+      "normalization": "lf",
+      "sha256": "823ec91506a49ae5761b64482421a5d2219978ccc398eaa1a6f71be7dfca9f31"
+    },
+    "requirements-postgres.txt": {
+      "normalization": "lf",
+      "sha256": "cf66e7c1a2f036e5603e28a2decdd933096864f50551e14fd3f28964a74bf8d0"
+    },
+    "requirements.in": {
+      "normalization": "raw",
+      "sha256": "50ede7923ebac30c67b26e108b69be0ac7c25a07a897e1bee35357be24f56760"
+    },
+    "requirements.lock": {
+      "normalization": "lf",
+      "sha256": "a3a10c21ed5b04445e175b861f2221f0a5f19d4ff4845a261764a3b04d4c6f9e"
+    },
+    "sample_data.py": {
+      "normalization": "lf",
+      "sha256": "2138635175ff0fb3dd72787f8b19300a31bfcdd033bbb727883cefcae46d7293"
+    },
+    "security.py": {
+      "normalization": "lf",
+      "sha256": "7dc572de85779a8f43dcb2bef167cec3ce3dd7000cb20bec280179bfb0fbc6d8"
+    },
+    "setup-demo.ps1": {
+      "normalization": "lf",
+      "sha256": "524127bf9e30a49e842235e0b2677439ef2bdbd9ab4a0cffb6f5e3207ebdd273"
+    },
+    "sqlite_snapshot.py": {
+      "normalization": "lf",
+      "sha256": "7177950d83ac6701c990fe0ba55244fcfe5da53eb5d56afbcc323e5a15317a7c"
+    },
+    "start-demo.ps1": {
+      "normalization": "lf",
+      "sha256": "2335c8039488dfbe3b71cdb422eb0d56f6127d65091f696c30c110acf23fc152"
+    },
+    "store.py": {
+      "normalization": "lf",
+      "sha256": "a6b2b835e0425fadd5e22e972ded6c8a89fecfe8e0a21453413e5d8804c6a169"
+    },
+    "tests/__init__.py": {
+      "normalization": "lf",
+      "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+    },
+    "tests/amount_evidence_rehearsal.py": {
+      "normalization": "lf",
+      "sha256": "dd22b22ba2639930849d434429d9ec402138701037fd4f39836378edd04a1457"
+    },
+    "tests/browser.mjs": {
+      "normalization": "lf",
+      "sha256": "1c3ad1bc6fa2d901ca998d0a5d67ba1709151032b15123e7556d1a9763dc9240"
+    },
+    "tests/browser_ocr_fixture.py": {
+      "normalization": "lf",
+      "sha256": "349b85103c4200fd4f0aa94e8e68be4ffd011a72acbb3ecf9a72c293ad6c7153"
+    },
+    "tests/clause_model_rehearsal.py": {
+      "normalization": "lf",
+      "sha256": "b07336d643f1008099da42a9a4b674aabd0668b2ffda3afab9b84261db875e49"
+    },
+    "tests/contract_amount_kinds_rehearsal.py": {
+      "normalization": "lf",
+      "sha256": "3242cefd3bde38d2c32239576240bcadc191b982cb1ce0be935ffe00df562301"
+    },
+    "tests/coordination_rehearsal.py": {
+      "normalization": "lf",
+      "sha256": "66dab01cba38a56a13e67d0b05e756ce62e34b762caed2d4941c8eee759b0d60"
+    },
+    "tests/crash_recovery_browser.mjs": {
+      "normalization": "lf",
+      "sha256": "053bf54ab22ed5ad3a7a4115c7657fd541290c3efeea9fa867e3b63813e6adea"
+    },
+    "tests/crash_recovery_rehearsal.py": {
+      "normalization": "lf",
+      "sha256": "b9a38ccdf910e63ab4f61aa98bfad1bf89328e774c444a888acfcabd7600f63d"
+    },
+    "tests/date_role_rehearsal.py": {
+      "normalization": "lf",
+      "sha256": "3ff878197f1e6c31f16a6ff2aeda9cb849481744167baa975b357d2becefb755"
+    },
+    "tests/model_smoke.py": {
+      "normalization": "lf",
+      "sha256": "11e5922ec10aa000507645576ef38879212601bc68d08d4dbd2e09ba07b5b51d"
+    },
+    "tests/money_claims_rehearsal.py": {
+      "normalization": "lf",
+      "sha256": "4cea6a48d27b174265bab776a522962c5deef9794a2e356533cb25722d84c5e6"
+    },
+    "tests/money_conditions_rehearsal.py": {
+      "normalization": "lf",
+      "sha256": "04302f9a62c3f9b644c9fc079373c12074ba2601c6fb4b5eeccd029e4a32ca6a"
+    },
+    "tests/money_deadline_rehearsal.py": {
+      "normalization": "lf",
+      "sha256": "c75d95af92f7ff6dbdf3eb4d91a6b18c977ef774215e1741750cec581e6ef187"
+    },
+    "tests/money_kinds_rehearsal.py": {
+      "normalization": "lf",
+      "sha256": "46f23777d7aadfe6aca472437bc8f16845fb882fbc50e8a77e9a67dd25b90341"
+    },
+    "tests/money_notation_rehearsal.py": {
+      "normalization": "lf",
+      "sha256": "9eaea5446e56623443a8025d74a20c14b4f6000cead098c469d721ee7f96e804"
+    },
+    "tests/money_requests_rehearsal.py": {
+      "normalization": "lf",
+      "sha256": "06a89c6f6e67d494adef872597df230d12ae9f1b29591c3d5241adf52d87185a"
+    },
+    "tests/money_retrieval_rehearsal.py": {
+      "normalization": "lf",
+      "sha256": "6961b832d71bda4d41b455e62f8e339986186b07d04a85365dac466452cfb7bb"
+    },
+    "tests/money_source_soak.py": {
+      "normalization": "lf",
+      "sha256": "bacb98bbd8dabb8511023ee5b17c5995dc9beb6bcf2ba5c2f68aa6cbf705d8fb"
+    },
+    "tests/money_targets_rehearsal.py": {
+      "normalization": "lf",
+      "sha256": "7c18ddefdd8299024d20577bc915d5802c03da4a7af60039bf9193725c03ae29"
+    },
+    "tests/money_token_rehearsal.py": {
+      "normalization": "lf",
+      "sha256": "fc62df644fe5fe04574d1c089cf3abee29142d1dfdebdcf9190d65cc6ff3a651"
+    },
+    "tests/money_units_rehearsal.py": {
+      "normalization": "lf",
+      "sha256": "f745bed22327e98ede9ccd37d9197630cf60b57dbd55e4dcda5040c940242bb8"
+    },
+    "tests/numeric_comparison.mjs": {
+      "normalization": "lf",
+      "sha256": "0bc3302e2228113d5fd0b0dc5fe8d289b3c97a10e24d3c5dea28ff02c5408d7f"
+    },
+    "tests/ocr_capacity_browser.mjs": {
+      "normalization": "lf",
+      "sha256": "359bc86abdece4a2dfc5e45da4980a24d08ecf8adf0ddb4e108d1451f4f9cc5a"
+    },
+    "tests/ocr_capacity_rehearsal.py": {
+      "normalization": "lf",
+      "sha256": "5b12a859679a77fbdf53dc582b566878590cc9d26c37c255d62af2ff748ca6b5"
+    },
+    "tests/ocr_http_rehearsal.py": {
+      "normalization": "lf",
+      "sha256": "ede309dbfed013c006eb55631e07b69b7e496dee63ee438ed76a3ebdf0d4fec1"
+    },
+    "tests/ocr_multipage_rehearsal.py": {
+      "normalization": "lf",
+      "sha256": "3de584dff88b013710da5610be83b2a3e097c56d817757681f89cefab00958e6"
+    },
+    "tests/ocr_quality.py": {
+      "normalization": "lf",
+      "sha256": "546e4865e8e9f670a9af439a0da6e97607ad9a14c57fa7941155604207ccd034"
+    },
+    "tests/ocr_resource_rehearsal.py": {
+      "normalization": "lf",
+      "sha256": "a90237e1b1e10859c7a2741fb485bdab209c13ff580c1254f33ed7b11b83bbc5"
+    },
+    "tests/postgres_rehearsal.py": {
+      "normalization": "lf",
+      "sha256": "06e726634adbcc2ce956864e0c505b0e5622c65501af5ff99841dd14a82a1a2b"
+    },
+    "tests/queue_model_rehearsal.py": {
+      "normalization": "lf",
+      "sha256": "64da300e56dc9427ce18ceaa480b402642526ed4865056ecbacee6e564f6cb28"
+    },
+    "tests/restore_rehearsal.py": {
+      "normalization": "lf",
+      "sha256": "017ae200571ef338ea194ca3a4cbeae259966d2091bc469257bf42aef1ea3ccc"
+    },
+    "tests/review_queue_scale.py": {
+      "normalization": "lf",
+      "sha256": "0e7e4f5b7e344407777b2e421eeff410c698c9ff7844352fcbc945c83afd5fda"
+    },
+    "tests/run_browser.py": {
+      "normalization": "lf",
+      "sha256": "0112ccd2d717b0cf306a82dbb72c5c8572e2fefddd2ce95ef1bd66f4db1b3e08"
+    },
+    "tests/runtime_metadata.py": {
+      "normalization": "lf",
+      "sha256": "6dc89cb6beb399d84eaabd43f569c0619d5981b8d2cb5d36272f5bfd383dae58"
+    },
+    "tests/runtime_soak.py": {
+      "normalization": "lf",
+      "sha256": "fbf2e45cd742433a749de83de8e787c62ddd036ec07e996fe20f36bb041875b9"
+    },
+    "tests/scope_bounds_rehearsal.py": {
+      "normalization": "lf",
+      "sha256": "a74469628b509d61634301b035547d08b561b737aacb46fb22e6b6de3887403e"
+    },
+    "tests/scope_review_rehearsal.py": {
+      "normalization": "lf",
+      "sha256": "d1f1b1aa8be16255b9cbd04dfc3aabb0fbff1f51f1131eb5d7a23580cdabbb42"
+    },
+    "tests/test_action_forms.py": {
+      "normalization": "lf",
+      "sha256": "767946b9a7c35394b8f11fbe6ad7c15ad8c46144f44c256896963199dc010da8"
+    },
+    "tests/test_amount_evidence.py": {
+      "normalization": "lf",
+      "sha256": "510473ab7840eeccc0cef573ad5f4a7f45fbae8379269fefac8bfbcd46ff14cd"
+    },
+    "tests/test_clause_links.py": {
+      "normalization": "lf",
+      "sha256": "89b312d13e16200794f82c4d2a535afc8c70a9ab4e37f7a474f0e5b8e438d273"
+    },
+    "tests/test_compound_deadlines.py": {
+      "normalization": "lf",
+      "sha256": "f48885ece8720a2ecde34b9f8de55e069cb5beaaf0c126675a727ff9121cc628"
+    },
+    "tests/test_contract_amount_kinds.py": {
+      "normalization": "lf",
+      "sha256": "5f01848bbd4fb92594cbc6563937b875f2e37139ea3de65b484bb3a52b4be9e2"
+    },
+    "tests/test_coordination.py": {
+      "normalization": "lf",
+      "sha256": "24d713209f05507ca108eba5cd0937fda8215eba881d0c6832fc025c8890e22c"
+    },
+    "tests/test_date_roles.py": {
+      "normalization": "lf",
+      "sha256": "4737a2447645acc88507c2af7b85b4fa3543dc1bd0eb99be29f0d590a99b945b"
+    },
+    "tests/test_doctor.py": {
+      "normalization": "lf",
+      "sha256": "46826da5123a8743f92477ec766125fbc6c76ba92ab68d9370db6dc5da14adf6"
+    },
+    "tests/test_evidence.py": {
+      "normalization": "lf",
+      "sha256": "38933e775c914002675571e1a9ea7f1d7de396c74d860c9f9bdef9e5fa5ca538"
+    },
+    "tests/test_handoff_development.py": {
+      "normalization": "lf",
+      "sha256": "95f1fdca0c3bba8df72d7df5b1b8605faba54791205c613c5cd313da55738b07"
+    },
+    "tests/test_handoff_integrity.py": {
+      "normalization": "lf",
+      "sha256": "e2295942a039533aa7ec268101f4ea63092a27a8a7412b16dcb90461b85a3a1c"
+    },
+    "tests/test_mixed_duty_conditions.py": {
+      "normalization": "lf",
+      "sha256": "89cb8650c205ab970e15171738786ba5c09a609a8f8911fdb5957372cfd0ea92"
+    },
+    "tests/test_money_claims.py": {
+      "normalization": "lf",
+      "sha256": "925250287accde9e91804fbd6c7b0bb21d9f9fb365b91034dbdf2eec37afed57"
+    },
+    "tests/test_money_conditions.py": {
+      "normalization": "lf",
+      "sha256": "b36352bfcad454be4e8a14b1beb2fe1fc7f81b6961a3a64e2a7b4943d29e7158"
+    },
+    "tests/test_money_deadline.py": {
+      "normalization": "lf",
+      "sha256": "f31b7e9ca480f6287d7aa660b5bf75dfcff9e7023676efa2d13f6f9b108675c1"
+    },
+    "tests/test_money_kinds.py": {
+      "normalization": "lf",
+      "sha256": "8cb2394c38d622128bac316269587bb68a7be828d259356bc855b804c41ba121"
+    },
+    "tests/test_money_notation.py": {
+      "normalization": "lf",
+      "sha256": "641c64fefe5d214d7107bd4e853c977d2563347ef6d1d52c1de296eb8f467b78"
+    },
+    "tests/test_money_requests.py": {
+      "normalization": "lf",
+      "sha256": "6d23a98b04d13096096b099ed9b7fbac60bdddadce9501eb38dd957cd612cd9b"
+    },
+    "tests/test_money_retrieval.py": {
+      "normalization": "lf",
+      "sha256": "9172d30b019019cd495868b59c8281802f6d3da7c9bae77a89a77e19c9b302eb"
+    },
+    "tests/test_money_targets.py": {
+      "normalization": "lf",
+      "sha256": "f31fa4487ff69518fc4fd8938aaeff3f35f925f1e8dd1c5b6b3619c098fdc387"
+    },
+    "tests/test_money_tokens.py": {
+      "normalization": "lf",
+      "sha256": "b7df4ec6866a28e9ea6ae0c12785a846ffcd6bf5b576872638653927c5308087"
+    },
+    "tests/test_money_units.py": {
+      "normalization": "lf",
+      "sha256": "3a2d482e6740a47d0599983d622e06d88138a7ee45f3016cd5e906f433bbf8e4"
+    },
+    "tests/test_nonbinding.py": {
+      "normalization": "lf",
+      "sha256": "69314265b036170b8f74996bec08c867df673b4111947649773e28b1128df07a"
+    },
+    "tests/test_object_identity.py": {
+      "normalization": "lf",
+      "sha256": "265819d52437eb6f4e37742df4e0ceeed8bd4c43835868b27017236bdb2f422a"
+    },
+    "tests/test_ocr_reviews.py": {
+      "normalization": "lf",
+      "sha256": "ca0ad0ff958c21594962066342a2e26ed15a5b07090cb1c975860af54a31f30f"
+    },
+    "tests/test_reference_deadlines.py": {
+      "normalization": "lf",
+      "sha256": "cd238819175e76e3466876619fca2e446f48b5b08ce3953bc04c719a45a8277c"
+    },
+    "tests/test_sqlite_snapshot.py": {
+      "normalization": "lf",
+      "sha256": "ce961b4ec3e83603d9dd1ae899be47f010b3173bc3d6e773f142175357a88ad6"
+    },
+    "tests/test_workflow.py": {
+      "normalization": "lf",
+      "sha256": "1837350df89dfeac9ae78316faad8aea997c7b98c61d25d9e2fa4c5277238158"
+    },
+    "transfer.py": {
+      "normalization": "lf",
+      "sha256": "88b85b8cf772612ad311d87b16cb4dd56a7a39d3d8d8794771bda4f3f42154f3"
+    },
+    "tsconfig.json": {
+      "normalization": "lf",
+      "sha256": "42033d724a3f69eaf1b884730b3d3262c46f600fb78d92e87f75bb281c5f1865"
+    },
+    "ui/main.tsx": {
+      "normalization": "lf",
+      "sha256": "24b8c5dc5c00bdff02a401b2a19359009a8ae23f3f1f9a22cb5994c5109327a8"
+    },
+    "ui/numeric.ts": {
+      "normalization": "lf",
+      "sha256": "699a66f56223b0327e87494a51651f60cbc3da7737e88c1f80f1f3fe3340e087"
+    },
+    "ui/styles.css": {
+      "normalization": "lf",
+      "sha256": "ebb8a6f520684415559f8b4b8693dc3098a45dc79536d1c23b4934d1724e081b"
+    },
+    "version_diff.py": {
+      "normalization": "lf",
+      "sha256": "138bad924d48e2c68ec126299cc85cd4a197318b0aa8a2b1c7c419d36270959b"
+    },
+    "vite.config.js": {
+      "normalization": "lf",
+      "sha256": "0c144495518c62a2f16df1cb3b009522594cd471685e63e0e4fa4d12ab889167"
+    }
+  },
+  "local_models": {
+    "runs/models/qwen/config.json": {
+      "normalization": "raw",
+      "sha256": "18e18afcaccafade98daf13a54092927904649e1dd4eba8299ab717d5d94ff45"
+    },
+    "runs/models/qwen/generation_config.json": {
+      "normalization": "raw",
+      "sha256": "e558847a8b4402616f1273797b015104dc266fe4b520056fca88823ba8f8ebe6"
+    },
+    "runs/models/qwen/merges.txt": {
+      "normalization": "raw",
+      "sha256": "599bab54075088774b1733fde865d5bd747cbcc7a547c5bc12610e874e26f5e3"
+    },
+    "runs/models/qwen/model.safetensors": {
+      "normalization": "raw",
+      "sha256": "fdf756fa7fcbe7404d5c60e26bff1a0c8b8aa1f72ced49e7dd0210fe288fb7fe"
+    },
+    "runs/models/qwen/tokenizer.json": {
+      "normalization": "raw",
+      "sha256": "c0382117ea329cdf097041132f6d735924b697924d6f6fc3945713e96ce87539"
+    },
+    "runs/models/qwen/tokenizer_config.json": {
+      "normalization": "raw",
+      "sha256": "5b5d4f65d0acd3b2d56a35b56d374a36cbc1c8fa5cf3b3febbbfabf22f359583"
+    },
+    "runs/models/qwen/vocab.json": {
+      "normalization": "raw",
+      "sha256": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910"
+    },
+    "runs/models/e5/config.json": {
+      "normalization": "raw",
+      "sha256": "69137736cab8b8903a07fe8afaafdda25aac55415a12a55d1bffa9f581abf959"
+    },
+    "runs/models/e5/model.safetensors": {
+      "normalization": "raw",
+      "sha256": "1a55775f53449dac10a2bcbc312469fac40b96d53198c407081a831f81c98477"
+    },
+    "runs/models/e5/sentencepiece.bpe.model": {
+      "normalization": "raw",
+      "sha256": "cfc8146abe2a0488e9e2a0c56de7952f7c11ab059eca145a0a727afce0db2865"
+    },
+    "runs/models/e5/special_tokens_map.json": {
+      "normalization": "raw",
+      "sha256": "d05497f1da52c5e09554c0cd874037a083e1dc1b9cfd48034d1c717f1afc07a7"
+    },
+    "runs/models/e5/tokenizer.json": {
+      "normalization": "raw",
+      "sha256": "0b44a9d7b51c3c62626640cda0e2c2f70fdacdc25bbbd68038369d14ebdf4c39"
+    },
+    "runs/models/e5/tokenizer_config.json": {
+      "normalization": "raw",
+      "sha256": "a1d6bc8734a6f635dc158508bef000f8e2e5a759c7d92f984b2c86e5ff53425b"
+    },
+    "evaluation/adapter-qwen-ko-v3/adapter_config.json": {
+      "normalization": "raw",
+      "sha256": "ec34d74a027fdfad13f65f6609f01e7684e62f11c8d16198692cf60af5b5d561"
+    },
+    "evaluation/adapter-qwen-ko-v3/adapter_model.safetensors": {
+      "normalization": "raw",
+      "sha256": "88d3e4e7c49a4680d9fc0d4509967cbc90b5d2b90cd0169e050770840ad2842d"
+    },
+    "evaluation/adapter-qwen-ko-v3/README.md": {
+      "normalization": "raw",
+      "sha256": "7cab276b9173d1d766be3bf017c1625f6df7a0956e35a3d83872421ace87912a"
+    }
+  },
+  "meaning": "Git tree contents; text normalized LF, binary exact. Not an installation or accuracy result."
+}

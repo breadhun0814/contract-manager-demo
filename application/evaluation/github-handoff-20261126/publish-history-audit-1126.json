@@ -1,0 +1,13 @@
+{
+  "scope": "All new objects and changed historical paths in main candidate and experimental branch since origin/main",
+  "baseline": "ce4b0d822fd4609531cb42ad644b263d7035479c",
+  "main_candidate": "ba9e85a139ef01989b2d1e19580d96b66321ba74",
+  "experimental": "6aa1c0faf8fae7ac3124624f7aefdb345c0b87bf",
+  "new_blob_objects_checked": 752,
+  "changed_paths_checked": 668,
+  "forbidden_paths": [],
+  "credential_pattern_findings": [],
+  "values_printed": false,
+  "passed": true,
+  "note": "Pattern/path audit plus synthetic-data provenance; not a comprehensive secret or document-content guarantee."
+}

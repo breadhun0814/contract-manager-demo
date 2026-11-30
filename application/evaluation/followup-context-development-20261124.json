@@ -1,0 +1,228 @@
+{
+  "synthetic_development": true,
+  "device": "cpu",
+  "case_count": 11,
+  "expected_citations": 5,
+  "scores": {
+    "baseline": 6,
+    "local": 11
+  },
+  "cases": [
+    {
+      "case": "adjacent_same_duty",
+      "expected": [
+        "",
+        []
+      ],
+      "baseline": [
+        "2089-05-06까지",
+        [
+          1
+        ]
+      ],
+      "local": [
+        "",
+        []
+      ],
+      "local_review_paragraphs": [
+        1,
+        2
+      ]
+    },
+    {
+      "case": "adjacent_other_duty",
+      "expected": [
+        "2089-05-06까지",
+        [
+          1
+        ]
+      ],
+      "baseline": [
+        "2089-05-06까지",
+        [
+          1
+        ]
+      ],
+      "local": [
+        "2089-05-06까지",
+        [
+          1
+        ]
+      ],
+      "local_review_paragraphs": []
+    },
+    {
+      "case": "explicit_reverse",
+      "expected": [
+        "",
+        []
+      ],
+      "baseline": [
+        "2090-04-02까지",
+        [
+          1
+        ]
+      ],
+      "local": [
+        "",
+        []
+      ],
+      "local_review_paragraphs": [
+        1,
+        2
+      ]
+    },
+    {
+      "case": "different_article",
+      "expected": [
+        "2091-08-13까지",
+        [
+          1
+        ]
+      ],
+      "baseline": [
+        "2091-08-13까지",
+        [
+          1
+        ]
+      ],
+      "local": [
+        "2091-08-13까지",
+        [
+          1
+        ]
+      ],
+      "local_review_paragraphs": []
+    },
+    {
+      "case": "impossible_date",
+      "expected": [
+        "",
+        []
+      ],
+      "baseline": [
+        "2091-02-29까지",
+        [
+          1
+        ]
+      ],
+      "local": [
+        "",
+        []
+      ],
+      "local_review_paragraphs": []
+    },
+    {
+      "case": "negative_obligation",
+      "expected": [
+        "",
+        []
+      ],
+      "baseline": [
+        "",
+        []
+      ],
+      "local": [
+        "",
+        []
+      ],
+      "local_review_paragraphs": []
+    },
+    {
+      "case": "ordinary_relative",
+      "expected": [
+        "4영업일 이내",
+        [
+          1
+        ]
+      ],
+      "baseline": [
+        "4영업일 이내",
+        [
+          1
+        ]
+      ],
+      "local": [
+        "4영업일 이내",
+        [
+          1
+        ]
+      ],
+      "local_review_paragraphs": []
+    },
+    {
+      "case": "relative_not_absolute",
+      "expected": [
+        "",
+        []
+      ],
+      "baseline": [
+        "",
+        []
+      ],
+      "local": [
+        "",
+        []
+      ],
+      "local_review_paragraphs": []
+    },
+    {
+      "case": "same_team_suffix",
+      "expected": [
+        "2093-02-26까지",
+        [
+          2
+        ]
+      ],
+      "baseline": [
+        "",
+        []
+      ],
+      "local": [
+        "2093-02-26까지",
+        [
+          2
+        ]
+      ],
+      "local_review_paragraphs": []
+    },
+    {
+      "case": "unmentioned_actor",
+      "expected": [
+        "",
+        []
+      ],
+      "baseline": [
+        "",
+        []
+      ],
+      "local": [
+        "",
+        []
+      ],
+      "local_review_paragraphs": []
+    },
+    {
+      "case": "compound_target",
+      "expected": [
+        "2094-06-24까지",
+        [
+          2
+        ]
+      ],
+      "baseline": [
+        "2094-06-11까지",
+        [
+          1
+        ]
+      ],
+      "local": [
+        "2094-06-24까지",
+        [
+          2
+        ]
+      ],
+      "local_review_paragraphs": []
+    }
+  ]
+}

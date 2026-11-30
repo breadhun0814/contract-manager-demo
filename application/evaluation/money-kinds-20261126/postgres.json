@@ -1,0 +1,10 @@
+{
+  "synthetic": true,
+  "server": "postgres (PostgreSQL) 17.12",
+  "authentication": "scram-sha-256",
+  "host": "127.0.0.1",
+  "tests": 283,
+  "returncode": 0,
+  "server_stopped": true,
+  "real_ocr_enabled": true
+}

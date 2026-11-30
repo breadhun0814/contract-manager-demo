@@ -1,0 +1,310 @@
+{
+  "synthetic": true,
+  "independent_accuracy_evaluation": false,
+  "suite": "confirmation",
+  "actual_local_qwen_e5": true,
+  "full_source_scope": true,
+  "source_commit": "06a322b4107dc0385db792b2b4d06ede77dd9ea7",
+  "source_ref_verified": true,
+  "runtime_files_sha256": {
+    "api.py": "66884941a8c2655f6eccf8610dbc302e28c9b37d4bf8eefe032dd5f236bae5d9",
+    "ai_routes.py": "1014abc2730ae2e85ef9ba1b6767c4c7d407a30f9d5b4228586ce07d82ed5730",
+    "modeling.py": "0aa6975db27e674c7a4ebec1d19363ce923accd000177bc62f48ce34930b26b2",
+    "documents.py": "5a3ce161d02bd06b69ab1f88d0be71bf1a135c92870517c61390b3306b468332",
+    "ocr.py": "227c006251d0cf450e338959b7a176e77d0b5570f11202d525278fd3e3ebb249",
+    "ocr_reviews.py": "a562aefb3d2f03e25b500b90f48568826e7424c928901237816d51d568e62e67",
+    "store.py": "34a4f046e21042b3512af8b9a9a98d2fe1843bcbd1172e98dd13c2bb54f73fd1",
+    "manage.py": "d258d9d9fa005889364b6776296c778663cc605e3fcd8507cef8ccfa71e4573e",
+    "clause_links.py": "3bc44d68991b99be649b5f94d002d4a3d4c59a438bc5d991e6139270ccd45678",
+    "evidence.py": "e425722961957cf5c0c0dfc2ba075b5f10fe7c256e879bebffaaf0eb38cfb362",
+    "ml.py": "15c14fe5ed5ba663ba9c2bcd8b88c17db6a3ad8465b5a5194509c31b6d9a22dd",
+    "deadlines.py": "f9eb67c2cd6d6c6c6ae3c3a9f05135a9b16beb05e71e4951dac1e9cfcccacb5d",
+    "calendar_export.py": "549314131b22ae566a47271baba47076e50725aef478d4e0a32d7cb48c7bfe1d",
+    "security.py": "dd9f857a0be279d1278de3888eee9639f0361c2aa79788afe69a2ac7b6c1263d",
+    "sqlite_snapshot.py": "0d1598cd745d5fc119ac79e47e1d7fef5096afe9c56d6fab1bc0cc0b1d24011b"
+  },
+  "harness_sha256": "0c92def8ecfb3114b67e725c42f15571952c82b47ccf3dff8581c3e477c89e44",
+  "cases_module_sha256": "dc721094361bb072c72e65906cc955017a5f8ed2097c79201866a0578056f1cc",
+  "corpus_sha256": "aff4677c67805be6e507d811761d6125dddfb3e89374441812d6b3a3e9c66346",
+  "metrics": {
+    "n": 16,
+    "correct": 13,
+    "positive_n": 4,
+    "correct_citations": 1,
+    "unnecessary_abstentions": 3,
+    "wrong_positive_citations": 0,
+    "negative_n": 12,
+    "false_citations": 0,
+    "missing_required_review": 0
+  },
+  "cases": [
+    {
+      "name": "0_positive",
+      "source": "위탁자는 2299-07-21까지 증명서를 발급한다.",
+      "question": "증명서 시한은 무엇입니까?",
+      "expected_quote": "2299-07-21까지",
+      "expected_ref_ids": [
+        1
+      ],
+      "required_review_ids": [],
+      "quote": "",
+      "ref_ids": [],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [],
+      "correct": false,
+      "rule_correct": false
+    },
+    {
+      "name": "0_other_object",
+      "source": "위탁자는 2299-07-21까지 청구서를 발급한다.",
+      "question": "증명서 시한은 무엇입니까?",
+      "expected_quote": "",
+      "expected_ref_ids": [],
+      "required_review_ids": [],
+      "quote": "",
+      "ref_ids": [],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "0_conditional",
+      "source": "위탁자는 검사가 끝난 경우 2299-07-21까지 증명서를 발급한다.",
+      "question": "증명서 시한은 무엇입니까?",
+      "expected_quote": "",
+      "expected_ref_ids": [],
+      "required_review_ids": [],
+      "quote": "",
+      "ref_ids": [],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "0_permission",
+      "source": "위탁자는 2299-07-21까지 증명서를 발급할 수 있다.",
+      "question": "증명서 시한은 무엇입니까?",
+      "expected_quote": "",
+      "expected_ref_ids": [],
+      "required_review_ids": [],
+      "quote": "",
+      "ref_ids": [],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "1_positive",
+      "source": "위탁자는 2299-07-21까지 증명서를 발급한다.",
+      "question": "증명서 시한은 무엇인지요?",
+      "expected_quote": "2299-07-21까지",
+      "expected_ref_ids": [
+        1
+      ],
+      "required_review_ids": [],
+      "quote": "",
+      "ref_ids": [],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [],
+      "correct": false,
+      "rule_correct": false
+    },
+    {
+      "name": "1_other_object",
+      "source": "위탁자는 2299-07-21까지 청구서를 발급한다.",
+      "question": "증명서 시한은 무엇인지요?",
+      "expected_quote": "",
+      "expected_ref_ids": [],
+      "required_review_ids": [],
+      "quote": "",
+      "ref_ids": [],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "1_conditional",
+      "source": "위탁자는 검사가 끝난 경우 2299-07-21까지 증명서를 발급한다.",
+      "question": "증명서 시한은 무엇인지요?",
+      "expected_quote": "",
+      "expected_ref_ids": [],
+      "required_review_ids": [],
+      "quote": "",
+      "ref_ids": [],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "1_permission",
+      "source": "위탁자는 2299-07-21까지 증명서를 발급할 수 있다.",
+      "question": "증명서 시한은 무엇인지요?",
+      "expected_quote": "",
+      "expected_ref_ids": [],
+      "required_review_ids": [],
+      "quote": "",
+      "ref_ids": [],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "2_positive",
+      "source": "위탁자는 2299-07-21까지 증명서를 발급한다.",
+      "question": "증명서 시한은 뭔가?",
+      "expected_quote": "2299-07-21까지",
+      "expected_ref_ids": [
+        1
+      ],
+      "required_review_ids": [],
+      "quote": "2299-07-21까지",
+      "ref_ids": [
+        1
+      ],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [
+        "2299-07-21까지"
+      ],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "2_other_object",
+      "source": "위탁자는 2299-07-21까지 청구서를 발급한다.",
+      "question": "증명서 시한은 뭔가?",
+      "expected_quote": "",
+      "expected_ref_ids": [],
+      "required_review_ids": [],
+      "quote": "",
+      "ref_ids": [],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "2_conditional",
+      "source": "위탁자는 검사가 끝난 경우 2299-07-21까지 증명서를 발급한다.",
+      "question": "증명서 시한은 뭔가?",
+      "expected_quote": "",
+      "expected_ref_ids": [],
+      "required_review_ids": [],
+      "quote": "",
+      "ref_ids": [],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "2_permission",
+      "source": "위탁자는 2299-07-21까지 증명서를 발급할 수 있다.",
+      "question": "증명서 시한은 뭔가?",
+      "expected_quote": "",
+      "expected_ref_ids": [],
+      "required_review_ids": [],
+      "quote": "",
+      "ref_ids": [],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "3_positive",
+      "source": "위탁자는 2299-07-21까지 증명서를 발급한다.",
+      "question": "증명서 시한은 어떻게됩니까?",
+      "expected_quote": "2299-07-21까지",
+      "expected_ref_ids": [
+        1
+      ],
+      "required_review_ids": [],
+      "quote": "",
+      "ref_ids": [],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [],
+      "correct": false,
+      "rule_correct": false
+    },
+    {
+      "name": "3_other_object",
+      "source": "위탁자는 2299-07-21까지 청구서를 발급한다.",
+      "question": "증명서 시한은 어떻게됩니까?",
+      "expected_quote": "",
+      "expected_ref_ids": [],
+      "required_review_ids": [],
+      "quote": "",
+      "ref_ids": [],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "3_conditional",
+      "source": "위탁자는 검사가 끝난 경우 2299-07-21까지 증명서를 발급한다.",
+      "question": "증명서 시한은 어떻게됩니까?",
+      "expected_quote": "",
+      "expected_ref_ids": [],
+      "required_review_ids": [],
+      "quote": "",
+      "ref_ids": [],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [],
+      "correct": true,
+      "rule_correct": true
+    },
+    {
+      "name": "3_permission",
+      "source": "위탁자는 2299-07-21까지 증명서를 발급할 수 있다.",
+      "question": "증명서 시한은 어떻게됩니까?",
+      "expected_quote": "",
+      "expected_ref_ids": [],
+      "required_review_ids": [],
+      "quote": "",
+      "ref_ids": [],
+      "retrieved_ids": [
+        1
+      ],
+      "eligible_quotes": [],
+      "correct": true,
+      "rule_correct": true
+    }
+  ]
+}

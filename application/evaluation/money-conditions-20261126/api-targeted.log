@@ -1,0 +1,15 @@
+C:\Users\Student\Documents\Codex\2026-11-24\github-main-handoff-md-sqlite-https\work\contract-manager\.venv\Lib\site-packages\langgraph\checkpoint\base\__init__.py:17: LangChainPendingDeprecationWarning: The default value of `allowed_objects` will change in a future version. Pass an explicit value (e.g., allowed_objects='messages' or allowed_objects='core') to suppress this warning.
+  from langgraph.checkpoint.serde.jsonplus import JsonPlusSerializer
+test_a_component_adjustment_keeps_a_stated_total_under_review (tests.test_money_conditions.MoneyConditionTests.test_a_component_adjustment_keeps_a_stated_total_under_review) ... ok
+test_an_unpriced_other_fee_breaks_anaphora_inheritance (tests.test_money_conditions.MoneyConditionTests.test_an_unpriced_other_fee_breaks_anaphora_inheritance) ... ok
+test_another_fee_adjustment_does_not_change_the_first_amount (tests.test_money_conditions.MoneyConditionTests.test_another_fee_adjustment_does_not_change_the_first_amount) ... ok
+test_missing_explicit_title_is_not_a_literal_title_mention (tests.test_money_conditions.MoneyConditionTests.test_missing_explicit_title_is_not_a_literal_title_mention) ... ok
+test_missing_or_ambiguous_referenced_sections_require_review (tests.test_money_conditions.MoneyConditionTests.test_missing_or_ambiguous_referenced_sections_require_review) ... ok
+test_predeclared_development_references (tests.test_money_conditions.MoneyConditionTests.test_predeclared_development_references) ... ok
+test_same_block_anaphora_and_duplicate_chains_preserve_the_antecedent (tests.test_money_conditions.MoneyConditionTests.test_same_block_anaphora_and_duplicate_chains_preserve_the_antecedent) ... ok
+test_money_reference_conditions_use_latest_ocr_and_do_not_cross_versions (tests.test_workflow.WorkflowTests.test_money_reference_conditions_use_latest_ocr_and_do_not_cross_versions) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.918s
+
+OK

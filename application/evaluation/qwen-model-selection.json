@@ -1,0 +1,21 @@
+{
+  "synthetic": true,
+  "split": "validation",
+  "examples": 42,
+  "criterion": "0.50 * deadline text F1 + 0.30 * obligation F1 + 0.20 * evidence F1",
+  "qwen_v2": {
+    "deadline_f1": 0.0357142857142857,
+    "obligation_f1": 0.5,
+    "evidence_f1": 0.928571428571429,
+    "score": 0.353571428571429
+  },
+  "qwen_v3": {
+    "deadline_f1": 0.344827586206897,
+    "obligation_f1": 0.724137931034483,
+    "evidence_f1": 0.96551724137931,
+    "score": 0.582758620689655
+  },
+  "selected_for_new_holdout": "qwen_v3",
+  "reports": ["qwen-v2-on-v3-validation.json", "qwen-v3-validation.json"]
+}
+

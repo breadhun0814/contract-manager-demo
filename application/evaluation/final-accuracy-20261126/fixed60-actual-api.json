@@ -1,0 +1,114 @@
+{
+  "synthetic": true,
+  "actual_local_qwen_e5": true,
+  "http_transport": "FastAPI TestClient in-process, not network or browser",
+  "source_commit": "a5ab938f0b30d89e00db73a7fe16297949a9692e",
+  "runtime_files_sha256": {
+    "api.py": "66884941a8c2655f6eccf8610dbc302e28c9b37d4bf8eefe032dd5f236bae5d9",
+    "ai_routes.py": "1014abc2730ae2e85ef9ba1b6767c4c7d407a30f9d5b4228586ce07d82ed5730",
+    "modeling.py": "0aa6975db27e674c7a4ebec1d19363ce923accd000177bc62f48ce34930b26b2",
+    "documents.py": "5a3ce161d02bd06b69ab1f88d0be71bf1a135c92870517c61390b3306b468332",
+    "ocr.py": "227c006251d0cf450e338959b7a176e77d0b5570f11202d525278fd3e3ebb249",
+    "ocr_reviews.py": "a562aefb3d2f03e25b500b90f48568826e7424c928901237816d51d568e62e67",
+    "store.py": "34a4f046e21042b3512af8b9a9a98d2fe1843bcbd1172e98dd13c2bb54f73fd1",
+    "manage.py": "d258d9d9fa005889364b6776296c778663cc605e3fcd8507cef8ccfa71e4573e",
+    "clause_links.py": "3bc44d68991b99be649b5f94d002d4a3d4c59a438bc5d991e6139270ccd45678",
+    "evidence.py": "4ad86755d10f4db8f5ab74582f590a5ab25f16fbfa4c00f8cb6f9ab3217fea26",
+    "ml.py": "15c14fe5ed5ba663ba9c2bcd8b88c17db6a3ad8465b5a5194509c31b6d9a22dd",
+    "deadlines.py": "f9eb67c2cd6d6c6c6ae3c3a9f05135a9b16beb05e71e4951dac1e9cfcccacb5d",
+    "calendar_export.py": "549314131b22ae566a47271baba47076e50725aef478d4e0a32d7cb48c7bfe1d",
+    "security.py": "dd9f857a0be279d1278de3888eee9639f0361c2aa79788afe69a2ac7b6c1263d",
+    "sqlite_snapshot.py": "0d1598cd745d5fc119ac79e47e1d7fef5096afe9c56d6fab1bc0cc0b1d24011b"
+  },
+  "harness_sha256": "ff0e1fefc1cff87f3ae9b157c790fa068d13acab4b3357c2aa4aa3a94378a3c8",
+  "individual_cases_printed_or_saved": false,
+  "protected_cases_used_to_tune": false,
+  "api_scoring": "Verified exact positive quote+IDs; negatives require verified_answer=false. UI review/fallback text is not scored as an answer. Not the legacy retrieved-only strict protocol.",
+  "groups": [
+    {
+      "suite": "guard",
+      "metrics": {
+        "n": 20,
+        "positive_n": 10,
+        "negative_n": 10,
+        "correct": 18,
+        "correct_citations": 8,
+        "unnecessary_abstentions": 2,
+        "wrong_positive_citations": 0,
+        "false_citations": 0,
+        "invalid_source_quotes": 0,
+        "unverified_with_refs": 12,
+        "parsed_text_and_ids_preserved": 20
+      },
+      "corpus_sha256": "a3e6b9fd4c7c5f0cfe4ad4b76a36762fa696e894ebcf7ea4aa796284fc8d1650"
+    },
+    {
+      "suite": "roles",
+      "metrics": {
+        "n": 14,
+        "positive_n": 7,
+        "negative_n": 7,
+        "correct": 11,
+        "correct_citations": 4,
+        "unnecessary_abstentions": 3,
+        "wrong_positive_citations": 0,
+        "false_citations": 0,
+        "invalid_source_quotes": 0,
+        "unverified_with_refs": 10,
+        "parsed_text_and_ids_preserved": 14
+      },
+      "corpus_sha256": "595120244da8292ab65442693ed5207cc3a8e998b37c8516ec18ac40d9693bc7"
+    },
+    {
+      "suite": "calendar",
+      "metrics": {
+        "n": 10,
+        "positive_n": 5,
+        "negative_n": 5,
+        "correct": 10,
+        "correct_citations": 5,
+        "unnecessary_abstentions": 0,
+        "wrong_positive_citations": 0,
+        "false_citations": 0,
+        "invalid_source_quotes": 0,
+        "unverified_with_refs": 5,
+        "parsed_text_and_ids_preserved": 10
+      },
+      "corpus_sha256": "e2c9eef354a2c5b2795c6c21cb331516cbff056e448c0d7340fd0ba02e323662"
+    },
+    {
+      "suite": "parties",
+      "metrics": {
+        "n": 16,
+        "positive_n": 8,
+        "negative_n": 8,
+        "correct": 15,
+        "correct_citations": 7,
+        "unnecessary_abstentions": 1,
+        "wrong_positive_citations": 0,
+        "false_citations": 0,
+        "invalid_source_quotes": 0,
+        "unverified_with_refs": 9,
+        "parsed_text_and_ids_preserved": 16
+      },
+      "corpus_sha256": "be939900b769999f3a6ef9214a5a3fbd6fb401d77189b017bd0d17e12ee78b62"
+    }
+  ],
+  "totals": {
+    "n": 60,
+    "positive_n": 30,
+    "negative_n": 30,
+    "correct": 54,
+    "correct_citations": 24,
+    "unnecessary_abstentions": 6,
+    "wrong_positive_citations": 0,
+    "false_citations": 0,
+    "invalid_source_quotes": 0,
+    "unverified_with_refs": 36,
+    "parsed_text_and_ids_preserved": 60
+  },
+  "remaining_contracts_collections": 0,
+  "temporary_stores_removed": true,
+  "elapsed_seconds": 31.934,
+  "completed": true
+}

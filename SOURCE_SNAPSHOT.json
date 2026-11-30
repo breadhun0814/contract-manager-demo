@@ -1,0 +1,4330 @@
+{
+  "source_repository": "https://github.com/breadhun0814/contract-manager",
+  "source_commit": "211448a0b85509875541b127cd0b2f5179ce51f0",
+  "copied_on": "2026-11-30",
+  "destination": "application",
+  "file_count": 864,
+  "verification": "All copied bytes match source Git blob SHA-1; application files unchanged.",
+  "files": [
+    {
+      "path": ".env.example",
+      "git_blob_sha": "3e6411b26a386325271369b0cad6d4579dfa7e64",
+      "mode": "100644"
+    },
+    {
+      "path": ".gitattributes",
+      "git_blob_sha": "66cc0df4fd8342c67c8969545c5c6b33c87b2c85",
+      "mode": "100644"
+    },
+    {
+      "path": ".gitignore",
+      "git_blob_sha": "8dc62cb0fb0a371dd8cb0520839cf72a1b2b1c8c",
+      "mode": "100644"
+    },
+    {
+      "path": "AGENTS.md",
+      "git_blob_sha": "29fc3953a5048aa9a6e93c0ce43531006e25a4f3",
+      "mode": "100644"
+    },
+    {
+      "path": "CONTINUE_PROMPT.md",
+      "git_blob_sha": "c297b7351b483fbe8001c699875c69852282a063",
+      "mode": "100644"
+    },
+    {
+      "path": "HANDOFF.md",
+      "git_blob_sha": "f49d5515d9a84a1b4422a47c227836816b4f496b",
+      "mode": "100644"
+    },
+    {
+      "path": "PLAN.md",
+      "git_blob_sha": "3bfba07501560c41302cc6f309cc1201cca1747a",
+      "mode": "100644"
+    },
+    {
+      "path": "README.md",
+      "git_blob_sha": "0e15dd5bdb216de09e8c2e04e37a580f629a7cef",
+      "mode": "100644"
+    },
+    {
+      "path": "ai_routes.py",
+      "git_blob_sha": "15bf83948baec2d271e864dc262def4ff093ea7e",
+      "mode": "100644"
+    },
+    {
+      "path": "alembic.ini",
+      "git_blob_sha": "3851b6810bd51c99b4df291a282d66a582c653dd",
+      "mode": "100644"
+    },
+    {
+      "path": "api.py",
+      "git_blob_sha": "632d29005b3bf3b8d0a73cb5466bea792a83022a",
+      "mode": "100644"
+    },
+    {
+      "path": "calendar_export.py",
+      "git_blob_sha": "540062fadff96332ae9c7cf605249899acee9ed8",
+      "mode": "100644"
+    },
+    {
+      "path": "clause_evaluate.py",
+      "git_blob_sha": "818ff1999a4ed9b5d827e5cd9f37180220a4ec34",
+      "mode": "100644"
+    },
+    {
+      "path": "clause_links.py",
+      "git_blob_sha": "ab4363e1dcdb8b859a7b8f0f00f91b515dc3c0b1",
+      "mode": "100644"
+    },
+    {
+      "path": "deadline_suggestions.py",
+      "git_blob_sha": "7065cb1fc8c80aa83ad57d477b66f5657cea296c",
+      "mode": "100644"
+    },
+    {
+      "path": "deadlines.py",
+      "git_blob_sha": "2bc612fcf6d5b7c8044faa3a9223644e5da05cba",
+      "mode": "100644"
+    },
+    {
+      "path": "dist/assets/index-BXAf7Opd.js",
+      "git_blob_sha": "7252eac96bdb74afb798e5689505087eb8b10c9c",
+      "mode": "100644"
+    },
+    {
+      "path": "dist/assets/index-CDxsenb5.css",
+      "git_blob_sha": "5977c0b55ba5bbaec1ee2862dff5e1f1b283d21d",
+      "mode": "100644"
+    },
+    {
+      "path": "dist/index.html",
+      "git_blob_sha": "f27025c27d20178a0828905185b79cd3189c3985",
+      "mode": "100644"
+    },
+    {
+      "path": "doctor.py",
+      "git_blob_sha": "e9285c290cc3da9cd86f9129e68309bfa1b3a230",
+      "mode": "100644"
+    },
+    {
+      "path": "documents.py",
+      "git_blob_sha": "7280ce851afc11a6f5b3e1155a30a3b6c8ea5c0d",
+      "mode": "100644"
+    },
+    {
+      "path": "download_models.py",
+      "git_blob_sha": "7ebd0255624ce84fc5b0929e02dc06ebafbbe96d",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/ACCURACY_1600_20261125.md",
+      "git_blob_sha": "39b39ed75126cb196360b6f06a2777b438664074",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/AMOUNT_EVIDENCE_ACCURACY_20261126.md",
+      "git_blob_sha": "3b8f441b8e1dd0a79cb8676b03447b202c774af2",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/ANSWER_FORM_ACCURACY_20261125.md",
+      "git_blob_sha": "29724dfa67374bd66bc0bf75d8cfb15c4fdb3093",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/BOUNDED_SOURCE_ENDURANCE_20261126.md",
+      "git_blob_sha": "d6d4705641723f58d403b46d619fde04cc6327d4",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/COMPOSITION_REGRESSION_20261126.md",
+      "git_blob_sha": "2c34101af683bb5f06091c3e19376658d385452c",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/CONTRACT_AMOUNT_ACCURACY_20261126.md",
+      "git_blob_sha": "5499fce0e3f9a6b98d0d371254fe8ccace3b3f2d",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/COORDINATION_ACCURACY_20261125.md",
+      "git_blob_sha": "2096375f8b9c079cacac6b8df498770bdc09ebbb",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/DEADLINE_QUERY_ACCURACY_20261125.md",
+      "git_blob_sha": "39ea56bff2f877ebf7d1a91e1f54ec43e7355794",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/EXPERIMENTAL_1540_HANDOFF_20261126.md",
+      "git_blob_sha": "3ae989b8a07c74407929ec34cce02690bac0d54c",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/FINAL_ACCURACY_20261126.md",
+      "git_blob_sha": "6f65b274d0d322c1d5483812d6ee1d134a1d5fe1",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/GITHUB_HANDOFF_20261125.md",
+      "git_blob_sha": "235037a3fdafd8cee925a5e1efd0d7f20ed03697",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/GITHUB_HANDOFF_20261126.md",
+      "git_blob_sha": "9ef33f3caa28d093d63e58114d89733ed7674264",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/GITHUB_PUBLISHED_20261126.md",
+      "git_blob_sha": "83f7a6cf52ca329d9708ac9a6b00aaf30d1fad9c",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/HANDOFF_INTEGRITY_20261126.md",
+      "git_blob_sha": "7df0e29d5d77470967c7aba42b5a7cb4c0f43db7",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/LOCAL_TRANSFER_20261126.md",
+      "git_blob_sha": "999096d5deb4ae7d984160658053b68651414e1d",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/LOCAL_VALIDATION_20261126.md",
+      "git_blob_sha": "e3bd2d11e6e5fb00c7af991dc0c0aaefb4b6250c",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/MONEY_CLAIMS_ACCURACY_20261126.md",
+      "git_blob_sha": "5def20420bc4abbb3f6f6ec0a7fbd5d23bac10c5",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/MONEY_CONDITION_ACCURACY_20261126.md",
+      "git_blob_sha": "6c79fb60877ccda1938027ff72cbd139b326ac66",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/MONEY_DEADLINE_ACCURACY_20261126.md",
+      "git_blob_sha": "63f48d83b251af892c398075d22a49a32c205d39",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/MONEY_KIND_ACCURACY_20261126.md",
+      "git_blob_sha": "66074e35ffb42f6e682c852886529c8e8258a80a",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/MONEY_NET_ACCURACY_20261126.md",
+      "git_blob_sha": "494294cba48637d69296ce31455c071cbed219c8",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/MONEY_NOTATION_ACCURACY_20261126.md",
+      "git_blob_sha": "9eb8a23bec00705f7d15696f4362b9378d36cc75",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/MONEY_REQUEST_ACCURACY_20261126.md",
+      "git_blob_sha": "453ff3db32d289dccc8fb40ac351ac6c2865bde2",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/MONEY_RETRIEVAL_ACCURACY_20261126.md",
+      "git_blob_sha": "33c8ddfe2141d1c321a87f39958f7157cdb4bafe",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/MONEY_TARGET_ACCURACY_20261126.md",
+      "git_blob_sha": "e8ffd7ea9f0ae0502ac6d48571443bf16d441703",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/MONEY_TOKEN_ACCURACY_20261126.md",
+      "git_blob_sha": "008554b8582c73d494656b5a4ed753c66238399b",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/MONEY_UNIT_ACCURACY_20261126.md",
+      "git_blob_sha": "f0aa7f8bc5c125846e3aca66213d72affd98fbcd",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/NEXT_ACCURACY_WORK_20261126.md",
+      "git_blob_sha": "11598b532c8ef2358c6977f4c685bc978ce4efd8",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/REAL_CONTRACT_REVIEW.md",
+      "git_blob_sha": "2fa696e8e7e91fa386cf8405e82e4a1b9c4225dd",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/RELEASE_HOLD_1540_20261126.md",
+      "git_blob_sha": "43d37fae08edb42158adfc9ee1a9d7e019ab6347",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/VERIFICATION.md",
+      "git_blob_sha": "f4879102440b68ef76d03a55cad70da84716b314",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/WORK_SESSION_20261126.md",
+      "git_blob_sha": "3d1d6f2ac28177911dd2674426e4d56f75dd2895",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/accuracy-1540-withheld-20261126.json",
+      "git_blob_sha": "795cd87120466bf4e12192db8e741c403b5bcaff",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/accuracy-1600-20261125.json",
+      "git_blob_sha": "3ca5755b190a8aec0d0b22607d1732e1ab486a42",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/adapter-qwen-ko-v3/README.md",
+      "git_blob_sha": "8b4cc16732197a315592bfaea6740264f3f1897b",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/adapter-qwen-ko-v3/adapter_config.json",
+      "git_blob_sha": "90adbec2f3cee9a65c7ac561b1c11c311c66aefa",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/adapter-qwen-ko-v3/adapter_model.safetensors",
+      "git_blob_sha": "4f72357dbc2c50056c5b6441a460f8599984e0f4",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/adapter-qwen-ko-v4/README.md",
+      "git_blob_sha": "e746b521536779d4efb9db8e11af51a54099cb5b",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/adapter-qwen-ko-v4/adapter_config.json",
+      "git_blob_sha": "90adbec2f3cee9a65c7ac561b1c11c311c66aefa",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/adapter-qwen-ko-v4/adapter_model.safetensors",
+      "git_blob_sha": "c3506ae6296c929590518a6fba1641469f370409",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/adapter-qwen-ko/README.md",
+      "git_blob_sha": "f3eaaf9cd4148d9d3af2a5b3364bc0862f758002",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/adapter-qwen-ko/adapter_config.json",
+      "git_blob_sha": "90adbec2f3cee9a65c7ac561b1c11c311c66aefa",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/adapter-qwen-ko/adapter_model.safetensors",
+      "git_blob_sha": "bdc8cd5b4af7ff4e49c391d3fddba32818c9038f",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/adapter/README.md",
+      "git_blob_sha": "40bf442d7eb0853230de06e61d85b0230c124e3b",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/adapter/adapter_config.json",
+      "git_blob_sha": "25db00e6a8448af5d63fc34025e3a2eb4b9e6e52",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/adapter/adapter_model.safetensors",
+      "git_blob_sha": "4625485191f8ab1180759194d7de27a5e96dd626",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/amount-evidence-20261126/amount-lifecycle.json",
+      "git_blob_sha": "6be95c0f521dc66b7407d2516d6694bf2db9f2cd",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/amount-evidence-20261126/amount_fixed60_1126.py.executed.txt",
+      "git_blob_sha": "0d92ea656d7c12f8daa810a78356ef11adcd8eba",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/amount-evidence-20261126/baseline-confirmation.json",
+      "git_blob_sha": "5917dbac70a597dc86ecc365fb39b06e87ac1300",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/amount-evidence-20261126/baseline-development.json",
+      "git_blob_sha": "ae7cd451fd4abee3f41d0db26a6532bb6131423c",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/amount-evidence-20261126/browser.log",
+      "git_blob_sha": "3db78e6540fc7f81c136daf6f1cad09a011a4098",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/amount-evidence-20261126/build.log",
+      "git_blob_sha": "d82930a329c1be2918d55fa3b837d241ae76f4e3",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/amount-evidence-20261126/check_amount_integrations_1126.py.executed.txt",
+      "git_blob_sha": "eb31ab074e321be7c1bb26d6b26112afb1f097fd",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/amount-evidence-20261126/development-rules-first.json",
+      "git_blob_sha": "d474b5d8297eafc12cea0ca299d00e7b4fca2467",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/amount-evidence-20261126/development-rules-third.json",
+      "git_blob_sha": "84a0b25132d4878c6d3896ec6c8a47da72288d22",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/amount-evidence-20261126/final-confirmation.json",
+      "git_blob_sha": "359248b5783dbf939be86771f1c9fbbd51bd5eaf",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/amount-evidence-20261126/final-development.json",
+      "git_blob_sha": "1df93244f243feb7cdd62119cdaa8ce6f1401632",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/amount-evidence-20261126/fixed60-paired.json",
+      "git_blob_sha": "031e2cca6aa20c812677ce970a3ff67fd2853ecb",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/amount-evidence-20261126/fixed60-reproducible.json",
+      "git_blob_sha": "5ad0113495813584782a082465d5b123ebec4700",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/amount-evidence-20261126/integrations.json",
+      "git_blob_sha": "0cbf96126cf3581dc21b6da49b932a057ead3c9e",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/amount-evidence-20261126/postgres.json",
+      "git_blob_sha": "21f778c508307fac1fadb8fe00c9f1b088d2145b",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/amount-evidence-20261126/restore.log",
+      "git_blob_sha": "7cf27b9eb754228d1b697f87f1b9058effd6f2b2",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/amount-evidence-20261126/sqlite.log",
+      "git_blob_sha": "34206838de5b3e64fa242570f960e507d0ef5d3f",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/amount-evidence-accuracy-20261126.json",
+      "git_blob_sha": "815203320de7355751bf82183ab415bd2e09da9b",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/answer-form-accuracy-20261125.json",
+      "git_blob_sha": "c6124856445ef2751486220fc52e32dff399a64c",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/bounded-source-endurance-20261126.json",
+      "git_blob_sha": "c9ea4116c8ff111ac74c93b075cfe7e98727c36d",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/bounded-source-endurance-20261126/23a76e2-20.json",
+      "git_blob_sha": "a4d1d1e88f8d3efbccd0ab88c2efc898e6863a81",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/bounded-source-endurance-20261126/23a76e2-20.log",
+      "git_blob_sha": "4f7465a8a2eeced3987e60d307c3aebefee4ee09",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/bounded-source-endurance-20261126/23a76e2-20.progress.jsonl",
+      "git_blob_sha": "b157f898fa80d9d81a831cbbefde7a881057014e",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/bounded-source-endurance-20261126/4075092-100.json",
+      "git_blob_sha": "18e0ed16e345a05ae43b038a753639cf62fb73ba",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/bounded-source-endurance-20261126/4075092-100.log",
+      "git_blob_sha": "cb9ce9eb1f27edc16599d0d1551c4a8c0d9896d2",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/bounded-source-endurance-20261126/4075092-100.progress.jsonl",
+      "git_blob_sha": "7a7b6822f95db45119e279f0f32849513269a63c",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/bounded-source-endurance-20261126/a5ab938-5.json",
+      "git_blob_sha": "a23c09510b4e4abecdb66ea648e7f35b744b13c8",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/bounded-source-endurance-20261126/a5ab938-5.log",
+      "git_blob_sha": "e9d443fec8e63a0792ca2d73edbf94300733b85b",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/bounded-source-endurance-20261126/a5ab938-5.progress.jsonl",
+      "git_blob_sha": "48e9aa170a61bfcc417f7cbd9441c284a5b176e2",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/bounded-source-endurance-20261126/c52a1ea-20.json",
+      "git_blob_sha": "b9bd0da4f603b58909fd39bd50b4a05fd296b655",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/bounded-source-endurance-20261126/c52a1ea-20.log",
+      "git_blob_sha": "d0b904cd16a93ec86965ad6cd762621fa9fd142a",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/bounded-source-endurance-20261126/c52a1ea-20.progress.jsonl",
+      "git_blob_sha": "00cc27fbb5b5f46aa52422b40d5b980a99571fdf",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/bounded-source-endurance-20261126/d0defb7-20.json",
+      "git_blob_sha": "429c172e034d40d4e291a421ff50e1574cd4a46a",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/bounded-source-endurance-20261126/d0defb7-20.log",
+      "git_blob_sha": "42a2da4c059733a60c6009ac924537b4f3eceb1e",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/bounded-source-endurance-20261126/d0defb7-20.progress.jsonl",
+      "git_blob_sha": "c01aeb5bc64868f1290a39eb3cfb04aa5ca36337",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/bounded-source-endurance-20261126/f101dd0-100.json",
+      "git_blob_sha": "79f1af24d537a7421bcd54fec82982bdafaac48e",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/bounded-source-endurance-20261126/f101dd0-100.log",
+      "git_blob_sha": "4a4637392940bab37c3ce2aa20202d33d61d7b91",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/bounded-source-endurance-20261126/f101dd0-100.progress.jsonl",
+      "git_blob_sha": "4635d57d8a3dee796dfeed9ba2fb064caeaa2419",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/check_followup_variations.py",
+      "git_blob_sha": "ba3eae4f9cb72fcf1a53d761145475830e3b4653",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/clause-review-independent.json",
+      "git_blob_sha": "8e963d9fd67fc92df4bccd69d35a339af52751b5",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/clause-review-model-before-retry.json",
+      "git_blob_sha": "336d503b6b9bc0f250c5e0131242ac381ce2c959",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/clause-review-model.json",
+      "git_blob_sha": "ad61ba53e244935124c111439af51efbf702f8cf",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/composition-regression-20261126.json",
+      "git_blob_sha": "c2967e3dc1a2a149ed6431a4dd1a85470e6a4b4e",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/composition-regression-20261126/model-closure-v2-1000.log",
+      "git_blob_sha": "d3411672080c0adc5ad32097c4d8d55aa3129441",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/composition-regression-20261126/model-closure-v2-1000.progress.jsonl",
+      "git_blob_sha": "ee305ea6d7b7faef4672d4f36f0e703f4381d059",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/composition-regression-20261126/model-date-final-v2-1000.log",
+      "git_blob_sha": "67dc610e911017f988352365cc1bcfe7cea57eb3",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/composition-regression-20261126/model-date-final-v2-1000.progress.jsonl",
+      "git_blob_sha": "7a623308e2abfc053451689ec863a94db5d5736a",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/composition-regression-20261126/model-final-current-v2-1000.json",
+      "git_blob_sha": "4f23196b08ec20fc3fcfcf4249f14e30be19df39",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/composition-regression-20261126/model-final-current-v2-1000.log",
+      "git_blob_sha": "dbbcf9b371371e3488c7b7294276baded9361134",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/composition-regression-20261126/model-final-current-v2-1000.progress.jsonl",
+      "git_blob_sha": "464480ec29596317cdd6f564c4349cc8b5b6b034",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/composition-regression-20261126/model-net-v2-1000.json",
+      "git_blob_sha": "57d049b924e35b7c7cd79dffb6db669a8069e283",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/composition-regression-20261126/model-net-v2-1000.log",
+      "git_blob_sha": "dbbcf9b371371e3488c7b7294276baded9361134",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/composition-regression-20261126/model-net-v2-1000.progress.jsonl",
+      "git_blob_sha": "3b6494e0974d8bc3b20ff2637b122cf3eba08836",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/composition-regression-20261126/model-notation-1000.json",
+      "git_blob_sha": "e5247ac70beaa0e61a60c2c98da44fbb2926eed6",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/composition-regression-20261126/model-notation-1000.log",
+      "git_blob_sha": "d336f25d2994f74e66da2fcafec0fff6f44cf629",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/composition-regression-20261126/model-notation-1000.progress.jsonl",
+      "git_blob_sha": "56c3d5ed16dc298cba3501d78767931bd43bc221",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/composition-regression-20261126/model-stratified-1000.json",
+      "git_blob_sha": "a1840c163a3abaeffba84414d16d24156c178c24",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/composition-regression-20261126/model-stratified-1000.log",
+      "git_blob_sha": "d336f25d2994f74e66da2fcafec0fff6f44cf629",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/composition-regression-20261126/model-stratified-1000.progress.jsonl",
+      "git_blob_sha": "50618c05d220d604ddb17b7a5b419d1a2961560c",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/composition-regression-20261126/model-units-1000.json",
+      "git_blob_sha": "39e34cbeb35ded4fc42b53bb7ce220d9da1a4c18",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/composition-regression-20261126/model-units-1000.log",
+      "git_blob_sha": "d336f25d2994f74e66da2fcafec0fff6f44cf629",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/composition-regression-20261126/model-units-1000.progress.jsonl",
+      "git_blob_sha": "8965ce1cc92abf67823faeead51d224f6f967465",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/composition-regression-20261126/model-v2-1000.json",
+      "git_blob_sha": "6b74fe7ea4a1ab69f5c9b6be32a79fdcbca6535a",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/composition-regression-20261126/model-v2-1000.log",
+      "git_blob_sha": "dbbcf9b371371e3488c7b7294276baded9361134",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/composition-regression-20261126/model-v2-1000.progress.jsonl",
+      "git_blob_sha": "f746c4e08906113c3300c80af4c0ab1532e5350d",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/composition-regression-20261126/rules-stratified-1000.json",
+      "git_blob_sha": "f81e3d36c6f56b3eb5efab390e55a60ac086f2a1",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/composition-regression-20261126/rules-stratified-1000.log",
+      "git_blob_sha": "1f2bc5585db487a0a06d7f3ad163b198440354ba",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/composition-regression-20261126/rules-stratified-1000.progress.jsonl",
+      "git_blob_sha": "4d0a1ca0c11188b61fa7feb2a63fa2888fbfa0d7",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/composition-regression-20261126/rules-v2-1000.json",
+      "git_blob_sha": "0c3487a81556f32266cc7ad3382685a11adc4ac3",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/composition-regression-20261126/rules-v2-1000.log",
+      "git_blob_sha": "246f677d443996c9c40824991812c3a5c0bfee1e",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/composition-regression-20261126/rules-v2-1000.progress.jsonl",
+      "git_blob_sha": "9cb4ab0b6d464bf4b29573d39849b8b7e70b348c",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/composition-regression-20261126/superseded-fuzz-runs.json",
+      "git_blob_sha": "8a410c65bccc6b195353b71c86e44bc06aa0a03c",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/continuation-final-20261125.json",
+      "git_blob_sha": "1dd87f6f34fd97666ea504adb4731de61e3f1de5",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/continuation-verification-20261125.json",
+      "git_blob_sha": "b510d52a00aa3e1639f95294dc19f428eaf527a9",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/contract-amounts-20261126/baseline-confirmation.json",
+      "git_blob_sha": "07630200e7a461c647807ac9401a93ae9d870940",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/contract-amounts-20261126/baseline-development.json",
+      "git_blob_sha": "76023a6bf61daa98cb14790edbb0d036482cd2a7",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/contract-amounts-20261126/build.log",
+      "git_blob_sha": "65a133efbff0304b08a6e7461931758b49a81dbb",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/contract-amounts-20261126/candidate-confirmation.json",
+      "git_blob_sha": "a6ab6923bc5972d188313c113704082533f301e3",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/contract-amounts-20261126/candidate-development.json",
+      "git_blob_sha": "af16a5dcb95c7dcc2ed6fadc4ffb42f74401ce6b",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/contract-amounts-20261126/confirmation-matrix.json",
+      "git_blob_sha": "e3d4bc216d980bdd0facd159e3f30ae012e5c394",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/contract-amounts-20261126/contract-lifecycle.json",
+      "git_blob_sha": "bb1bb301f294343168ae56c310967190d40648f9",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/contract-amounts-20261126/contract-lifecycle.log",
+      "git_blob_sha": "2e4e25918c940072edccf8b09360e611a88911a0",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/contract-amounts-20261126/fixed60-paired-published.json",
+      "git_blob_sha": "847edfc675a8ee91d5b4e593d7f0e05fac6cc427",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/contract-amounts-20261126/integrations-driver.log",
+      "git_blob_sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/contract-amounts-20261126/integrations/browser.log",
+      "git_blob_sha": "fac74b88d4ab6cf36a833702d68eab53d092ee27",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/contract-amounts-20261126/integrations/integrations.json",
+      "git_blob_sha": "ca8ed078b31acea0e9e2336a774fd13983fdbe14",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/contract-amounts-20261126/postgres.json",
+      "git_blob_sha": "6e8428c76c93a9e2c842f36c7798e7c9928bda5d",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/contract-amounts-20261126/sqlite.log",
+      "git_blob_sha": "4fc13781d6dfba29e67907d66a0e9c622119afb9",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/contract-amounts-20261126/targeted.log",
+      "git_blob_sha": "f5c604d49f6999fe693d28fef46a5a3677f9fc86",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/contract-amounts-accuracy-20261126.json",
+      "git_blob_sha": "9a1c24d472109e8c8322f6044fdd4d529fc8461f",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/coordination-accuracy-20261125.json",
+      "git_blob_sha": "fec40b7ad8609c3352259d87284b329f7f8fde95",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/cpu-runtime-20261124.json",
+      "git_blob_sha": "e4f9ec8db91da4b3f2d07f5d282c676b7d1d670f",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/crash-recovery-after-index-cpu-20261124.json",
+      "git_blob_sha": "ba4cf2e4b0001147dc0c553a42234db788e0e095",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/crash-recovery-early-cpu-20261124.json",
+      "git_blob_sha": "8c749350d47fc2510244289f922b495f6147a340",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/current-validation-20261126.json",
+      "git_blob_sha": "ef2b309663e92df9d88cc9b510b523bbaf98c406",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/current-validation-20261126/build.log",
+      "git_blob_sha": "df18f29131210be006ef7243b285ec666a5f8245",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/current-validation-20261126/postgres-driver.log",
+      "git_blob_sha": "c2a7b1cbdd70edcd319dacd5989c848b6057c8e4",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/current-validation-20261126/postgres-tests.log",
+      "git_blob_sha": "0dc0fda6b74b6f0e52ad4606e7d26a8aaa293513",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/current-validation-20261126/postgres.json",
+      "git_blob_sha": "9f3b4f19220af115082406813831af87b3b05ed2",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/current-validation-20261126/source.json",
+      "git_blob_sha": "1da1ad7375d48e9964e25954d228a11558a98d2a",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/current-validation-20261126/sqlite.log",
+      "git_blob_sha": "ccc709f3b8ce89969dcd3c6d96726776a68593f3",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/deadline-query-accuracy-20261125.json",
+      "git_blob_sha": "02fc6854fdbe2e400d6d57b6d1fb393d9c1930af",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/diagnose_actor_relations_aggregate.py",
+      "git_blob_sha": "d9f575d5abde17a2cc2ad73b5f873c9a0d4436c5",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/diagnose_fixed60_aggregate.py",
+      "git_blob_sha": "564fe769068608175ba16a97b9c510b2f9d902cd",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/diagnose_source_scope_delta_aggregate.py",
+      "git_blob_sha": "a09a535b55c090f52eb860d116c0b6ee508a743b",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/evaluate_amount_evidence.py",
+      "git_blob_sha": "f695b50437aa34376e285fa6807aaddfac728774",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/evaluate_answer_forms.py",
+      "git_blob_sha": "da0f46bb59fa94445287e50d475866de33a9fc50",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/evaluate_attached_deadlines.py",
+      "git_blob_sha": "f00825dd9e68205bf488c2dab2bb2ad28c6b761b",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/evaluate_compound_deadlines.py",
+      "git_blob_sha": "3a4094fc941596c83ec0f9732cbe1169f1cb3d50",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/evaluate_contract_amount_kinds.py",
+      "git_blob_sha": "0cb882f017fac21f93ecb1a9f7bf1ebbfcdc2055",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/evaluate_coordination.py",
+      "git_blob_sha": "2ddd43ef5e0bf14da3b03199f3f14edc1af1e48a",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/evaluate_date_question_forms.py",
+      "git_blob_sha": "aaf69f7c29dcb5e3b4ba6beba7ee7a188cf64426",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/evaluate_date_roles.py",
+      "git_blob_sha": "aac775619c44e137dfaf3343413aaf3a93277001",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/evaluate_deadline_request_frames.py",
+      "git_blob_sha": "65caae65b04ff776b4a44199f21d15e0e4a0e267",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/evaluate_duty_question_endings.py",
+      "git_blob_sha": "628d52d1967e51466a6be9ae37e3700c48ebd3cf",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/evaluate_fixed60_api_aggregate.py",
+      "git_blob_sha": "072560080af2b803b6b014eb0204bd0441e197ca",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/evaluate_fixed60_paired.py",
+      "git_blob_sha": "69248361ae81457d1126879031e06b40970de71e",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/evaluate_followup_context.py",
+      "git_blob_sha": "ea00e23e862532bfb976727ebd0ffb9756acbad7",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/evaluate_mixed_duties.py",
+      "git_blob_sha": "36949ddcfe714d7458b90a233bad0661dbd42cd7",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/evaluate_money_claims.py",
+      "git_blob_sha": "f4447c4ab4308fff092db819a4e03a0fe2400105",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/evaluate_money_composition.py",
+      "git_blob_sha": "17ba03cf19015f8da989e9d313e8d94284f2b884",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/evaluate_money_composition_v2.py",
+      "git_blob_sha": "b201dde204d3f63df6e1457d0f8021de628a2cb5",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/evaluate_money_conditions.py",
+      "git_blob_sha": "6aba731e2066cb303a162b020712dc5b54c9fdd0",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/evaluate_money_deadline.py",
+      "git_blob_sha": "6d6ad6a19c6c02f6ac2317799154b9950aab6824",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/evaluate_money_kinds.py",
+      "git_blob_sha": "caf6711e958f64d4ea040eb60b650e9830562ca0",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/evaluate_money_matrix.py",
+      "git_blob_sha": "2225b771e9950564b02bac323095088ca3620726",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/evaluate_money_net_questions.py",
+      "git_blob_sha": "6f50f31313bd604770cf90ca86936c822812d10f",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/evaluate_money_notation.py",
+      "git_blob_sha": "b7e7b1082b1070108027dac87a88d71836d1371d",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/evaluate_money_requests.py",
+      "git_blob_sha": "1c44e20cd67d0bd61aa8007b11abb1ff9d843845",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/evaluate_money_retrieval.py",
+      "git_blob_sha": "b3096511ac3ca89f91a3f562e58195f888151b86",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/evaluate_money_targets.py",
+      "git_blob_sha": "3cfa838f6909a29e63aecf3e1ccdc3762dc70072",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/evaluate_money_tokens.py",
+      "git_blob_sha": "a392f6046c874ee7a86132c87fde872511df660d",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/evaluate_money_units.py",
+      "git_blob_sha": "49561242d794a1e06bc6401c0ce8af30cbcde97d",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/evaluate_nonbinding.py",
+      "git_blob_sha": "f08a519aa4cf976cbe9a3c0285d5e61103875500",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/evaluate_object_identity.py",
+      "git_blob_sha": "c42f573bdc3003571f0408e0705a6787ec2003d3",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/evaluate_reference_context.py",
+      "git_blob_sha": "83d4bdd4420ac9143d233ada4bdc5f5827c701e0",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/final-accuracy-20261126.json",
+      "git_blob_sha": "90ce03f09cb801b54681cb984c63334b77580026",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/final-accuracy-20261126/actor-relations-complete-diagnosis.json",
+      "git_blob_sha": "87bd306866f646ba2bb143440c5d123cd19908bf",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/final-accuracy-20261126/actor-relations-diagnosis.json",
+      "git_blob_sha": "1fd8a7b8dc47c1d5bf89f3f89d5fb7ae7d26a86c",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/final-accuracy-20261126/attached_fields/baseline-confirmation.json",
+      "git_blob_sha": "f86e0884756c19bea3ad4d361ed03f0b67f3a3cd",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/final-accuracy-20261126/attached_fields/baseline-confirmation.log",
+      "git_blob_sha": "a031fee28b8b8e5fb74f35b07b41de7dbbda55fd",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/final-accuracy-20261126/attached_fields/baseline-development.json",
+      "git_blob_sha": "1def733453ef767cd7ce4a3eebb3a9c4b5f34945",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/final-accuracy-20261126/attached_fields/baseline-development.log",
+      "git_blob_sha": "b839528499e155b3310330fbd313e6c786e55232",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/final-accuracy-20261126/attached_fields/candidate-confirmation.json",
+      "git_blob_sha": "3ea8062a8e8d50b18a92cfb9d06203fe89a28a98",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/final-accuracy-20261126/attached_fields/candidate-confirmation.log",
+      "git_blob_sha": "4609d0dbba5ec0672111253440a4ab908e218b73",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/final-accuracy-20261126/attached_fields/candidate-development.json",
+      "git_blob_sha": "287655deff986f39df77bc3697bbe6d7a32fde6b",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/final-accuracy-20261126/attached_fields/candidate-development.log",
+      "git_blob_sha": "b443baf0700ff8240449d3518157bf9a97ee29b7",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/final-accuracy-20261126/attached_fields/targeted-first.log",
+      "git_blob_sha": "ace88c96ce8d9f96f717ea0a8462567f9b8afc17",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/final-accuracy-20261126/build.log",
+      "git_blob_sha": "735afcae0230d062713d00f2dd3bc6743259f5bc",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/final-accuracy-20261126/confirmation-matrix.json",
+      "git_blob_sha": "5ab4dc630a21c3a15cb9aae347c7c3fdc7d97e65",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/final-accuracy-20261126/duty_endings/baseline-confirmation.json",
+      "git_blob_sha": "8a5c53abe8d5ed57635695ddb89deaef6c2b6939",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/final-accuracy-20261126/duty_endings/baseline-confirmation.log",
+      "git_blob_sha": "8bc8ca31b141c1fc6dd663f8e5ac6df26fdafac1",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/final-accuracy-20261126/duty_endings/baseline-development.json",
+      "git_blob_sha": "5656159a72fafdfd670ccfcecaac136622f43bbb",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/final-accuracy-20261126/duty_endings/baseline-development.log",
+      "git_blob_sha": "89915e09bef982f57b451c0fb0f7f23a4483550d",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/final-accuracy-20261126/duty_endings/candidate-confirmation.json",
+      "git_blob_sha": "77f1b73d8c64955d60183c179d5d1a3936bfacec",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/final-accuracy-20261126/duty_endings/candidate-confirmation.log",
+      "git_blob_sha": "34cabe71f8dbff65475cb9c889841a314d607c3f",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/final-accuracy-20261126/duty_endings/candidate-development.json",
+      "git_blob_sha": "f855cfdb627483fc5d78ea0f5fd6bd76151b3b6a",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/final-accuracy-20261126/duty_endings/candidate-development.log",
+      "git_blob_sha": "b598a54222144795c9dd9647ca9dade9bb91561d",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/final-accuracy-20261126/duty_endings/targeted-first.log",
+      "git_blob_sha": "b339106f488649d6d5a718f98261946fa7d0ef65",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/final-accuracy-20261126/fixed60-actual-api.json",
+      "git_blob_sha": "11ce69a73c68dff3b39d0b654c1e1d429f514bf7",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/final-accuracy-20261126/fixed60-actual-api.log",
+      "git_blob_sha": "6cb72da6daa87c42bf320a3cb5830f71342e13f3",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/final-accuracy-20261126/fixed60-diagnosis-retry.log",
+      "git_blob_sha": "9ce788ca9354ea4763f09fc9654aea3938cdea3f",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/final-accuracy-20261126/fixed60-diagnosis.json",
+      "git_blob_sha": "aa0105ef5334cf16842896947329931aa61da78f",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/final-accuracy-20261126/fixed60-diagnosis.log",
+      "git_blob_sha": "2dcab038e56207a1d6f5ad47fdb18b2fdc0935bc",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/final-accuracy-20261126/fixed60-final-diagnosis.json",
+      "git_blob_sha": "3b21df57da24ec0a6e30599db0d358a1f4a29571",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/final-accuracy-20261126/fixed60-final-diagnosis.log",
+      "git_blob_sha": "4b427c7d2d4105b0b33a538be47d1d749250c36c",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/final-accuracy-20261126/fixed60-gate-diagnosis.json",
+      "git_blob_sha": "c5eebc0c2d7414bc35f4b11b686d3fedd3d9e1b0",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/final-accuracy-20261126/fixed60-gate-diagnosis.log",
+      "git_blob_sha": "b3065f4113744aface439369c4b70e67015907fe",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/final-accuracy-20261126/fixed60-owner-diagnosis.json",
+      "git_blob_sha": "3392a59cbc0c3bc293beb5973f2b102c23cf07d7",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/final-accuracy-20261126/fixed60-owner-diagnosis.log",
+      "git_blob_sha": "ed2ab495b0c15f5c1c4d5012c23155f9e4c44da0",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/final-accuracy-20261126/fixed60-paired-published.json",
+      "git_blob_sha": "4a2ad45540e97f8c8ea3e56e3b31c0e6d3a4b44c",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/final-accuracy-20261126/fixed60-published-actual-api.json",
+      "git_blob_sha": "f8d481da9cd02fc9217d4f2ae369290de009a350",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/final-accuracy-20261126/fixed60-published-actual-api.log",
+      "git_blob_sha": "e864b7199d459f90e7bffc13b540faca17beda0c",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/final-accuracy-20261126/fixed60-published-diagnosis.json",
+      "git_blob_sha": "462025fd9c114d1452bdb8e5768bd600d98e65fe",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/final-accuracy-20261126/fixed60-published-diagnosis.log",
+      "git_blob_sha": "ec9f2007207e67873be00f89eec040d497dde240",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/final-accuracy-20261126/fixed60-query-shape-diagnosis.json",
+      "git_blob_sha": "37f611b914a94b87a1c044ebb0c57a388c3f9496",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/final-accuracy-20261126/fixed60-query-shape-diagnosis.log",
+      "git_blob_sha": "d04b0ea769f96d8cb2ccb17c52c9c4def0ca2a47",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/final-accuracy-20261126/fixed60-scope-delta-diagnosis.json",
+      "git_blob_sha": "57a6ea12d32d5a46c72c14dad2e58bfa62bf41fe",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/final-accuracy-20261126/fixed60-scope-delta-diagnosis.log",
+      "git_blob_sha": "f4e4f2a1c9f1d0fcd2e3074a8918bac301add570",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/final-accuracy-20261126/fresh-core-ocr.log",
+      "git_blob_sha": "459d906a53b0dd534dfb7449094b45afe04ffaec",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/final-accuracy-20261126/fresh-demo-driver.log",
+      "git_blob_sha": "93bca08375bc03b4f27b303fb83d081abe7cc368",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/final-accuracy-20261126/fresh-demo-server-1.log",
+      "git_blob_sha": "f792f0a4963e01c34aeaf679bfef79dc80b0da09",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/final-accuracy-20261126/fresh-demo-server-2.log",
+      "git_blob_sha": "86d2da5f31c40e56efe6aa462f3b3191a205589e",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/final-accuracy-20261126/fresh-demo.json",
+      "git_blob_sha": "02da81e1ff1684be9ab10e947b2f511ebe4f8468",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/final-accuracy-20261126/integrations-driver.log",
+      "git_blob_sha": "8bca706d2332f7cf337d39aa3b96c3e241dc8dbe",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/final-accuracy-20261126/integrations/bounded-source.json",
+      "git_blob_sha": "a23c09510b4e4abecdb66ea648e7f35b744b13c8",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/final-accuracy-20261126/integrations/bounded-source.log",
+      "git_blob_sha": "e9d443fec8e63a0792ca2d73edbf94300733b85b",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/final-accuracy-20261126/integrations/bounded-source.progress.jsonl",
+      "git_blob_sha": "48e9aa170a61bfcc417f7cbd9441c284a5b176e2",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/final-accuracy-20261126/integrations/browser.log",
+      "git_blob_sha": "2ec1e82faeb74e56242b3c7d91bead2f154596bf",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/final-accuracy-20261126/integrations/condition-lifecycle.json",
+      "git_blob_sha": "50bdd1ae192327f5b044bb62ed1eba41d02f4e44",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/final-accuracy-20261126/integrations/condition-lifecycle.log",
+      "git_blob_sha": "4a17b9dffdd86be08937628181cdbf244f8975e2",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/final-accuracy-20261126/integrations/contract-lifecycle.json",
+      "git_blob_sha": "6a055dd461503c8b0ff4c752b599f5f0f7814a01",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/final-accuracy-20261126/integrations/contract-lifecycle.log",
+      "git_blob_sha": "79a2e256a50999f49713ad3a10285614a9b0a85e",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/final-accuracy-20261126/integrations/date-lifecycle.json",
+      "git_blob_sha": "2d9c4611e2b3e6d5e9971a630303dee1b6ff0cfc",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/final-accuracy-20261126/integrations/date-lifecycle.log",
+      "git_blob_sha": "63146500570e1fb887088b7f55eae7961566e1b9",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/final-accuracy-20261126/integrations/integrations.json",
+      "git_blob_sha": "4da61ecd03f524dcd696b9ab404e24d7300cecc2",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/final-accuracy-20261126/integrations/joint-lifecycle.json",
+      "git_blob_sha": "750ff72ed11b066596ded3186775dc6111f38d64",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/final-accuracy-20261126/integrations/joint-lifecycle.log",
+      "git_blob_sha": "cc6b2e0ac971fb63e5bf67b51e84e70ea8af175f",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/final-accuracy-20261126/integrations/natural-lifecycle.json",
+      "git_blob_sha": "cb37d5764526139943222376e799c73ee44466ba",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/final-accuracy-20261126/integrations/natural-lifecycle.log",
+      "git_blob_sha": "79c3c346d5fb5af7bb00fb7b12f9ad2eb4ca94e2",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/final-accuracy-20261126/integrations/net-lifecycle.json",
+      "git_blob_sha": "4fa9c5ffd067ea577d0f5fc463e9716548134d5b",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/final-accuracy-20261126/integrations/net-lifecycle.log",
+      "git_blob_sha": "a5f3852f14d56130a60545555e141f12049b40ff",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/final-accuracy-20261126/integrations/notation-lifecycle.json",
+      "git_blob_sha": "afa03eb4d933716a057c364cbc68a042f37e2017",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/final-accuracy-20261126/integrations/notation-lifecycle.log",
+      "git_blob_sha": "898513bef41bbe7daa614cf26f3c114b6abc9937",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/final-accuracy-20261126/integrations/restore.log",
+      "git_blob_sha": "7cf27b9eb754228d1b697f87f1b9058effd6f2b2",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/final-accuracy-20261126/integrations/scope-bounds.json",
+      "git_blob_sha": "b7bef026f61dfa05a98b6c816da1872b637645e4",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/final-accuracy-20261126/integrations/scope-bounds.log",
+      "git_blob_sha": "db5a122947ca2fa780d29d782cf74ea6207f360f",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/final-accuracy-20261126/integrations/unit-lifecycle.json",
+      "git_blob_sha": "aceb2825a74c7e5cfcf5065e238ff108c4fa6f5a",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/final-accuracy-20261126/integrations/unit-lifecycle.log",
+      "git_blob_sha": "22f95f4adc33644f4cea602eb19279bdbe520e52",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/final-accuracy-20261126/postgres-driver.log",
+      "git_blob_sha": "47907cd2f797b905cdd6ce92f4c9f0eca6fc64be",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/final-accuracy-20261126/postgres-tests.log",
+      "git_blob_sha": "8ad5b0087ad9ed343bff8c2a0663d79f4041d1fc",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/final-accuracy-20261126/postgres.json",
+      "git_blob_sha": "b127417dfec3cfacb9a0e2f20435ec3a9084302e",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/final-accuracy-20261126/request_frames/baseline-confirmation.json",
+      "git_blob_sha": "e5a0bd4440aefe298c4e3da429dba91786903808",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/final-accuracy-20261126/request_frames/baseline-confirmation.log",
+      "git_blob_sha": "63421b59b1df6c1f98d53835fe9c1d0696189b00",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/final-accuracy-20261126/request_frames/baseline-development.json",
+      "git_blob_sha": "d82ddfd8d3178b66313b7cafdb1555d607cbc40b",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/final-accuracy-20261126/request_frames/baseline-development.log",
+      "git_blob_sha": "29d73d699eadea09d0c50a427aa903d34362826f",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/final-accuracy-20261126/request_frames/candidate-confirmation.json",
+      "git_blob_sha": "8bc75f0b5fa03c3dbdd60c677241ad8dd46729bd",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/final-accuracy-20261126/request_frames/candidate-confirmation.log",
+      "git_blob_sha": "74b254a93ca43c43f6b655753948df308920a3a9",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/final-accuracy-20261126/request_frames/candidate-development.json",
+      "git_blob_sha": "408b5ea3604a5a7c7ff2b3eee633ca43919ed21f",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/final-accuracy-20261126/request_frames/candidate-development.log",
+      "git_blob_sha": "f2907b27dab5111abe0aaf064e424b4f104ee625",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/final-accuracy-20261126/request_frames/targeted-first.log",
+      "git_blob_sha": "3d273e0ae5458f57e98c09e66e39abfc815f8730",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/final-accuracy-20261126/sqlite.log",
+      "git_blob_sha": "6b92c2f9bc1400297a1ed18e8883747278077121",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/final-accuracy-20261126/time_questions/baseline-confirmation.json",
+      "git_blob_sha": "5526cf0dc8eeccf76a771d5001f9d2a7ff15ff60",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/final-accuracy-20261126/time_questions/baseline-confirmation.log",
+      "git_blob_sha": "4966f45bdc3ae6f1e237174297ae1d867c43a3cd",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/final-accuracy-20261126/time_questions/baseline-development.json",
+      "git_blob_sha": "efa720e9f5496fe1066e5f9ccb374a8291e2775e",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/final-accuracy-20261126/time_questions/baseline-development.log",
+      "git_blob_sha": "fa320381b4b4e41731019d018de5ba8e6c6fd7d3",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/final-accuracy-20261126/time_questions/candidate-confirmation.json",
+      "git_blob_sha": "ae4fe44dc13fde0034206d370e712ae60b61ec0b",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/final-accuracy-20261126/time_questions/candidate-confirmation.log",
+      "git_blob_sha": "fd61eac4dd458e49b0276eaf5421cdf4c50a9040",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/final-accuracy-20261126/time_questions/candidate-development.json",
+      "git_blob_sha": "fc15b6c4dc4b0c745992451c229bc0e50fdc7bc0",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/final-accuracy-20261126/time_questions/candidate-development.log",
+      "git_blob_sha": "31fe46989dac9ff6cb16dda4a3aac410d4ff766d",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/final-accuracy-20261126/time_questions/fixed60-paired-published.json",
+      "git_blob_sha": "fee0ff076bd8ffae435d0e7f124774b887bec203",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/final-accuracy-20261126/time_questions/fixed60-paired-published.log",
+      "git_blob_sha": "35932d6c90992ca19973d1e9dc3d3e66c1aea872",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/final-accuracy-20261126/time_questions/targeted-final.log",
+      "git_blob_sha": "4c535b7edd6a70d8e4050e5a023db31c3da9a276",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/final-accuracy-20261126/time_questions/targeted-first.log",
+      "git_blob_sha": "4139d7dc7340b7c24c135cef46adcfcdb29ae835",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/fixtures/implicit-clauses-20261124.json",
+      "git_blob_sha": "760cafe61566e26113bc5980a24b58fab4e4c826",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/followup-context-development-20261124.json",
+      "git_blob_sha": "4cc9f0551750f1030d4173c1394cb830265e3290",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/followup-ocr-multipage-20261124.json",
+      "git_blob_sha": "b3dfb73f7111f7959f8afb43c65c45ad93455c24",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/followup-runtime-20261124.json",
+      "git_blob_sha": "1e0386dd1de75a05e9a049b0d1dc4ea7b73280d2",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/followup-variations-20261124.json",
+      "git_blob_sha": "89c9997534f1e29b468d69857f2ed5a4e329fedd",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/fresh-ocr-20261126.json",
+      "git_blob_sha": "9c84721330f9a7e2361f1e613016a51aa2c45c67",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/fresh-source-zip-20261124.json",
+      "git_blob_sha": "92d2888f45a8e913e1ad1274f357bb20e8f0f983",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/fresh-source-zip-install-diagnostics-20261124.json",
+      "git_blob_sha": "cae24368e2f85fd6dfaf0a27de1733c84a45d46f",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/fresh-source-zip-ocr-carry-20261124.json",
+      "git_blob_sha": "1d4f684e29926784e62dd6911c2b4db83f3001d5",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/fresh-source-zip-pre-carry-20261124.json",
+      "git_blob_sha": "411599b4d4afc1f45ba02b95ad6c73a1f50612bf",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/fresh-windows-install-20261124.json",
+      "git_blob_sha": "02df12490f581679243cb30a7c4b2f1e1efc55b8",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/github-handoff-20261125.json",
+      "git_blob_sha": "81c2e0e0daa1b1f6344859181c4f8f5cf0361181",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/github-handoff-20261126-manifest.json",
+      "git_blob_sha": "ebc7e949b5977e826132dafcf0d6d1a7c1afc2e9",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/github-handoff-20261126-proof.json",
+      "git_blob_sha": "6454c5ad90bb49207379e6541429c281a7d32188",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/github-handoff-20261126-proof/archive.json",
+      "git_blob_sha": "6dde8516a453f9230242ec96ebde48b4b8c295f0",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/github-handoff-20261126-proof/models.json",
+      "git_blob_sha": "b1bdebb5cf182342c7edfc4f80e3b82ef2b403f1",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/github-handoff-20261126-proof/source.json",
+      "git_blob_sha": "6dde8516a453f9230242ec96ebde48b4b8c295f0",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/github-handoff-20261126.json",
+      "git_blob_sha": "7e042ba6fe94dfd72be03ae02a9700c982d19708",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/github-handoff-20261126/core-ocr.log",
+      "git_blob_sha": "4197133f5a4ea2862e56e53dff22570acb74dc00",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/github-handoff-20261126/demo-driver.log",
+      "git_blob_sha": "4b1bbef1843490ba086fe36b109d483d56cab025",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/github-handoff-20261126/fresh-demo-server-1.log",
+      "git_blob_sha": "77a3a3c215e65cc40bdd64b4596bd0e76b9f218d",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/github-handoff-20261126/fresh-demo-server-2.log",
+      "git_blob_sha": "c0e1cac06e61346922714d7d1c4df358de51a447",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/github-handoff-20261126/fresh-demo.json",
+      "git_blob_sha": "917098fd034fd1fc02a3b10599d4045481fec3f2",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/github-handoff-20261126/github-experimental-probe-1126.json",
+      "git_blob_sha": "c75dc53a02dcdeff23510cd2c224955e1dd97dd0",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/github-handoff-20261126/github-experimental-probe-1126.log",
+      "git_blob_sha": "555a8e7f4cac78d83763ebddcfd035c6107eb294",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/github-handoff-20261126/github-handoff-build-1126.log",
+      "git_blob_sha": "66817fa2ab0d1754d4e7dd27b7cd6e37be977199",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/github-handoff-20261126/github-main-stable-probe-1126.json",
+      "git_blob_sha": "a999f3117dbaff52bcb665ac788c0abf8598a6a3",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/github-handoff-20261126/github-main-stable-probe-1126.log",
+      "git_blob_sha": "b158fb9f3e3fd34bfdcd8c44114cdf93bc4453bd",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/github-handoff-20261126/pip-check.log",
+      "git_blob_sha": "c688d8ccdad82420475fc31cb40020cccfeeef2b",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/github-handoff-20261126/publish-history-audit-1126.json",
+      "git_blob_sha": "9024295b77b898a57e57f057f225e33f1e9804a0",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/github-handoff-20261126/setup.log",
+      "git_blob_sha": "c66e5a7ad358c5b3530c8912ef7219ca05cd61c3",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/github-handoff-20261126/summary.json",
+      "git_blob_sha": "80a74213be12754d1e3023b7f5465dd0ca3ced3f",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/github-published-20261126.json",
+      "git_blob_sha": "205f677b2ffb188032ae29e1cce2c134fe87bc1b",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/github-published-20261126/demo-driver.log",
+      "git_blob_sha": "2f5cd86c2ba534e728924d52df79964331ee5575",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/github-published-20261126/fresh-demo-server-1.log",
+      "git_blob_sha": "7dad54e37e85f0131b63f90763b7c7e1cbdf6c16",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/github-published-20261126/fresh-demo-server-2.log",
+      "git_blob_sha": "25806a799320285fa19d1d699698f74bc9a53d14",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/github-published-20261126/fresh-demo.json",
+      "git_blob_sha": "a75084d2c155207615714701d234ddea3e10baa9",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/github-published-20261126/history-audit-before-first-push.json",
+      "git_blob_sha": "0c16553db9f5ee8ad9063518eb9909287960cf0e",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/github-published-20261126/source-integrity.json",
+      "git_blob_sha": "6dde8516a453f9230242ec96ebde48b4b8c295f0",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/handoff-20261126.json",
+      "git_blob_sha": "0661e47a681dcaa6e5f870ec13608caa93c53ddc",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/handoff-final-proof-20261126.json",
+      "git_blob_sha": "090b8d8530aab6b5eb536d740eb538788236f8d1",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/handoff-final-proof-20261126/archive.json",
+      "git_blob_sha": "3efb419784dc6912e217446c9a631b3d9d50631e",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/handoff-final-proof-20261126/models.json",
+      "git_blob_sha": "5531a061bbcdc96d46d584304d53e865d50158e2",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/handoff-final-proof-20261126/source.json",
+      "git_blob_sha": "3efb419784dc6912e217446c9a631b3d9d50631e",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/handoff-integrity-20261126.json",
+      "git_blob_sha": "704bbd166aa28f26b8ed98719c1765124ec0d8a0",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/handoff-integrity-20261126/handoff-03a2ead.json",
+      "git_blob_sha": "3d769c4724efee2277de15f890a336bd9e781b1c",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/handoff-integrity-20261126/handoff-current-first-mismatches.json",
+      "git_blob_sha": "0dc8fbe5d24796dc5362062e464bbac6d36ace8a",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/handoff-integrity-20261126/handoff-d3aef48.json",
+      "git_blob_sha": "0b4f2dbbe4be35286c3bb5342a7a2e610db1f64c",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/handoff-integrity-20261126/handoff-integrity-03a2ead.json",
+      "git_blob_sha": "c3db64764c57198c42a114794fc97fff80c33ce2",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/handoff-integrity-20261126/handoff-integrity-checkpoint-retry.log",
+      "git_blob_sha": "6bc69bb18d419eb3e2dd3ec440d64199c8459684",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/handoff-integrity-20261126/handoff-integrity-checkpoint.log",
+      "git_blob_sha": "9b8ff4cb0d275a09f616fe9ad21a9a7a410cf2de",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/handoff-integrity-20261126/handoff-integrity-first-harness.py",
+      "git_blob_sha": "4eb69406b6f1ae7728e94f48cb700f871dfe47fc",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/handoff-integrity-20261126/handoff-integrity-tests.log",
+      "git_blob_sha": "9dc325e4e081e9fae7766c23d4c4a64b40969d9b",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/handoff-integrity-20261126/targeted-final-five.log",
+      "git_blob_sha": "a3cf7210f20b12a2f100d909d32f11c2d73aee4a",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/implicit-clauses-separate-20261124.json",
+      "git_blob_sha": "9e95dfbc69d60b55834891ec97340373b4da04d8",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/installation-diagnostics-20261124.json",
+      "git_blob_sha": "91c39f6fef128ff89ba49b249b39fb730cf4571f",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/latest-source-zip-model-20261124.json",
+      "git_blob_sha": "1f2d286ecb3dd4db35bc2829fdefcb925742d38d",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/latest-source-zip-model-pre-carry-20261124.json",
+      "git_blob_sha": "363af78bb9041ca6a677322b71f653c4c531c9e9",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/live-retention-sample-20261124.json",
+      "git_blob_sha": "b975c1e9460262f3c3d0c5535c443d77368a870a",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/local-package-20261126.json",
+      "git_blob_sha": "2df48c9d91ac37b2c2bf79aa6803b12b74c3974f",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/local-transfer-20261126.json",
+      "git_blob_sha": "d6048a048131dba823a9746f7ee26ddd7285c7bc",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/mixed-duty-development-20261125.json",
+      "git_blob_sha": "d61cef859cc10d1f0e91ba10b0b3359fb09dec66",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/model-api.json",
+      "git_blob_sha": "e0a28bc02010b2c53e71d40b76518c1ffee549cb",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/money-claims-20261126/api-targeted.log",
+      "git_blob_sha": "9f96786c4416d1ca5f22b137e67e2f3ce22585fb",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/money-claims-20261126/baseline-confirmation.json",
+      "git_blob_sha": "98803abbbfac0edaa1cd16c2764d77405571a5ec",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/money-claims-20261126/baseline-development.json",
+      "git_blob_sha": "a2895f0a19119920dce786126a18cc44449956b3",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/money-claims-20261126/browser.log",
+      "git_blob_sha": "d54e86db0dca10b42b0b090b333ded6d7fb704e5",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/money-claims-20261126/build.log",
+      "git_blob_sha": "482eb55d108b5908b9bcf3c68d64ed94b9b4658c",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/money-claims-20261126/candidate-confirmation.json",
+      "git_blob_sha": "8c9238f2fc5d8f6e1a1ebb6b919b7cd4ca946b31",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/money-claims-20261126/candidate-development.json",
+      "git_blob_sha": "bd360d0d7a63a636d33fa9d401bac4e898364857",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/money-claims-20261126/fixed60-paired.json",
+      "git_blob_sha": "dd3525b18103173c63b5186b3a8d0274be59fe76",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/money-claims-20261126/integrations.json",
+      "git_blob_sha": "eb29a3810e7f87b18a647a241a2ae48abf45be35",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/money-claims-20261126/money-lifecycle-corrected.json",
+      "git_blob_sha": "a89ddf826aaf8acb0c03aa740facf01812cdb34b",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/money-claims-20261126/money-lifecycle-corrected.log",
+      "git_blob_sha": "a98e486afa9caa8d465615dfb4d8af4fe6676050",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/money-claims-20261126/money-lifecycle.log",
+      "git_blob_sha": "95358273cd13c5c41444a6efa619246ed2f6b269",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/money-claims-20261126/postgres.json",
+      "git_blob_sha": "90d4861988f31fa4fce7ee789c71f368f06e7bee",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/money-claims-20261126/previous-confirmation-regression.json",
+      "git_blob_sha": "429f7191c23403959a4d8381f71f32961fb9e720",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/money-claims-20261126/previous-development-regression.json",
+      "git_blob_sha": "35e2e4d4db18647d897040e08122523778eba3ef",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/money-claims-20261126/restore.log",
+      "git_blob_sha": "7cf27b9eb754228d1b697f87f1b9058effd6f2b2",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/money-claims-20261126/sqlite.log",
+      "git_blob_sha": "9bb6087d5fa2f88477979b5a4022e9eb40f01baa",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/money-claims-20261126/targeted-first.log",
+      "git_blob_sha": "0b852bc6d47a162401885c304023ea9af4b05bc5",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/money-claims-20261126/targeted-second.log",
+      "git_blob_sha": "f732e36dd89549edac1506e72b585a7e1532d8fd",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/money-claims-accuracy-20261126.json",
+      "git_blob_sha": "948a130280062e733a221656db272ba20361530a",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/money-condition-accuracy-20261126.json",
+      "git_blob_sha": "487d9b5db7b6f3ed80199d177d70a3f1b12d3df0",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/money-conditions-20261126/api-targeted.log",
+      "git_blob_sha": "d191f1fdc918204a23069c58cdcf49c4b5f410d8",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/money-conditions-20261126/baseline-confirmation.json",
+      "git_blob_sha": "12a1e41a321fce2220821baec1e8543eb490f84e",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/money-conditions-20261126/baseline-development-corrected.json",
+      "git_blob_sha": "01097ca38493d210535dc585b8e241d9d759d9d4",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/money-conditions-20261126/baseline-development.json",
+      "git_blob_sha": "e60bcdd6cfa72355b7a7309798a798804d6abdea",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/money-conditions-20261126/build.log",
+      "git_blob_sha": "d82930a329c1be2918d55fa3b837d241ae76f4e3",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/money-conditions-20261126/candidate-confirmation.json",
+      "git_blob_sha": "53baa46374fa46fbd63e8bc41d1a6042d25cc968",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/money-conditions-20261126/candidate-development.json",
+      "git_blob_sha": "eb6bd6f5d012b423f2e0008d6acaf60dca3fbeaa",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/money-conditions-20261126/condition-lifecycle.json",
+      "git_blob_sha": "ecea4a2f590dc9e6819c65c342bb39ec015d7a47",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/money-conditions-20261126/condition-lifecycle.log",
+      "git_blob_sha": "7dd1f59f5287769064f8c93a7a7e23d5253c7a33",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/money-conditions-20261126/fixed60-paired.json",
+      "git_blob_sha": "956f016291309cd2ffe055676beed57b62ddc3d5",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/money-conditions-20261126/kinds-confirmation-regression.json",
+      "git_blob_sha": "020d93c476bbd7ec2dbf06cbd82384ec4ba3ee95",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/money-conditions-20261126/postgres.json",
+      "git_blob_sha": "f0049b87d231a324cfd14e7bc5a4cbd4b891e1ae",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/money-conditions-20261126/sqlite.log",
+      "git_blob_sha": "c95850ece51fee90ef6d6a8e46b2b664d7eb8c94",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/money-conditions-20261126/targeted-first.log",
+      "git_blob_sha": "c20538e048873e60ba83e7dca88ac1776c100238",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/money-conditions-20261126/targeted-second.log",
+      "git_blob_sha": "8f4ef9b8307ce8f6cc591ccd1ad6254a214641ca",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/money-deadline-20261126/api-targeted.log",
+      "git_blob_sha": "38cf4524b3a9c1c2db01f325fbef9020ae03727c",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/money-deadline-20261126/baseline-confirmation.json",
+      "git_blob_sha": "68671c317c3f322b46aa4efeb13ddb749deb155e",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/money-deadline-20261126/baseline-development.json",
+      "git_blob_sha": "9cd3b61ea9004196fc27cc6484c71e755aeb1de0",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/money-deadline-20261126/browser.log",
+      "git_blob_sha": "be06e1dd6fb185d0b2f580415936d1f0cf2ae590",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/money-deadline-20261126/build.log",
+      "git_blob_sha": "d53ab5e09fe63a46459a36948c76a39fa2b061db",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/money-deadline-20261126/candidate-confirmation.json",
+      "git_blob_sha": "c68e20274b2dc9684c1538646d1c72db0848f596",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/money-deadline-20261126/candidate-development.json",
+      "git_blob_sha": "0238e0dc5bfc2d6d64858480c15ffda21219a717",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/money-deadline-20261126/fixed60-paired.json",
+      "git_blob_sha": "a6ff1c43849128d322045bb5b84259e4f180a095",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/money-deadline-20261126/integrations.json",
+      "git_blob_sha": "1e36913474a1a51a56d10a907e2767104bd2d7ac",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/money-deadline-20261126/joint-lifecycle.json",
+      "git_blob_sha": "3a295703638f065ff2ddc3d6764b183f4b1440d3",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/money-deadline-20261126/joint-lifecycle.log",
+      "git_blob_sha": "23840de98bf13fb1ae69a95f50453dde8a5b74e4",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/money-deadline-20261126/postgres.json",
+      "git_blob_sha": "ce8955c145d66dceb09db8f54c513cf384307b35",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/money-deadline-20261126/restore.log",
+      "git_blob_sha": "7cf27b9eb754228d1b697f87f1b9058effd6f2b2",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/money-deadline-20261126/sqlite.log",
+      "git_blob_sha": "83020dba5c4ffe953a031241a5bdec3e97abfe70",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/money-deadline-20261126/targeted-first.log",
+      "git_blob_sha": "30d8bd64ef6fdd1a34ba2d7186c4be2ea04ecfb8",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/money-deadline-20261126/targeted-second.log",
+      "git_blob_sha": "cbd0fe0e22e26d928a14dca8b03164d8be5d3534",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/money-deadline-20261126/targets-confirmation-regression.json",
+      "git_blob_sha": "84809eb67ebabe199a005bd2f3678f5101bfe2c7",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/money-deadline-accuracy-20261126.json",
+      "git_blob_sha": "896cfb5334d064109993f2c519511193a23d978e",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/money-kind-accuracy-20261126.json",
+      "git_blob_sha": "4f103b80d6a0c4c47141bbf1a14f97468306d26d",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/money-kinds-20261126/api-targeted.log",
+      "git_blob_sha": "25634268051344dfe5345d983a815d78cce65351",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/money-kinds-20261126/baseline-confirmation.json",
+      "git_blob_sha": "7c71f9e7f544455c5b12abf5350b3ba5b0a22de9",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/money-kinds-20261126/baseline-development-corrected.json",
+      "git_blob_sha": "3484703618714ffd9e25c4225561fc9b577a8e75",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/money-kinds-20261126/baseline-development.json",
+      "git_blob_sha": "274c6b9b9317da2c02ab1ef96be74bce34b34f46",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/money-kinds-20261126/build.log",
+      "git_blob_sha": "d0a021abec2bce8b571c2f88b38592334ff2fecc",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/money-kinds-20261126/candidate-confirmation.json",
+      "git_blob_sha": "8b9be040470a75bf9b1984268ff9c3a5ed868fac",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/money-kinds-20261126/candidate-development.json",
+      "git_blob_sha": "61d72a06e7ae508877a2b8c73be376b2cb45daa2",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/money-kinds-20261126/deadline-confirmation-regression.json",
+      "git_blob_sha": "44bd1172e8f656a964b9f75c28b21317ddaa6934",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/money-kinds-20261126/fixed60-paired.json",
+      "git_blob_sha": "f1dcc78770b1f774fb701f593a65ec8435f4fa40",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/money-kinds-20261126/kind-lifecycle.json",
+      "git_blob_sha": "3a86bad157b3c4860d27935f00b8c085ff2155ae",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/money-kinds-20261126/kind-lifecycle.log",
+      "git_blob_sha": "0d5d0379def083985e0824b4659a75e9e75e6da8",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/money-kinds-20261126/postgres.json",
+      "git_blob_sha": "9bc73a0277ff8b1de3c5c49ddfa9f496081053cd",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/money-kinds-20261126/sqlite.log",
+      "git_blob_sha": "0a1ccf2462340be404a524999b500c8e73ff59d0",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/money-kinds-20261126/targeted-first.log",
+      "git_blob_sha": "2436237029addaafcae0950051df11142d7ea399",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/money-kinds-20261126/targeted-second.log",
+      "git_blob_sha": "0da2b4e21f4603fe3f5a080d0fc5e8b866c596bc",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/money-net-20261126/api-retry-driver.log",
+      "git_blob_sha": "5c88772e06436f0080834092e33f19f6f4598e9a",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/money-net-20261126/baseline-confirmation.json",
+      "git_blob_sha": "53fd9b1e017e8872ab8190f5f852ce5e18376444",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/money-net-20261126/baseline-development.json",
+      "git_blob_sha": "2d52c28d7287f5a7883c819ceea1051b7e0d3697",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/money-net-20261126/build.log",
+      "git_blob_sha": "5d064e52db30239e18ceead197035ade3adf29af",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/money-net-20261126/candidate-confirmation.json",
+      "git_blob_sha": "9a22383c906a1cfd3c02d22436e57141104786d9",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/money-net-20261126/candidate-development.json",
+      "git_blob_sha": "5f1bd7e17131201cc59c5efdc84d0a15da9e451b",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/money-net-20261126/confirmation-matrix.json",
+      "git_blob_sha": "c019f7fbd4a7439ebcbe6921402f90a38f381b39",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/money-net-20261126/fixed60-paired-published.json",
+      "git_blob_sha": "a113aaed3eeea29fc68fb54b623b9c6b8efb2832",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/money-net-20261126/fresh-core-tests.log",
+      "git_blob_sha": "fd14df8c35cbaf5d2c761a319c3691643fb68b7f",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/money-net-20261126/fresh-demo-driver.log",
+      "git_blob_sha": "7ebaf92e51973f6ea0f4f9bb14a319bf013e3947",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/money-net-20261126/fresh-demo-server-1.log",
+      "git_blob_sha": "842202812f7977c400b2b0960e6d5921728f1863",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/money-net-20261126/fresh-demo-server-2.log",
+      "git_blob_sha": "4885c1c84636c8ccfd2bea198022c046f9014fbc",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/money-net-20261126/fresh-demo.json",
+      "git_blob_sha": "9a5fa9184e42f6e080d33937b8950a74476bb833",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/money-net-20261126/fresh-ocr.log",
+      "git_blob_sha": "204391db048c68e6abc29305267bec125283b4fd",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/money-net-20261126/fresh-pip-check.log",
+      "git_blob_sha": "c688d8ccdad82420475fc31cb40020cccfeeef2b",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/money-net-20261126/fresh-setup.log",
+      "git_blob_sha": "52e9d70383e462906373a8a14a95534a0c6fc391",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/money-net-20261126/handoff-integrity-targeted.log",
+      "git_blob_sha": "a3cf7210f20b12a2f100d909d32f11c2d73aee4a",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/money-net-20261126/initial-postgres.json",
+      "git_blob_sha": "77436d8767c7539572096a4ca81644e2e97f3aad",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/money-net-20261126/integrations-api-retry/bounded-source.json",
+      "git_blob_sha": "c336884a9f1f97d5d564af6cb4450866c38d6417",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/money-net-20261126/integrations-api-retry/bounded-source.log",
+      "git_blob_sha": "5b5718fc452a0330bdca421cd2d963deea6541c4",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/money-net-20261126/integrations-api-retry/bounded-source.progress.jsonl",
+      "git_blob_sha": "23ffb86d7cf5c8a133713cdbc7a4ce4c7b59d2de",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/money-net-20261126/integrations-api-retry/condition.json",
+      "git_blob_sha": "deade2642531aa70a1da99854ccce830654be432",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/money-net-20261126/integrations-api-retry/condition.log",
+      "git_blob_sha": "8dd726de1da594c5c38c22b0341b58197e845b33",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/money-net-20261126/integrations-api-retry/contract.json",
+      "git_blob_sha": "10963ebfd63b3ce75bf66a38fba91b111607ff95",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/money-net-20261126/integrations-api-retry/contract.log",
+      "git_blob_sha": "0cebb2bc7194b8efbc5eda65ec6b8183897f4465",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/money-net-20261126/integrations-api-retry/integrations.json",
+      "git_blob_sha": "462cc55addd1cf87dda22d70d6b39f9d36578e4d",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/money-net-20261126/integrations-api-retry/joint.json",
+      "git_blob_sha": "290702a49f29209e7c50c7460db44c164c9e90ed",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/money-net-20261126/integrations-api-retry/joint.log",
+      "git_blob_sha": "c876aaade2598d23b8a31fdd004e50794c680f49",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/money-net-20261126/integrations-api-retry/natural.json",
+      "git_blob_sha": "93487f10d00a2b386a748e58de5454743c6adba9",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/money-net-20261126/integrations-api-retry/natural.log",
+      "git_blob_sha": "41b9cbfaf73079e598823f6299639460ed20e2e6",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/money-net-20261126/integrations-api-retry/net.json",
+      "git_blob_sha": "3f158e621bb00ac47e1196ccf102f98b64d31a03",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/money-net-20261126/integrations-api-retry/net.log",
+      "git_blob_sha": "fe330118d161047e3d70f137df8b739fdba3b63f",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/money-net-20261126/integrations-api-retry/notation.json",
+      "git_blob_sha": "145ffa0a0525962c3c0ffaff85f04b8ab6cd8339",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/money-net-20261126/integrations-api-retry/notation.log",
+      "git_blob_sha": "775f75fd05b376a8e712e1ce4be59e78d0a2af8b",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/money-net-20261126/integrations-api-retry/unit.json",
+      "git_blob_sha": "f5803a3496868e953ebe8191469707325cce7216",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/money-net-20261126/integrations-api-retry/unit.log",
+      "git_blob_sha": "f8752589150b1f6a9d5d2946c0152e9fe8eecb9b",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/money-net-20261126/integrations-driver.log",
+      "git_blob_sha": "9023db67ab439b34a255d8fdf602056be7c14f27",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/money-net-20261126/integrations/browser.log",
+      "git_blob_sha": "a069dd156e2daf0d506d072ddb827d85d4d9cf19",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/money-net-20261126/integrations/integrations.json",
+      "git_blob_sha": "22c7211eeb4b02c460e5c31134f150725894a394",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/money-net-20261126/integrations/net-lifecycle.log",
+      "git_blob_sha": "efbee0c01348f77af1cdaa22cd655adde97ee685",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/money-net-20261126/integrations/restore.log",
+      "git_blob_sha": "7cf27b9eb754228d1b697f87f1b9058effd6f2b2",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/money-net-20261126/postgres-driver.log",
+      "git_blob_sha": "883a43ff2b71cb18c81106ca43ab390f2a45787a",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/money-net-20261126/runtime-assets.json",
+      "git_blob_sha": "d32c17f75224ca387c7208da94e5a025387033da",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/money-net-20261126/runtime-assets.log",
+      "git_blob_sha": "f4350363fda32fc39a09d85a2017624e92ead2f3",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/money-net-20261126/sqlite.log",
+      "git_blob_sha": "37a14f3fad170750f52a98ebdce139fc089038cc",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/money-net-20261126/targeted-first.log",
+      "git_blob_sha": "b9cef0904f14bd78d3ce49ac7237ecd4666714bb",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/money-net-accuracy-20261126.json",
+      "git_blob_sha": "5ec876e0c01257d75f5e5574976629e1b4aabfd6",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/money-notation-20261126/baseline-confirmation.json",
+      "git_blob_sha": "c83c682db48b2dead8fa6703b75c7cecd88e836f",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/money-notation-20261126/baseline-development.json",
+      "git_blob_sha": "b6ad14497468a5b34c9c37df4c97ca777c44393a",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/money-notation-20261126/build.log",
+      "git_blob_sha": "350a88ebf47d7a6a90fe75271e1407f7fe729c1d",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/money-notation-20261126/candidate-confirmation.json",
+      "git_blob_sha": "58fe943c2aa2addc8fd81f6d0fca1b4afb25532d",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/money-notation-20261126/candidate-development.json",
+      "git_blob_sha": "3d4611ab50e7a21e6cb9615894a5b313f6462a55",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/money-notation-20261126/confirmation-matrix.json",
+      "git_blob_sha": "f67a6d1e32e3876b1f3db427d5c53a2d833334d0",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/money-notation-20261126/fixed60-paired-published.json",
+      "git_blob_sha": "1cc5889acfa1ccda8a4ae97baf7c65ffd2283f9a",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/money-notation-20261126/fresh-core-tests.log",
+      "git_blob_sha": "f911a8698b90dcca8c2b970828d95c818b1081cf",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/money-notation-20261126/fresh-demo-driver.log",
+      "git_blob_sha": "46e692c613dd958556386bb9c586d859a87a6e2c",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/money-notation-20261126/fresh-demo-server-1.log",
+      "git_blob_sha": "9e698a6d6abf338ca1c9db201f5c1620a3baa477",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/money-notation-20261126/fresh-demo-server-2.log",
+      "git_blob_sha": "1fd2ea906ccc710ce8156bf45786af4c330e0ab1",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/money-notation-20261126/fresh-demo.json",
+      "git_blob_sha": "a35e6ee74dd31460f875e6e13c5159f82dc8cf6f",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/money-notation-20261126/fresh-pip-check.log",
+      "git_blob_sha": "c688d8ccdad82420475fc31cb40020cccfeeef2b",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/money-notation-20261126/fresh-setup.log",
+      "git_blob_sha": "2262ba5c47a471c507ff1a486c1f18f2c1d93ec6",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/money-notation-20261126/integrations/bounded-source.json",
+      "git_blob_sha": "6b09938596eeb3d1f0103235d1588521ce81b677",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/money-notation-20261126/integrations/bounded-source.log",
+      "git_blob_sha": "11cbae275ce2a7e5a56e59fc5b638e9fc344578b",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/money-notation-20261126/integrations/bounded-source.progress.jsonl",
+      "git_blob_sha": "c5c2a5255abae9ac6474f4d45994c09c50a5b767",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/money-notation-20261126/integrations/browser.log",
+      "git_blob_sha": "7c9191fe159b840ed8d5a1f574f7248a7aad4e15",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/money-notation-20261126/integrations/condition-lifecycle.json",
+      "git_blob_sha": "35e6ce8dfbaaf6ba9b437d01bd972485be6db3a7",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/money-notation-20261126/integrations/condition-lifecycle.log",
+      "git_blob_sha": "e17b1e6f3985671e6ec36d62b64c3aa53548bc31",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/money-notation-20261126/integrations/contract-lifecycle.json",
+      "git_blob_sha": "5ef51a3f09fbe64f41e3ddbf1078c28ccfbe948b",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/money-notation-20261126/integrations/contract-lifecycle.log",
+      "git_blob_sha": "115ffd5e150398f288d4ee7cf6a44e35ac04b56a",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/money-notation-20261126/integrations/integrations.json",
+      "git_blob_sha": "00756b5fe250d0cfe18a45ddc3aac20a592db4b7",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/money-notation-20261126/integrations/joint-lifecycle.json",
+      "git_blob_sha": "e989a23aa9d811189ddb74b3b480107ac0f524fd",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/money-notation-20261126/integrations/joint-lifecycle.log",
+      "git_blob_sha": "50c0ec1730cfea953877db27d04802768f81bbf0",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/money-notation-20261126/integrations/natural-lifecycle.json",
+      "git_blob_sha": "de557949987fa319ccb56f4217d62afe30e64673",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/money-notation-20261126/integrations/natural-lifecycle.log",
+      "git_blob_sha": "2bbb4276e492f905c4b8913d8cba346fa475866e",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/money-notation-20261126/integrations/notation-lifecycle.json",
+      "git_blob_sha": "539e9cf8d036f9b71c58d7a92d6b41ddc44bc6a6",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/money-notation-20261126/integrations/notation-lifecycle.log",
+      "git_blob_sha": "956ea80fb533cbfda0816a99172ec9e82bb2c5e1",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/money-notation-20261126/integrations/restore.log",
+      "git_blob_sha": "7cf27b9eb754228d1b697f87f1b9058effd6f2b2",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/money-notation-20261126/integrations/unit-lifecycle.json",
+      "git_blob_sha": "69678505d6b5f1c6f197e88e100e59843e6e0836",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/money-notation-20261126/integrations/unit-lifecycle.log",
+      "git_blob_sha": "6f8f8f210c81b38a525cbf21cb6fc3efe524ff7c",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/money-notation-20261126/postgres.json",
+      "git_blob_sha": "3a5518a04ae080d33cbb586656d1e42229822117",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/money-notation-20261126/runtime-assets-retry.log",
+      "git_blob_sha": "f4350363fda32fc39a09d85a2017624e92ead2f3",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/money-notation-20261126/runtime-assets.json",
+      "git_blob_sha": "988cfdb955ebec52f87e69027da938ca0ca86d59",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/money-notation-20261126/runtime-assets.log",
+      "git_blob_sha": "c8b39e1f6874ac641be0860c2b87778414e5ac5c",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/money-notation-20261126/sqlite.log",
+      "git_blob_sha": "6a45382c3861d72c106f2fe06c833c0d6af34326",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/money-notation-20261126/targeted-first.log",
+      "git_blob_sha": "518ad815a48fef046d7693cf4d2f4eb0f98f57ba",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/money-notation-accuracy-20261126.json",
+      "git_blob_sha": "59b61e4171a181b22dbf3c823d0a059ca7d9a172",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/money-requests-20261126/api-targeted.log",
+      "git_blob_sha": "77d4001d51fea041f38e36cc8bdc5fc4ffe280bd",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/money-requests-20261126/baseline-confirmation.json",
+      "git_blob_sha": "f7664dcbd2d1d9ad3400a985b179a40355621cfd",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/money-requests-20261126/baseline-development-corrected.json",
+      "git_blob_sha": "b2e1deed88ab250863bc4007bdab851e9d6c18ae",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/money-requests-20261126/baseline-development.json",
+      "git_blob_sha": "b09c548c2e60b24cd698d573ec44552cc9913d01",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/money-requests-20261126/baseline-development.log",
+      "git_blob_sha": "b23411fe92f930abc9b0eb6e30ccc0ad941fcbe3",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/money-requests-20261126/build.log",
+      "git_blob_sha": "1dcfc0634e990b228f817783f62a07ed4fa64558",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/money-requests-20261126/candidate-confirmation.json",
+      "git_blob_sha": "962c18870673a6950c2664db1c13d3ce72eb4b84",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/money-requests-20261126/candidate-development.json",
+      "git_blob_sha": "6f56d0a94c22d896dd4501223c7f47bda4646602",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/money-requests-20261126/confirmation-matrix.json",
+      "git_blob_sha": "075ac973a6296ac266a21cc05b12927f30372236",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/money-requests-20261126/fixed60-paired-published.json",
+      "git_blob_sha": "2612931ffbe4b4e8db0e4ad79effacce77b065ba",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/money-requests-20261126/integrations/bounded-source.json",
+      "git_blob_sha": "3468352b96ddcb6be448f532bd6e888779957f36",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/money-requests-20261126/integrations/bounded-source.log",
+      "git_blob_sha": "09851858772a5078f2e9956031942cff183f8d01",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/money-requests-20261126/integrations/bounded-source.progress.jsonl",
+      "git_blob_sha": "a81d6e757f040e0f8729038a1e62620d336152c5",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/money-requests-20261126/integrations/browser.log",
+      "git_blob_sha": "ab4ab22122a6722aac2ba9a257523a82aca0d3ae",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/money-requests-20261126/integrations/condition-lifecycle.json",
+      "git_blob_sha": "968ebee23dec81d08c2b6bb5a3b568b7d69004a9",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/money-requests-20261126/integrations/condition-lifecycle.log",
+      "git_blob_sha": "6ca19629bbafc8e9cf2cd20bb1d49fd870d57c32",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/money-requests-20261126/integrations/integrations.json",
+      "git_blob_sha": "4bd05e773c3dd3826315c85a7d89906e55850e69",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/money-requests-20261126/integrations/joint-lifecycle.json",
+      "git_blob_sha": "bb28b3278b1cef5ee49511ee358bfa2f718288b4",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/money-requests-20261126/integrations/joint-lifecycle.log",
+      "git_blob_sha": "e47d5452c306912d3e1385c9762eb741e72f6ca7",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/money-requests-20261126/integrations/natural-lifecycle.json",
+      "git_blob_sha": "b341985dd55b5a0a4370a84e762f1208d2045f91",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/money-requests-20261126/integrations/natural-lifecycle.log",
+      "git_blob_sha": "753f57dc0e4faa4dd9f117f00771de874c2a77b8",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/money-requests-20261126/integrations/restore.log",
+      "git_blob_sha": "7cf27b9eb754228d1b697f87f1b9058effd6f2b2",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/money-requests-20261126/postgres.json",
+      "git_blob_sha": "ad06ca6d5546a3731e4a899353cfea55cf1051ad",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/money-requests-20261126/sqlite.log",
+      "git_blob_sha": "68f349dbc02df246fa740a88bfdcedacc295f2f0",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/money-requests-20261126/targeted-first.log",
+      "git_blob_sha": "48df30da867e6beda3ad9f46546472ee0df292e8",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/money-requests-accuracy-20261126.json",
+      "git_blob_sha": "4bf74875054089515659d6e28e59009d2d7e2934",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/money-retrieval-20261126/baseline-confirmation.json",
+      "git_blob_sha": "95e466d3fef742d5d14fe885497a7d019d9aad34",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/money-retrieval-20261126/baseline-development.json",
+      "git_blob_sha": "b41b864899cf4171fab07a58335c69b9ace37483",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/money-retrieval-20261126/browser.log",
+      "git_blob_sha": "8aa57fc97d0ad7201e7dca5253ca848bc9d65050",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/money-retrieval-20261126/build.log",
+      "git_blob_sha": "0a7223faaa99a53b640da1d6fa8df609a12b1005",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/money-retrieval-20261126/candidate-confirmation.json",
+      "git_blob_sha": "0f512e5b3aa9409a7749946459d036f814aedb59",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/money-retrieval-20261126/candidate-development.json",
+      "git_blob_sha": "ddcbbb0dcc75fd3c4c8fbca1ef0247283fd3850e",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/money-retrieval-20261126/claims-confirmation-regression.json",
+      "git_blob_sha": "4ec4fdede12f0a3b59265ace86a228a14062fac2",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/money-retrieval-20261126/fixed60-paired.json",
+      "git_blob_sha": "40dc14dd80bba3e9cb9358c864c4a756d311fd19",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/money-retrieval-20261126/integrations.json",
+      "git_blob_sha": "63c0a56ad4fb519289bd6e2cf09e6f0444021492",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/money-retrieval-20261126/postgres.json",
+      "git_blob_sha": "d4e334c72330a876f71e2d173b43a2769b4c796b",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/money-retrieval-20261126/restore.log",
+      "git_blob_sha": "7cf27b9eb754228d1b697f87f1b9058effd6f2b2",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/money-retrieval-20261126/retrieval-lifecycle-corrected.json",
+      "git_blob_sha": "9d54b9a3b67ca0da24855c1d89a6257bc022bccc",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/money-retrieval-20261126/retrieval-lifecycle-corrected.log",
+      "git_blob_sha": "0cd748aa2db15ec39982dfa1b4e5ddfdf9795ebc",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/money-retrieval-20261126/retrieval-lifecycle.log",
+      "git_blob_sha": "75510ddaab541c689b79b8203fa971bac8e6fdd6",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/money-retrieval-20261126/sqlite.log",
+      "git_blob_sha": "5fd588d15979abcda30fbe84f379822ffb637f25",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/money-retrieval-20261126/targeted-corrected.log",
+      "git_blob_sha": "c70d3955d18ed0bd8b2ca5db386fe46a0fff6c7d",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/money-retrieval-20261126/targeted-verified.log",
+      "git_blob_sha": "e91788c4940f365538395f16fb5382afa689ffda",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/money-retrieval-20261126/targeted.log",
+      "git_blob_sha": "fb71d41a578973a5e1b7d5b5e8752aae168a5fa5",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/money-retrieval-accuracy-20261126.json",
+      "git_blob_sha": "b37cf69ccb8081a70ef482b004e8e6506542a8dc",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/money-target-accuracy-20261126.json",
+      "git_blob_sha": "4a8228a870efaad45a6f8278f29347906e809952",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/money-targets-20261126/api-targeted.log",
+      "git_blob_sha": "a545ece9f8e11f24f54c9ae8780bd01b5952af60",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/money-targets-20261126/baseline-confirmation.json",
+      "git_blob_sha": "9379235c5ec487c78107e417a2ba424b2fdb78c1",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/money-targets-20261126/baseline-development.json",
+      "git_blob_sha": "1ea12c6701f7792110cd15636ba18a675736b88b",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/money-targets-20261126/build.log",
+      "git_blob_sha": "33163719df4933bf2b74e330d5ac106ad55700a9",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/money-targets-20261126/candidate-confirmation.json",
+      "git_blob_sha": "482ee397e6c42d3901dc3a5bcc5e9bdd7908fd39",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/money-targets-20261126/candidate-development.json",
+      "git_blob_sha": "e3e0fa8ffadeb1ed58c6f45b6649cf752989a333",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/money-targets-20261126/fixed60-paired.json",
+      "git_blob_sha": "c79d8c31fd515e392e475c2ea6e2b389f7a57b38",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/money-targets-20261126/postgres.json",
+      "git_blob_sha": "85e913fde033f7bdd4ee47213372a9440d421bea",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/money-targets-20261126/sqlite.log",
+      "git_blob_sha": "125e7e51530848ce890634446dd58a6d9f88cc21",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/money-targets-20261126/target-lifecycle.json",
+      "git_blob_sha": "2383aad243a994a6d60552680ced7806b3c1e171",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/money-targets-20261126/target-lifecycle.log",
+      "git_blob_sha": "d55537dee55c7a09ed9ae5ded1154212858d50c2",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/money-targets-20261126/targeted-first.log",
+      "git_blob_sha": "6e152f2af4f9873498cc2ac573bb57caa4030fbf",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/money-targets-20261126/targeted-second.log",
+      "git_blob_sha": "393623ff2b3ed264b7ef6e32669fa6f9a961ca53",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/money-targets-20261126/tokens-confirmation-regression.json",
+      "git_blob_sha": "72f6baf2d0497a19612abb7a24570425366f900c",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/money-token-accuracy-20261126.json",
+      "git_blob_sha": "e4dc0c0592dd5fbca07e0664adde94f0a14ff60b",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/money-tokens-20261126/api-targeted.log",
+      "git_blob_sha": "fa33cff81911099913b12f876288c11a30f84391",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/money-tokens-20261126/baseline-confirmation.json",
+      "git_blob_sha": "1179ddaa1900e72e0ff157946892c6adade30441",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/money-tokens-20261126/baseline-development-corrected.json",
+      "git_blob_sha": "bcdcf7dc3db12cc73df10853cc52cd395acf5627",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/money-tokens-20261126/baseline-development.json",
+      "git_blob_sha": "44b7b87f65eb20ab33260789436b49d8b6ae3fb9",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/money-tokens-20261126/build.log",
+      "git_blob_sha": "59df5ad88bb5ec82d68d979851a6108a02a92ca4",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/money-tokens-20261126/candidate-confirmation.json",
+      "git_blob_sha": "af01ae55f10381de197013cd2b83e944d09b05d3",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/money-tokens-20261126/candidate-development.json",
+      "git_blob_sha": "287d0e330cbd5aa746eceb311795a7172deabcf1",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/money-tokens-20261126/fixed60-paired.json",
+      "git_blob_sha": "e149308894e2cf00582ff2ddc4b47d2a4bf758ad",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/money-tokens-20261126/postgres.json",
+      "git_blob_sha": "4f604adfb21ba1c98f919a15536e72d005d4d1eb",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/money-tokens-20261126/recall-confirmation-regression.json",
+      "git_blob_sha": "be878bbe023ebec525599f068151223b818ef6dc",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/money-tokens-20261126/source-soak-pilot.json",
+      "git_blob_sha": "24984959816d806106c0928fa39f7190dfe34987",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/money-tokens-20261126/source-soak-pilot.log",
+      "git_blob_sha": "13bc234eb2101c38292fc065381f268106c35480",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/money-tokens-20261126/sqlite.log",
+      "git_blob_sha": "59bffb3adb2e93f15f3f37b2b5c37dbd6563b67c",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/money-tokens-20261126/targeted-first.log",
+      "git_blob_sha": "c2fe8a1c6e62926323387a11f8cb1d617ed70954",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/money-tokens-20261126/token-lifecycle.json",
+      "git_blob_sha": "e9ab40fea0179842688838ac9a53e1324a4c5dc7",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/money-tokens-20261126/token-lifecycle.log",
+      "git_blob_sha": "b9d66fbe043d98b982d35469cb0eb588a0d056e7",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/money-units-20261126/baseline-confirmation.json",
+      "git_blob_sha": "a756faa7ba8a580954129cfa8e673c3ec6139c91",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/money-units-20261126/baseline-development.json",
+      "git_blob_sha": "13e901fe48251c062cc57392e716cd1f3ef27092",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/money-units-20261126/build.log",
+      "git_blob_sha": "84247060a451865952d76daeb350d81f8706cb70",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/money-units-20261126/candidate-confirmation.json",
+      "git_blob_sha": "768e58b3afe2d3952a98a94f8becc229b9972bc0",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/money-units-20261126/candidate-development.json",
+      "git_blob_sha": "906ffa720c6057bb1db222907528158fdd60097b",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/money-units-20261126/confirmation-matrix.json",
+      "git_blob_sha": "f289452b553fecac0524a61d4a4c355b9936cad0",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/money-units-20261126/fixed60-paired-published.json",
+      "git_blob_sha": "2a7d9ffc2601e3bdd1892458dd79120b4a11a477",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/money-units-20261126/integrations/bounded-source.json",
+      "git_blob_sha": "7661e50a03e4c9c84c9a0f55a12cd5a26296d003",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/money-units-20261126/integrations/bounded-source.log",
+      "git_blob_sha": "f363e0e2d7a013c485efaecf319a675fa50cd221",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/money-units-20261126/integrations/bounded-source.progress.jsonl",
+      "git_blob_sha": "a553cc86b6b8d1fcf308f2b748f9fab08e092d5c",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/money-units-20261126/integrations/browser.log",
+      "git_blob_sha": "d125566e2f31703e6abefb875f0a1cfcd5cfa6b8",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/money-units-20261126/integrations/condition-lifecycle.json",
+      "git_blob_sha": "f3e181f7c2c03b3ef87312bf06c79e8813e2f0a5",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/money-units-20261126/integrations/condition-lifecycle.log",
+      "git_blob_sha": "b96e0a45b919f6656ac44879bfc1c54acc1c4c6a",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/money-units-20261126/integrations/contract-lifecycle.json",
+      "git_blob_sha": "45337bc92ff67884eeb7cc4747873382de074fae",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/money-units-20261126/integrations/contract-lifecycle.log",
+      "git_blob_sha": "14afaff7e1cffd680d76e500d15e7c7effc67a0e",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/money-units-20261126/integrations/integrations.json",
+      "git_blob_sha": "8208b92e4734c22d916eaea4598b34e8bb31d299",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/money-units-20261126/integrations/joint-lifecycle.json",
+      "git_blob_sha": "5f1ea07c18d1d4965ef78cd94e102ca109905935",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/money-units-20261126/integrations/joint-lifecycle.log",
+      "git_blob_sha": "3df1b11da388c32178461486c74d0d66ac8dbe50",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/money-units-20261126/integrations/natural-lifecycle.json",
+      "git_blob_sha": "875b644cf75acdb976af7291f13ff58528259091",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/money-units-20261126/integrations/natural-lifecycle.log",
+      "git_blob_sha": "45b3ea4d9f6f3d8ed27b99388a8722e5f87a125b",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/money-units-20261126/integrations/restore.log",
+      "git_blob_sha": "7cf27b9eb754228d1b697f87f1b9058effd6f2b2",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/money-units-20261126/integrations/unit-lifecycle.json",
+      "git_blob_sha": "adec58aa957be4421d711ddc933723505521a8df",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/money-units-20261126/integrations/unit-lifecycle.log",
+      "git_blob_sha": "a6a2aedffb02208590ad112cea6562f53eaf757c",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/money-units-20261126/postgres.json",
+      "git_blob_sha": "7032d9d429001c461c9819a6925e7ece1f6d033e",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/money-units-20261126/sqlite.log",
+      "git_blob_sha": "c9bc7ee74dbd677024e3c2522dcb87b23b182b0e",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/money-units-20261126/targeted-first.log",
+      "git_blob_sha": "f8f52d05d1d0224a03bf8c8eb73aaddeedde1aed",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/money-units-accuracy-20261126.json",
+      "git_blob_sha": "32b46497b77f2d5a8fbde433e7295252b1fc8c1c",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/ocr-admission-real-20261124.json",
+      "git_blob_sha": "c65ea157b68b0b75c5ffd5e47447a4eacd6c3b6f",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/ocr-best-synthetic.json",
+      "git_blob_sha": "f3c8beeb19c2bb4ba8164f1003b6a959964c5d9d",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/ocr-holdout.json",
+      "git_blob_sha": "4d61189adb7c1657593da4a6dec402df43febd2a",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/ocr-http-chrome-20261124.json",
+      "git_blob_sha": "11f9459c65233b467309fcbee06c180ef8e5a5e3",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/ocr-layout-development.json",
+      "git_blob_sha": "dda28d45971e30913a30f20cd0f09c0722f20f1f",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/ocr-multipage-after-20261124.json",
+      "git_blob_sha": "e4062e0529c8bbba3317ab9da88e4a9ad54b6bf7",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/ocr-multipage-before-20261124.json",
+      "git_blob_sha": "afcff5388d45dc038d9c139d082651f2b5676223",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/ocr-resource-max-20261124.json",
+      "git_blob_sha": "65ba2d59e518734798e0fca5a90d826dab549839",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/ocr-review-carry-real-model-20261124.json",
+      "git_blob_sha": "9dda5b7b8a815deddc32fc6838d6c7417964a6a9",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/ocr-review-list-scale-20261124.json",
+      "git_blob_sha": "b4e9fe4d240e74cab894dabb7b7ed2f4531f395e",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/ocr-synthetic.json",
+      "git_blob_sha": "1c9aea16abff67935c76005f2459224147965473",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/ocr-tesseract554-cpu-regression.json",
+      "git_blob_sha": "731fda87bdc48dadf60300885408b6ea9fab8b00",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/ocr-white-page-regression-20261124.json",
+      "git_blob_sha": "146bde836637b2815596670ba2527307d50dcbf5",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/postgres-realocr-20261124.json",
+      "git_blob_sha": "8f6a80b38ffd55d957b8b10b58f4f3ef4bd27b48",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/queue-real-model-cpu-20261124.json",
+      "git_blob_sha": "ee20c97e3456fcb47635d0563008d57076e1ab0e",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/qwen-api.json",
+      "git_blob_sha": "ebae99372d2ac78e4f76414e5fe5755ad9ee11f5",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/qwen-default-spans-cpu-api.json",
+      "git_blob_sha": "aa4732ae5b480ba609442c9d13793d701b78a750",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/qwen-gpu-api.json",
+      "git_blob_sha": "f6541809c0098893b5193653b0501db590fd3388",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/qwen-gpu-training.json",
+      "git_blob_sha": "7f4df82c6523f2669f5132c4786e92c79a0ad0a7",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/qwen-gpu-validation.json",
+      "git_blob_sha": "558cec5ac508b9b2667ba9836cdf44e4363342b4",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/qwen-heldout.json",
+      "git_blob_sha": "12f7b62242058f500cbb8dcc9f4a359cc6c153dd",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/qwen-model-selection.json",
+      "git_blob_sha": "6facc4a2a80a4f5ea3e620adb582b6568a80d8d2",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/qwen-v2-on-v3-validation.json",
+      "git_blob_sha": "893ff1337b1215e5e5baea9b0fd15d971fca3535",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/qwen-v3-api.json",
+      "git_blob_sha": "5b319702dbeb809cae19bb53e9f6b777e8300832",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/qwen-v3-heldout.json",
+      "git_blob_sha": "93209fa1a93da03ce803a0cac1fec06c70920ad3",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/qwen-v3-on-v4-validation.json",
+      "git_blob_sha": "00319a5c3668a3a5b40cb1677b958bcb2c6c8c90",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/qwen-v3-training.json",
+      "git_blob_sha": "6c86d8637a91449c41c1fea8e7cf46d7825a8bba",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/qwen-v3-validation.json",
+      "git_blob_sha": "ee8a15af88e4bcf614cdec1d6e5d753dab9f3fbd",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/qwen-v4-heldout.json",
+      "git_blob_sha": "191a17f476c8599a4a0b4eac412b122f1cb1009e",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/qwen-v4-model-selection.json",
+      "git_blob_sha": "d5b70849b5023e7fef3be6dcd5f435c23100f5b2",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/qwen-v4-training.json",
+      "git_blob_sha": "6e58629a714724b0abe873de3dc7540a7c17f74d",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/qwen-v4-validation.json",
+      "git_blob_sha": "7703282377a3b71b1d2c9f147bbb53215c017687",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/qwen15-gpu-training.json",
+      "git_blob_sha": "ed4ec71aa030efcc14f86e5edf84acc5692dd81f",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/qwen15-gpu-validation.json",
+      "git_blob_sha": "e6b483b9ed0b7ff645aeb572947889258b3ffc0f",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/rag-calendar-baseline-cpu-regression.json",
+      "git_blob_sha": "86a3f678ab6ee25da0928ca2c2e2b044a92ec879",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/rag-calendar-cpu-regression.json",
+      "git_blob_sha": "55016a4236782d70c3030c033cd6f00bc6cdf277",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/rag-calendar-date-validation-regression.json",
+      "git_blob_sha": "58163e67eb813c2e693edc86b18b7f8f90cc0b41",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/rag-calendar-duty-cpu-regression.json",
+      "git_blob_sha": "5d8acf3706b1c7d6755aa820369fa3c3a7b3b682",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/rag-calendar-independent.json",
+      "git_blob_sha": "0b5cc95a2d99bcfb50a1bfdb2a68b273b789c98e",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/rag-cpu-comparison-20261124.json",
+      "git_blob_sha": "f775cf093bc08b5b354dd723e891e2e4dbdd7712",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/rag-fixed60-final-20261125.json",
+      "git_blob_sha": "be206eb58f915037302264a284890699ac33edc9",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/rag-guard-application-regression.json",
+      "git_blob_sha": "e3cd8ff9ab74228345e90df480d31a6d2fde8f6e",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/rag-guard-baseline-cpu-regression.json",
+      "git_blob_sha": "518b55d6439b085d9a3faca26d5bc20ea25e5932",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/rag-guard-calendar-regression.json",
+      "git_blob_sha": "e42a34bf28f8f89edf01d00a5834c95be0099cdd",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/rag-guard-duty-cpu-regression.json",
+      "git_blob_sha": "20745033fce287b060b1d09defd574e05a9772b1",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/rag-guard-heldout.json",
+      "git_blob_sha": "1e4161ddd1a5c73486bd1090e30ab4d0b9f2876b",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/rag-guard-v3-heldout.json",
+      "git_blob_sha": "711c73d6bb5c0eb1219798538344a5f9ee0b8cfb",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/rag-parties-baseline-cpu-regression.json",
+      "git_blob_sha": "0ef5f480a705990e91936ea596099bdf30a1c62f",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/rag-parties-duty-cpu-regression.json",
+      "git_blob_sha": "da3e8272ee647bd2fd9a877bfc2bb74ae9245313",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/rag-parties-independent.json",
+      "git_blob_sha": "b24dc8345a2ef46a0446b0cb402bb860bc716c3d",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/rag-roles-baseline-cpu-regression.json",
+      "git_blob_sha": "40fc9a4305ceea8c3df6b97d8875939697938f41",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/rag-roles-calendar-regression.json",
+      "git_blob_sha": "9f2c080570dddf97dd02d386b051c13ee2683716",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/rag-roles-duty-cpu-regression.json",
+      "git_blob_sha": "cee6103efc046dea20d237a0ba7c3315640e2a0b",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/rag-roles-independent.json",
+      "git_blob_sha": "6e10d8a258f88aa59f589aff476f4196e704eeaa",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/rag-selection-heldout.json",
+      "git_blob_sha": "9ccb2a4af3ace5fea84800960b5f878e46c5c4cd",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/reference-context-development-20261125.json",
+      "git_blob_sha": "115458251daf5a0507178d361bff5b05b2676daa",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/release-hold-probe-1540-20261126.json",
+      "git_blob_sha": "ede02128676668528417e813f51bfead2bd69caa",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/reproduce_other_action_1540.py",
+      "git_blob_sha": "9fe3e712af1034054a3f083954cdb338dc7442b4",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/runtime-artifact-integrity-20261124.json",
+      "git_blob_sha": "cac3755c5752a60628fae14c52aa1bf5a5c8f557",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/runtime-soak-carry-prelimit-cpu-20261124.json",
+      "git_blob_sha": "ad094ba65cb6ead4e5775805499308603fdd8640",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/runtime-soak-cpu-20261124.json",
+      "git_blob_sha": "d6a07de5b50899ebf330e8351c6c0ed95f7dcc34",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/runtime-soak-default-control-20261124.json",
+      "git_blob_sha": "ccd5a7ae42ef359747c134bfa76e239345128127",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/runtime-soak-latest-zip-cpu-20261124.json",
+      "git_blob_sha": "90d7e8ee031599696b6e5a8c56bb8040ddef7110",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/runtime-soak-ocr-limit-preaudit-cpu-20261124.json",
+      "git_blob_sha": "57722fde168fd6ccc47b3b71fd8686f935ef0635",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/runtime-soak-pre-carry-cpu-20261124.json",
+      "git_blob_sha": "0fe87c19aa866904982d3f51f758d8c5eb2433b9",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/runtime-soak-retained20-cpu-20261124.json",
+      "git_blob_sha": "32afe3ffe30f707d75eb98f1a2ae40943856d001",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/runtime-soak-zero-control-20261124.json",
+      "git_blob_sha": "3577425e5c3ff1a2dbca457584a6306f9b09d6a4",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/screenshots/ocr-capacity-retry-20261124.png",
+      "git_blob_sha": "ff4e1ece36c6aac462045cfee8b888fba1ecff35",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/screenshots/ocr-carried-review-20261124.png",
+      "git_blob_sha": "407568e8e3111fa334d2612c86430fa28a0a81de",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/screenshots/ocr-latest-correction-20261124.png",
+      "git_blob_sha": "a74a3307a7f0f48d595adfc77a5288c058dffb5f",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/screenshots/ocr-multipage-20261124.png",
+      "git_blob_sha": "ffc9692e198785d3bdd79040506f8cf96dbc8780",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/screenshots/ocr-update-review-20261124.png",
+      "git_blob_sha": "191c6a99c2a543cd2950e3f655cee0fcdb54dcc7",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/smoke.json",
+      "git_blob_sha": "058302779abce77f658613130d1ad41dede2850c",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/source-boundaries-20261126.json",
+      "git_blob_sha": "c20791995cc8a1abb6cd2647b151e8095bef16e5",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/source-boundaries-20261126.log",
+      "git_blob_sha": "8f0e6c229d85f6ff25e72901a08f31c36a55da04",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/source-zip-model-smoke-20261124.json",
+      "git_blob_sha": "cd005a447d617d0f15a3f13d2cc5703068ba03ec",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/synthetic_amount_evidence.py",
+      "git_blob_sha": "9eb66e59b2e479f75d5eced104569af237cca44a",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/synthetic_answer_forms.py",
+      "git_blob_sha": "5f772c94dc0c4f6faf63356b0dcde4890894b933",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/synthetic_attached_deadlines.py",
+      "git_blob_sha": "795ed760802323bc0a8065788a9486c033e64bcc",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/synthetic_compound_deadlines.py",
+      "git_blob_sha": "20f907740cc7bf15a1854a94628b2273ee630b9b",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/synthetic_contract_amount_kinds.py",
+      "git_blob_sha": "5589f5f8e3fdf4a1ebc22d4923af5d43139c742d",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/synthetic_coordination.py",
+      "git_blob_sha": "37356f5e9e77c19c9eaab9922540776fff4f420a",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/synthetic_date_question_forms.py",
+      "git_blob_sha": "0e100e754d18a9765a0588536dcb92822bf153c8",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/synthetic_date_roles.py",
+      "git_blob_sha": "69578ca37e1daa22ecaa10397b45c95996d432ef",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/synthetic_deadline_request_frames.py",
+      "git_blob_sha": "8946e799c8c81f26876ce8391e28d95d51b10533",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/synthetic_duty_question_endings.py",
+      "git_blob_sha": "6ff3ab18ccd43aca863d8a3180f543bd49281e6a",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/synthetic_money_claims.py",
+      "git_blob_sha": "bedce9322ac41e357574e2018adee7db476a3d52",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/synthetic_money_composition.py",
+      "git_blob_sha": "12858539b5a21ac744400b02eaa81c120451bf03",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/synthetic_money_composition_v2.py",
+      "git_blob_sha": "ff3f6543a3e08eda6cfaf68f533cebb6cf3f3da5",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/synthetic_money_conditions.py",
+      "git_blob_sha": "af3fb462c2fbb06e5810f84227ff2f09b68e280d",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/synthetic_money_deadline.py",
+      "git_blob_sha": "91f5860c8229e97b22061346881b64f1c230d2ad",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/synthetic_money_kinds.py",
+      "git_blob_sha": "6ee356f60844e993c00e7f352e3076621354b473",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/synthetic_money_net_questions.py",
+      "git_blob_sha": "e9bb248ff3b6e6ca0594c016056809b39d9ff18f",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/synthetic_money_notation.py",
+      "git_blob_sha": "c4d77ac154d2709330ff9141329f5d5d2279d146",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/synthetic_money_requests.py",
+      "git_blob_sha": "d172a0a4e381ee880b63e078db327c5c7928bfd9",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/synthetic_money_retrieval.py",
+      "git_blob_sha": "514466648a89c947a7249d5e9baee8dbae58bcb7",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/synthetic_money_targets.py",
+      "git_blob_sha": "0c15c828052ea11df0606d23c2c17ef1553646ec",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/synthetic_money_tokens.py",
+      "git_blob_sha": "44192fe6d0ca158be3b5cbf896a9a61c71375c26",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/synthetic_money_units.py",
+      "git_blob_sha": "f57cfadb925887b3cb09098b684062212e1db7cc",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/synthetic_nonbinding.py",
+      "git_blob_sha": "0a7ef694232e8924f423f120786c6aace55e5593",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/synthetic_object_identity.py",
+      "git_blob_sha": "63c7d816459f84bc81d09429da2d0500c31dab97",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/tests-current-20261124.json",
+      "git_blob_sha": "abf8bb8b995602ad0102e602e4e111c5fac7b2aa",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/training.json",
+      "git_blob_sha": "9eadaf55abe384de2b96a514d604e2ae47a016e2",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/verify_handoff.py",
+      "git_blob_sha": "4400b1c90fad213c5a2fe681e224b543e1d9a3bf",
+      "mode": "100644"
+    },
+    {
+      "path": "evaluation/work-session-close-20261126.json",
+      "git_blob_sha": "b1e118cb2a0ee1ad75fc816ba010c9dd31e36385",
+      "mode": "100644"
+    },
+    {
+      "path": "evidence.py",
+      "git_blob_sha": "d2a841bdb39d651477011aacd73fe858006624d5",
+      "mode": "100644"
+    },
+    {
+      "path": "examples/corpus.schema.json",
+      "git_blob_sha": "edd3fe8438aaf0d7f95c65f6c0399022f5c212e7",
+      "mode": "100644"
+    },
+    {
+      "path": "examples/cross-article-review.txt",
+      "git_blob_sha": "ad2a38c4e79cd811ac9040225bdefc7bd220869f",
+      "mode": "100644"
+    },
+    {
+      "path": "examples/demo-1.txt",
+      "git_blob_sha": "ef4956945878cf51c42022d4e92ffd9305a4c136",
+      "mode": "100644"
+    },
+    {
+      "path": "examples/demo-2.txt",
+      "git_blob_sha": "f35bba00c569ad6c8b605ff95db19755c3c3ccbb",
+      "mode": "100644"
+    },
+    {
+      "path": "examples/demo-3.txt",
+      "git_blob_sha": "d36e733883ddbab137baee48b5acf80d765d94bf",
+      "mode": "100644"
+    },
+    {
+      "path": "examples/demo-4.txt",
+      "git_blob_sha": "ab54c3dde52fff2e12a6c9254ed81b3d497f4625",
+      "mode": "100644"
+    },
+    {
+      "path": "examples/demo-5.txt",
+      "git_blob_sha": "7bc830c532adf4ad657693fea87a3efe8e7e48f2",
+      "mode": "100644"
+    },
+    {
+      "path": "examples/demo-6.txt",
+      "git_blob_sha": "af2d3b8e27f6873f1c9827bb9b75b1329d4297cd",
+      "mode": "100644"
+    },
+    {
+      "path": "examples/demo-7.txt",
+      "git_blob_sha": "259910f100f33a8567ebe1d2ddca6d0b9244cd56",
+      "mode": "100644"
+    },
+    {
+      "path": "examples/demo-8-v2.txt",
+      "git_blob_sha": "6693f9da8c515c8735cbe2178023537fdf8948d7",
+      "mode": "100644"
+    },
+    {
+      "path": "examples/demo-8.txt",
+      "git_blob_sha": "e7876fd8feb64746552de445c3cf3cd5a16251ff",
+      "mode": "100644"
+    },
+    {
+      "path": "examples/gold.json",
+      "git_blob_sha": "6ebbafba55ad9bd22965b45335c64be48baeb06b",
+      "mode": "100644"
+    },
+    {
+      "path": "examples/implicit-clause-review.txt",
+      "git_blob_sha": "074e7ecabd455f58bec4958974ef7164f659dcd1",
+      "mode": "100644"
+    },
+    {
+      "path": "examples/review-session.synthetic.json",
+      "git_blob_sha": "19805b33926db978ab215508a69b548ab476aee3",
+      "mode": "100644"
+    },
+    {
+      "path": "http_limits.py",
+      "git_blob_sha": "7eeea1c2fcd3449a72e5fc98f792cd5bcfe9e817",
+      "mode": "100644"
+    },
+    {
+      "path": "index.html",
+      "git_blob_sha": "506a273c9f1994a99e0abb057c91024ac1cab58d",
+      "mode": "100644"
+    },
+    {
+      "path": "manage.py",
+      "git_blob_sha": "0a77b4c11f8c03dce7599d30102ff122778d32d3",
+      "mode": "100644"
+    },
+    {
+      "path": "migrations/env.py",
+      "git_blob_sha": "6a2100f9ef756bcb80d71990371569f3571c812a",
+      "mode": "100644"
+    },
+    {
+      "path": "migrations/versions/0001_initial.py",
+      "git_blob_sha": "c34bde7e7d8b5e37f4f656e6a04833858091d8af",
+      "mode": "100644"
+    },
+    {
+      "path": "migrations/versions/0002_evidence_files.py",
+      "git_blob_sha": "90fbefe7a5bc4ea7e194c01436ef5a2c4f559c76",
+      "mode": "100644"
+    },
+    {
+      "path": "migrations/versions/0003_business_calendars.py",
+      "git_blob_sha": "b6e046a667765c816f15f3ebed137899b4d8dd71",
+      "mode": "100644"
+    },
+    {
+      "path": "ml.py",
+      "git_blob_sha": "c5a5ddfa2b4de51af7b910d6683525445c9fcf4a",
+      "mode": "100644"
+    },
+    {
+      "path": "ml_corpus.py",
+      "git_blob_sha": "2b5a84753ead186e4e5065bc8d66fb245418edec",
+      "mode": "100644"
+    },
+    {
+      "path": "ml_corpus_v3.py",
+      "git_blob_sha": "1348549317393f527a4169f32edaee1dcdc91447",
+      "mode": "100644"
+    },
+    {
+      "path": "ml_corpus_v4.py",
+      "git_blob_sha": "4aff770e7d3b3243e6ea64ee2b52051eb10c497b",
+      "mode": "100644"
+    },
+    {
+      "path": "ml_data.py",
+      "git_blob_sha": "77bcfaf72e281ace484c7c1217efcae2f2e419cc",
+      "mode": "100644"
+    },
+    {
+      "path": "ml_holdout.py",
+      "git_blob_sha": "9e85bbcfb09fd346cc725413b2e6b254aee2571e",
+      "mode": "100644"
+    },
+    {
+      "path": "ml_holdout_v3.py",
+      "git_blob_sha": "fc6ab18b5d26d1bbd559313769379f3ede301144",
+      "mode": "100644"
+    },
+    {
+      "path": "ml_holdout_v4.py",
+      "git_blob_sha": "db913bd4f68a2172c2e6ac2465bee996a9a77775",
+      "mode": "100644"
+    },
+    {
+      "path": "modeling.py",
+      "git_blob_sha": "d206ef59125fecb72f8c4777eb2c8abd91024f7e",
+      "mode": "100644"
+    },
+    {
+      "path": "ocr.py",
+      "git_blob_sha": "8303613eb6836ec46259404546e7bcf47078dc51",
+      "mode": "100644"
+    },
+    {
+      "path": "ocr_reviews.py",
+      "git_blob_sha": "8a714bba5cf379aa3472822343392206e2fcdd49",
+      "mode": "100644"
+    },
+    {
+      "path": "package-lock.json",
+      "git_blob_sha": "e353f4236b6849e16859d0d2a1acd562e25dc692",
+      "mode": "100644"
+    },
+    {
+      "path": "package.json",
+      "git_blob_sha": "1872965704c0a8031aec0c0fb5f38a111990f779",
+      "mode": "100644"
+    },
+    {
+      "path": "prompts.py",
+      "git_blob_sha": "7578c8aa5cd6e4cb982aba86dd97479a60b44a5b",
+      "mode": "100644"
+    },
+    {
+      "path": "rag_calendar_holdout.py",
+      "git_blob_sha": "cd01963f91dc529b16044450e42bcd937ca19abd",
+      "mode": "100644"
+    },
+    {
+      "path": "rag_evaluate.py",
+      "git_blob_sha": "5d9f9de26ed0d71e497af5c38ba1eb78d1555d4f",
+      "mode": "100644"
+    },
+    {
+      "path": "rag_guard_holdout.py",
+      "git_blob_sha": "efbfa03330ea6001541051403456087d62ffa57f",
+      "mode": "100644"
+    },
+    {
+      "path": "rag_holdout.py",
+      "git_blob_sha": "a2777a413cec05ae953409d4bf80c901ea684cda",
+      "mode": "100644"
+    },
+    {
+      "path": "rag_parties_holdout.py",
+      "git_blob_sha": "784bcafe5c1943eadf71db8363e3ded00a333083",
+      "mode": "100644"
+    },
+    {
+      "path": "rag_roles_holdout.py",
+      "git_blob_sha": "a51ebf40f23298e56a2a0956a1b754c32f134696",
+      "mode": "100644"
+    },
+    {
+      "path": "requirements-ml.in",
+      "git_blob_sha": "e64fb30e3630dbab87e5891e1490c3843731f9dd",
+      "mode": "100644"
+    },
+    {
+      "path": "requirements-ml.lock",
+      "git_blob_sha": "0893a959be0902cac304af884b5a1c328ec41b1f",
+      "mode": "100644"
+    },
+    {
+      "path": "requirements-postgres.txt",
+      "git_blob_sha": "294cdd4e68e1656674b82e6b0d7cab97b5020fd7",
+      "mode": "100644"
+    },
+    {
+      "path": "requirements.in",
+      "git_blob_sha": "d759b6b9b16ec5a58bc398077a5f7df880e5e9a3",
+      "mode": "100644"
+    },
+    {
+      "path": "requirements.lock",
+      "git_blob_sha": "3f6e7568ee796770a75f137745257a5cfa55e981",
+      "mode": "100644"
+    },
+    {
+      "path": "sample_data.py",
+      "git_blob_sha": "7586699f0eb8ebbe8afa2d7abcce1b64dfa4bb0d",
+      "mode": "100644"
+    },
+    {
+      "path": "security.py",
+      "git_blob_sha": "757e1cb8140420c6ae941a6d5f0db4d97c5ee0ba",
+      "mode": "100644"
+    },
+    {
+      "path": "setup-demo.ps1",
+      "git_blob_sha": "64655cd69e758ec863421af8176cb4eb12012db2",
+      "mode": "100644"
+    },
+    {
+      "path": "sqlite_snapshot.py",
+      "git_blob_sha": "96c7e999cfc77b0fc9cba53e4de1f28b222d3e82",
+      "mode": "100644"
+    },
+    {
+      "path": "start-demo.ps1",
+      "git_blob_sha": "c3cdd8f92425830edffd316dda94c9d67464be6b",
+      "mode": "100644"
+    },
+    {
+      "path": "store.py",
+      "git_blob_sha": "a99a5f3a2dc7be869608fe4cb08ac2d0e496b51c",
+      "mode": "100644"
+    },
+    {
+      "path": "tests/__init__.py",
+      "git_blob_sha": "8b137891791fe96927ad78e64b0aad7bded08bdc",
+      "mode": "100644"
+    },
+    {
+      "path": "tests/amount_evidence_rehearsal.py",
+      "git_blob_sha": "c35ee8af004e40c95ab0b7765900790268feedcf",
+      "mode": "100644"
+    },
+    {
+      "path": "tests/browser.mjs",
+      "git_blob_sha": "18a355872af2f8f0d77150bb11b5743f464d747c",
+      "mode": "100644"
+    },
+    {
+      "path": "tests/browser_ocr_fixture.py",
+      "git_blob_sha": "0167ec67a2d8267faa359e49c50fe8770f209589",
+      "mode": "100644"
+    },
+    {
+      "path": "tests/clause_model_rehearsal.py",
+      "git_blob_sha": "a3caee621e05929311168a519ae3539042c0850d",
+      "mode": "100644"
+    },
+    {
+      "path": "tests/contract_amount_kinds_rehearsal.py",
+      "git_blob_sha": "a8586b1502c5ce8d3fe44b3877c5c4618ff95818",
+      "mode": "100644"
+    },
+    {
+      "path": "tests/coordination_rehearsal.py",
+      "git_blob_sha": "68b25f769819b1ecabc28df9253550a6d1a8d6e1",
+      "mode": "100644"
+    },
+    {
+      "path": "tests/crash_recovery_browser.mjs",
+      "git_blob_sha": "afeb29f3a12352aae069590b17962face5025439",
+      "mode": "100644"
+    },
+    {
+      "path": "tests/crash_recovery_rehearsal.py",
+      "git_blob_sha": "607e138f0c90833ca132bd5bd40e5e17ba6280cf",
+      "mode": "100644"
+    },
+    {
+      "path": "tests/date_question_forms_rehearsal.py",
+      "git_blob_sha": "7013270f00116f3737635209e485cab5150e1b04",
+      "mode": "100644"
+    },
+    {
+      "path": "tests/date_role_rehearsal.py",
+      "git_blob_sha": "8fba97dc5104a0b0b4a87bbd9c19e83d58327b62",
+      "mode": "100644"
+    },
+    {
+      "path": "tests/model_smoke.py",
+      "git_blob_sha": "1ee1b92d0e69d7d041c95a430888623084b5cf75",
+      "mode": "100644"
+    },
+    {
+      "path": "tests/money_claims_rehearsal.py",
+      "git_blob_sha": "fe83edd5c65d39e4defb6e92ec9951bc9f5a0d44",
+      "mode": "100644"
+    },
+    {
+      "path": "tests/money_conditions_rehearsal.py",
+      "git_blob_sha": "df5d2a19bec433bda13b7deaec7b954e3af7814c",
+      "mode": "100644"
+    },
+    {
+      "path": "tests/money_deadline_rehearsal.py",
+      "git_blob_sha": "3a45c6115aa112d8f22dc2bbb710a22dd808b892",
+      "mode": "100644"
+    },
+    {
+      "path": "tests/money_kinds_rehearsal.py",
+      "git_blob_sha": "227dc439ac0c1f0551ef82100acef8f71a258a86",
+      "mode": "100644"
+    },
+    {
+      "path": "tests/money_net_questions_rehearsal.py",
+      "git_blob_sha": "f8dc6d1d4691bbfed7eeee21a3a77c091a5fdb25",
+      "mode": "100644"
+    },
+    {
+      "path": "tests/money_notation_rehearsal.py",
+      "git_blob_sha": "44eed1da8d42aa9a54869d35c8641f23afc29a21",
+      "mode": "100644"
+    },
+    {
+      "path": "tests/money_requests_rehearsal.py",
+      "git_blob_sha": "69fee0d62223bb12e865b43c81aa73353e117c16",
+      "mode": "100644"
+    },
+    {
+      "path": "tests/money_retrieval_rehearsal.py",
+      "git_blob_sha": "b10754dc516acd88605a61fab49693b204ef257b",
+      "mode": "100644"
+    },
+    {
+      "path": "tests/money_source_soak.py",
+      "git_blob_sha": "1677255f46c26d5432ae3aa0303df0d2199944cd",
+      "mode": "100644"
+    },
+    {
+      "path": "tests/money_targets_rehearsal.py",
+      "git_blob_sha": "6247a45544f7a5b18e65cdf0b48ef87bba03a58e",
+      "mode": "100644"
+    },
+    {
+      "path": "tests/money_token_rehearsal.py",
+      "git_blob_sha": "b54981f0257bbc8bebaa1be8666a64e407b8f743",
+      "mode": "100644"
+    },
+    {
+      "path": "tests/money_units_rehearsal.py",
+      "git_blob_sha": "799b120b346e8ef4a1f8addf1228be4f180548ed",
+      "mode": "100644"
+    },
+    {
+      "path": "tests/numeric_comparison.mjs",
+      "git_blob_sha": "193ab6728cbedd0ea87dcc7cf0124712bc3f2214",
+      "mode": "100644"
+    },
+    {
+      "path": "tests/ocr_capacity_browser.mjs",
+      "git_blob_sha": "603741f52fcd79ff2fbc9808881377e27ef7de17",
+      "mode": "100644"
+    },
+    {
+      "path": "tests/ocr_capacity_rehearsal.py",
+      "git_blob_sha": "d72bfbd19108d388096f5ea949b6b4c3069abc96",
+      "mode": "100644"
+    },
+    {
+      "path": "tests/ocr_http_rehearsal.py",
+      "git_blob_sha": "8cde5107ff683574a14225eb87294bd9be5663b0",
+      "mode": "100644"
+    },
+    {
+      "path": "tests/ocr_multipage_rehearsal.py",
+      "git_blob_sha": "8b791cbd1b2fe234105c5b5f4d8e8b7e035da376",
+      "mode": "100644"
+    },
+    {
+      "path": "tests/ocr_quality.py",
+      "git_blob_sha": "30b961cd5c53404c09f665af5833a882b5ee919d",
+      "mode": "100644"
+    },
+    {
+      "path": "tests/ocr_resource_rehearsal.py",
+      "git_blob_sha": "99f418ac1c51960770c6fa2ca255b2ad33a30c07",
+      "mode": "100644"
+    },
+    {
+      "path": "tests/postgres_rehearsal.py",
+      "git_blob_sha": "b8ad69ea42ffc6dca9704d5413966f9655a87f72",
+      "mode": "100644"
+    },
+    {
+      "path": "tests/queue_model_rehearsal.py",
+      "git_blob_sha": "e8cadd28fb3374121efd8ccd305b10fa87918a0c",
+      "mode": "100644"
+    },
+    {
+      "path": "tests/restore_rehearsal.py",
+      "git_blob_sha": "8ef2e94493d0b47c720d0f59ace570bcbab94b00",
+      "mode": "100644"
+    },
+    {
+      "path": "tests/review_queue_scale.py",
+      "git_blob_sha": "40fe245d0a59789c7e5bf0ae74abd1f50eff805f",
+      "mode": "100644"
+    },
+    {
+      "path": "tests/run_browser.py",
+      "git_blob_sha": "969099279f38aa3030215f136b4c502be4a4ef2a",
+      "mode": "100644"
+    },
+    {
+      "path": "tests/runtime_metadata.py",
+      "git_blob_sha": "d910ca17a99b62274b6315c5048da7ba21341c1a",
+      "mode": "100644"
+    },
+    {
+      "path": "tests/runtime_soak.py",
+      "git_blob_sha": "15f5f04a87ae1a9a4596ed9c445045a2f528e2d1",
+      "mode": "100644"
+    },
+    {
+      "path": "tests/scope_bounds_rehearsal.py",
+      "git_blob_sha": "c406ca3c245725273b0ef1d101ff76a7c8aad7b5",
+      "mode": "100644"
+    },
+    {
+      "path": "tests/scope_review_rehearsal.py",
+      "git_blob_sha": "082cf618568d225c7b25763419bb81c6360c00f7",
+      "mode": "100644"
+    },
+    {
+      "path": "tests/test_action_forms.py",
+      "git_blob_sha": "71dff0f3623ccca198ffb7e2449f970be8ebfe0f",
+      "mode": "100644"
+    },
+    {
+      "path": "tests/test_amount_evidence.py",
+      "git_blob_sha": "dd10ce86422c9b2ab4c580cc574173f993656508",
+      "mode": "100644"
+    },
+    {
+      "path": "tests/test_attached_deadlines.py",
+      "git_blob_sha": "7a2b095f4b18d21fbd9be6c5c6e5afd1152facf5",
+      "mode": "100644"
+    },
+    {
+      "path": "tests/test_clause_links.py",
+      "git_blob_sha": "bf1a25f237bbf85f755cf94d0980207d55830997",
+      "mode": "100644"
+    },
+    {
+      "path": "tests/test_compound_deadlines.py",
+      "git_blob_sha": "4a7a6630bfe1a488cadbc7ab95e28913fabe8ef8",
+      "mode": "100644"
+    },
+    {
+      "path": "tests/test_contract_amount_kinds.py",
+      "git_blob_sha": "a32298da7d66c2851e53f12392d7e7b70ba3f6b5",
+      "mode": "100644"
+    },
+    {
+      "path": "tests/test_coordination.py",
+      "git_blob_sha": "e7641aaff0e4cabf4f36447d2730b8c5bb911c72",
+      "mode": "100644"
+    },
+    {
+      "path": "tests/test_date_question_forms.py",
+      "git_blob_sha": "e66f5ef1ad77b64539e3151b196a754a10bc1c32",
+      "mode": "100644"
+    },
+    {
+      "path": "tests/test_date_roles.py",
+      "git_blob_sha": "386fca85c881d7cd371a896b1de5dfa8e39aea98",
+      "mode": "100644"
+    },
+    {
+      "path": "tests/test_deadline_request_frames.py",
+      "git_blob_sha": "71cecd8f79ea1496acf312adb6b4ba3d1e8b2652",
+      "mode": "100644"
+    },
+    {
+      "path": "tests/test_doctor.py",
+      "git_blob_sha": "ae970d7c04234a055620272435a59e03db6e7469",
+      "mode": "100644"
+    },
+    {
+      "path": "tests/test_duty_question_endings.py",
+      "git_blob_sha": "d49ac33e31f0d41e1737a88fdd5946a6c908922e",
+      "mode": "100644"
+    },
+    {
+      "path": "tests/test_evidence.py",
+      "git_blob_sha": "4532d6f2a2214ae218b2c0e8a16952452c46ad9c",
+      "mode": "100644"
+    },
+    {
+      "path": "tests/test_handoff_development.py",
+      "git_blob_sha": "8930b0dcc447df36bdd998a098e3949c0a87438e",
+      "mode": "100644"
+    },
+    {
+      "path": "tests/test_handoff_integrity.py",
+      "git_blob_sha": "8562d103af321e381a8d65caf9ebeafae8b20d6b",
+      "mode": "100644"
+    },
+    {
+      "path": "tests/test_mixed_duty_conditions.py",
+      "git_blob_sha": "fe72b47a2ce42d3923857a2000af8b1a51661d93",
+      "mode": "100644"
+    },
+    {
+      "path": "tests/test_money_claims.py",
+      "git_blob_sha": "e377b97f78f3e6a10e3f094991ef01aa9571fc93",
+      "mode": "100644"
+    },
+    {
+      "path": "tests/test_money_conditions.py",
+      "git_blob_sha": "c46f08aa1fb6c887923e3ebfcbcd1c6a7d81ed6c",
+      "mode": "100644"
+    },
+    {
+      "path": "tests/test_money_deadline.py",
+      "git_blob_sha": "8fde54a6b2de1ec0479705b7f2f84b865359a332",
+      "mode": "100644"
+    },
+    {
+      "path": "tests/test_money_kinds.py",
+      "git_blob_sha": "2ae8bf191b0a59b0a77877b8c936749c89f1b09a",
+      "mode": "100644"
+    },
+    {
+      "path": "tests/test_money_net_questions.py",
+      "git_blob_sha": "a3ab75a16f91e44c65cfec712fb286524fff40d9",
+      "mode": "100644"
+    },
+    {
+      "path": "tests/test_money_notation.py",
+      "git_blob_sha": "b35c8821a2b3e95b62eedc6c267a9d152325d5f1",
+      "mode": "100644"
+    },
+    {
+      "path": "tests/test_money_requests.py",
+      "git_blob_sha": "9b7d2719d92f6ef16c78ed752bf4752b29715dcd",
+      "mode": "100644"
+    },
+    {
+      "path": "tests/test_money_retrieval.py",
+      "git_blob_sha": "1342b7f75b0f43c1f74557ef9399da258878d639",
+      "mode": "100644"
+    },
+    {
+      "path": "tests/test_money_targets.py",
+      "git_blob_sha": "857eb3cdcdc4cc32b9caa6552fe3254d76f67098",
+      "mode": "100644"
+    },
+    {
+      "path": "tests/test_money_tokens.py",
+      "git_blob_sha": "8b3b3bfc11b54d033776c0ed4194eeeee9e529b0",
+      "mode": "100644"
+    },
+    {
+      "path": "tests/test_money_units.py",
+      "git_blob_sha": "3248aff86e98188441dbe5ac67c962920546977f",
+      "mode": "100644"
+    },
+    {
+      "path": "tests/test_nonbinding.py",
+      "git_blob_sha": "f0f65787ea78bc53c1e245a3f78c0e0c274689a9",
+      "mode": "100644"
+    },
+    {
+      "path": "tests/test_object_identity.py",
+      "git_blob_sha": "81580c0f2612e1f4fdb23e2f8bd55df06fd69569",
+      "mode": "100644"
+    },
+    {
+      "path": "tests/test_ocr_reviews.py",
+      "git_blob_sha": "789e238b6909e6a5cfbc8b1caccfe2e73ec8c0f6",
+      "mode": "100644"
+    },
+    {
+      "path": "tests/test_reference_deadlines.py",
+      "git_blob_sha": "22c46cb448435f01528ade2ec7869fe61a87c689",
+      "mode": "100644"
+    },
+    {
+      "path": "tests/test_review_action_deadlines.py",
+      "git_blob_sha": "b1f1a3e3ecdca2f8fc9bd269562eb1dc976e84a3",
+      "mode": "100644"
+    },
+    {
+      "path": "tests/test_sqlite_snapshot.py",
+      "git_blob_sha": "5c6c568db8ddfeab62ee68ca3cd66130f452844e",
+      "mode": "100644"
+    },
+    {
+      "path": "tests/test_workflow.py",
+      "git_blob_sha": "45cb02543f91ad293009c3f7635eda86e39f3c4a",
+      "mode": "100644"
+    },
+    {
+      "path": "transfer.py",
+      "git_blob_sha": "78ef094867d9a966df533a0ac8b3b479b151979a",
+      "mode": "100644"
+    },
+    {
+      "path": "tsconfig.json",
+      "git_blob_sha": "aff8f8d7e52593fdf0f286cadc86850ea7ea2d1d",
+      "mode": "100644"
+    },
+    {
+      "path": "ui/main.tsx",
+      "git_blob_sha": "2f2fd55e1b5093dc70d4b3f2935cff0ad9d2c8a8",
+      "mode": "100644"
+    },
+    {
+      "path": "ui/numeric.ts",
+      "git_blob_sha": "19a029975689d276c608b7aeff22aeaf0ed038f5",
+      "mode": "100644"
+    },
+    {
+      "path": "ui/styles.css",
+      "git_blob_sha": "76e2f7a4489070f60225f008e376ddcc899f3160",
+      "mode": "100644"
+    },
+    {
+      "path": "version_diff.py",
+      "git_blob_sha": "c3446027b541b90f93edb08e622847ea6e227c2f",
+      "mode": "100644"
+    },
+    {
+      "path": "vite.config.js",
+      "git_blob_sha": "2cf65f5da92efb2797e755c5fd8aed2352b7d55b",
+      "mode": "100644"
+    }
+  ]
+}

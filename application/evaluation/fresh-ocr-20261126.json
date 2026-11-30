@@ -1,0 +1,36 @@
+{
+  "synthetic": true,
+  "app_commit": "c52a1eac68b247b9e7371e9af0f1d2df5e8d7515",
+  "same_physical_windows": true,
+  "new_core_environment": true,
+  "new_ml_environment": false,
+  "existing_tesseract_reused": true,
+  "tests": 3,
+  "passed": 3,
+  "skipped": 0,
+  "runtime_files_sha256_lf": {
+    "api.py": "ea64ecc8921910b7d32efefb53214692be7f0f0ebedc450b749dc5e49b575380",
+    "ai_routes.py": "dd8b0948d18986adc49ccf36cfd21c3cbf6cc47c8253335420b4541d3a6b2330",
+    "modeling.py": "ea7517bf2625d62ab8aaf8f0ba60369b74a0199c4e300e160ab34ecd869a3457",
+    "documents.py": "c6687223984ec497933b056d18852fd5f5d7b265c54433a8d783b5fd7e7ab26b",
+    "ocr.py": "14a97cf888575f1101c99b945abe64533353915806790de1c4b11d4fa35e7d0f",
+    "ocr_reviews.py": "563baa61e5a185c07d070d64f02bb9e2b3c758831fecd60535dbdca238564104",
+    "store.py": "a6b2b835e0425fadd5e22e972ded6c8a89fecfe8e0a21453413e5d8804c6a169",
+    "manage.py": "ec5d3ab6f8b72778420749f276c3ef7dabfa469a54e590e673acbe05b3eed692",
+    "clause_links.py": "e7f741b645fae153fa6c4ffdadbcdf89c6535ef70d1fcec7398756c51a4d1c63",
+    "evidence.py": "08692d55ee158a9a0263a47285878e61b46d7141c8fc12e73c290f3e92eab200",
+    "ml.py": "2355a0e69bbd805f6fd6dfe608bdec39ba584a6224406a3803c134b080cc32f3",
+    "deadlines.py": "7f98011440e483fd4d25e0eca4880ee1ca18e6fc4d5674fead0a90d7a50431d0",
+    "calendar_export.py": "4178b6044fd3d0abf6fe88bacd7d61b3998b3e4353c6e7acce807ffe5e69e991",
+    "security.py": "7dc572de85779a8f43dcb2bef167cec3ce3dd7000cb20bec280179bfb0fbc6d8",
+    "sqlite_snapshot.py": "7177950d83ac6701c990fe0ba55244fcfe5da53eb5d56afbcc323e5a15317a7c"
+  },
+  "fresh_archive_sha256": "b9aa0d57725b2bb47fe253baf7a28736200ee1c4bbd3c296c719493ee8c73eb5",
+  "tesseract_sha256": "d850aa7062d036bdaeae45fee8301e7d8ba8083e510948c62d4db5dfb321754f",
+  "traineddata_sha256": {
+    "kor.traineddata": "6b85e11d9bbf07863b97b3523b1b112844c43e713df8b66418a081fd1060b3b2",
+    "eng.traineddata": "7d4322bd2a7749724879683fc3912cb542f19906c83bcc1a52132556427170b2"
+  },
+  "log_sha256": "758bd9fa23ccb9fa8d203c8fff37efdfaeb0f3363cbd47a264dd02287a828058",
+  "meaning": "Three separately executed OCR tests; do not relabel the earlier default313-case run as OCR enabled."
+}

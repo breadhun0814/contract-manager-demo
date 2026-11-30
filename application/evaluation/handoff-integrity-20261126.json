@@ -1,0 +1,81 @@
+{
+  "date": "2026-11-26",
+  "synthetic": true,
+  "github_uploaded": false,
+  "file_consistency_only": true,
+  "checkpoint_observation": {
+    "synthetic": true,
+    "same_physical_pc": true,
+    "checkpoint_commit": "03a2ead609ff31a66318b6b57caad64f244258dd",
+    "app_commit": "d0defb742ca510c283c980250b69a44e5fcaabdd",
+    "source_files": 578,
+    "local_model_files": 16,
+    "current_source_passed": true,
+    "current_models_passed": true,
+    "fresh_archive_passed": true,
+    "windows_crlf_variant_passed": true,
+    "deliberate_damage_detected": true,
+    "restored_copy_passed": true,
+    "model_installation_performed": false,
+    "accuracy_evaluation_performed": false,
+    "manifest_sha256": "477351daea718825c9729feb57f1f2451dea53fbb440eb62151fa1c30d494884",
+    "archive_sha256": "2ce9955ca04637593138b1dbdd9b952859a9c626375d5854b4773c3616c99385",
+    "harness_sha256": "37bc5593fd4915784cc1c89c88ba2eb73560673794cd71f8f06146faf4c5878e",
+    "passed": true
+  },
+  "first_classification_failure": {
+    "schema": "contract-manager-handoff-v1",
+    "app_commit": "d0defb742ca510c283c980250b69a44e5fcaabdd",
+    "checked_files": 578,
+    "models_checked": false,
+    "passed": false,
+    "failures": [
+      {
+        "file": ".env.example",
+        "reason": "content_mismatch"
+      },
+      {
+        "file": "requirements-ml.in",
+        "reason": "content_mismatch"
+      },
+      {
+        "file": "requirements.in",
+        "reason": "content_mismatch"
+      }
+    ],
+    "meaning": "File consistency only; does not run installation, models, OCR or accuracy evaluation"
+  },
+  "current_checker_commit": "67b9e9a",
+  "current_core_validation": {
+    "execution_checkpoint": "67b9e9a2a98abee1af3985bc24c978d3f31d56b9",
+    "app_commit": "c52a1eac68b247b9e7371e9af0f1d2df5e8d7515",
+    "sqlite": {
+      "discovered": 314,
+      "passed": 312,
+      "skipped_postgres_only": 2
+    },
+    "postgres": {
+      "synthetic": true,
+      "server": "postgres (PostgreSQL) 17.12",
+      "authentication": "scram-sha-256",
+      "host": "127.0.0.1",
+      "tests": 314,
+      "returncode": 0,
+      "server_stopped": true,
+      "real_ocr_enabled": true
+    }
+  },
+  "current_checker_tests": 5,
+  "meaning": "The578-file03a2ead checkpoint is historical. The final manifest records its own later source checkpoint; no accuracy inferred.",
+  "artifacts_sha256": {
+    "handoff-03a2ead.json": "477351daea718825c9729feb57f1f2451dea53fbb440eb62151fa1c30d494884",
+    "handoff-current-first-mismatches.json": "ce735377f2bfb4953979c39e20c4894004edc5f094e8a25f370410bf8519eae9",
+    "handoff-d3aef48.json": "523a22469ff9391e121ae4377aeb744614c586fd34874ebfc59c3417ba5dee68",
+    "handoff-integrity-03a2ead.json": "cb48bd38ec7533889fe628c64a5e3e0bef5def714d9bcc42e4b4857600568b20",
+    "handoff-integrity-checkpoint-retry.log": "35981d8d5b931da116225b1cdb89d76f4844d727d707fe0d1ed24b15838b5b83",
+    "handoff-integrity-checkpoint.log": "24282c2ac3b3fdbb006c55ab96e1cce8fd6a666080a11775d22f728a2f6c3e0b",
+    "handoff-integrity-first-harness.py": "635c732c7de8816c9bea73271f2c479977f104066842962d93152f5590c55dce",
+    "handoff-integrity-tests.log": "075b942aafaf8ec53acce6ba3bca95a4936d2855039669c62be6b883e6025180",
+    "targeted-final-five.log": "e4fe77d6b5fc81eb0f0565598105ea39d48673f30873c5fe3870c106db5eeb98"
+  }
+}

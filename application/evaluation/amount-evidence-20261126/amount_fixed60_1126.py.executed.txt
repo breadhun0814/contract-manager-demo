@@ -1,0 +1,98 @@
+"""Aggregate an existing fixed suite after code freeze; do not expose cases for tuning."""
+import hashlib
+import importlib
+import importlib.util
+from collections import Counter
+import json
+import os
+from pathlib import Path
+import sys
+from time import perf_counter
+
+work=Path(__file__).resolve().parent
+source=work/'cm1126-amount-final'
+sys.path.insert(0,str(source))
+import torch
+from rag_evaluate import evaluate, materialize
+from ml import retrieval_context
+from modeling import LocalModel
+from tests.runtime_metadata import source_metadata
+
+torch.set_num_threads(4)
+os.environ.update(HF_HUB_OFFLINE='1',TRANSFORMERS_OFFLINE='1',AI_ALLOW_OPENAI='0')
+model=LocalModel(str(work/'contract-manager/runs/models/qwen'),
+                 str(work/'contract-manager/evaluation/adapter-qwen-ko-v3'),device='cpu',
+                 embedding_path=str(work/'contract-manager/runs/models/e5'))
+output=work/'amount-1126/fixed60-paired.json'
+assert not output.exists()
+original=json.loads((source/'evaluation/rag-cpu-comparison-20261124.json').read_text(encoding='utf-8'))
+baseline=work/'cm1126-amount-baseline'
+for runtime_file in source_metadata(source/'rag_evaluate.py')['runtime_files_sha256']:
+    if runtime_file != 'evidence.py':
+        assert (source/runtime_file).read_text(encoding='utf-8') == (baseline/runtime_file).read_text(encoding='utf-8'), runtime_file
+spec=importlib.util.spec_from_file_location('paired_baseline_evidence',baseline/'evidence.py')
+old_evidence=importlib.util.module_from_spec(spec)
+spec.loader.exec_module(old_evidence)
+import rag_evaluate as official
+current_functions=(official.candidates,official.guarded_candidates,official.choose_evidence)
+transitions=Counter()
+before_totals=Counter()
+after_totals=Counter()
+groups=[]
+started=perf_counter()
+for suite in ('guard','roles','calendar','parties'):
+    fixtures=importlib.import_module('rag_'+suite+'_holdout')
+    documents=list(materialize(fixtures.CASES,fixtures.DISTRACTORS))
+    corpus_sha=hashlib.sha256(json.dumps(documents,sort_keys=True,ensure_ascii=False).encode()).hexdigest()
+    previous=next(item for item in original['groups'] if 'duty' in item['file'] and item['suite']==suite)
+    reference=source/previous['file']
+    if not reference.is_file():
+        reference=source/'evaluation'/Path(previous['file']).name
+    old=json.loads(reference.read_text(encoding='utf-8'))
+    assert old['corpus_sha256']==corpus_sha
+    contexts=[]
+    for row,blocks,quote,ids in documents:
+        begin=perf_counter()
+        hits=retrieval_context(blocks,row['question'],model)
+        contexts.append((row,quote,ids,hits,perf_counter()-begin))
+    official.candidates,official.guarded_candidates,official.choose_evidence=(old_evidence.candidates,old_evidence.guarded_candidates,old_evidence.choose_evidence)
+    prior=evaluate(model,contexts,'choice',guarded=True).pop('cases')
+    official.candidates,official.guarded_candidates,official.choose_evidence=current_functions
+    result=evaluate(model,contexts,'choice',guarded=True)
+    rows=result.pop('cases')
+    def state(row):
+        return 'correct' if row['correct'] else 'abstained' if not row['quote'] else 'wrong_citation'
+    for previous,current in zip(prior,rows,strict=True):
+        kind='positive' if current['expected_ids'] else 'negative'
+        transitions[kind+':'+state(previous)+'->'+state(current)]+=1
+        before_totals[kind+':'+state(previous)]+=1
+        after_totals[kind+':'+state(current)]+=1
+    # These are aggregate-only checks. Individual question/source/answer rows stay unprinted.
+    positives=[row for row in rows if row['expected_ids']]
+    negatives=[row for row in rows if not row['expected_ids']]
+    metrics={'suite':suite,'n':len(rows),'correct':sum(row['correct'] for row in rows),
+             'positive_n':len(positives),'correct_quotes':sum(row['correct'] for row in positives),
+             'abstained_positives':sum(not row['quote'] for row in positives),
+             'negative_n':len(negatives),'correct_abstentions':sum(row['correct'] for row in negatives),
+             'false_quotes':sum(bool(row['quote']) for row in negatives),
+             'corpus_sha256':corpus_sha,'corpus_matches_previous_run':True,
+             'official_evaluator_aggregate':result}
+    groups.append(metrics)
+    print(json.dumps(metrics),flush=True)
+totals={key:sum(group[key] for group in groups) for key in
+        ('n','correct','positive_n','correct_quotes','abstained_positives','negative_n','correct_abstentions','false_quotes')}
+assert totals['n']==60
+report={'synthetic':True,'evaluation_only_after_code_freeze':True,'tuned_on_these_results':False,
+        'independent_enterprise_accuracy_evaluation':False,
+        'case_rows_not_exposed_to_development_agent':True,
+        'method':'Existing official choice evaluator, same four fixed corpora and E5 retrieval; only v3 LoRA strategy repeated.',
+        'source_blocks_argument':'Existing evaluator passes retrieved hits only; this is not an API full-source-scope evaluation.',
+        **source_metadata(source/'rag_evaluate.py'),
+        'driver_sha256':hashlib.sha256(Path(__file__).read_bytes()).hexdigest(),
+        'groups':groups,'totals':totals,'historical_20261124_totals':original['totals'],
+        'baseline_commit':'ce4b0d822fd4609531cb42ad644b263d7035479c',
+        'paired_transitions':dict(transitions),'paired_before':dict(before_totals),'paired_after':dict(after_totals),
+        'paired_same_retrieved_contexts':True,'individual_cases_not_printed_or_saved':True,
+        'elapsed_seconds':round(perf_counter()-started,3),'completed':True}
+output.write_text(json.dumps(report,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
+print(json.dumps({'completed':True,'totals':totals,'paired_transitions':dict(transitions)}),flush=True)

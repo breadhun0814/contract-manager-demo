@@ -1,0 +1,638 @@
+{
+  "synthetic": true,
+  "real_local_models": true,
+  "synthetic_ocr_metadata": true,
+  "purpose": "Repeated lifecycle/resource stability, not extraction or enterprise-contract accuracy.",
+  "requested_cycles": 1000,
+  "max_seconds": 6000,
+  "threads": 4,
+  "torch": "2.9.1+cpu",
+  "device": "cpu",
+  "model": "C:\\Users\\Student\\Documents\\Codex\\2026-11-24\\github-main-handoff-md-sqlite-https\\work\\contract-manager\\runs\\models\\qwen",
+  "adapter": "evaluation\\adapter-qwen-ko-v3",
+  "embedding": "C:\\Users\\Student\\Documents\\Codex\\2026-11-24\\github-main-handoff-md-sqlite-https\\work\\contract-manager\\runs\\models\\e5",
+  "query_abstentions": 0,
+  "completed_cycles": 817,
+  "retained_contract_limit": 50,
+  "peak_live_contracts": 51,
+  "deleted_contracts": 817,
+  "version_replacement_enabled": true,
+  "version_replacement_cycles": 817,
+  "source_commit": null,
+  "source_worktree_dirty": null,
+  "runtime_files_sha256": {
+    "api.py": "66b8557b7930d6932dcc2208a0efe1863c6ebb7b150af7691b85795bf18bb0dd",
+    "ai_routes.py": "379b65a8d8a1a981ce2bfb92efda6886b2e86f668dc9a1d85bcc423912bbbd79",
+    "modeling.py": "0aa6975db27e674c7a4ebec1d19363ce923accd000177bc62f48ce34930b26b2",
+    "documents.py": "5a3ce161d02bd06b69ab1f88d0be71bf1a135c92870517c61390b3306b468332",
+    "ocr.py": "227c006251d0cf450e338959b7a176e77d0b5570f11202d525278fd3e3ebb249",
+    "ocr_reviews.py": "a562aefb3d2f03e25b500b90f48568826e7424c928901237816d51d568e62e67",
+    "store.py": "34a4f046e21042b3512af8b9a9a98d2fe1843bcbd1172e98dd13c2bb54f73fd1",
+    "manage.py": "d258d9d9fa005889364b6776296c778663cc605e3fcd8507cef8ccfa71e4573e",
+    "clause_links.py": "97fad23fe97606c2c77ca78f8d50dcdff2c0d61722a918bf25817c53d8032835",
+    "deadlines.py": "f9eb67c2cd6d6c6c6ae3c3a9f05135a9b16beb05e71e4951dac1e9cfcccacb5d",
+    "calendar_export.py": "549314131b22ae566a47271baba47076e50725aef478d4e0a32d7cb48c7bfe1d",
+    "security.py": "dd9f857a0be279d1278de3888eee9639f0361c2aa79788afe69a2ac7b6c1263d",
+    "sqlite_snapshot.py": "714da33aae7dd77923ac2ee16583adfc1b7275e11fc5b0e7c29a6c5c97bf5553"
+  },
+  "harness_sha256": "a9c5a573465ba3db809fc9b5dad4befeebf1708479ba40e6b12e376231ddb766",
+  "resources_before_models": {
+    "rss_mib": 292.32,
+    "handles": 357
+  },
+  "records": [
+    {
+      "cycle": 1,
+      "live_contracts": 1,
+      "cycle_seconds": 8.735,
+      "rss_mib": 2679.93,
+      "handles": 429
+    },
+    {
+      "cycle": 10,
+      "live_contracts": 10,
+      "cycle_seconds": 4.717,
+      "rss_mib": 2681.14,
+      "handles": 429
+    },
+    {
+      "cycle": 20,
+      "live_contracts": 20,
+      "cycle_seconds": 4.676,
+      "rss_mib": 2680.97,
+      "handles": 426
+    },
+    {
+      "cycle": 30,
+      "live_contracts": 30,
+      "cycle_seconds": 4.914,
+      "rss_mib": 2681.4,
+      "handles": 418
+    },
+    {
+      "cycle": 40,
+      "live_contracts": 40,
+      "cycle_seconds": 4.836,
+      "rss_mib": 2681.48,
+      "handles": 418
+    },
+    {
+      "cycle": 50,
+      "live_contracts": 50,
+      "cycle_seconds": 5.87,
+      "rss_mib": 2681.38,
+      "handles": 418
+    },
+    {
+      "cycle": 60,
+      "live_contracts": 50,
+      "cycle_seconds": 4.913,
+      "rss_mib": 2681.2,
+      "handles": 417
+    },
+    {
+      "cycle": 70,
+      "live_contracts": 50,
+      "cycle_seconds": 6.037,
+      "rss_mib": 2666.63,
+      "handles": 417
+    },
+    {
+      "cycle": 80,
+      "live_contracts": 50,
+      "cycle_seconds": 4.839,
+      "rss_mib": 2682.12,
+      "handles": 417
+    },
+    {
+      "cycle": 90,
+      "live_contracts": 50,
+      "cycle_seconds": 10.217,
+      "rss_mib": 2666.43,
+      "handles": 418
+    },
+    {
+      "cycle": 100,
+      "live_contracts": 50,
+      "cycle_seconds": 4.789,
+      "rss_mib": 2689.96,
+      "handles": 418
+    },
+    {
+      "cycle": 110,
+      "live_contracts": 50,
+      "cycle_seconds": 4.772,
+      "rss_mib": 2690.36,
+      "handles": 418
+    },
+    {
+      "cycle": 120,
+      "live_contracts": 50,
+      "cycle_seconds": 5.85,
+      "rss_mib": 2689.37,
+      "handles": 417
+    },
+    {
+      "cycle": 130,
+      "live_contracts": 50,
+      "cycle_seconds": 5.525,
+      "rss_mib": 2689.39,
+      "handles": 418
+    },
+    {
+      "cycle": 140,
+      "live_contracts": 50,
+      "cycle_seconds": 5.261,
+      "rss_mib": 2691.73,
+      "handles": 417
+    },
+    {
+      "cycle": 150,
+      "live_contracts": 50,
+      "cycle_seconds": 4.869,
+      "rss_mib": 2690.48,
+      "handles": 417
+    },
+    {
+      "cycle": 160,
+      "live_contracts": 50,
+      "cycle_seconds": 5.405,
+      "rss_mib": 2687.86,
+      "handles": 417
+    },
+    {
+      "cycle": 170,
+      "live_contracts": 50,
+      "cycle_seconds": 4.926,
+      "rss_mib": 2690.02,
+      "handles": 417
+    },
+    {
+      "cycle": 180,
+      "live_contracts": 50,
+      "cycle_seconds": 4.968,
+      "rss_mib": 2690.49,
+      "handles": 418
+    },
+    {
+      "cycle": 190,
+      "live_contracts": 50,
+      "cycle_seconds": 5.751,
+      "rss_mib": 2674.71,
+      "handles": 417
+    },
+    {
+      "cycle": 200,
+      "live_contracts": 50,
+      "cycle_seconds": 4.876,
+      "rss_mib": 2689.75,
+      "handles": 417
+    },
+    {
+      "cycle": 210,
+      "live_contracts": 50,
+      "cycle_seconds": 6.3,
+      "rss_mib": 2691.0,
+      "handles": 417
+    },
+    {
+      "cycle": 220,
+      "live_contracts": 50,
+      "cycle_seconds": 4.798,
+      "rss_mib": 2690.52,
+      "handles": 418
+    },
+    {
+      "cycle": 230,
+      "live_contracts": 50,
+      "cycle_seconds": 4.799,
+      "rss_mib": 2690.28,
+      "handles": 417
+    },
+    {
+      "cycle": 240,
+      "live_contracts": 50,
+      "cycle_seconds": 7.088,
+      "rss_mib": 2674.83,
+      "handles": 418
+    },
+    {
+      "cycle": 250,
+      "live_contracts": 50,
+      "cycle_seconds": 4.883,
+      "rss_mib": 2689.52,
+      "handles": 417
+    },
+    {
+      "cycle": 260,
+      "live_contracts": 50,
+      "cycle_seconds": 4.666,
+      "rss_mib": 2690.01,
+      "handles": 417
+    },
+    {
+      "cycle": 270,
+      "live_contracts": 50,
+      "cycle_seconds": 4.712,
+      "rss_mib": 2691.21,
+      "handles": 418
+    },
+    {
+      "cycle": 280,
+      "live_contracts": 50,
+      "cycle_seconds": 4.654,
+      "rss_mib": 2690.25,
+      "handles": 418
+    },
+    {
+      "cycle": 290,
+      "live_contracts": 50,
+      "cycle_seconds": 5.03,
+      "rss_mib": 2690.67,
+      "handles": 417
+    },
+    {
+      "cycle": 300,
+      "live_contracts": 50,
+      "cycle_seconds": 4.936,
+      "rss_mib": 2690.6,
+      "handles": 417
+    },
+    {
+      "cycle": 310,
+      "live_contracts": 50,
+      "cycle_seconds": 5.461,
+      "rss_mib": 2690.22,
+      "handles": 418
+    },
+    {
+      "cycle": 320,
+      "live_contracts": 50,
+      "cycle_seconds": 6.653,
+      "rss_mib": 2674.89,
+      "handles": 417
+    },
+    {
+      "cycle": 330,
+      "live_contracts": 50,
+      "cycle_seconds": 6.022,
+      "rss_mib": 2674.94,
+      "handles": 417
+    },
+    {
+      "cycle": 340,
+      "live_contracts": 50,
+      "cycle_seconds": 7.398,
+      "rss_mib": 2674.7,
+      "handles": 418
+    },
+    {
+      "cycle": 350,
+      "live_contracts": 50,
+      "cycle_seconds": 6.299,
+      "rss_mib": 2483.8,
+      "handles": 417
+    },
+    {
+      "cycle": 360,
+      "live_contracts": 50,
+      "cycle_seconds": 5.873,
+      "rss_mib": 2483.85,
+      "handles": 418
+    },
+    {
+      "cycle": 370,
+      "live_contracts": 50,
+      "cycle_seconds": 8.721,
+      "rss_mib": 2484.07,
+      "handles": 418
+    },
+    {
+      "cycle": 380,
+      "live_contracts": 50,
+      "cycle_seconds": 5.824,
+      "rss_mib": 2482.95,
+      "handles": 417
+    },
+    {
+      "cycle": 390,
+      "live_contracts": 50,
+      "cycle_seconds": 6.481,
+      "rss_mib": 2410.91,
+      "handles": 417
+    },
+    {
+      "cycle": 400,
+      "live_contracts": 50,
+      "cycle_seconds": 5.89,
+      "rss_mib": 2411.06,
+      "handles": 417
+    },
+    {
+      "cycle": 410,
+      "live_contracts": 50,
+      "cycle_seconds": 5.789,
+      "rss_mib": 2411.09,
+      "handles": 418
+    },
+    {
+      "cycle": 420,
+      "live_contracts": 50,
+      "cycle_seconds": 11.368,
+      "rss_mib": 2410.6,
+      "handles": 417
+    },
+    {
+      "cycle": 430,
+      "live_contracts": 50,
+      "cycle_seconds": 6.877,
+      "rss_mib": 2409.53,
+      "handles": 417
+    },
+    {
+      "cycle": 440,
+      "live_contracts": 50,
+      "cycle_seconds": 6.071,
+      "rss_mib": 2409.13,
+      "handles": 417
+    },
+    {
+      "cycle": 450,
+      "live_contracts": 50,
+      "cycle_seconds": 6.311,
+      "rss_mib": 2424.38,
+      "handles": 418
+    },
+    {
+      "cycle": 460,
+      "live_contracts": 50,
+      "cycle_seconds": 7.549,
+      "rss_mib": 2409.36,
+      "handles": 417
+    },
+    {
+      "cycle": 470,
+      "live_contracts": 50,
+      "cycle_seconds": 6.601,
+      "rss_mib": 2409.65,
+      "handles": 418
+    },
+    {
+      "cycle": 480,
+      "live_contracts": 50,
+      "cycle_seconds": 8.034,
+      "rss_mib": 2408.93,
+      "handles": 418
+    },
+    {
+      "cycle": 490,
+      "live_contracts": 50,
+      "cycle_seconds": 7.705,
+      "rss_mib": 2410.07,
+      "handles": 418
+    },
+    {
+      "cycle": 500,
+      "live_contracts": 50,
+      "cycle_seconds": 8.985,
+      "rss_mib": 2410.85,
+      "handles": 417
+    },
+    {
+      "cycle": 510,
+      "live_contracts": 50,
+      "cycle_seconds": 6.688,
+      "rss_mib": 2412.22,
+      "handles": 417
+    },
+    {
+      "cycle": 520,
+      "live_contracts": 50,
+      "cycle_seconds": 10.542,
+      "rss_mib": 2411.2,
+      "handles": 417
+    },
+    {
+      "cycle": 530,
+      "live_contracts": 50,
+      "cycle_seconds": 10.53,
+      "rss_mib": 2425.85,
+      "handles": 418
+    },
+    {
+      "cycle": 540,
+      "live_contracts": 50,
+      "cycle_seconds": 10.969,
+      "rss_mib": 2410.04,
+      "handles": 418
+    },
+    {
+      "cycle": 550,
+      "live_contracts": 50,
+      "cycle_seconds": 8.664,
+      "rss_mib": 2394.7,
+      "handles": 417
+    },
+    {
+      "cycle": 560,
+      "live_contracts": 50,
+      "cycle_seconds": 9.21,
+      "rss_mib": 2394.1,
+      "handles": 417
+    },
+    {
+      "cycle": 570,
+      "live_contracts": 50,
+      "cycle_seconds": 9.933,
+      "rss_mib": 2394.46,
+      "handles": 417
+    },
+    {
+      "cycle": 580,
+      "live_contracts": 50,
+      "cycle_seconds": 9.246,
+      "rss_mib": 2390.06,
+      "handles": 417
+    },
+    {
+      "cycle": 590,
+      "live_contracts": 50,
+      "cycle_seconds": 10.947,
+      "rss_mib": 2389.98,
+      "handles": 417
+    },
+    {
+      "cycle": 600,
+      "live_contracts": 50,
+      "cycle_seconds": 11.958,
+      "rss_mib": 2391.04,
+      "handles": 417
+    },
+    {
+      "cycle": 610,
+      "live_contracts": 50,
+      "cycle_seconds": 8.959,
+      "rss_mib": 2389.68,
+      "handles": 418
+    },
+    {
+      "cycle": 620,
+      "live_contracts": 50,
+      "cycle_seconds": 9.003,
+      "rss_mib": 2390.27,
+      "handles": 417
+    },
+    {
+      "cycle": 630,
+      "live_contracts": 50,
+      "cycle_seconds": 9.192,
+      "rss_mib": 2390.59,
+      "handles": 417
+    },
+    {
+      "cycle": 640,
+      "live_contracts": 50,
+      "cycle_seconds": 9.69,
+      "rss_mib": 2385.22,
+      "handles": 417
+    },
+    {
+      "cycle": 650,
+      "live_contracts": 50,
+      "cycle_seconds": 10.725,
+      "rss_mib": 2385.91,
+      "handles": 417
+    },
+    {
+      "cycle": 660,
+      "live_contracts": 50,
+      "cycle_seconds": 10.242,
+      "rss_mib": 2386.27,
+      "handles": 417
+    },
+    {
+      "cycle": 670,
+      "live_contracts": 50,
+      "cycle_seconds": 10.144,
+      "rss_mib": 2385.86,
+      "handles": 417
+    },
+    {
+      "cycle": 680,
+      "live_contracts": 50,
+      "cycle_seconds": 10.857,
+      "rss_mib": 2385.37,
+      "handles": 417
+    },
+    {
+      "cycle": 690,
+      "live_contracts": 50,
+      "cycle_seconds": 10.514,
+      "rss_mib": 2386.23,
+      "handles": 417
+    },
+    {
+      "cycle": 700,
+      "live_contracts": 50,
+      "cycle_seconds": 9.814,
+      "rss_mib": 2315.31,
+      "handles": 417
+    },
+    {
+      "cycle": 710,
+      "live_contracts": 50,
+      "cycle_seconds": 10.002,
+      "rss_mib": 2315.98,
+      "handles": 417
+    },
+    {
+      "cycle": 720,
+      "live_contracts": 50,
+      "cycle_seconds": 10.381,
+      "rss_mib": 2316.44,
+      "handles": 417
+    },
+    {
+      "cycle": 730,
+      "live_contracts": 50,
+      "cycle_seconds": 10.923,
+      "rss_mib": 2315.96,
+      "handles": 417
+    },
+    {
+      "cycle": 740,
+      "live_contracts": 50,
+      "cycle_seconds": 11.504,
+      "rss_mib": 2315.21,
+      "handles": 417
+    },
+    {
+      "cycle": 750,
+      "live_contracts": 50,
+      "cycle_seconds": 12.329,
+      "rss_mib": 2315.5,
+      "handles": 417
+    },
+    {
+      "cycle": 760,
+      "live_contracts": 50,
+      "cycle_seconds": 10.581,
+      "rss_mib": 2315.97,
+      "handles": 417
+    },
+    {
+      "cycle": 770,
+      "live_contracts": 50,
+      "cycle_seconds": 11.123,
+      "rss_mib": 2316.35,
+      "handles": 417
+    },
+    {
+      "cycle": 780,
+      "live_contracts": 50,
+      "cycle_seconds": 10.805,
+      "rss_mib": 2316.42,
+      "handles": 417
+    },
+    {
+      "cycle": 790,
+      "live_contracts": 50,
+      "cycle_seconds": 10.673,
+      "rss_mib": 2315.33,
+      "handles": 417
+    },
+    {
+      "cycle": 800,
+      "live_contracts": 50,
+      "cycle_seconds": 6.03,
+      "rss_mib": 2316.27,
+      "handles": 417
+    },
+    {
+      "cycle": 810,
+      "live_contracts": 50,
+      "cycle_seconds": 6.017,
+      "rss_mib": 2315.48,
+      "handles": 417
+    },
+    {
+      "cycle": 817,
+      "rss_mib": 2315.61,
+      "handles": 417
+    }
+  ],
+  "passed": true,
+  "elapsed_seconds": 6008.454,
+  "stop_reason": "time_limit",
+  "distinct_contract_ids": 817,
+  "remaining_contracts_collections_checkpoints": 0,
+  "temporary_stores_removed": true,
+  "resources_after_cleanup": {
+    "rss_mib": 2314.26,
+    "handles": 399
+  },
+  "sampled_peak_rss_mib": 2691.73,
+  "sampled_peak_handles": 429,
+  "source_archive_commit": "d2b0138b67268c9cbd536bd24961608e96c08a19",
+  "source_archive_sha256": "0d4dd4535f65bf4f24e1ad9f9bf4c6e3e9c4452c6c3c542ab3ebce0fe781e6a8"
+}
